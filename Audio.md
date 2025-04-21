@@ -1,0 +1,39 @@
+## BBC – Organizing music for organic discovery
+
+- https://www.bbc.co.uk/rd/articles/2025-03-orbit-music-discovery-organise-analysis/
+- https://news.ycombinator.com/item?id=43473681
+
+## Send Data with Sound
+
+- https://github.com/solst-ice/chirp
+- https://news.ycombinator.com/item?id=43245463
+
+## Kokoro WebGPU: Real-time text-to-speech 100% locally in the browser
+
+- https://huggingface.co/spaces/webml-community/kokoro-webgpu
+- https://news.ycombinator.com/item?id=42973769
+
+## Reviving a Dead Audio Format: The Return of ZZM
+
+- https://nicole.express/2025/zoo-of-zero-motivation.html
+- https://news.ycombinator.com/item?id=42831550
+
+## Show HN: Meelo, self-hosted music server for collectors and music maniacs
+
+- https://github.com/Arthi-chaud/Meelo
+- https://news.ycombinator.com/item?id=42850109
+
+## Show HN: Design/build of some parametric speaker cabinets with OpenSCAD
+
+- https://calbryant.uk/blog/speakers/
+- https://news.ycombinator.com/item?id=42852048
+
+## Show HN: Vogent – Better Building Blocks for Voice AI
+
+- https://www.vogent.ai
+- https://news.ycombinator.com/item?id=42867314
+
+## The Mysterious Dutch Startup Behind Sonos' New Arc Ultra's Superior Sound
+
+- https://threadreaderapp.com/thread/1846543966100934776.html
+- https://news.ycombinator.com/item?id=41863957

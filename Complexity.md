@@ -1,0 +1,90 @@
+## The Frontend Treadmill
+
+- https://polotek.net/posts/the-frontend-treadmill/
+- https://news.ycombinator.com/item?id=43422162
+
+## A few words about indie app business
+
+- https://blog.charliemonroe.net/a-few-words-about-indie-app-business/
+- https://news.ycombinator.com/item?id=43201251
+
+## Distributed systems programming has stalled
+
+- https://www.shadaj.me/writing/distributed-programming-stalled
+- https://news.ycombinator.com/item?id=43195702
+
+## How to analyze complex systems
+
+- https://www.youtube.com/watch?v=vS1Ecpxs7IU
+
+## On Bloat
+
+- https://docs.google.com/presentation/d/e/2PACX-1vSmIbSwh1_DXKEMU5YKgYpt5_b4yfOfpfEOKS5_cvtLdiHsX6zt-gNeisamRuCtDtCb2SbTafTI8V47/pub?start=false&loop=false&delayms=3000
+- https://news.ycombinator.com/item?id=43045713
+
+## Subjectivity in Productivity
+
+- https://world.hey.com/jason/subjectivity-in-productivity-e0b4e2ee
+- https://news.ycombinator.com/item?id=43009533
+
+## We are destroying software
+
+- https://antirez.com/news/145
+- https://news.ycombinator.com/item?id=42983275
+
+## How to get ahead of 99% of developers
+
+- https://jackhodkinson.com/2025/02/02/how-to-get-ahead-of-99-developers.html
+- https://news.ycombinator.com/item?id=42908047
+
+## That's not an abstraction, that's a layer of indirection
+
+- https://fhur.me/posts/2024/thats-not-an-abstraction
+- https://news.ycombinator.com/item?id=42506984
+
+## Cognitive load is what matters
+
+- https://minds.md/zakirullin/cognitive
+- https://news.ycombinator.com/item?id=42489645
+
+## Try to fix it one level deeper
+
+- https://matklad.github.io/2024/09/06/fix-one-level-deeper.html
+- https://news.ycombinator.com/item?id=41853117
+
+## A Liveness Example in TLA+
+
+- https://surfingcomplexity.blog/2024/10/16/a-liveness-example-in-tla/
+- https://news.ycombinator.com/item?id=41866752
+
+## From key figures of OSS
+
+- https://lunduke.locals.com/post/6035727/what-happened-to-the-key-figures-of-oss-and-foss-who-were-kicked-out-during-meetoo-and-or-were-label
+
+## Quote from Eric S. Raymond
+
+Source: https://x.com/esrtweet
+
+> "But this time will be different!"
+>
+> Having been a programmer for pushing 50 years now, I've lived through multiple iterations of "Whizzy new software technology will make programmers obsolete!"
+>
+> This always turns out to be ludicrously wrong. It always turns out that the advantage we get from each level of tooling to make writing code easier gets spent on doing larger and more complicated projects at higher speed.
+>
+> It's Jevons's law in action. When the cost per unit of a limiting factor of production falls, demand for it rises. Aggregate demand goes up, not down.
+>
+>Thus, clear back to the days of raw machine code entered with toggle switches, no matter what generation of software tools you're looking at, the skill and time investment required from the humans that operate them has been the bottleneck on rising demand, and has stayed roughly constant.
+>
+> This time around, the technology is "AI". Hilarious but true: when the first commercial production compilers were fielded in the late 1950s, they were described as "AI".
+>
+> And we have the usual collection of gullible fools insisting that this time it's going to be different. 
+>
+> No. No, it won't be.
+
+## Interview of DHH and LazyGit
+
+In this interview, DHH said, that at Ruby On Rails, they compress complexity (like making database queries, etc) by making many different DSL (Domain Specific Language) so that it's possible to write short understandable code, keep that small code in your head, create and manage Big Picture. Ruby is optimized for programmer happiness.
+
+https://lunduke.locals.com/post/6031751/dhh-lazygit-creator-interviews-dhh-year-of-the-linux-desktop-https-www-youtube-com-w
+
+https://www.youtube.com/watch?v=_94Ja45AVzU

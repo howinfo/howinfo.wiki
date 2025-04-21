@@ -1,0 +1,203 @@
+## Description
+
+- Website: https://www.fairphone.com
+- In English: https://en.wikipedia.org/wiki/Fairphone_4
+- Suomeksi: https://fi.wikipedia.org/wiki/Fairphone
+
+## Status
+
+I'm very happy with Fairphone 4, I have 2 of those, each running different OS. Fairphone 4 is available at local computer shop. There are many different operating system alternatives that already exists and works. Ubuntu Touch has working mobile Internet, has Waydroid for LineageOS apps to run at top of Ubuntu Touch, etc. LineageOS with Android 14, postmarketOS with Gnome/KDE/Phosh etc.
+
+https://github.com/howinfo/howinfo/wiki/Fairphone4
+
+I would not buy Fairphone5, I think there is not enough working software yet.
+
+https://github.com/howinfo/howinfo/wiki/Fairphone5
+
+For Brax3Phone, I don't know yet. https://github.com/howinfo/howinfo/wiki/Brax3Phone
+
+Prices depend on where smartphone is bought:
+- Fairphone4 with 8 GB RAM and 256GB internal storage cost me over 400 euro, and I also did see same price here recently at local shop
+- 2nd Fairphone4 with 128 GB internal storage was presentation model at local phone shop for 149 euro, amazing value
+- Somewhere else at web shop, I see Fairphone4 256 GB internal storage model sale for  299 euro
+
+## What is possible
+
+- Ubuntu Touch
+  - Fairphone4 USB-C to https://github.com/howinfo/howinfo/wiki/NexDock USB-C: fullscreen Ubuntu at NexDock
+  - Bluetooth Mouse
+- postmarketOS Gnome Edge
+  - Fairphone4 USB-C to adapter where USB-A bluetooth keyboard and mouse
+  - Fairphone4 display from 200x to 100x zoom to show more
+  - Fairphone4 Chromium Cast to ChromeCast, showing fullscreen of smartphone at TV
+
+## postmarketOS
+
+https://postmarketos.org/blog/2024/07/21/pmOS-update-2024-07/
+
+https://news.ycombinator.com/item?id=41031449
+
+## 2024 is year of Ubuntu Touch at Mobile
+
+At my Fairphone 4, now works also Mobile Internet (maybe 4G ? At Android 5G is possible). Phone calls have good voice quality, SMS, etc. There are navigation apps, etc. New app is Snapz0r, it can be used to install Ubuntu Snap arm64 packages. I imported my contacts in vCard format. So I'm using Fairphone 4 as my main phone, the only one phone that has SIM card. I'm still setting up remaining software. I also recommended this phone to some other local nerd today.
+
+To install Ubuntu Touch, I first installed original Android 11, and then Ubuntu Touch, using Snap based Ubuntu Touch installer.
+
+Here I'm using UT Tweak app to run in multi window mode YouTube, terminal and Morph browser. Connected is bluetooth headset/keyboard/mouse. Currently looking at docs how to at that Ubuntu 20.04 to add new chroot deboostrap for newer Ubuntu 24.04 CLI coding apps to home directory. 
+
+<img src="https://howinfo.github.io/Fairphone4/multiwindow.jpg" width="100%" alt="Ubuntu Touch with multiple windows at Fairphone 4" />
+
+At Ubuntu Touch, from OpenStore installed Waydroid, that uses Android LineageOS. Installed F-Droid, and from that Termux and Aurora Store. From Aurora Store installed WeKan and some other Android apps. With Termux installed blink with `pkg install blink` https://github.com/jart/blink and using it to run WeKan Studio https://github.com/wekan/wekanstudio , with `blink wekan.com`, viewing that webserver pages at Ubuntu Touch Morph browser. One Android bank app did install, but other one did not, because it requires Google Play Services, that I did not try to install.
+
+<img src="https://howinfo.github.io/Fairphone4/waydroid.jpg" width="100%" alt="Ubuntu Touch with Waydroid at Fairphone 4" />
+
+## 3D printed Keyboard
+
+https://github.com/Dakkaron/Fairberry
+
+## Wallet
+
+https://shop.fairphone.com/shop/fairphone-4-flipcase-240
+
+Also other spare parts at this shop.
+
+### OEM unlock
+
+```
+
+
+1. Android 11
+2. Update newest Android security update.
+3. Enable developer settings by clicking about build number many times.
+4. Enable USB debugging at developer settings. 
+5. Enable OEM unlock at developer settings, from for that
+get from Fairphone website unlock code with 1st IMEI and serial
+
+https://support.fairphone.com/hc/en-us/articles/10492476238865-Manage-the-Bootloader
+6. adb reboot bootloader
+7. fastboot flashing unlock
+volume up/down keys to correct selection, power to confirm
+8. fastboot flashing unlock_critical
+volume up/down keys to correct selection, power to confirm
+9. enable USB debugging again
+10. adb rebooot fastboot
+11. fastboot flash recovery recovery.img
+12. mkdir FP4
+13. cd FP4
+14. Android 11: unzip ../FP4-FP4K-factory.zip
+15. ./flash_fp4_factory.sh
+16. USB debugging enable
+17. Use Ubuntu Installer
+```
+
+At Gnome Edge:
+1. Hold power button to shutdown
+2. Waiting t to boot
+3. At black screen, lightly press power button.
+4. Swipe from top to bottom.
+5. Login with password 147147
+6. At settings / display settings, set black screen timer to never.
+7. At terminal: `sudo su` , `147147` , `apk update` , `apk search something` , `apk install alpine-sdk` for compiler etc
+
+
+
+## Distro
+
+- Ubuntu Touch installer
+  - https://devices.ubuntu-touch.io/installer/
+  - For me, using M1 Air power USB-C to USB-C cable to Fairphone4, with Mac Ubuntu Touch installer, did work
+    - You may check what cable works, to flash recovery. Try many different cables, if one does not work.
+    - Download adb for Mac https://developer.android.com/tools/releases/platform-tools
+    - Install LineageOS recovery, after that using Ubuntu Touch installer / postmarketOS / Gnome works:
+      - Download LineageOS files https://download.lineageos.org/devices/FP4/builds
+      - LineageOS wiki page here: https://wiki.lineageos.org/devices/FP4/
+      - Installation guide https://wiki.lineageos.org/devices/FP4/install
+      - https://wiki.lineageos.org/devices/FP4/install/#installing-lineage-recovery-using-fastboot
+      - At Mac: `sudo su`
+      - At Fairphone 4, press Volume Down and Power at the same time, to get to fastboot mode
+      - At Mac: `./fastboot flash recovery recovery.img`
+    - Note: Installing some OS with Ubuntu Touch sometimes works, sometimes not
+    - If install fails, in fastboot mode install LineageOS recovery, then it's possible to try installing again with Ubuntu Touch installer
+    - Use Ubuntu Touch installer / postmarketOS / Gnome
+      - After that, check with Fairphone4 power button clicking lightly once, to turn on display
+      - Login with password: `147147`
+      - At terminal, type: `sudo su`
+      - Type password: `147147`
+      - Type some of these:
+        - `apk update`
+        - `apk upgrade`
+        - `apk search blender`
+        - `apk install blender`
+  - Some apps
+    - Bracero, for making CD .iso images
+    - Gimp
+    - Inkscape
+    - Remmina, for VNC and RDP
+    - virt-manager, for remote desktop
+    - LibreOffice
+    - Web browsers, like Chromium, Firefox, Netsurf, Qutebrowser, Morph browser, Konqueror
+    - FileZilla
+    - Thunderbird, for email
+    - KTorrent, for downloading Linux distros
+    - HexChat
+    -  Terminal for compiling my code
+  - Ubuntu Touch
+  - postmarketOS
+    - Phosh
+    - Gnome
+    - KDE Plasma Mobile
+    - Sway
+    - etc
+- LineageOS Android 14
+  - https://wiki.lineageos.org/devices/FP4/
+- Fairphone OS Android 13
+  - https://support.fairphone.com/hc/en-us/articles/9979180437393-Fairphone-OS
+
+## postmarketOS Phosh
+
+- There could be some 5G support. Trying to test.
+- Password: 147147
+- Terminal:
+  - Hold volume down. At the same time, press power button 3 times. Later, to get out of terminal, do these again.
+    - Username: user
+    - Password: 147147
+    - `sudo su`
+    - Password: 147147
+  - Updating:
+    - `apk update`
+    - `apk upgrade`
+  - Graphics and Gaming:
+    - `apk install gimp inkscape blender godot krita`
+  - Compile tools, where fpc=freepascal that includes fp TUI editor:
+    - `apk add alpine-sdk git nano zip unzip p7zip fpc nim zig yabasic nodejs npm mono ruby-full ruby-dev`
+    - node alternatives:
+      - nodejs: 20
+      - nodejs-current: 22
+      - nodejs18: 18
+      - deno
+      - npm
+      - pnpm
+  - Office with Finland language and spellcheck:
+    - `apk add libreoffice libreoffice-lang-fi libreoffice-voikko`
+  - Browsers:
+    - `apk add chromium chromium-lang firefox firefox-intl mobile-config-firefox firefox-developer-edition konqueror netsurf morph-browser morph-browser-lang`
+  - Passwords:
+    - `apk add keepassxc keepassxc-lang numberstation
+
+RoR:
+```
+apk add alpine-sdk ruby-full ruby-dev
+
+gem install rails
+
+gem update --system 3.5.18
+
+gem update
+```
+
+
+## Fosdem 2024 talks
+
+All talks: https://fosdem.org/2024/schedule/
+
+Mobile devices devroom: https://fosdem.org/2024/schedule/track/foss-on-mobile-devices/

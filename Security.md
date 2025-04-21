@@ -1,0 +1,265 @@
+[Apple](Apple)
+
+[Backdoor](Backdoor)
+
+[Sandbox](Sandbox)
+
+## MCP
+
+- Show HN: Minimal MCP server in Go showcasing project architecture
+  - https://github.com/TuanKiri/weather-mcp-server
+  - https://news.ycombinator.com/item?id=43614582
+- Show HN: GitMCP is an automatic MCP server for every GitHub repo
+  - https://gitmcp.io
+  - https://news.ycombinator.com/item?id=43573539
+- AWS MCP Servers
+  - https://github.com/awslabs/mcp
+  - https://news.ycombinator.com/item?id=43568036
+- MCP: The new "USB-C for AI" that's bringing fierce rivals together
+  - https://arstechnica.com/information-technology/2025/04/mcp-the-new-usb-c-for-ai-thats-bringing-fierce-rivals-together/
+  - https://news.ycombinator.com/item?id=43545877
+- Show HN: WhatsApp MCP Server
+  - https://github.com/lharries/whatsapp-mcp
+  - https://news.ycombinator.com/item?id=43532967
+- Show HN: Cloud-Ready Postgres MCP Server
+  - https://github.com/stuzero/pg-mcp
+  - https://news.ycombinator.com/item?id=43520953
+- Show HN: We made an MCP server so Cursor can debug Node.js on its own
+  - https://www.npmjs.com/package/@hyperdrive-eng/mcp-nodejs-debugger
+  - https://github.com/hyperdrive-eng/mcp-nodejs-debugger
+  - https://news.ycombinator.com/item?id=43446659
+- Playwright Tools for MCP
+  - https://github.com/microsoft/playwright-mcp
+  - https://news.ycombinator.com/item?id=43485740
+- OpenAI adds MCP support to Agents SDK
+  - https://openai.github.io/openai-agents-python/mcp/
+  - https://news.ycombinator.com/item?id=43485566
+- MCP server for Ghidra
+  - https://github.com/LaurieWired/GhidraMCP
+  - https://news.ycombinator.com/item?id=43474490
+
+## Unmasking a slow and steady password spray attack
+
+- https://petrasecurity.substack.com/p/unmasking-a-slow-and-steady-password
+- https://news.ycombinator.com/item?id=43512944
+
+## Low-Cost Drone Add-Ons from China Let Anyone Turn Toys into Weapons of War
+
+- https://www.wired.com/story/drone-accessories-weapons-of-war/
+- https://news.ycombinator.com/item?id=43425032
+
+## CVE-2024-9956 – PassKey Account Takeover in All Mobile Browsers
+
+- https://mastersplinter.work/research/passkey/
+- https://news.ycombinator.com/item?id=43408674
+
+## Supply Chain Attacks on Linux Distributions – Fedora Pagure
+
+- https://fenrisk.com/pagure
+- https://news.ycombinator.com/item?id=43416605
+
+## CVE-2025-27363: out of bounds write in FreeType <= 2.13.0
+
+- https://www.openwall.com/lists/oss-security/2025/03/13/1
+- https://news.ycombinator.com/item?id=43353506
+
+## Recursion kills: The story behind CVE-2024-8176 in libexpat
+
+- https://blog.hartwork.org/posts/expat-2-7-0-released/
+- https://news.ycombinator.com/item?id=43357687
+
+## FALSE: There is no Bluetooth backdoor at ESP32 at 1 million devices
+
+- https://www.youtube.com/watch?v=ndM369oJ0tk
+
+## AI is deleting code
+
+- https://news.ycombinator.com/item?id=43298275
+
+## Rayhunter: A New Open-Source Tool from EFF to Detect Cellular Spying
+
+- https://www.eff.org/deeplinks/2025/03/meet-rayhunter-new-open-source-tool-eff-detect-cellular-spying
+- https://news.ycombinator.com/item?id=43258620
+
+## Why do we have both CSRF protection and CORS?
+
+- https://smagin.fyi/posts/cross-site-requests/
+- https://news.ycombinator.com/item?id=43231411
+
+## Speedrunners are vulnerability researchers, they just don't know it yet
+
+- https://zetier.com/speedrunners-are-vulnerability-researchers/
+- https://news.ycombinator.com/item?id=43232880
+
+## Learn How to Break AES
+
+- https://davidwong.fr/blockbreakers/
+- https://news.ycombinator.com/item?id=43257583
+
+## The need for memory safety standards
+
+- https://security.googleblog.com/2025/02/securing-tomorrows-software-need-for.html
+- https://news.ycombinator.com/item?id=43186614
+
+## Httptap: View HTTP/HTTPS requests made by any Linux program
+
+- https://github.com/monasticacademy/httptap
+- https://news.ycombinator.com/item?id=42919909
+
+## The protester's guide to smartphone security
+
+- https://www.privacyguides.org/articles/2025/01/23/activists-guide-securing-your-smartphone/
+- https://news.ycombinator.com/item?id=42829317
+
+## We got hit by an alarmingly well-prepared phish spammer
+
+- https://utcc.utoronto.ca/~cks/space/blog/spam/WellPreparedPhishSpammer
+- https://news.ycombinator.com/item?id=42862873
+
+## WAF
+
+- Show HN: BunkerWeb – The Open-Source Web Application Firewall (WAF)
+  - https://github.com/bunkerity/bunkerweb
+  - https://news.ycombinator.com/item?id=42339856
+
+## Security issues
+
+- Confusion Attacks
+  - https://github.com/caddyserver/caddy/issues/6521
+  - https://blog.orange.tw/2024/08/confusion-attacks-en.html
+- Cookies
+  - https://grayduck.mn/2024/11/21/handling-cookies-is-a-minefield/
+  - https://news.ycombinator.com/item?id=42206556
+  - Cookieless login with auth tennis: https://stackoverflow.com/questions/20588467/how-to-do-stateless-session-less-cookie-less-authentication
+- GoFetch
+  - https://gofetch.fail
+  - Asahi Linux safe https://social.treehouse.systems/@marcan/112238385679496096
+- RISC-V bug
+  - https://www.youtube.com/watch?v=qrk8fj7re-s
+  - https://github.com/howinfo/howinfo/wiki/LicheePi4A
+  - https://github.com/howinfo/howinfo/wiki/LicheeConsole4A
+- Security researchers identify new malware targeting Linux
+  - https://www.welivesecurity.com/en/eset-research/unveiling-wolfsbane-gelsemiums-linux-counterpart-to-gelsevirine/
+  - https://news.ycombinator.com/item?id=42208580
+- WLAN jump
+  - https://archive.ph/cKrq8
+  - https://news.ycombinator.com/item?id=42213178
+
+## CHERI
+
+- https://github.com/howinfo/howinfo/wiki/CHERI
+
+## Garak, scanner for vulnerabilities in LLM
+
+- https://github.com/NVIDIA/garak
+- https://news.ycombinator.com/item?id=42163591
+
+## Using Ghidra and Python to reverse engineer Ecco the Dolphin
+
+- https://32bits.substack.com/p/under-the-microscope-ecco-the-dolphin
+- https://news.ycombinator.com/item?id=42076884
+
+## Security Engineering by Ross Anderson 3rd Edition (Free PDF)
+
+- https://www.cl.cam.ac.uk/archive/rja14/book.html
+- https://news.ycombinator.com/item?id=42121764
+
+## Lynis – Security auditing and hardening tool, for Unix-based systems
+
+- https://github.com/CISOfy/lynis
+- https://news.ycombinator.com/item?id=42075467
+
+## Show HN: I made a scam detector and build a public database for it
+
+- https://antiphish.ai/free-tools/is-this-a-scam/database
+- https://news.ycombinator.com/item?id=42133495
+
+## Trust no one: why we can't trust most stats about the cybersecurity industry
+
+- https://ventureinsecurity.net/p/trust-no-one-why-we-cant-trust-most
+- https://news.ycombinator.com/item?id=42127789
+
+## Daisy, an AI granny wasting scammers' time
+
+- https://news.virginmediao2.co.uk/o2-unveils-daisy-the-ai-granny-wasting-scammers-time/
+- https://news.ycombinator.com/item?id=42138115
+
+## Keycloak took 10 months to fix a 2FA bypass
+
+- https://security.humanativaspa.it/an-analysis-of-the-keycloak-authentication-system/
+- https://news.ycombinator.com/item?id=42136000
+
+## Large Language Models in National Security Applications
+
+- https://arxiv.org/abs/2407.03453
+- https://news.ycombinator.com/item?id=42117912
+
+## How I ship projects at big tech companies
+
+- https://www.seangoedecke.com/how-to-ship/
+- https://news.ycombinator.com/item?id=42111031
+
+## FBI Warns Gmail, Outlook, AOL, Yahoo Users–Hackers Gain Access to Accounts
+
+- https://www.forbes.com/sites/zakdoffman/2024/11/03/fbi-warns-gmail-outlook-aol-yahoo-users-hackers-gain-access-to-accounts/
+- https://news.ycombinator.com/item?id=42046358
+
+## I made a personal cyber security and privacy cheatsheet
+
+- https://seclist.adapost.cc
+- https://news.ycombinator.com/item?id=42039030
+
+## Effective Fuzzing: A Dav1d Case Study
+
+- https://googleprojectzero.blogspot.com/2024/10/effective-fuzzing-dav1d-case-study.html
+- https://news.ycombinator.com/item?id=41867007
+
+## Salt Typhoon Shows There's No Security Backdoor That's Only for the "Good Guys"
+
+- https://www.eff.org/deeplinks/2024/10/salt-typhoon-hack-shows-theres-no-security-backdoor-thats-only-good-guys
+- https://news.ycombinator.com/item?id=41872742
+
+## Securing Hardware and Firmware Supply Chains
+
+- https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/securing-hardware-and-firmware-supply-chains/ba-p/4268815
+- https://news.ycombinator.com/item?id=41892763
+
+## CapibaraZero: A cheap alternative to FlipperZero based on ESP32-S3
+
+- https://capibarazero.github.io/docs/
+- https://news.ycombinator.com/item?id=41852821
+
+## Should We Chat, Too? Security Analysis of WeChat's Mmtls Encryption Protocol
+
+- https://citizenlab.ca/2024/10/should-we-chat-too-security-analysis-of-wechats-mmtls-encryption-protocol/
+- https://news.ycombinator.com/item?id=41863278
+
+## Cross-Process Spectre Exploitation
+
+- https://grsecurity.net/cross_process_spectre_exploitation
+- https://news.ycombinator.com/item?id=41881487
+
+## Advancing Memory Safety
+
+- https://security.googleblog.com/2024/10/safer-with-google-advancing-memory.html
+- https://news.ycombinator.com/item?id=41851467
+
+## Firm hacked after accidentally hiring North Korean cyber criminal
+
+- https://www.bbc.com/news/articles/ce8vedz4yk7o
+- https://news.ycombinator.com/item?id=41871423
+
+## Critical hardcoded SolarWinds credential now exploited in the wild
+
+- https://www.theregister.com/2024/10/16/solarwinds_critical_hardcoded_credential_bug/
+- https://news.ycombinator.com/item?id=41866465
+
+## OWASP C-Based Toolchain Hardening Cheat Sheet
+
+- https://cheatsheetseries.owasp.org/cheatsheets/C-Based_Toolchain_Hardening_Cheat_Sheet.html
+- https://news.ycombinator.com/item?id=41842211
+
+## Microsoft creates fake Azure tenants to pull phishers into honeypots
+
+- https://www.bleepingcomputer.com/news/security/microsoft-creates-fake-azure-tenants-to-pull-phishers-into-honeypots/
+- https://news.ycombinator.com/item?id=41887976

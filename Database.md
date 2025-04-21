@@ -1,0 +1,140 @@
+## Realtime
+
+- DiceDB
+  - https://dicedb.io
+  - https://news.ycombinator.com/item?id=43379262
+
+## Anonymization
+
+- Show HN: Greenmask 0.2 – Database anonymization tool
+  - https://github.com/GreenmaskIO/greenmask
+  - https://news.ycombinator.com/item?id=41863600
+
+## CSV
+
+- Hierarchical CSV
+  - https://github.com/Ericson2314/baccumulation/blob/main/database/hierarchical-csv.md
+  - https://news.ycombinator.com/item?id=42890919
+
+## JQ
+
+- Show HN: Interactive jq, but it's a bash script using fzf
+  - https://gist.github.com/Thomascountz/5ae98a738abb9246b9f7749f53cdddcf
+  - https://news.ycombinator.com/item?id=42886283
+
+## Data
+
+- Preserves: An Expressive Data Language
+  - https://preserves.dev
+  - https://news.ycombinator.com/item?id=42864122
+- Crap Data Everywhere
+  - https://gerrymcgovern.com/crap-data-everywhere/
+  - https://news.ycombinator.com/item?id=41898982
+- Show HN: Automated smooth Nth order derivatives of noisy data
+  - https://github.com/hugohadfield/kalmangrad
+  - https://news.ycombinator.com/item?id=41863398
+
+## DuckDB
+
+- DuckDB: Development Roadmap
+  - https://duckdb.org/docs/stable/dev/roadmap.html
+  - https://news.ycombinator.com/item?id=43480816
+- Adding concurrent read/write to DuckDB with Arrow Flight
+  - https://www.definite.app/blog/duck-takes-flight
+  - https://news.ycombinator.com/item?id=42863901
+
+## File
+
+- Show HN: Desktop app displaying files on a 2D canvas
+  - https://limandoc.com/
+  - https://news.ycombinator.com/item?id=41878836
+- JSON Patch
+  - https://zuplo.com/blog/2024/10/10/unlocking-the-power-of-json-patch
+  - https://news.ycombinator.com/item?id=41871850
+- Show HN: Vortex – a high-performance columnar file format
+  - https://github.com/spiraldb/vortex
+  - https://news.ycombinator.com/item?id=41839773
+
+## SpacetimeDB
+
+- SpacetimeDB 1.0 is here
+  - https://www.youtube.com/watch?v=kzDnA_EVhTU
+
+## SQL
+
+- AtomixDB
+  - https://github.com/Sahilb315/AtomixDB
+  - https://news.ycombinator.com/item?id=43183891
+- The Prompt() Function: Use the Power of LLMs with SQL
+  - https://motherduck.com/blog/sql-llm-prompt-function-gpt-models/
+  - https://news.ycombinator.com/item?id=41873801
+- Beyond Dune: Accelerating with EVM Query Language
+  - https://www.eql.sh/blog/how-is-it-different-from-dune
+  - https://news.ycombinator.com/item?id=41853441
+
+## PostgreSQL
+
+- Xata Agent: AI agent expert in PostgreSQL
+  - https://github.com/xataio/agent
+  - https://news.ycombinator.com/item?id=43356039
+- The Great Re-shard: adding Postgres capacity (again) with zero downtime (2023)
+  - https://www.notion.com/blog/the-great-re-shard
+  - https://news.ycombinator.com/item?id=43157296
+- Postgres as a Graph Database: (Ab)Using PgRouting
+  - https://supabase.com/blog/pgrouting-postgres-graph-database
+  - https://news.ycombinator.com/item?id=43198520
+- Pg_parquet: An extension to connect Postgres and parquet
+  - https://www.crunchydata.com/blog/pg_parquet-an-extension-to-connect-postgres-and-parquet
+  - https://news.ycombinator.com/item?id=41871068
+- PostgreSQL Streaming Replication (WAL); What It Is and How to Configure One
+  - https://mindhub365.com/sql/postgresql-streaming-replication-wal-what-it-is-and-how-to-configure-one/
+  - https://news.ycombinator.com/item?id=41818446
+- The Part of PostgreSQL We Hate the Most (2023)
+  - https://www.cs.cmu.edu/~pavlo/blog/2023/04/the-part-of-postgresql-we-hate-the-most.html
+  - https://news.ycombinator.com/item?id=41895951
+- Why does everyone run ancient Postgres versions?
+  - https://neon.tech/blog/why-does-everyone-run-ancient-postgres-versions
+  - https://news.ycombinator.com/item?id=41873957
+- What I wish someone told me about Postgres
+  - https://challahscript.com/what_i_wish_someone_told_me_about_postgres
+  - https://news.ycombinator.com/item?id=42111896
+
+## SQLite
+
+- Graft
+  - https://sqlsync.dev/posts/stop-syncing-everything/
+  - https://github.com/orbitinghail/graft
+  - https://news.ycombinator.com/item?id=43537272
+- Turso
+  - Turso SQLite Offline Sync Public Beta
+    - https://turso.tech/blog/turso-offline-sync-public-beta
+    - https://news.ycombinator.com/item?id=43535943
+  - Turso: Do It Yourself Database CDN with Embedded Replicas
+    - https://turso.tech/blog/do-it-yourself-database-cdn-with-embedded-replicas
+    - https://news.ycombinator.com/item?id=43024866
+- SQLite-on-the-server is misunderstood: Better at hyper-scale than micro-scale
+  - https://rivet.gg/blog/2025-02-16-sqlite-on-the-server-is-misunderstood
+  - https://news.ycombinator.com/item?id=43244307
+- Show HN: SQLite disk page explorer
+  - https://github.com/QuadrupleA/sqlite-page-explorer
+  - https://news.ycombinator.com/item?id=42965198
+  - Uses [Cosmopolitan](Cosmopolitan)
+- Supercharge the One Person Framework with SQLite
+  - https://fractaledmind.github.io/2024/10/16/sqlite-supercharges-rails/
+  - https://news.ycombinator.com/item?id=41858018
+- Zero-latency SQLite storage in every Durable Object
+  - https://simonwillison.net/2024/Oct/13/zero-latency-sqlite-storage-in-every-durable-object/
+  - https://news.ycombinator.com/item?id=41832547
+- Sqlite3 WebAssembly
+  - https://sqlite.org/wasm/doc/trunk/index.md
+  - https://news.ycombinator.com/item?id=41851051
+
+## Vector
+
+- The PlanetScale vectors public beta
+  - https://planetscale.com/blog/announcing-planetscale-vectors-public-beta
+  - https://news.ycombinator.com/item?id=41915724
+- Vector databases are the wrong abstraction
+  - https://www.timescale.com/blog/vector-databases-are-the-wrong-abstraction/
+  - https://news.ycombinator.com/item?id=41985176
+

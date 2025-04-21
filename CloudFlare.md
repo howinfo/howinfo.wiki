@@ -1,0 +1,25 @@
+[Browser](Browser)
+
+## Cloudflare Acquires Outerbase
+
+- https://blog.cloudflare.com/cloudflare-acquires-outerbase-database-dx/
+- https://news.ycombinator.com/item?id=43620298
+
+## Journey to Optimize Cloudflare D1 Database Queries
+
+- https://gist.github.com/rxliuli/be31cbded41ef7eac6ae0da9070c8ef8
+- https://news.ycombinator.com/item?id=43572511
+
+## CloudFlare asks browser devs to sign insane NDAs before fixing browser blocking
+
+- https://forum.palemoon.org/viewtopic.php?t=32127
+- https://news.ycombinator.com/item?id=43376064
+
+## Show HN: A text-only blog engine using Cloudflare workers and KV store
+
+- https://github.com/jonfraser/simpletext
+- https://news.ycombinator.com/item?id=41954399
+
+## Some security related discussion, but not much actual info
+
+- https://news.ycombinator.com/item?id=41871499

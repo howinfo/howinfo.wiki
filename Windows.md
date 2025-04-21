@@ -1,0 +1,52 @@
+## Win98-quickinstall: A framework and installer to quickly install Windows 98
+
+- https://github.com/oerg866/win98-quickinstall
+- https://news.ycombinator.com/item?id=43530889
+
+## Unofficial Windows 7 Service Pack 2
+
+- https://github.com/i486girl/win7-sp2
+- https://news.ycombinator.com/item?id=43445103
+
+## Show HN: Open-Source Windows AI assistant that uses Word, Excel through COM
+
+- https://github.com/Alkali-Sim/SmartestKid
+- https://news.ycombinator.com/item?id=43243153
+
+## Windows NT for GameCube/Wii
+
+- https://github.com/Wack0/entii-for-workcubes
+- https://news.ycombinator.com/item?id=43221633
+
+## Discord client that works on Win95*, Win98 and above
+
+- https://github.com/DiscordMessenger/dm
+- https://news.ycombinator.com/item?id=42917268
+
+## 7 Simple Windows Scripts to Save You Time and Effort
+
+- https://www.makeuseof.com/tag/simple-windows-scripts/
+
+## New Windows driver signature bypass allows kernel rootkit installs
+
+- https://www.bleepingcomputer.com/news/security/new-windows-driver-signature-bypass-allows-kernel-rootkit-installs/
+- https://news.ycombinator.com/item?id=41954825
+
+## Blue is July's official color
+
+- https://www.pcworld.com/article/2407581/july-windows-update-sending-pcs-into-bitlocker-recovery.html
+
+## Windows dynamic linking depends on the active code page
+
+- https://nullprogram.com/blog/2024/10/07/
+- https://news.ycombinator.com/item?id=41772276
+
+## Running WolfSSL and Curl on Windows 2000
+
+- http://datagirl.xyz/posts/wolfssl_curl_w2k.html
+- https://news.ycombinator.com/item?id=41804555
+
+## Goodbye Windows 7
+
+- https://lilysthings.org/blog/goodbye-windows-7/
+- https://news.ycombinator.com/item?id=41782302

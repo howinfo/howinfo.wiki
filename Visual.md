@@ -1,0 +1,26 @@
+## Visual Basic 6 recreated as a cross-platform IDE in modern .NET – just 'for fun'
+
+- https://devclass.com/2024/11/12/visual-basic-6-recreated-as-a-cross-platform-ide-in-modern-net-just-for-fun/
+- https://github.com/BAndysc/AvaloniaVisualBasic6
+- https://bandysc.github.io/AvaloniaVisualBasic6/
+- https://news.ycombinator.com/item?id=42129861
+- https://lunduke.locals.com/post/6345580/visual-basic-6-in-a-browser-its-almost-like-coming-home-the-ide-was-excellent-still-is-excelle
+
+## Gambas 
+
+- Open Source: https://gambas.sourceforge.net
+- More links at https://github.com/wekan/hx/tree/main/prototypes/ui/gambas
+
+## RadBasic
+
+- https://www.radbasic.dev
+
+## What do you visualize while programming?
+
+- https://dillonshook.com/what-do-you-visualize-while-programming/
+- https://news.ycombinator.com/item?id=41869237
+
+## Lotus: Diffusion-Based Visual Foundation Model for High-Quality Dense Prediction
+
+- https://lotus3d.github.io
+- https://news.ycombinator.com/item?id=41864515

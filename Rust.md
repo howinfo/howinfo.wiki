@@ -1,0 +1,317 @@
+## OxiCloud – lightweight alternative to Nextcloud file sharing (Rust)
+
+- https://github.com/DioCrafts/OxiCloud
+- https://news.ycombinator.com/item?id=43536342
+
+## Rust Any part 3: we have upcasts
+
+- https://lucumr.pocoo.org/2025/3/27/any-upcast/
+- https://news.ycombinator.com/item?id=43523238
+
+## Retro Boy: simple Game Boy emulator written in Rust, can be played on the web
+
+- https://github.com/smparsons/retroboy
+- https://news.ycombinator.com/item?id=43429417
+
+## Gatehouse – a composable, async-friendly authorization policy framework in Rust
+
+- https://github.com/thepartly/gatehouse
+- https://news.ycombinator.com/item?id=43466221
+
+## Remote Desktop
+
+- IronRDP: a Rust implementation of Microsoft's RDP protocol
+  - https://github.com/Devolutions/IronRDP
+  - https://news.ycombinator.com/item?id=43436894
+- [Remote](Remote)
+
+## Fast columnar JSON decoding with arrow-rs
+
+- https://www.arroyo.dev/blog/fast-arrow-json-decoding
+- https://news.ycombinator.com/item?id=43454238
+
+## Oxidizing Ubuntu: adopting Rust utilities by default
+
+- https://lwn.net/SubscriberLink/1014002/580b8750bf02cf41/
+- https://news.ycombinator.com/item?id=43403821
+- https://alexgaynor.net/2025/mar/22/coreutils-in-rust/
+- https://news.ycombinator.com/item?id=43455503
+
+## Crabtime: Zig’s Comptime in Rust
+
+- https://crates.io/crates/crabtime
+- https://news.ycombinator.com/item?id=43415820
+
+## Checkers written in Rust and exported to WASM
+
+- https://kevinalbs.com/checkers/
+- https://news.ycombinator.com/item?id=43364776
+
+## Zlib-rs is faster than C
+
+- https://trifectatech.org/blog/zlib-rs-is-faster-than-c/
+- https://news.ycombinator.com/item?id=43381512
+
+## Coq-of-rust: Formal verification tool for Rust
+
+- https://github.com/formal-land/coq-of-rust
+- https://news.ycombinator.com/item?id=43360633
+
+## ArkFlow – High-performance Rust stream processing engine
+
+- https://github.com/chenquan/arkflow
+- https://news.ycombinator.com/item?id=43358682
+
+## Rust inadequate for text compression codecs?
+
+- https://palaiologos.rocks/posts/rust-codecs/
+- https://news.ycombinator.com/item?id=43295908
+
+## Effective Rust (2024)
+
+- https://www.lurklurk.org/effective-rust/title-page.html
+- https://news.ycombinator.com/item?id=43217451
+
+## Show HN: I built a memory-safe web server in Rust
+
+- https://www.ferronweb.org
+- https://news.ycombinator.com/item?id=43228231
+
+## Cot: The Rust web framework for lazy developers
+
+- https://cot.rs
+- https://news.ycombinator.com/item?id=43089646
+
+## Greg K-H: Writing new code in Rust is a win for all of us
+
+- https://lore.kernel.org/rust-for-linux/2025021954-flaccid-pucker-f7d9@gregkh/
+- https://news.ycombinator.com/item?id=43101204
+
+## Starina
+
+- An experimental modern general-purpose microkernel OS
+- https://github.com/starina-os/starina
+
+## Writing a simple windows driver in Rust
+
+- https://scorpiosoftware.net/2025/02/08/writing-a-simple-driver-in-rust/
+- https://news.ycombinator.com/item?id=42984457
+
+## The state of Rust trying to catch up with Ada
+
+- https://fosdem.org/2025/schedule/event/fosdem-2025-5356-the-state-of-rust-trying-to-catch-up-with-ada/
+- https://news.ycombinator.com/item?id=42998061
+
+## Rust kernel policy
+
+- https://rust-for-linux.com/rust-kernel-policy
+- https://news.ycombinator.com/item?id=42998375
+
+## 2025 is year of removing Rust
+
+Removing Rust has already started:
+
+1) CURL
+
+- https://daniel.haxx.se/blog/2024/12/21/dropping-hyper/
+- https://news.ycombinator.com/item?id=42478911
+
+2) Prisma ORM
+
+- Prisma rewrote Rust to Typescript, to get more contributions:
+- https://www.prisma.io/blog/prisma-orm-manifesto
+- https://www.youtube.com/watch?v=vXvfrfqqDbU
+
+3) Instead of Rust, having Memory Safe compilers for C/C++ etc
+
+- Fil-C for C/C++ Memory Safety, video starts at 1:31:50
+- https://www.youtube.com/live/_VF3pISRYRc?t=5510s
+- https://github.com/pizlonator/llvm-project-deluge/blob/deluge/Manifesto.md
+
+4) About Linux kernel
+
+- While there is some Rust, Linux kernel also has a lot of tooling to look for memory safety issues at C code of Linux kernel already.
+
+5) At 25 January 2025, Whitehouse press release "Future software should be memory safe" was taken down. It was originally here:
+
+- https://www.whitehouse.gov/oncd/briefing-room/2024/02/26/press-release-technical-report/
+- Archived at: https://web.archive.org/web/20250118014817/https://www.whitehouse.gov/wp-content/uploads/2024/02/Final-ONCD-Technical-Report.pdf
+
+Also mentioned this at:
+- https://lunduke.locals.com/post/6594433/freedom-is-back-on-the-menu
+- https://lunduke.locals.com/post/6486691/rust-remove-2025-is-year-of-removing-rust-removing-rust-has-already-started-1-curl
+- https://forums.meteor.com/t/2025-is-year-of-removing-rust/62735
+
+## Rust’s worst feature
+
+- https://mina86.com/2025/rusts-worst-feature/
+- https://news.ycombinator.com/item?id=42836370
+
+## Build it yourself
+
+- https://lucumr.pocoo.org/2025/1/24/build-it-yourself/
+- https://news.ycombinator.com/item?id=42812641
+
+## Hydro: Distributed Programming Framework for Rust
+
+- https://hydro.run/docs/hydro/
+- https://news.ycombinator.com/item?id=42885087
+
+## Speeding up the Rust edit-build-run cycle
+
+- https://davidlattimore.github.io/posts/2024/02/04/speeding-up-the-rust-edit-build-run-cycle.html
+- https://news.ycombinator.com/item?id=42140164
+
+## Lessons learned from a successful Rust rewrite
+
+- https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
+- https://news.ycombinator.com/item?id=41994189
+
+## Async Rust is not safe with io_uring
+
+- https://tonbo.io/blog/async-rust-is-not-safe-with-io-uring
+- https://news.ycombinator.com/item?id=41992975
+
+## Unsafe Rust is harder than C
+
+- https://chadaustin.me/2024/10/intrusive-linked-list-in-rust/
+- https://news.ycombinator.com/item?id=41944121
+
+## Toasty, an Async ORM for Rust
+
+- https://tokio.rs/blog/2024-10-23-announcing-toasty
+- https://news.ycombinator.com/item?id=41929565
+
+## Async Rust in Three Parts
+
+- https://jacko.io/async_intro.html
+- https://news.ycombinator.com/item?id=41925323
+
+## Why Rust is an increasingly beloved part of my programming toolbox
+
+- http://ivory.idyll.org/blog/2024-why-i-like-rust.html
+- https://news.ycombinator.com/item?id=41907211
+
+## Show HN: Optimizing compiler for a large subset of C, written in Rust
+
+- https://github.com/xqb64/ucc
+- https://news.ycombinator.com/item?id=41910080
+
+## Rustls Outperforms OpenSSL and BoringSSL
+
+- https://www.memorysafety.org/blog/rustls-performance-outperforms/
+- https://news.ycombinator.com/item?id=41914064
+
+## Lessons learned from profiling an algorithm in Rust
+
+- https://blog.mapotofu.org/blogs/rabitq-bench/
+- https://news.ycombinator.com/item?id=41828611
+
+## OpenVMM – A New VMM for Windows and Linux, Written in Rust
+
+- https://github.com/microsoft/openvmm
+- https://news.ycombinator.com/item?id=41866742
+
+## Show HN: Pumpkin – A Modern Minecraft server written in Rust
+
+- https://github.com/Snowiiii/Pumpkin
+- https://news.ycombinator.com/item?id=41846636
+
+## Asterinas: OS kernel written in Rust and providing Linux-compatible ABI
+
+- https://github.com/asterinas/asterinas
+- https://news.ycombinator.com/item?id=41847640
+
+## Show HN: Graphite, a Blender-inspired 2D procedural design Rust app
+
+- https://graphite.rs
+- https://news.ycombinator.com/item?id=41853810
+
+## Learn Rust the Dangerous Way
+
+- https://cliffle.com/p/dangerust/
+- https://news.ycombinator.com/item?id=41899599
+
+## My free book "Rust Projects – Write a Redis Clone" is out
+
+- https://leanpub.com/rustprojects-redis
+- https://news.ycombinator.com/item?id=41902176
+
+## Rust discussion at Lunduke Locals
+
+- https://lunduke.locals.com/post/6238450/open-discussion-rust-c-and-real-world-software-so-i-know-some-of-you-dont-like-rust-cra
+
+## Embedded Rust in Production?
+
+- https://blog.lohr.dev/embedded-rust
+- https://news.ycombinator.com/item?id=41834662
+
+## Lm.rs: Minimal CPU LLM inference in Rust with no dependency
+
+- https://github.com/samuel-vitorino/lm.rs
+- https://news.ycombinator.com/item?id=41811078
+
+## Rust GPU: The future of GPU programming
+
+- https://rust-gpu.github.io
+- https://news.ycombinator.com/item?id=41773096
+
+## Rust is rolling off the Volvo assembly line
+
+- https://tweedegolf.nl/en/blog/137/rust-is-rolling-off-the-volvo-assembly-line
+- https://news.ycombinator.com/item?id=41771272
+
+## Io_uring and seccomp (2022)
+
+- https://blog.0x74696d.com/posts/iouring-and-seccomp/
+- https://news.ycombinator.com/item?id=41788426
+
+## Lm.rs: Minimal CPU LLM inference in Rust with no dependency
+
+- https://github.com/samuel-vitorino/lm.rs
+- https://news.ycombinator.com/item?id=41811078
+
+## Audioscrape: Building in Rust When Everyone Said I Shouldn't
+
+- https://news.ycombinator.com/item?id=41766551
+
+## Popularity
+
+- https://www.infoworld.com/article/3550526/rust-resumes-rise-in-popularity.html
+- https://news.ycombinator.com/item?id=41775321
+
+## Show HN: Run a Rust HTTP Server in AWS Lambda (Axum+Scaffoldly)
+
+https://github.com/scaffoldly/scaffoldly-examples/tree/rust-axum
+
+https://news.ycombinator.com/item?id=41765464
+
+## Rust gotchas
+
+https://paper.wf/binarycat/cursed-rust
+
+https://news.ycombinator.com/item?id=41753424
+
+## The incredible, terrible insecurity of Rust
+
+**From someone else at 2024-03-03**
+
+So, by now I'm sure you've heard the news about a backdoor making it into xz builds on unstable versions of Debian and Fedora. I made a joke in one of the threads here about Rust surely being able to prevent this kind of vulnerability.
+
+Then, I decided to look into the state of supply-chain security in Rust. And... wow.
+
+For the last seventy-seven releases of the Rust compiler -- the last nine years of development -- the Rust team has worked meticulously to ensure that each new version of the compiler can only be built using the exact previous version. Want to compile rustc 1.77? You'll need to compile rustc 1.76 first; rustc 1.75 won't cut it. So compiling the most recent version of Rust from scratch is really difficult and expensive. (Even if you start from the third-party "mrustc" implementation, you'll still need to build more than 20 intermediate versions. "gccrs" won't save you either because they're planning to take hard dependencies on Rust libraries that will need to be compiled with rustc.)
+
+This would not be a huge problem except that Rust developers demand that the latest version of Rust be available in distributions immediately. There's no official specification for the Rust language, and the year-based "editions" mechanism is almost worthless; correct Rust is whatever the compiler happens to accept at the moment, and that changes every six weeks. If you're a distro, good luck reviewing all those changes. If you're not, good luck participating in the community without bypassing your distro's security process to download rustc directly from the Rust team.
+
+And that community is important! Rust is intentionally designed to force heavily encourage you to download packages from Crates.io, their community package manager. (Important features like proc macros and async are almost completely unusable without third-party packages.) Crates.io is heavily inspired by NPM, the JavaScript package manager you might have heard about from the constant stream of news articles about malicious packages and left-pad controversies.
+
+Combine that with the "welcoming" behavior required by the Rust Code of Conduct and, well... if I was a nation-state actor trying to scheme a way to sneak backdoors onto people's computers, I don't think I could come up with much better than this.
+
+**From xet7**
+
+And, to save time, some dependencies are per-CPU precompiled binaries. So it's not Cross-Platform code. Some of that I mentioned at https://github.com/wekan/wekan/wiki/s390x
+
+Some distros require ability to build from source.
+
+So, back to C89 code https://github.com/xet7/darkesthour

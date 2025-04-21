@@ -1,0 +1,2 @@
+- https://news.ycombinator.com/item?id=39096280
+- https://news.ycombinator.com/item?id=39095195

@@ -1,0 +1,29 @@
+## CLI
+
+- iSH: Alpine Linux x86, with [commands like apk upgrade, apk add](https://github.com/howinfo/howinfo/wiki/BSD#alpinelinux)
+- LibTerm: terminal with Python, Lua, etc. iOS arm64
+
+## DOS and emulators
+
+- RetroArch: DOS, Amiga emulator etc
+- iDOS is not yet back to iOS App Store: https://news.ycombinator.com/item?id=40990033
+
+## Code
+
+- BBC Basic
+
+## Remote Desktop
+
+- RustDesk: https://github.com/rustdesk/rustdesk
+- UTM Remote. Maybe it's viewer only.
+- RVNC Viewer
+- RD Client
+- AnyDesk
+
+## Detect bird singing
+
+- BirdNET: Android version maybe works better than iOS version
+
+## Detect song
+
+- Shazam

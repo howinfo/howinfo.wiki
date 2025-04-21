@@ -1,0 +1,29 @@
+## The <select> element can now be customized with CSS
+
+- https://developer.chrome.com/blog/a-customizable-select
+- https://news.ycombinator.com/item?id=43532830
+
+## Matching drop shadows across CSS, Android, iOS, Figma, and Sketch
+
+- https://bjango.com/articles/matchingdropshadows/
+- https://news.ycombinator.com/item?id=43444490
+
+## CSS only Chat
+
+- https://github.com/xet7/css-only-chat
+
+## Connect to database using CSS
+
+- https://www.leemeichin.com/posts/yes-i-can-connect-to-a-db-in-css.html
+- Related: [Doom](Doom)
+
+## CSS Custom Functions are coming
+
+- https://www.bram.us/2025/02/09/css-custom-functions-teaser/
+- https://news.ycombinator.com/item?id=43236126
+
+## CSS Experiments
+
+- https://cri.dev/posts/2024-12-19-crazy-css-experiments-visualization-animation/
+- https://news.ycombinator.com/item?id=42907791
+

@@ -1,0 +1,27 @@
+## Lazarus 4.0 RC1 has MDI
+
+- MDI = Multiple-document interface https://en.wikipedia.org/wiki/Multiple-document_interface
+- https://forum.lazarus.freepascal.org/index.php/topic,69059.0.html
+
+## Apple Silicon
+
+- Download from, and readme for install info: https://download.lazarus-ide.org/Lazarus%20macOS%20aarch64/Lazarus%204.0RC1/
+
+1. Permissions to compiler:
+
+```
+xarttr -cr fpc-3.2.2.intelarm64-macosx.dmg
+```
+
+2. Install above package with double click and wizard.
+
+3. Drag Lazarus to directory Applications.
+
+4. Permissions to Lazarus to open:
+```
+cd /Applications/lazarus
+
+xattr -cr lazarus
+
+xatrr -cr lazarus.app
+```

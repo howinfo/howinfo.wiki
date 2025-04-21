@@ -1,0 +1,24 @@
+## The Tcl Programming Language: A Comprehensive Guide (2nd Edition)
+
+- https://www.magicsplat.com/ttpl/index.html
+- https://news.ycombinator.com/item?id=43586561
+
+## EuroTcl2025/OpenACS conference: 10-11 July, Bologna, Italy
+
+- https://openacs.km.at/evaluate/org/129998253/conferencenews/
+- https://news.ycombinator.com/item?id=43469650
+
+## Tcl Tutorial
+
+- https://www.tcl-lang.org/man/tcl8.5/tutorial/tcltutorial.html
+- https://news.ycombinator.com/item?id=43381195
+
+## Tänzer: The lovable web server framework for Tcl
+
+- https://tanzer.io
+- https://news.ycombinator.com/item?id=43381497
+
+## Tcl the Misunderstood (2006)
+
+- http://antirez.com/articoli/tclmisunderstood.html
+- https://news.ycombinator.com/item?id=41791875

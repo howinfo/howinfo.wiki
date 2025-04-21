@@ -1,0 +1,34 @@
+## Gitea
+
+- https://gitea.com
+- https://github.com/go-gitea/gitea
+
+## Going down the rabbit hole of Git's new bundle-URI
+
+- https://blog.gitbutler.com/going-down-the-rabbit-hole-of-gits-new-bundle-uri/
+- https://news.ycombinator.com/item?id=43353223
+
+## I struggled with Git, so I'm making a game to spare others the pain
+
+- https://initialcommit.com/blog/im-making-a-git-game
+- https://news.ycombinator.com/item?id=43230734
+
+## Show HN: Tangled – Git collaboration platform built on atproto
+
+- https://blog.tangled.sh/intro
+- https://news.ycombinator.com/item?id=43234544
+
+## Mergiraf: a syntax-aware merge driver for Git
+
+- https://mergiraf.org
+- https://news.ycombinator.com/item?id=42093756
+
+## GitHub trick to find the commit that deleted a file
+
+- https://devblogs.microsoft.com/oldnewthing/20240909-00/?p=110234
+
+## Libgit2: Past, present, and future – Edward Thomson – GitMerge 2024
+
+- https://www.youtube.com/watch?v=1SZaCOdrweE
+- https://news.ycombinator.com/item?id=41860394
+

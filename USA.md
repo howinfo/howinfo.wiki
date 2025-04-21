@@ -1,0 +1,55 @@
+## 75% of US scientists who answered Nature poll are now considering leaving the US
+
+- https://www.nature.com/articles/d41586-025-00938-y
+- https://news.ycombinator.com/item?id=43503887
+
+## Trump announces 25% tariffs on imported cars, ratcheting up global trade war
+
+- https://abcnews.go.com/Business/trump-announces-new-auto-tariffs-ratcheting-global-trade/story?id=120183740
+- https://news.ycombinator.com/item?id=43488170
+
+## Supply constraints do not explain house price, quantity growth across US cities
+
+- https://www.nber.org/papers/w33576
+- https://news.ycombinator.com/item?id=43411258
+
+## How the Military Wants AI to Help Control America's Nuclear Arsenal
+
+- https://www.twz.com/nuclear/this-is-how-the-military-wants-ai-to-help-control-americas-nuclear-arsenal
+- https://news.ycombinator.com/item?id=43286935
+
+## GSA Eliminates 18F
+
+- https://www.nextgov.com/people/2025/03/gsa-eliminates-18f/403400/
+- https://news.ycombinator.com/item?id=43221549
+
+## GSA prepares to sell over 400 federal properties
+
+- https://www.politico.com/news/2025/03/04/gsa-sell-400-federal-properties-00212071
+- https://news.ycombinator.com/item?id=43261761
+
+## Regulatory gridlock in the U.S. risks losing the drone arms race
+
+- https://seanobannon.substack.com/p/drone-delivery-for-defense
+- https://news.ycombinator.com/item?id=43242921
+
+## U.S. pauses all military aid to Ukraine
+
+- https://www.wsj.com/politics/national-security/u-s-hitting-brakes-on-flow-of-arms-to-ukraine-980a71d1
+- https://news.ycombinator.com/item?id=43248919
+
+## U.S. pauses intelligence sharing with Ukraine used for strikes on Russia
+
+- https://www.washingtonpost.com/national-security/2025/03/05/us-ukraine-intelligence-sharing/
+- https://news.ycombinator.com/item?id=43266387
+
+## Colorado voting system partial passwords accidentally posted on gov website
+
+- https://www.reuters.com/world/us/colorado-voting-system-partial-passwords-accidentally-posted-government-website-2024-10-30/
+- https://news.ycombinator.com/item?id=42012845
+- https://www.youtube.com/watch?v=vuKZSL6uai0
+- https://lunduke.locals.com/post/6317141/voting-machine-passwords-released-on-internet-live-rumble-time-show-https-www-you
+
+## Will Voting Machines Get Hacked? Almost Certainly.
+
+- https://lunduke.locals.com/post/6312313/will-voting-machines-get-hacked-almost-certainly

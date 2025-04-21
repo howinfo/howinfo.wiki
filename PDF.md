@@ -1,0 +1,31 @@
+Also see: [Document](Document)
+
+Also see: [Doom](Doom)
+
+Also see: [Quake](Quake)
+
+##  PDF
+
+- Dark Mode
+  - Show HN: pdfdark.com – view pdf's in "dark mode" all on client
+  - https://www.pdfdark.com
+  - https://news.ycombinator.com/item?id=43242671
+- Linux running inside a PDF file via a RISC-V emulator
+  - https://github.com/ading2210/linuxpdf
+  - https://news.ycombinator.com/item?id=42891937
+  - https://hackaday.com/2025/02/10/nice-pdf-but-can-it-run-linux-yikes/
+  - https://news.ycombinator.com/item?id=43017507
+- Tetris
+  - https://th0mas.nl/2025/01/12/tetris-in-a-pdf/
+  - Tetris: https://github.com/ThomasRinsma/pdftris
+
+- Breakout: https://github.com/osnr/horrifying-pdf-experiments
+- https://news.ycombinator.com/item?id=17915296
+- A page full of PDF programs here http://www.math.uakron.edu/~dpstory/acrotex.html
+  - Battleship: http://www.math.uakron.edu/~dpstory/tutorial/games/navbat.pdf
+  - Tic-Tac-Toe: http://www.math.uakron.edu/~dpstory/tutorial/games/ttt.pdf
+
+## Show HN: HTML visualization of a PDF file's internal structure
+
+- https://github.com/desgeeko/pdfsyntax/blob/main/docs/browse.md
+- https://news.ycombinator.com/item?id=43000303

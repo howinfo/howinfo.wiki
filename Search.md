@@ -1,0 +1,42 @@
+## Ecosia is teaming up with Qwant to build a European search index
+
+- https://blog.ecosia.org/eusp/
+- https://news.ycombinator.com/item?id=43311573
+
+## Laser-based device can scan almost any sample of gas and tell you what's in it
+
+- https://phys.org/news/2025-02-laser-based-device-scan-sample.html
+- https://news.ycombinator.com/item?id=43291299
+
+## Google Search without AI summaries
+
+- https://gizmodo.com/add-fcking-to-your-google-searches-to-neutralize-ai-summaries-2000557710
+- https://news.ycombinator.com/item?id=42892191
+
+## DIY Projects Search Engine
+
+- https://findingdiy.com
+- https://news.ycombinator.com/item?id=42855037
+
+
+## Show HN: Self-Hostable Algolia DocSearch Replacement
+
+- https://github.com/fastrepl/canary
+- https://news.ycombinator.com/item?id=41815694
+
+## Show HN: Self-hosteable browser-based minimalist web-searching platform
+
+- https://github.com/felladrin/MiniSearch
+- https://news.ycombinator.com/item?id=41832057
+
+## Web Search works Javascript disabled at what browser?
+
+Search Engine | Not working | Works | Javascript enabled required
+------------ | ------------- | ------------- | -------------
+[Google Search](http://google.com) | Netsurf | Amiga IBrowse | Chrome, Edge, Firefox, Safari, Opera
+[DuckDuckGo](http://html.duckduckgo.com/html) | | Netsurf, Amiga IBrowse |
+[Bing](https://www.bing.com/search?=) | Netsurf, Amiga IBrowse | |
+[Brave](http://search.brave.com) | | Netsurf, Amiga IBrowse |
+[Yahoo](http://search.yahoo.com) | | Netsurf, Amiga IBrowse |
+
+<img src="https://howinfo.github.io/search/ibrowse-netsurf.png" width="100%" alt="Google Search IBrowse and Netsurf" />

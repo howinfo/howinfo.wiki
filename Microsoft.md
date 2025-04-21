@@ -1,0 +1,44 @@
+## Ad-supported "Free" Office for Windows is being trialed
+
+- https://office-watch.com/2025/free-office-for-windows-is-being-trialed/
+- https://news.ycombinator.com/item?id=43200313
+
+## Microsoft built a PC that can't run local apps
+
+- https://techcrunch.com/2024/11/19/microsoft-built-a-pc-that-cant-run-local-apps/
+- https://news.ycombinator.com/item?id=42185052
+
+## What Microsoft is not anymore
+
+We are not anymore at time where Baller said Linux is Cancer.
+
+Microsoft is not smartphone company anymore. Windows Phone is not updated anymore. iPhone won: Microsoft ordered China staff to use iPhones for work and drop Android: https://news.ycombinator.com/item?id=40903750
+
+## What Microsoft is now
+
+We are at time where Nadella said Microsoft loves Linux and Open Source.
+
+Microsoft is now Cross-Platform software company, that does both Open Source and Propietary. Microsoft also develops some hardware, like laptops, XBox, etc.
+
+Microsoft develops apps for macOS, iOS, Android, Windows and Linux.
+
+Microsoft pays for servers of GitHub, NPM registry, etc. Microsoft has a lot of MIT licensed Open Source code at https://github.com/microsoft , and released some previously propietary code as Open Source, examples at https://github.com/howinfo/howinfo/wiki/DOS
+
+Microsoft has Open Source program where FOSS maintainers can get Azure credits.
+
+Microsoft contributes code to Linux Kernel.
+
+Azure: "More than 60% of customer cores in Azure run Linux workloads. Choose from popular Linux distributions including Red Hat, SUSE, Ubuntu, Debian, Flatcar, and Oracle Linux." https://azure.microsoft.com/en-us/products/virtual-machines/linux
+
+It's possible to develop with Open Source ASP.NET Core at Linux, deploy with Docker, without using Windows at all.
+
+For Linux, there is Visual Studio Code, SQL Server, PowerShell, etc.
+
+Microsoft has Azure Linux distro https://github.com/microsoft/azurelinux
+
+Linux is at 500 top supercomputers:
+https://www.stackscale.com/blog/most-powerful-supercomputers-linux/
+
+Linux it at Smart TVs, and most every device.
+
+Also mentioned this here: https://lunduke.locals.com/post/6629290/is-arch-linux-woke-looks-like-it-forum-censors-mentions-of-lunduke-discord-goes-on-lockdown

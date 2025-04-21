@@ -1,0 +1,33 @@
+## New in Gmail: Making E2E encrypted emails easy to use for all organizations
+
+- https://workspace.google.com/blog/identity-and-security/gmail-easy-end-to-end-encryption-all-businesses
+- https://news.ycombinator.com/item?id=43547863
+
+## Mox – modern, secure, all-in-one email server
+
+- https://www.xmox.nl
+- https://news.ycombinator.com/item?id=43261729
+
+## Goodbye K-9 Mail
+
+- https://cketti.de/2025/02/26/goodbye-k9mail/
+- https://news.ycombinator.com/item?id=43196436
+
+## Show HN: I built a tool that helps people contact you without spam
+
+- https://hi.new
+- https://news.ycombinator.com/item?id=41884491
+
+## Help Needed: Programmatic Email Creation and Management with Custom SMTP Server
+
+- https://news.ycombinator.com/item?id=41809181
+
+## Tor2web: Support SMTP Proxy Services
+
+- https://github.com/tor2web/Tor2web/issues/81
+- https://news.ycombinator.com/item?id=41804362
+
+## Gmail Solved the "Impossible" Problem
+
+- https://elizlaraki.substack.com/p/how-gmail-solved-the-impossible-problem
+- https://news.ycombinator.com/item?id=41776447

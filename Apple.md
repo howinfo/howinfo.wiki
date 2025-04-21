@@ -1,0 +1,318 @@
+[Starlink](Starlink)
+
+[Backdoor](Backdoor)
+
+[Sideloading](Sideloading)
+
+## Emulating an iPhone in QEMU
+
+- https://eshard.com/posts/emulating-ios-14-with-qemu
+- https://news.ycombinator.com/item?id=43592409
+
+## Technical Analysis – Improper Use of Private iOS APIs in Vietnamese Banking Apps
+
+- https://blog.verichains.io/p/technical-analysis-improper-use-of
+- https://news.ycombinator.com/item?id=43502385
+
+## Blasting Past WebP - An analysis of the NSO BLASTPASS iMessage exploit
+
+- https://googleprojectzero.blogspot.com/2025/03/blasting-past-webp.html
+- https://news.ycombinator.com/item?id=43493056
+
+## Mac: MARCHintosh 2025
+
+- https://forum.lunduke.com/t/marchintosh-2025-thread/1022
+- [Forever](Forever)
+
+## Apple Patches Older iPhones Against 'Sophisticated' Hacker Attacks
+
+- https://www.bitdefender.com/en-us/blog/hotforsecurity/apple-older-iphones-sophisticated-hacker-attacks-ios-18-4
+- https://news.ycombinator.com/item?id=43549690
+
+## FSKit: Implement a file system that runs in user space
+
+- https://developer.apple.com/documentation/fskit
+- https://news.ycombinator.com/item?id=43540157
+
+## 1997
+
+Here are a couple more articles about the transition of Mac OS to NeXTstep back in 1997. They repeat some facts, but each adds more info.
+
+- https://gitpi.us/article-archive/rhapsody-in-blue/
+- https://gitpi.us/article-archive/next-mac-os-to-be-based-on-nextstep/
+- https://gitpi.us/article-archive/apple-starts-to-fill-in-the-blanks/
+
+Working on a big one for tonight.
+
+- https://lunduke.locals.com/post/6749793/here-are-a-couple-more-articles-about-the-transition-of-mac-os-to-nextstep-back-in-1997-they-repea
+
+## Use AppleShare 3.9.2 even on Mac OS 7.6
+
+- https://techhub.social/@jimluther/114232494198924466
+- https://news.ycombinator.com/item?id=43490413
+
+## Triforce – a beamformer for Apple Silicon laptops
+
+- https://crates.io/crates/triforce-lv2
+- https://news.ycombinator.com/item?id=43461701
+
+## Apple M3 Ultra
+
+- Apple M3 Ultra is competitive with Nvidia RTX 5070 Ti, falls short of RTX 5080
+  - https://www.notebookcheck.net/Apple-M3-Ultra-crushes-Nvidia-GeForce-RTX-5070-Ti-in-GPU-benchmark-but-falls-short-of-RTX-5080.977089.0.html
+  - https://news.ycombinator.com/item?id=43363033
+- https://www.apple.com/mac-studio/
+- https://www.apple.com/newsroom/2025/03/apple-reveals-m3-ultra-taking-apple-silicon-to-a-new-extreme/
+- https://news.ycombinator.com/item?id=43266453
+- https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/
+- https://news.ycombinator.com/item?id=43266474
+- [Pre-order](https://www.apple.com/shop/buy-mac/mac-studio/apple-m3-ultra-with-28-core-cpu-and-60-core-gpu-96gb-memory-1tb).
+- Maxed out, without adding additional software:
+  - Price: $14k ($14,099.00. Or $1,174.91 per month for 12 months)
+  - Apple M3 Ultra chip with 32-core CPU, 80‑core GPU, 32-core Neural Engine
+  - 512 GB RAM
+  - 16 TB SSD Storage
+- https://forum.lunduke.com/t/apple-m3-ultra-is-512-gb-unified-ram-enough-for-ai-use/884
+
+## Apple's Software Quality Crisis
+
+- https://www.eliseomartelli.it/blog/2025-03-02-apple-quality
+- https://news.ycombinator.com/item?id=43243075
+
+## Don't Buy into Apple's Hype About AirPods Max Gaining Lossless Audio
+
+- https://www.macrumors.com/2025/03/24/airpods-max-lossless-audio-overhyped/
+- https://news.ycombinator.com/item?id=43470039
+
+## Our Changing Relationship with Apple
+
+- https://mjtsai.com/blog/2025/02/27/our-changing-relationship-with-apple/
+- https://news.ycombinator.com/item?id=43219182
+
+## Apple Now Selling USB-C to 3.5mm Audio Cable
+
+- https://www.macrumors.com/guide/apple-selling-usb-c-to-3-5mm-audio-cable/
+- https://news.ycombinator.com/item?id=43468392
+
+## Does iOS have sideloading yet?
+
+- https://doesioshavesideloadingyet.com
+- https://news.ycombinator.com/item?id=43200524
+
+## Accessing region-locked iOS features, such as EU app stores
+
+- https://downrightnifty.me/blog/2025/02/27/eu-features-outside.html
+- https://news.ycombinator.com/item?id=43197163
+
+## Security
+
+- Speed or security? Speculative execution in Apple Silicon
+  - https://eclecticlight.co/2025/02/25/speed-or-security-speculative-execution-in-apple-silicon/
+  - https://news.ycombinator.com/item?id=43169226
+  - https://news.ycombinator.com/item?id=42856023
+- Kaspersky finds hardware backdoor in 5 generations of Apple Silicon (2024)
+  - https://www.xstore.co.za/stuff/2024/01/kaspersky-finds-hardware-backdoor-in-5-generations-of-apple-silicon/
+  - https://news.ycombinator.com/item?id=43003230
+- New speculative attacks on Apple CPUs
+  - https://predictors.fail
+  - https://news.ycombinator.com/item?id=42856023
+- Multiple new macOS sandbox escape vulnerabilities
+  - https://jhftss.github.io/A-New-Era-of-macOS-Sandbox-Escapes/
+  - https://news.ycombinator.com/item?id=42084588
+
+## Show HN: FlashSpace – fast, open-source, macOS Spaces replacement
+
+- https://github.com/wojciech-kulik/FlashSpace
+- https://news.ycombinator.com/item?id=42984420
+
+## Hotline for modern Apple systems
+
+- https://github.com/mierau/hotline
+- https://news.ycombinator.com/item?id=42959841
+
+## Mac(OS)talgia
+
+- https://swallowmygraphicdesign.com/project/macostalgia
+- https://news.ycombinator.com/item?id=42990704
+
+## Apple files emergency motion to become defendant in US vs. Google
+
+- https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1158.0_1.pdf
+- https://news.ycombinator.com/item?id=42889297
+
+## Malimite – iOS and macOS Decompiler
+
+- https://github.com/LaurieWired/Malimite
+- https://news.ycombinator.com/item?id=42829402
+
+## AirTag
+
+- Turning a Bluetooth device into an Apple AirTag without root privileges
+  - https://nroottag.github.io
+  - https://news.ycombinator.com/item?id=43196207
+- Openhaystack: Build 'AirTags' – track Bluetooth devices via Apple's network
+  - https://github.com/seemoo-lab/openhaystack
+  - https://news.ycombinator.com/item?id=42835772
+- Track your devices via Apple FindMy network in Go/TinyGo
+  - https://github.com/hybridgroup/go-haystack
+  - https://news.ycombinator.com/item?id=42665367
+- Query Apple's FindMy network with Python
+  - https://github.com/malmeloo/FindMy.py
+  - https://news.ycombinator.com/item?id=42479233
+- Apple AirTag 10 year battery
+  - https://www.elevationlab.com/blogs/news/introducing-timecapsule
+  - https://news.ycombinator.com/item?id=42453207
+  - Previous search device has only one year battery: https://www.apple.com/airtag/
+  - Aiemmassa etsintälaitteessa on vain yhden vuoden paristo: https://www.apple.com/fi/airtag/
+
+## Apple Photos phones home on iOS 18 and macOS 15
+
+- https://lapcatsoftware.com/articles/2024/12/3.html
+- https://news.ycombinator.com/item?id=42533685
+
+## Useful built-in macOS command-line utilities
+
+- https://weiyen.net/articles/useful-macos-cmd-line-utilities
+- https://news.ycombinator.com/item?id=42057431
+
+## Apple launches Final Cut Pro 11 with even more AI features
+
+- https://www.theverge.com/2024/11/13/24295486/final-cut-pro-11-apple-announced-ai-new-features
+- https://news.ycombinator.com/item?id=42131560
+
+## macOS Sequoia "autocorrects" .sql extension to .sql.s
+
+- https://github.com/zed-industries/zed/issues/16969
+- https://news.ycombinator.com/item?id=42136687
+
+## Old videos
+
+- IMG_0416 https://ben-mini.github.io/2024/img-0416
+- https://news.ycombinator.com/item?id=42102506
+
+## ChatGPT can now read some of your Mac's desktop apps
+
+- https://techcrunch.com/2024/11/14/chatgpt-can-now-read-some-of-your-macs-desktop-apps/
+- https://news.ycombinator.com/item?id=42139419
+
+## Apple M4 Mac Mini with macOS vs. Intel / AMD with Ubuntu Linux Performance
+
+- https://www.phoronix.com/review/apple-m4-intel-amd-linux
+- https://news.ycombinator.com/item?id=42128662
+
+## iPod fans evade Apple's DRM to preserve 54 lost clickwheel-era games
+
+- https://arstechnica.com/gaming/2024/11/ipod-fans-evade-apples-drm-to-preserve-54-lost-clickwheel-era-games/
+- https://news.ycombinator.com/item?id=42043309
+
+## SmartWatch
+
+- Apple wins $250 US jury verdict in patent case over Masimo smartwatches
+  - https://www.reuters.com/legal/masimo-smartwatches-infringe-apple-patents-us-jury-says-2024-10-25/
+  - https://news.ycombinator.com/item?id=41955650
+
+## Private Cloud Compute
+
+- Security research on Private Cloud Compute
+  - https://security.apple.com/blog/pcc-security-research/
+  - https://news.ycombinator.com/item?id=41937664
+
+## Apple Vision
+
+- Apple Scraps Work on Mac-Connected Augmented Reality Glasses
+  - https://archive.is/fbYIh
+  - https://news.ycombinator.com/item?id=42901132
+- Drawing Graphics on Apple Vision with the Metal Rendering API
+  - https://github.com/gnikoloff/drawing-graphics-on-apple-vision-with-metal-rendering-api
+  - https://news.ycombinator.com/item?id=41845646
+- Traveling with Apple Vision Pro
+  - https://azadux.blog/2024/10/08/traveling-with-apple-vision-pro/
+  - https://news.ycombinator.com/item?id=41859012
+- Apple may stop producing Vision Pro by the end of 2024. Maybe some cheaper devices later.
+  - https://www.macrumors.com/2024/10/23/apple-may-stop-producing-vision-pro-by-end-of-2024/
+  - https://news.ycombinator.com/item?id=41925006
+
+## Hearing
+
+- Ask HN: How can the elderly tell if the AirPods Pro 2 can correct their hearing?
+  - https://news.ycombinator.com/item?id=41863001
+- Apple's AirPods Pro hearing health features
+  - https://www.theverge.com/24275178/apple-airpods-pro-hearing-aid-test-protection-preview
+  - https://news.ycombinator.com/item?id=41909967
+
+## Seeing
+
+- The iPhone feature that lets blind people see with their fingers (2017)
+  - https://finance.yahoo.com/news/david-pogue-on-iphone-voiceover-163733668.html
+  - https://news.ycombinator.com/item?id=43486436
+
+## JPEG XL in iPhone 16 Pro Yields Incredible Results
+
+- https://fstoppers.com/landscapes/apples-secret-upgrade-iphone-16-pro-yields-incredible-results-682936
+- https://news.ycombinator.com/item?id=41902350
+
+## Trump claims Tim Cook called him about EU fining Apple $17B
+
+- https://9to5mac.com/2024/10/17/trump-claims-tim-cook-called-him-about-eu-fining-apple-17-billion/
+- https://news.ycombinator.com/item?id=41871153
+
+## Apple lets brands put their stamp on emails and calls to your iPhone
+
+- https://www.theverge.com/2024/10/16/24272053/apple-brands-stamp-emails-calls-iphone
+- https://news.ycombinator.com/item?id=41865501
+
+## Apple Intelligence
+
+- Apple software update “bug” enables Apple Intelligence
+  - https://lapcatsoftware.com/articles/2025/2/3.html
+  - https://news.ycombinator.com/item?id=43008422
+- Related about AI: https://github.com/howinfo/howinfo/wiki/AI
+- Apple introduces iPad mini built for Apple Intelligence
+  - https://www.apple.com/newsroom/2024/10/apple-introduces-powerful-new-ipad-mini-built-for-apple-intelligence/
+  - https://news.ycombinator.com/item?id=41849058
+- a) AI at On-Device, like at newest Apple Devices and Apple OS.
+- b) AI at Off-Device [Private Cloud Compute](https://security.apple.com/blog/private-cloud-compute/) to be processed securely. But, only some parts of it is Open Source, and people want to turn off all AI that is Off-Device. [HN discussion](https://news.ycombinator.com/item?id=40639606). Some comments on this [from cryptographer Matt Green](https://threadreaderapp.com/thread/1800291897245835616.html).
+- Apple Intelligence summary
+  - https://arstechnica.com/ai/2024/10/man-learns-hes-being-dumped-via-dystopian-ai-summary-of-texts/
+  - https://news.ycombinator.com/item?id=41806684
+- Apple M4 CPU
+  - https://news.ycombinator.com/item?id=41501494
+  - https://github.com/tzakharko/m4-sme-exploration
+- Show HN: I built an open-source Apple Intelligence-like Writing Tool for Windows
+  - https://github.com/theJayTea/WritingTools/blob/main/README.md
+  - https://news.ycombinator.com/item?id=41864096
+
+## Leaks
+
+- macOS sometimes leaks traffic after system updates
+  - https://mullvad.net/en/blog/macos-sometimes-leaks-traffic-after-system-updates
+  - https://news.ycombinator.com/item?id=41856883
+- iPhone Mirroring at work may expose employees’ personal information
+  - https://www.sevcosecurity.com/iphone-mirroring-expose-employee-personal-information/
+  - https://news.ycombinator.com/item?id=41776988
+
+## DeskPad – A virtual monitor for screen sharing
+
+- https://github.com/Stengo/DeskPad
+- https://news.ycombinator.com/item?id=41800602
+
+## M4 rumours
+
+- https://arstechnica.com/gadgets/2024/10/report-first-wave-of-m4-macs-including-smaller-mac-mini-coming-november-1/
+- https://news.ycombinator.com/item?id=41774617
+
+## About Stolen Device Protection for iPhone
+
+- https://support.apple.com/en-us/HT212510
+- https://news.ycombinator.com/item?id=39093978
+
+## macOS Sonoma forced installs
+
+- https://www.macintouch.com/post/37381/macos-sonoma-forced-installs/
+- https://news.ycombinator.com/item?id=39105069
+
+## FreeForm
+
+1. Vector graphics: Apple FreeForm.
+2. Save as PDF.
+3. Open PDF with LibreOffice and Edit.

@@ -1,0 +1,229 @@
+## EA just released the code for some Command and Conquer games
+
+- https://github.com/electronicarts
+- https://forum.lunduke.com/t/ea-just-release-the-code-for-some-command-and-conquer-games/729
+- Related: https://www.openra.net
+
+## Gaming on Linux - Linux GPU Configuration tool
+
+- https://www.gamingonlinux.com/2025/02/linux-gpu-configuration-tool-lact-upgrades-nvidia-clockspeed-configuration/
+- https://forum.lunduke.com/t/gaming-on-linux-linux-gpu-configuration-tool/742
+- [GPU](CPU#GPU)
+
+## Libre Games
+
+- https://libregamewiki.org/List_of_games
+- https://forum.lunduke.com/t/libre-game-wiki/738
+
+## Dead Games
+
+- https://garry.net/posts/dead-games
+- https://news.ycombinator.com/item?id=42870230
+
+## The console wars are over and nobody won
+
+- https://kotaku.com/console-wars-are-over-ps5-xbox-forza-switch-2-sony-1851752956
+- https://news.ycombinator.com/item?id=42903733
+
+## Classic Duck Hunt game made in JavaScript and Kaplay
+
+- https://jslegend.itch.io/duck-hunter
+- https://news.ycombinator.com/item?id=42873476
+
+## Fixing E.T. The Extra-Terrestrial for the Atari 2600 (2013)
+
+- http://www.neocomputer.org/projects/et/
+- https://news.ycombinator.com/item?id=42889139
+
+## Hacker News for Gamedev
+
+- https://gamedev.city
+- https://news.ycombinator.com/item?id=42885520
+
+## GOG's Preservation Program Is the DRM-Free Store Refocusing on the Classics
+
+- https://arstechnica.com/gaming/2024/11/gogs-preservation-program-is-the-drm-free-store-refocusing-on-the-classics/
+- https://news.ycombinator.com/item?id=42133624
+
+## Sega is delisting 60 classic games from Steam
+
+- https://arstechnica.com/gaming/2024/11/sega-is-delisting-60-classic-games-from-steam-so-nows-the-time-to-grab-them/
+- https://news.ycombinator.com/item?id=42081157
+
+## Defender Sound Studio
+
+- https://www.zapspace.net/defender_sound/
+- https://news.ycombinator.com/item?id=41911575
+
+## Fan runner game similar to Sonic
+
+- Show HN: I made a Sonic runner game in JavaScript
+  - https://jslegend.itch.io/sonic-ring-run
+  - https://github.com/JSLegendDev/sonic-runner
+  - https://news.ycombinator.com/item?id=41883488
+
+## EU court upholds right to sell Playstation add-ons, in loss for Sony
+
+- https://www.euronews.com/my-europe/2024/10/17/eu-court-upholds-right-to-sell-playstation-add-ons-in-loss-for-sony-datel-game-mods
+- https://news.ycombinator.com/item?id=41876007
+
+## Ask HN: What's the most creative 'useless' program you've ever written?
+
+- https://news.ycombinator.com/item?id=41894765
+
+## RapidUDF: High-Performance JIT-Based C++ Expression/Script Engine
+
+- https://github.com/yinqiwen/rapidudf
+- https://news.ycombinator.com/item?id=41878163
+
+## Factorio: Space Age expansion has been released
+
+- https://store.steampowered.com/app/645390/Factorio_Space_Age/
+- https://news.ycombinator.com/item?id=41902808
+
+## Mosaic: Co-design your own Federated Digital Space
+
+- https://bonfirenetworks.org/posts/mosaic/
+- https://news.ycombinator.com/item?id=41887519
+
+## Romhack Research and Liveblog
+
+- https://nyuu.page/essays/romhack.html
+- https://news.ycombinator.com/item?id=41852801
+
+## UEVR: An Exploration of Advanced Game Hacking Techniques (2023)
+
+- https://praydog.com/reverse-engineering/2023/07/03/uevr.html
+- https://news.ycombinator.com/item?id=41869898
+
+## Show HN: No Setup Needed Play NES, SNES, Sega, Atari Games Directly in Browser
+
+- https://weplayretro.games/
+- https://news.ycombinator.com/item?id=41884526
+
+## Football match simulation
+
+- Trying to make simpler FM, better Fifa career
+  - https://github.com/jkalinowsky/Match-Simulation
+  - https://news.ycombinator.com/item?id=41890709
+
+## We outsmarted CSGO cheaters with IdentityLogger
+
+- https://mobeigi.com/blog/gaming/how-we-outsmarted-csgo-cheaters-with-identitylogger/
+- https://news.ycombinator.com/item?id=41862028
+
+## Gamedev in Lisp. Part 2: Dungeons and Interfaces
+
+- https://gitlab.com/lockie/cl-fast-ecs/-/wikis/tutorial-2
+- https://news.ycombinator.com/item?id=41869460
+
+## The Making of Micro Machines
+
+- https://readonlymemory.com/the-making-of-micro-machines/
+- https://news.ycombinator.com/item?id=41850570
+
+## Show HN: Contagious Beliefs–Simulating Political Alignment
+
+- https://nonzerosum.games/beliefs.html
+- https://news.ycombinator.com/item?id=41889786
+
+## How I failed to make a game: Raycasting on the GBA
+
+- https://mcejp.github.io/2024/10/16/gba-raycasting.html
+- https://news.ycombinator.com/item?id=41853942
+
+## Plastic – A Modern NES Emulator That Works with EGUI and TUI
+
+- https://github.com/Amjad50/plastic
+- https://news.ycombinator.com/item?id=41887628
+
+## TSC
+
+- https://secretchronicles.org
+- https://github.com/Secretchronicles/TSC
+
+## Darkest Hour
+
+- https://github.com/xet7/darkesthour
+
+## Doom
+
+- https://github.com/howinfo/howinfo/wiki/Doom
+
+## Ask HN: C Language Successors
+
+- https://news.ycombinator.com/item?id=41817732)
+
+## Monado: Open-source XR runtime for VR and AR on mobile, PC/desktop
+
+- https://monado.freedesktop.org
+- https://news.ycombinator.com/item?id=41833680
+
+## MS Flight SIM 2024 sucks up to 180 Mb/s of bandwidth in flight
+
+- https://www.tomshardware.com/video-games/pc-gaming/microsoft-flight-simulator-2024-sucks-up-to-180-mb-s-of-internet-bandwidth-while-in-flight-equivalent-to-81gb-of-data-per-hour
+- https://news.ycombinator.com/item?id=41844191
+
+## Free Starship Booster catching arcade game
+
+- https://mechazilla.io
+- https://news.ycombinator.com/item?id=41820139
+
+## DuckStation: Fast PlayStation 1 emulator for x86-64/AArch32/AArch64/RV64
+
+- https://github.com/stenzek/duckstation
+- https://news.ycombinator.com/item?id=41818057
+
+## Show HN: I've added undo and redo to IsoCity
+
+- https://github.com/victorqribeiro/isocity/pull/26
+- https://news.ycombinator.com/item?id=41815945
+
+## Rogue Legacy code is now source available
+
+- https://twitter.com/CellarDoorGames/status/1846246914406195662
+- https://news.ycombinator.com/item?id=41855063
+
+## Game dev shows how to do a PC port right, outlines 106 to 314 FPS improvement
+
+- https://www.tomshardware.com/video-games/pc-gaming/game-dev-shows-how-to-do-a-pc-port-right-outlines-106-to-314-fps-improvement-without-frame-generation
+- https://news.ycombinator.com/item?id=41851581
+
+## Retro Gaming News
+
+- https://www.retronews.com
+- https://news.ycombinator.com/item?id=41812694
+
+## My first game with Carimbo, my homemade engine
+
+- https://nullonerror.org/2024/10/08/my-first-game-with-carimbo/
+- https://news.ycombinator.com/item?id=41779519
+
+## Shenzhen I/O: A great game to learn electronics and programming
+
+- https://www.gog.com/en/game/shenzhen_io
+- https://news.ycombinator.com/item?id=41800762
+
+## Steam
+
+- Valve says Steam users don't own a thing, GOG says its games can't be taken away
+  - https://www.gamesradar.com/games/valve-reminds-steam-users-they-dont-actually-own-a-darn-thing-they-buy-gog-pounces-and-says-its-games-cannot-be-taken-away-from-you-thanks-to-offline-installers/
+  - https://news.ycombinator.com/item?id=41812813
+- Steam now says the 'game' you're buying is just a license
+  - https://www.theverge.com/2024/10/11/24267864/steam-buy-purchase-license-digital-storefront
+  - https://news.ycombinator.com/item?id=41813139
+- Steam adds the harsh truth that you're buying "a license," not the game itself
+  - https://arstechnica.com/gaming/2024/10/steam-now-reminds-you-that-it-really-sells-a-license-for-a-digital-product/
+  - https://news.ycombinator.com/item?id=41813062
+
+## Paradox Interactive
+
+- Dark Age of Paradox Interactive What happened to one of gaming's best publishers
+  - https://www.pcgamer.com/games/strategy/the-dark-age-of-paradox-interactive-what-exactly-happened-to-one-of-pc-gamings-best-publishers/
+  - https://news.ycombinator.com/item?id=41804043
+
+## Google Play killed my game and won't tell me why
+
+- https://antiidlereborn.com/news/
+- https://news.ycombinator.com/item?id=41808917
+

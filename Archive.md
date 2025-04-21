@@ -1,0 +1,98 @@
+## Digital Archivists: Protecting Public Data from Erasure
+
+- https://spectrum.ieee.org/digital-archive
+- https://news.ycombinator.com/item?id=43558182
+
+## Nonprofit Software Heritage maintains largest public collection of source code
+
+- https://www.softwareheritage.org
+- https://news.ycombinator.com/item?id=43455098
+
+## Internet Archive Europe – Bringing Collections to Life
+
+- https://www.internetarchive.eu
+- https://news.ycombinator.com/item?id=43464230
+
+## Ebooks, Kindle and the Erosion of Ownership
+
+- https://www.youtube.com/watch?v=oqt7Ev37IbA
+
+Do you actually own the eBooks you buy? Or is digital ownership just an illusion? With the discovery of Kindle’s recent changes, it’s clearer than ever that buying an eBook isn’t the same as owning a physical book. But this isn’t new—it's been the reality of digital media 'ownership' for years. From DRM to disappearing eBooks and silent edits, from subscription models to paying for 'licenses', let’s talk about the future of digital book ownership, corporate greed, and why this shift matters for ALL of us.
+
+## Notion and Google Drive Deleted My Work. Why I'm Moving Away From the Cloud
+
+- https://www.youtube.com/watch?v=5XiUcwqOx44
+
+So, every writer and researcher's nightmare happened to me... I found out a load of my work, both business and academic, was deleted by Notion and Google Drive. This video is all about why I chose to leave cloud spaces behind, go back to old-school hard drives and what apps and software I use instead. 
+
+## AI is deleting code
+
+- https://news.ycombinator.com/item?id=43298275
+- [AI](AI)
+
+## AI is deleting Home Directory
+
+- Claude AI Tried to Nuke My Home Directory
+  - https://old.reddit.com/r/ClaudeAI/comments/1jfidvb/claude_tried_to_nuke_my_home/
+  - https://news.ycombinator.com/item?id=43427236
+
+## Torrenting to seed US Government scientific datasets
+
+- https://aus.social/@KathyReid/114138167190399067
+- https://sciop.net/datasets/
+- https://news.ycombinator.com/item?id=43344913
+
+## Music labels will regret coming for the Internet Archive, sound historian says
+
+- https://arstechnica.com/tech-policy/2025/03/music-labels-will-regret-coming-for-the-internet-archive-sound-historian-says/
+- https://news.ycombinator.com/item?id=43322245
+
+## The BBC is shutting down BBC SOUNDS for non UK listeners
+
+- https://www.bbc.co.uk/sounds/help/questions/listening-outside-the-uk/outside-uk-changes
+- https://news.ycombinator.com/item?id=43300699
+
+## Public health data disappeared. RestoredCDC.org is bringing it back
+
+- https://www.restoredcdc.org
+- https://news.ycombinator.com/item?id=43248610
+
+## A 16TB Mirror of Data.gov on Source.Coop
+
+- https://source.coop/repositories/harvard-lil/gov-data/description
+- https://news.ycombinator.com/item?id=42974533
+
+## Thoughts on the Resiliency of Web Projects
+
+- https://aaronparecki.com/2024/08/31/9/too-many-projects
+- https://news.ycombinator.com/item?id=42101190
+
+## Archive of wiki.bash-hackers.org
+
+- https://github.com/flokoe/bash-hackers-wiki
+- https://news.ycombinator.com/item?id=42032835
+
+## ArchiveBox is evolving: the future of self-hosted internet archives
+
+- https://docs.sweeting.me/s/archivebox-plugin-ecosystem-announcement
+- https://news.ycombinator.com/item?id=41860909
+
+## Twitter blog posts from 2019-2024 appear to be missing from Internet Archive
+
+- https://twitter.com/0rf/status/1847814884794253671
+- https://news.ycombinator.com/item?id=41896408
+
+## Twitch limiting uploads to 100 hours, deleting the rest starting April 19th
+
+- https://twitter.com/twitchsupport/status/1892277199497043994
+- https://news.ycombinator.com/item?id=43109669
+
+## Docker limits unauthenticated pulls to 10/HR/IP from Docker Hub, from March 1
+
+- https://docs.docker.com/docker-hub/usage/
+- https://news.ycombinator.com/item?id=43125089
+
+## Forum with 2.6M posts being deleted due to UK Online Safety Act
+
+- https://forums.hexus.net/hexus-news/426608-looks-like-end-hexus-forums.html
+- https://news.ycombinator.com/item?id=43138960

@@ -1,0 +1,66 @@
+## Ask HN: Which X11 server do you use on Android?
+
+- https://news.ycombinator.com/item?id=43349038
+
+## Android 16's Linux Terminal will soon let you run graphical apps...we ran Doom
+
+- https://www.androidauthority.com/android-16-linux-terminal-doom-3521804/
+- https://news.ycombinator.com/item?id=42892502
+
+## Google Pixel 4a's old firmware is gone, trapping users on buggy battery update
+
+- https://www.androidcentral.com/phones/google-pixel-4as-old-firmware-is-gone-trapping-users-on-the-buggy-battery-update
+- https://news.ycombinator.com/item?id=42865619
+
+## Android XR
+
+- Some new stuff coming
+
+## Multiplatform
+
+- https://github.com/JetBrains/compose-multiplatform
+
+## Discontinued
+
+- Syncthing Android App Discontinued
+  - https://forum.syncthing.net/t/discontinuing-syncthing-android/23002
+  - https://news.ycombinator.com/item?id=41895718
+- Android "Password Store" client for pass discontinued
+  - https://github.com/android-password-store/Android-Password-Store/discussions/3260
+  - https://news.ycombinator.com/item?id=41900312
+- iA Writer: Our Android app is frozen in carbonite
+  - https://ia.net/topics/our-android-app-is-frozen-in-carbonite
+  - https://news.ycombinator.com/item?id=41664281
+  - https://www.youtube.com/watch?v=UMiB5Z7n6Y8
+
+## Maps
+
+- https://github.com/howinfo/howinfo/wiki/Maps
+
+## Google is preparing to let you run Linux apps on Android, just like Chrome OS
+
+- https://www.androidauthority.com/android-linux-terminal-app-3489887/
+- https://news.ycombinator.com/item?id=41816756
+
+## Google Play Protect now asks for PIN in order to sideload some Android apps
+
+- https://twitter.com/MishaalRahman/status/1845849938191667407
+- https://news.ycombinator.com/item?id=41845588
+
+## Use C to create Android app
+
+- https://github.com/cnlohr/rawdrawandroid
+
+## Unexpected Keyboard – customiseable Android Keyboard with all keys available
+
+- https://github.com/Julow/Unexpected-Keyboard
+- https://news.ycombinator.com/item?id=42148825
+
+## Turn your Android phone into a modern ham radio transceiver
+
+- https://www.kv4p.com
+- https://news.ycombinator.com/item?id=41818609
+
+## Wine at Android
+
+- https://winlator.org

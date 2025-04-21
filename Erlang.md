@@ -1,0 +1,22 @@
+## Using Erlang hot code updates
+
+- https://underjord.io/how-i-use-erlang-hot-code-updates.html
+- https://news.ycombinator.com/item?id=42187761
+
+## Why do systems fail? Tandem NonStop system and fault tolerance
+
+- https://www.erlang-solutions.com/blog/why-do-systems-fail-tandem-nonstop-system-and-fault-tolerance/
+- https://news.ycombinator.com/item?id=41811298
+
+## Erlang in Anger
+
+- https://www.erlang-in-anger.com
+
+## Ask HN: Why Isn't Elixir More Popular?
+
+- https://news.ycombinator.com/item?id=41792304
+
+## Gleam: A Basic Introduction
+
+- https://peq42.com/blog/gleam-a-basic-introduction/
+- https://peq42.com/blog/gleam-a-basic-introduction/

@@ -1,0 +1,14 @@
+## Show HN: Physical Pomodoro Timer with ESP32 and e-paper screen
+
+- https://github.com/Rukenshia/pomodoro
+- https://news.ycombinator.com/item?id=43514383
+
+## The smallest ESP32 drone you can fly with your phone Powered by XIAO ESP32S3
+
+- https://www.youtube.com/watch?v=V_mZsiZcy7s
+- https://news.ycombinator.com/item?id=43386206
+
+## Building an open-source Wi-Fi Mac layer for the ESP32
+
+- https://esp32-open-mac.be
+- https://news.ycombinator.com/item?id=43304962

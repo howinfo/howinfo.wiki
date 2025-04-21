@@ -1,0 +1,4 @@
+- https://fortune.com/2024/01/20/return-to-office-productivity-atlassian-flexible-work-report/
+- https://news.ycombinator.com/item?id=39099951
+- https://edition.cnn.com/2024/01/22/opinions/remote-work-jobs-bergen/
+- https://news.ycombinator.com/item?id=39096297

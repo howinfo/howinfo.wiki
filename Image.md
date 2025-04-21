@@ -1,0 +1,37 @@
+## That Time I Recreated Photoshop in C++
+
+- https://f055.net/technology/that-time-i/that-time-i-recreated-photoshop-in-c/
+- https://github.com/f055/fedit-image-editor
+- https://f055.net/wp-content/uploads/files/Thesis-Fedit.pdf
+- https://web.archive.org/web/20140517125711/http://fapplication.org/
+- https://news.ycombinator.com/item?id=43374278
+
+## Adobe PhotoShop source code
+
+- https://computerhistory.org/blog/adobe-photoshop-source-code/
+
+## Compression of Spectral Images Using Spectral JPEG XL
+
+- https://jcgt.org/published/0014/01/04/
+- https://news.ycombinator.com/item?id=43377463
+
+## Arbitrary-Scale Super-Resolution with Neural Heat Fields
+
+- https://therasr.github.io
+- https://news.ycombinator.com/item?id=43371583
+
+## TokenVerse: Multi-Concept Personalization in Token Modulation Space by Google
+
+- https://token-verse.github.io
+- https://news.ycombinator.com/item?id=42829674
+
+## Microsoft Designer from text creates great images
+
+- iOS: Microsoft Designer
+- Web: https://designer.microsoft.com
+
+## Sample what you can't compress; image auto-encoders wihtout GANs
+
+- https://arxiv.org/abs/2409.02529
+- https://news.ycombinator.com/item?id=41865852
+

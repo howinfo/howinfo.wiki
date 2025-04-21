@@ -1,0 +1,22 @@
+- EU OS takes a 'layered' approach to its new Linux distro for the public sector
+  - https://www.zdnet.com/article/eu-os-takes-a-layered-approach-to-its-new-linux-distro-for-the-public-sector/
+  - https://news.ycombinator.com/item?id=43484572
+- Deafening Commission silence with no credible EU-US data oversight left
+  - https://www.euractiv.com/section/tech/news/deafening-commission-silence-with-no-credible-eu-us-data-oversight-left/
+  - https://www.linkedin.com/posts/max-schrems_deafening-commission-silence-with-no-credible-activity-7302277590730342400-sd5n
+- US and UK refuse to sign AI safety declaration at summit
+  - https://arstechnica.com/ai/2025/02/us-and-uk-refuse-to-sign-ai-safety-declaration-at-summit/
+  - https://news.ycombinator.com/item?id=43023554
+- Europe winds back on AI regulation
+  - https://www.telecoms.com/ai/europe-winds-back-on-ai-regulation-in-pursuit-of-staying-in-the-game
+  - https://news.ycombinator.com/item?id=43047633
+- EU kicks off landmark AI law enforcement
+  - https://www.cnbc.com/2025/02/03/eu-kicks-off-landmark-ai-act-enforcement-as-first-restrictions-apply.html
+  - https://news.ycombinator.com/item?id=42916414
+- The EU will make vendors liable for bugs
+  - The new rules exclude free and open-source software (FOSS) from its requirements.
+  - https://news.risky.biz/risky-biz-news-the-eu-will-make-vendors-liable-for-bugs/
+  - https://news.ycombinator.com/item?id=41901205
+- The New EU Product Liability Directive: Software as a Product
+  - https://www.taylorwessing.com/en/insights-and-events/insights/2024/03/software-als-produkt
+  - https://news.ycombinator.com/item?id=41901524

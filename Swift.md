@@ -1,0 +1,14 @@
+## Swift Achieved Dynamic Linking Where Rust Couldn't
+
+- https://faultlore.com/blah/swift-abi/
+- https://news.ycombinator.com/item?id=43547915
+
+## Swift's server support powers Things Cloud
+
+- https://www.swift.org/blog/how-swifts-server-support-powers-things-cloud/
+- https://news.ycombinator.com/item?id=43131520
+
+## Reinventing Core Data Development with SwiftData Principles
+
+- https://fatbobman.com/en/posts/reinventing-core-data-development-with-swiftdata-principles/
+- https://news.ycombinator.com/item?id=41858099

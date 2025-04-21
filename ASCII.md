@@ -1,0 +1,20 @@
+## ASCII
+
+- https://en.wikipedia.org/wiki/ASCII
+
+## CASCII
+
+- Show HN: Cascii – A portable ASCII diagram builder written in vanilla JavaScript
+  - https://cascii.app
+  - https://github.com/casparwylie/cascii-core
+  - https://news.ycombinator.com/item?id=43377897
+
+## PETSCII
+
+- https://en.wikipedia.org/wiki/PETSCII
+- https://style64.org/petscii/
+- https://github.com/gurcei/PET2ASC
+
+## UNSCII
+
+- http://viznut.fi/unscii/

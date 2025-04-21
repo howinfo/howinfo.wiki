@@ -1,0 +1,7 @@
+- Betterbird is a fork of Thunderbird, with additional fixes
+- Website: https://www.betterbird.eu
+- Themes, that have calendar date visible:
+  - Dark themes
+    - Nord Theme
+  - Light themes
+    - Currently trying to find some light theme, or modify existing light theme, to get calendar date visible

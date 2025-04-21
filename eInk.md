@@ -1,0 +1,23 @@
+## E Ink's color ePaper tech gets supersized for outdoor displays
+
+- https://newatlas.com/technology/e-ink-kaleido-outdoor-3-75-inch-displays/
+- https://news.ycombinator.com/item?id=43014418
+
+## E-Ink TRMNL device firmware
+
+- https://github.com/usetrmnl/firmware
+- https://news.ycombinator.com/item?id=42895538
+
+## Open-Source E-Ink Screen
+
+- https://www.youtube.com/watch?v=eIcZZX10pa4
+
+## Amazon reveals first color Kindle, new Kindle Scribe, and more
+
+- https://www.aboutamazon.com/news/devices/new-kindle-color-scribe-paperwhite-entry
+- https://news.ycombinator.com/item?id=41859047
+
+## Review: ReMarkable Paper Pro
+
+- https://amandariu.com/review-remarkable-paper-pro/
+- https://news.ycombinator.com/item?id=41812181

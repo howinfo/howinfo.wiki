@@ -1,0 +1,220 @@
+[Apple](Apple)
+
+[Security](Security)
+
+[Sideloading](Sideloading)
+
+## Countries
+
+- Africa
+  - Internet shutdowns at record high in Africa as access 'weaponised'
+    - https://www.theguardian.com/technology/2025/mar/09/internet-shutdowns-record-high-africa-2024-access-weaponised
+    - https://news.ycombinator.com/item?id=43325628
+- Australia
+  - Australia's Encryption-Busting Law
+    - https://www.wired.com/story/australia-encryption-law-global-impact/
+    - https://news.ycombinator.com/item?id=43461503
+    - https://news.ycombinator.com/item?id=43458717
+- Europe
+  - European Cloud Computing Platforms
+    - https://european-alternatives.eu/category/cloud-computing-platforms
+    - https://news.ycombinator.com/item?id=43318738
+    - https://plausible.io/blog/european-alternatives-trends-privacy-tech
+    - https://news.ycombinator.com/item?id=43458509
+    - https://upcloud.com/blog/european-cloud-global-reach
+    - https://news.ycombinator.com/item?id=43458717
+  - Migrating from AWS to a European Cloud – How We Cut Costs by 62%
+    - https://www.hopsworks.ai/post/migrating-from-aws-to-a-european-cloud-how-we-cut-costs-by-62
+    - https://news.ycombinator.com/item?id=43361366
+  - Europe hates encryption
+    - https://www.youtube.com/watch?v=7DKTbOZNZJ8
+- France
+  - France rejects backdoor mandate
+    - https://www.eff.org/deeplinks/2025/03/win-encryption-france-rejects-backdoor-mandate
+    - https://news.ycombinator.com/item?id=43440513
+  - France rejects controversial encryption backdoor provision
+    - https://www.techradar.com/computing/cyber-security/france-rejects-controversial-encryption-backdoor-provision
+  - Frances Proposes Law Requiring Tech Companies to Provide Encrypted Data
+    - https://www.cysecurity.news/2025/03/frances-proposes-law-requiring-tech.html
+    - https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B0907.html
+    - https://www.youtube.com/watch?v=B3dGSr9txDU
+- Germany
+  - Example of data collection by the German government
+    - https://privacysniffs.com/data-retention-law/germany/
+- India
+  - India wants backdoors into clouds, email, SaaS, for tax inspectors
+    - https://www.theregister.com/2025/03/09/asia_tech_news_roundup/
+    - https://news.ycombinator.com/item?id=43490888
+- Switzerland 
+  - Secure encryption and online anonymity are now at risk in Switzerland
+    - https://www.techradar.com/vpn/vpn-privacy-security/secure-encryption-and-online-anonymity-are-now-at-risk-in-switzerland-heres-what-you-need-to-know
+    - https://news.ycombinator.com/item?id=43501973
+- UK, Apple
+  - Pressure grows to hold secret Apple data privacy hearing in public
+    - https://www.bbc.com/news/articles/c4g0rr51gn3o
+    - https://news.ycombinator.com/item?id=43361381
+  - Apple takes UK to court over 'backdoor' order
+    - https://www.theregister.com/2025/03/05/apple_reportedly_ipt_complaint/
+    - https://news.ycombinator.com/item?id=43270079
+  - UK quietly scrubs encryption advice from government websites
+    - https://techcrunch.com/2025/03/06/uk-quietly-scrubs-encryption-advice-from-government-websites/
+    - https://news.ycombinator.com/item?id=43282892
+  - How the UK Is Weakening Safety Worldwide
+    - https://blog.thenewoil.org/how-the-uk-is-weakening-safety-worldwide
+    - https://news.ycombinator.com/item?id=43154501
+  - US examining whether UK's encryption demand on Apple broke data treaty
+    - https://www.reuters.com/technology/us-examining-whether-uks-encryption-demand-apple-broke-data-treaty-2025-02-26/
+    - https://news.ycombinator.com/item?id=43192358
+  - U.K. demand for a back door to Apple data threatens Americans, lawmakers say
+    - https://www.washingtonpost.com/technology/2025/02/13/apple-uk-security-back-door-adp/
+    - https://news.ycombinator.com/item?id=43036434
+  - U.K. orders Apple to let it spy on users’ encrypted accounts
+    - https://www.washingtonpost.com/technology/2025/02/07/apple-encryption-backdoor-uk/
+    - https://news.ycombinator.com/item?id=42970412
+  - Apple Ordered by UK to Create Global iCloud Encryption Backdoor
+    - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
+    - https://news.ycombinator.com/item?id=42971761
+- USA
+  - "The US government has the ability to access many politicians' emails in Europe"
+    - https://www.republik.ch/2025/03/31/die-us-regierung-hat-die-moeglichkeit-auf-viele-politikermails-in-europa-zuzugreifen
+    - https://news.ycombinator.com/item?id=43531742
+  - US Cloud soon illegal? Trump punches first hole in EU-US Data Deal
+    - https://noyb.eu/en/us-cloud-soon-illegal-trump-punches-first-hole-eu-us-data-deal
+    - https://news.ycombinator.com/item?id=42960788
+  - The "Take It Down" Act
+    - https://www.eff.org/deeplinks/2025/03/trump-calls-congress-pass-overbroad-take-it-down-act-so-he-can-use-it-censor
+    - https://news.ycombinator.com/item?id=43274656
+  - US authorities can see more than ever, with Big Tech as their eyes
+    - https://proton.me/blog/big-tech-data-requests-surge
+    - https://news.ycombinator.com/item?id=43201732
+  - The full transcript of JD Vance's speech that shook Europe
+    - https://voz.us/en/politics/250215/21114/the-full-transcript-of-jd-vance-s-speech-that-shook-europe.html
+    - https://forum.lunduke.com/t/regime-change-and-color-revolutions-coming-to-eu/409
+  - [USA](USA)
+
+## Alexa
+
+- The Alexa feature "Do Not Send Voice Recordings" you enabled no longer available
+  - https://discuss.systems/@dev/114161826926246661
+  - https://news.ycombinator.com/item?id=43385268
+
+## Apple
+
+- Apple to Support Encrypted RCS Messaging in Future Software Update
+  - https://www.macrumors.com/2025/03/14/apple-encrypted-rcs-messaging-software-update/
+  - https://news.ycombinator.com/item?id=43361204
+- Xcode constantly phones home
+  - https://lapcatsoftware.com/articles/2025/2/5.html
+  - https://news.ycombinator.com/item?id=43223075
+
+## Signal
+
+- A Signal Update Fends Off a Phishing Technique Used in Russian Espionage
+  - https://www.wired.com/story/russia-signal-qr-code-phishing-attack/
+  - https://news.ycombinator.com/item?id=43473864
+- Signal threatens to leave Sweden if encrypted comms are compromised
+  - https://cybernews.com/news/signal-sweden-encryption-backdoor-police/
+- "We will not walk back" – Signal would rather leave the UK and Sweden than remove encryption protections
+  -  https://www.techradar.com/computing/cyber-security/we-will-not-walk-back-signal-would-rather-leave-the-uk-and-sweden-than-remove-encryption-protections
+- Signal to leave Sweden if backdoor law passes
+  - https://swedenherald.com/article/signals-ceo-then-were-leaving-sweden
+  - https://news.ycombinator.com/item?id=43171205
+
+## Android
+
+- Google is publishing the home addresses of developers without their consent
+  - https://news.ycombinator.com/item?id=43503720
+- Google makes Android development private, will continue open source releases
+  - https://arstechnica.com/gadgets/2025/03/google-makes-android-development-private-will-continue-open-source-releases/
+  - https://news.ycombinator.com/item?id=43485950
+- Google will develop Android OS behind closed doors starting next week
+  - https://9to5google.com/2025/03/26/google-android-aosp-developement-private/
+  - https://news.ycombinator.com/item?id=43484927
+- 1M Third-Party Android Devices Have a Secret Backdoor for Scammers
+  - https://www.wired.com/story/1-million-third-party-android-devices-badbox-2/
+  - https://news.ycombinator.com/item?id=43268580
+
+## Google
+
+- Google's Unannounced Update Scans All Your Photos
+  - https://www.forbes.com/sites/zakdoffman/2025/02/28/google-starts-scanning-your-photos-without-any-warning/
+  - https://news.ycombinator.com/item?id=43228390
+- Client Side Scanning - See What You See - The Matrix is Complete!
+  - https://www.youtube.com/watch?v=6bPJzLXdEcA
+  - "Can confirm, Google is perfectly happy to install new spyware on my completely unsupported Pixel 5a."
+    - https://forum.lunduke.com/t/what-do-we-think-of-braxmans-newest-video/540/3
+
+## Firefox
+
+- Mozilla's new Terms of Use causes confusion among Firefox users
+  - https://www.ghacks.net/2025/02/27/mozillas-new-terms-of-use-causes-confusion-among-firefox-users/
+  - https://news.ycombinator.com/item?id=43201837
+  - https://www.omgubuntu.co.uk/2025/02/mozilla-introducing-terms-of-use-to-firefox
+  - https://forum.lunduke.com/t/more-mozilla-firefox-fun/677
+- Mozilla owns "information you input through Firefox"
+  - https://www.mozilla.org/en-US/about/legal/terms/firefox/
+  - https://news.ycombinator.com/item?id=43200065
+- Mozilla deletes promise to never sell Firefox data
+  - https://twitter.com/LundukeJournal/status/1895249805338886591
+  - https://news.ycombinator.com/item?id=43203096
+- Use Firefox? Mozilla Says it Can Use Your Data However it Wants.
+  - https://lunduke.locals.com/post/6708198/use-firefox-mozilla-says-it-can-use-your-data-however-it-wants
+  - Firefox is collecting and sending all data to Mozilla and selling your data to anyone.
+
+## Age
+
+- Age Verification Laws: A Backdoor to Surveillance
+  - https://www.eff.org/deeplinks/2025/03/first-porn-now-skin-cream-age-verification-bills-are-out-control
+  - https://news.ycombinator.com/item?id=43292820
+
+## Bluetooth
+
+- There is no backdoor at Bluetooth at ESP32 devices
+  - Correct news:
+    - https://www.youtube.com/watch?v=ndM369oJ0tk
+  - Wrong news:
+    - Undocumented backdoor found in Bluetooth chip used by a billion devices
+      - https://www.bleepingcomputer.com/news/security/undocumented-backdoor-found-in-bluetooth-chip-used-by-a-billion-devices/
+      - https://news.ycombinator.com/item?id=43301369
+
+## NPM
+
+- Malware found on NPM infecting local package with reverse shell
+  - https://www.reversinglabs.com/blog/malicious-npm-patch-delivers-reverse-shell
+  - https://news.ycombinator.com/item?id=43484845
+
+## Oracle
+
+- Oracle customers confirm data stolen in alleged cloud breach is valid
+  - https://www.bleepingcomputer.com/news/security/oracle-customers-confirm-data-stolen-in-alleged-cloud-breach-is-valid/
+  - https://news.ycombinator.com/item?id=43486945
+
+## Scam
+
+- Show HN: I built a tool to detect scams
+  - https://scamchecknow.com
+  - https://news.ycombinator.com/item?id=43301481
+- Love Scam
+  - My Scammer Girlfriend: Baiting a Romance Fraudster
+    - https://www.bentasker.co.uk/posts/blog/security/seducing-a-romance-scammer.html
+    - https://news.ycombinator.com/item?id=43339212
+
+## Conducting forensics of mobile devices to find signs of a potential compromise
+
+- https://github.com/mvt-project/mvt
+- https://news.ycombinator.com/item?id=43384894
+
+## Surveilling the Masses with Wi-Fi Positioning Systems
+
+- https://www.youtube.com/watch?v=hlbjUvkoyBA
+- https://news.ycombinator.com/item?id=43274320
+
+## Grease: An Open-Source Tool for Uncovering Hidden Vulnerabilities in Binary Code
+
+- https://www.galois.com/articles/introducing-grease
+- https://news.ycombinator.com/item?id=43423523
+
+## Everyone knows all the apps on your phone
+
+- https://peabee.substack.com/p/everyone-knows-what-apps-you-use
+- https://news.ycombinator.com/item?id=43518866

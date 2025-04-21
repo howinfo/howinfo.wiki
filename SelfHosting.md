@@ -1,0 +1,24 @@
+## Show HN: OmniTools – Self-Hosted Open-Source Swiss Army Knife for Everyday Tasks (omnitools.app)
+
+- https://omnitools.app/
+- https://news.ycombinator.com/item?id=43523251
+
+"Hey HN!
+I built OmniTools, a self-hosted web app that offers a collection
+of useful tools for everyday tasks.
+Think PDF manipulation,image, text utilities, and more—all in one place.
+
+Open-source & self-hosted
+
+Works fully in the browser (privacy-first)
+
+Built with React, deployed via Docker
+
+I made this because I wanted a free, self-hosted alternative to online tools that often require subscriptions. Would love feedback & ideas on what to add next!
+
+GitHub link: https://github.com/iib0011/omni-tools Demo link: https://omnitools.app
+
+## Self-Hosting like it's 2025
+
+- https://kiranet.org/self-hosting-like-its-2025/
+- https://news.ycombinator.com/item?id=43544979

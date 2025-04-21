@@ -1,0 +1,35 @@
+## Gatehouse – a composable, async-friendly authorization policy framework in Rust
+
+- https://github.com/thepartly/gatehouse
+- https://news.ycombinator.com/item?id=43466221
+
+## Auth Wiki
+
+- https://auth.wiki
+- https://news.ycombinator.com/item?id=42033295
+
+## Authorization Bypass in Next.js Middleware
+
+- Next.js version 15.2.3 has been released to address a security vulnerability
+  - https://news.ycombinator.com/item?id=43448723
+- https://github.com/advisories/GHSA-f82v-jwr5-mffw
+- https://news.ycombinator.com/item?id=43446291
+
+## A Comprehensive Formal Security Analysis of OAuth 2.0
+
+- https://arxiv.org/abs/1601.01229
+- https://news.ycombinator.com/item?id=43191612
+
+## Understanding Pam and Creating a Custom Module in Python – Inside Out Insights
+
+- https://text.tchncs.de/ioi/in-todays-interconnected-world-user-authentication-plays-a-critical-role-in
+- https://news.ycombinator.com/item?id=41858172
+
+## Towards a Passwordless Future
+
+- https://www.privacyguides.org/articles/2025/03/08/toward-a-passwordless-future/
+- https://news.ycombinator.com/item?id=43304567
+- https://www.grc.com/ppp.htm
+- https://github.com/xet7/ppp
+- https://www.grc.com/sqrl/sqrl.htm - current best solution
+- https://forum.lunduke.com/t/toward-a-passwordless-future/926

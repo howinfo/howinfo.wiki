@@ -1,0 +1,142 @@
+## T2SDE
+
+- GCC 15 Un-Deprecates Itanium IA-64 Linux Support
+  - https://www.phoronix.com/news/GCC-15-Undeprecates-Itanium
+  - T2SDE Linux https://t2sde.org
+  - https://www.youtube.com/@MoreReneRebe
+  - T2SDE songs https://github.com/rxrbln/t2sde/issues/180
+
+## High-performance computing, with much less code
+
+- https://news.mit.edu/2025/high-performance-computing-with-much-less-code-0313
+- https://news.ycombinator.com/item?id=43362667
+
+## Linux
+
+- Linux 6.15 Goes Heavy on Intel and AMD x86_64 CPU Changes
+  - https://www.phoronix.com/news/Linux-6.15-x86-core-Intel-AMD
+  - https://news.ycombinator.com/item?id=43480004
+
+## MicroKernel
+
+- The SeL4 Microkernel: An Introduction
+  - https://sel4.systems/About/seL4-whitepaper.pdf
+  - https://news.ycombinator.com/item?id=43452185
+
+## Parallel
+
+- I want a good parallel computer
+  - https://raphlinus.github.io/gpu/2025/03/21/good-parallel-computer.html
+  - https://news.ycombinator.com/item?id=43440174
+
+## ARM
+
+- Arm is canceling Qualcomm's chip design license
+  - https://www.bloomberg.com/news/articles/2024-10-23/arm-to-cancel-qualcomm-chip-design-license-in-escalation-of-feud
+  - https://news.ycombinator.com/item?id=41920401
+  - https://www.reuters.com/technology/arm-holdings-cancel-qualcomm-chip-design-license-bloomberg-news-reports-2024-10-23/
+  - https://lunduke.locals.com/post/6264807/so-umm-does-arm-want-risc-v-to-win-https-www-reuters-com-technology-arm-holdings-cancel-qual
+    - So, umm, does ARM want RISC-V to win? 
+- Workaround Clang v15 AArch64 miscompile that affects parallel collection
+  - https://github.com/cisco/ChezScheme/pull/879
+  - https://news.ycombinator.com/item?id=41869572
+- System76 Thelio Astra: High-End ARM64 Developer Desktop
+  - https://www.phoronix.com/review/system76-thelio-astra
+  - https://news.ycombinator.com/item?id=41915201
+
+## AMD
+
+- Zen 5's AVX-512 Frequency Behavior
+  - https://chipsandcheese.com/p/zen-5s-avx-512-frequency-behavior
+  - https://news.ycombinator.com/item?id=43215781
+- AMD Instinct MI325X to Feature 256GB HBM3E Memory, CDNA4-Based MI355X with 288GB
+  - https://videocardz.com/newz/amd-instinct-mi325x-to-feature-256gb-hbm3e-memory-cdna4-based-mi355x-with-288gb
+  - https://news.ycombinator.com/item?id=41808351
+- AMD EPYC 9755 / 9575F / 9965 Benchmarks Show Dominating Performance Review
+  - https://www.phoronix.com/review/amd-epyc-9965-9755-benchmarks
+  - https://news.ycombinator.com/item?id=41802874
+
+## GPU
+
+- Gaming on Linux - Linux GPU Configuration tool
+  - https://www.gamingonlinux.com/2025/02/linux-gpu-configuration-tool-lact-upgrades-nvidia-clockspeed-configuration/
+  - https://forum.lunduke.com/t/gaming-on-linux-linux-gpu-configuration-tool/742
+- We were wrong about GPUs
+  - https://fly.io/blog/wrong-about-gpu/
+  - https://news.ycombinator.com/item?id=43053844
+- Mellanox ConnectX-5: iRISC reverse engineering
+  - https://irisc-research-syndicate.github.io/2025/02/06/initial-firmware-analysis/
+  - https://news.ycombinator.com/item?id=42999100
+- Comparing Two Verilog CPU Implementations Using EBMC
+  - https://www.philipzucker.com/td4_ebmc/
+  - https://news.ycombinator.com/item?id=43010011
+
+## Intel
+
+- Former Intel engineer says Intel x86-64 was suppressed before AMD's success
+  - https://www.tomshardware.com/pc-components/cpus/former-intel-cpu-details-how-internal-x86-64-efforts-were-suppressed-prior-to-amd64s-success
+  - https://news.ycombinator.com/item?id=41890779
+
+## OpenPower
+
+- Power ISA Version 3.1
+  - https://files.openpower.foundation/s/bo728kgiWfgMHAr
+  - https://news.ycombinator.com/item?id=41898813
+- WeKan Open Source kanban https://wekan.github.io at PPC
+  - https://github.com/wekan/wekan/wiki/ppc
+
+## Profiler
+
+- Scalene: A high-performance, high-precision CPU, GPU, memory profiler for Python
+  - https://github.com/plasma-umass/scalene
+  - https://news.ycombinator.com/item?id=41908536
+
+## RISC-V
+
+- Ask HN: Are there any open source RISC-V processors that I can buy and use?
+  - https://news.ycombinator.com/item?id=42921396
+- A FPGA friendly 32 bit RISC-V CPU implementation
+  - https://github.com/SpinalHDL/VexRiscv
+  - https://news.ycombinator.com/item?id=42793580
+- A Lisp compiler to RISC-V written in Lisp
+  - http://www.ulisp.com/show?4Y20
+  - https://news.ycombinator.com/item?id=41808696
+- BinSym: Symbolic execution for RISC-V machine code based on LibRISCV ISA model
+  - https://github.com/agra-uni-bremen/BinSym
+  - https://news.ycombinator.com/item?id=41814833
+- RISC-V is currently slow compared to modern CPUs
+  - https://benhouston3d.com/blog/risc-v-in-2024-is-slow
+  - https://news.ycombinator.com/item?id=41925511
+- Software-defined processors: the promise of RISC-V
+  - https://next.redhat.com/2024/10/09/software-defined-processors-the-promise-of-risc-v/
+  - https://news.ycombinator.com/item?id=41794612
+- Release RP2350 and ESP32-C6 support, RISC-V native emitter, common TinyUSB 
+  - https://github.com/micropython/micropython/releases/tag/v1.24.0
+  - https://news.ycombinator.com/item?id=42039297
+- RISC-V SiFive P550 CPU Demoed with AMD Radeon RX 7900 XTX GPU in Debian Linux
+  - https://www.tomshardware.com/pc-components/cpus/risc-v-cpu-demoed-with-rx-7900-xtx-gpu-in-debian-linux-amd-flagship-gpu-paired-with-milk-v-megrez-board-and-sifive-p550-cores
+  - https://news.ycombinator.com/item?id=42002073
+
+## RISC-V OS
+
+- The managarm Operating System
+  - https://github.com/managarm/managarm
+  - https://lunduke.locals.com/post/6387371/managarm-is-a-posix-compliant-micro-kernel-project-designed-to-run-on-risc-v-and-similar-pro
+
+## Rediscover
+
+- It's time for operating systems to rediscover hardware
+  - https://www.usenix.org/conference/osdi21/presentation/fri-keynote
+  - https://news.ycombinator.com/item?id=41890633
+
+## Sparc
+
+- Booting Sun Sparc Servers
+  - https://sidneys1.com/retrocomputing/2024/10/04/booting-sun-sparc-servers.html
+  - https://news.ycombinator.com/item?id=41891658
+
+## Verilog
+
+- Comparing Two Verilog CPU Implementations Using EBMC
+  - https://www.philipzucker.com/td4_ebmc/
+  - https://news.ycombinator.com/item?id=43010011

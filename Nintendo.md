@@ -1,0 +1,29 @@
+## Let's Make a Space Shooter with Nintendo Family Basic
+
+- https://www.leadedsolder.com/2025/03/11/family-basic-space-arcade-game-programming.html
+- https://news.ycombinator.com/item?id=43338286
+
+## Why Nintendo Chose DMP's PICA200 GPU for the 3DS
+
+- https://www.digit.in/features/mobile-phones/why-nintendo-chose-dmp-s-pica200-gpu-for-the-3ds-technical-details-and-insight-5017.html
+- https://news.ycombinator.com/item?id=41853998
+
+## Nintendo announces alarm clock hardware Alarmo
+
+- https://www.polygon.com/nintendo/463519/nintendo-alarmo-alarm-clock-new-hardware
+- https://news.ycombinator.com/item?id=41790654
+
+## Nintendo's new clock tracks your movement in bed
+
+- https://arstechnica.com/gaming/2024/10/nintendos-new-clock-tracks-your-movement-in-bed/
+- https://news.ycombinator.com/item?id=41803858
+
+## Nintendo Kills Ryujinx After Yuzu
+
+- https://boilingsteam.com/nintendo-kills-ryujinx-after-yuzu/
+- https://news.ycombinator.com/item?id=41758082
+
+## History Of Hacking The Nintendo 3DS 2019 pdf
+
+- https://courses.csail.mit.edu/6.857/2019/project/20-Chau-Ko-Tang.pdf
+- https://news.ycombinator.com/item?id=41771452

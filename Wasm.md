@@ -1,0 +1,49 @@
+## Hyperlight WASM: Fast, secure, and OS-free
+
+- https://opensource.microsoft.com/blog/2025/03/26/hyperlight-wasm-fast-secure-and-os-free/
+- https://news.ycombinator.com/item?id=43482556
+
+## WASM Wayland Web (WWW) 
+
+- https://joeyh.name/blog/entry/WASM_Wayland_Web_WWW/
+- https://news.ycombinator.com/item?id=43202773
+- [Browser](Browser)
+
+## WASM will replace containers
+
+- https://creston.blog/wasm-will-replace-containers/
+- https://news.ycombinator.com/item?id=43020684
+
+## Microsoft's Hyperlight WebAssembly for VMs Is Open Source
+
+- https://thenewstack.io/microsofts-hyperlight-webassembly-for-vms-is-open-source/
+- https://news.ycombinator.com/item?id=42768997
+
+## Spin 3.0 – open-source tooling for building and running WASM apps
+
+- https://www.fermyon.com/blog/introducing-spin-v3
+- https://news.ycombinator.com/item?id=42118496
+
+## Show HN: Jaws – a JavaScript to WASM ahead-of-time compiler
+
+- https://github.com/drogus/jaws
+- https://news.ycombinator.com/item?id=42095879
+
+## WASM Is the New CGI
+
+- https://roborooter.com/post/wasm-is-the-new-cgi/
+- https://news.ycombinator.com/item?id=41795561
+
+## C
+
+https://github.com/howinfo/howinfo/wiki/C
+
+## Ask HN: C Language Successors
+
+- https://news.ycombinator.com/item?id=41817732
+
+## MicroPython Playground in WebAssembly Unicorn.js CPU Emulator
+
+- https://micropython.org/unicorn/
+- https://news.ycombinator.com/item?id=41861004
+

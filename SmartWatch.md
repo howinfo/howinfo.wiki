@@ -1,0 +1,22 @@
+## Windows on ARM on a Smart Watch
+
+- https://gus33000.me/fish/
+- https://news.ycombinator.com/item?id=43542410
+
+## Building a T1D smartwatch for my son from scratch
+
+- https://andrewchilds.com/posts/building-a-t1d-smartwatch-from-scratch
+- https://news.ycombinator.com/item?id=42854291
+
+## Pebble
+
+- https://github.com/howinfo/howinfo/wiki/Pebble
+
+## Ask HN: Is there a good hackable smart watch?
+
+- https://news.ycombinator.com/item?id=42001650
+
+## Spectra is a customizable, JavaScript ESP32 smartwatch
+
+- https://www.cnx-software.com/2024/10/18/spectra-customizable-javascript-esp32-s3-nrf52832-smartwatch/
+- https://news.ycombinator.com/item?id=41888844

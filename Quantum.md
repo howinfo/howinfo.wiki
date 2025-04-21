@@ -1,0 +1,64 @@
+## Quantum state engineering, photon statistics at electromagnetic time interfaces
+
+- https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.7.013120
+- https://news.ycombinator.com/item?id=43303765
+
+## AWS Cat Qubits Make Quantum Error Correction Effective, Affordable
+
+- https://www.nextplatform.com/2025/02/27/aws-cat-qubits-make-quantum-error-correction-effective-affordable/
+- https://news.ycombinator.com/item?id=43203745
+
+## Show HN: Play with real quantum physics in your browser
+
+- https://quantum.orgsoft.org
+- https://news.ycombinator.com/item?id=42936506
+
+## Relational Quantum Mechanics
+
+- https://plato.stanford.edu/entries/qm-relational/
+- https://news.ycombinator.com/item?id=43006350
+
+## Recent Quantum article
+
+- https://www.bbc.com/news/articles/c791ng0zvl3o
+
+## Willow, Our Quantum Chip
+
+- https://blog.google/technology/research/google-willow-quantum-chip/
+- https://news.ycombinator.com/item?id=42367649
+
+## China Has Not Broken Your Encryption (Yet)
+
+- https://www.youtube.com/watch?v=5keAL6rphqA
+
+## D-Wave achieves calibration of Advantage2 processor
+
+- https://www.dwavesys.com/company/newsroom/press-release/d-wave-achieves-significant-milestone-with-calibration-of-4-400-qubit-advantage2-processor/
+- https://news.ycombinator.com/item?id=42085699
+
+## `Quantum Memory` Proves Exponentially Powerful
+
+- https://www.quantamagazine.org/quantum-memory-proves-exponentially-powerful-20241016/
+- https://news.ycombinator.com/item?id=41867123
+
+## Google uncovers how quantum computers can beat today's best supercomputers
+
+- https://www.nature.com/articles/d41586-024-03288-3
+- https://news.ycombinator.com/item?id=41791534
+
+## Chinese Scientists: We Used Quantum Computer To Hack Military-Grade Encryption
+
+- https://thequantuminsider.com/2024/10/11/chinese-scientists-report-using-quantum-computer-to-hack-military-grade-encryption/
+- https://news.ycombinator.com/item?id=41815802
+- https://news.ycombinator.com/item?id=41810563
+
+## Chinese researchers break RSA encryption with a quantum computer
+
+- https://www.csoonline.com/article/3562701/chinese-researchers-break-rsa-encryption-with-a-quantum-computer.html
+- https://news.ycombinator.com/item?id=41868273
+
+## How fast is quantum entanglement? Scientists investigate it at attosecond scale
+
+- https://phys.org/news/2024-10-fast-quantum-entanglement-scientists-attosecond.html
+- https://news.ycombinator.com/item?id=41918446
+

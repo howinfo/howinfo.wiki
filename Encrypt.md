@@ -1,0 +1,53 @@
+## CryptPad
+
+- https://cryptpad.fr
+- https://github.com/cryptpad/cryptpad
+
+## Briar: Peer to Peer Encrypted Messaging
+
+- https://briarproject.org/how-it-works/
+- https://news.ycombinator.com/item?id=43363031
+
+## Breaking AES encrypted firmware using neural networks
+
+- https://something.fromnothing.blog/posts/something-from-nothing/
+- https://news.ycombinator.com/item?id=43344388
+
+## Constant-Time Code: The Pessimist Case
+
+- https://eprint.iacr.org/2025/435.pdf
+- https://news.ycombinator.com/item?id=43306514
+
+## Quantum Safe Encryption
+
+- Find more info
+
+## End-to-end Encryption
+
+- https://vas3k.com/blog/end_to_end_encryption/
+- https://github.com/vxfemboy/purrcrypt
+
+## Hell is overconfident developers writing encryption code
+
+- https://soatok.blog/2025/01/31/hell-is-overconfident-developers-writing-encryption-code/
+- https://news.ycombinator.com/item?id=42895332
+
+## Transitioning the Use of Cryptographic Algorithms and Key Lengths
+
+- https://csrc.nist.gov/pubs/sp/800/131/a/r3/ipd
+- https://news.ycombinator.com/item?id=41909287
+
+## Show HN: I created a web app to encrypt/decrypt messages using Web Crypto API
+
+- https://webcrypto-private-messages.vercel.app
+- https://news.ycombinator.com/item?id=41891353
+
+## WebPKI – Introduce Schedule of Reducing Validity (Of TLS Server Certificates)
+
+- https://github.com/cabforum/servercert/pull/553/files
+- https://news.ycombinator.com/item?id=41802090
+
+## End-to-End Encrypted Cloud Storage in the Wild: A Broken Ecosystem
+
+- https://brokencloudstorage.info
+- https://news.ycombinator.com/item?id=41798359

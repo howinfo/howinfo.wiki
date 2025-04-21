@@ -1,0 +1,18 @@
+## The World Has a New Most Powerful Supercomputer. It's Going to Build Nukes
+
+- https://gizmodo.com/the-world-has-a-new-most-powerful-supercomputer-its-going-to-build-nukes-2000526043
+- https://news.ycombinator.com/item?id=42183530
+
+## The race to commercialise nuclear-powered batteries
+
+- https://www.chemistryworld.com/news/the-race-to-commercialise-nuclear-powered-batteries/4020505.article
+- https://archive.ph/oCbF7
+- https://news.ycombinator.com/item?id=42118306
+- https://lunduke.locals.com/post/6358346/nuclear-battery-the-race-to-commercialise-nuclear-powered-batteries-https-archive-ph-ocb
+
+## America Is Updating Its Nuclear Weapons. The Price: $1.7T
+
+$1.7T = $1,700,000,000,000
+
+- https://www.nytimes.com/interactive/2024/10/10/opinion/nuclear-weapons-us-price.html
+- https://news.ycombinator.com/item?id=41798916

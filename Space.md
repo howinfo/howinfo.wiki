@@ -1,0 +1,101 @@
+## Euclid opens data treasure trove, offers glimpse of deep fields
+
+- https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_opens_data_treasure_trove_offers_glimpse_of_deep_fields
+- https://news.ycombinator.com/item?id=43425855
+
+## Athena landed in a dark crater where the temperature was minus 280° F
+
+- https://arstechnica.com/space/2025/03/athena-landed-in-a-dark-crater-where-the-temperature-was-minus-280-f/
+- https://news.ycombinator.com/item?id=43362339
+
+## When Europe needed it most, the Ariane 6 rocket delivered
+
+- https://arstechnica.com/space/2025/03/when-europe-needed-it-most-the-ariane-6-rocket-finally-delivered/
+- https://news.ycombinator.com/item?id=43289737
+
+## Designing space hardware is hard
+
+- https://www.youtube.com/watch?v=kXa0vUy2Tlg
+- https://news.ycombinator.com/item?id=43215947
+
+## Firefly ‘Blue Ghost’ lunar lander touches down on the moon
+
+- https://www.cnn.com/science/live-news/moon-landing-blue-ghost-03-02-25/
+- https://news.ycombinator.com/item?id=43228816
+
+## Asteroid Impact on Earth 2032 with Probability 1% and 8Mt Energy
+
+- https://cneos.jpl.nasa.gov/sentry/details.html#?des=2024%20YR4
+- https://news.ycombinator.com/item?id=42864272
+
+## Meteor strike impact caught on video for the first time
+
+- https://www.cbc.ca/news/canada/prince-edward-island/pei-charlottetown-meteorite-strike-first-audio-1.7430018
+- https://news.ycombinator.com/item?id=42767349
+- https://forums.meteor.com/t/impact-2025-returns/63045
+
+## Artemis moon suit designed by Axiom Space and Prada revealed in Milan
+
+- http://www.collectspace.com/news/news-101624a-axemu-lunar-spacesuit-axiom-space-prada-reveal.html
+- https://news.ycombinator.com/item?id=41862398
+
+## A solar gravitational lens will be humanity's most powerful telescope (2022)
+
+- https://phys.org/news/2022-10-solar-gravitational-lens-humanity-powerful.html
+- https://news.ycombinator.com/item?id=41847563
+
+## Akin's Laws of Spacecraft Design
+
+- https://spacecraft.ssl.umd.edu/old_site/academics/akins_laws.html
+- https://news.ycombinator.com/item?id=41803359
+
+1. Engineering is done with numbers. Analysis without numbers is only an opinion.
+
+3. Design is an iterative process. The necessary number of iterations is one more than the number you have currently done. This is true at any point in time.
+
+11. Sometimes, the fastest way to get to the end is to throw everything out and start over.
+
+24. It's called a "Work Breakdown Structure" because the Work remaining will grow until you have a Breakdown, unless you enforce some Structure on it.
+
+## Starship Flight 5 license issued by FAA
+
+- https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true
+- https://news.ycombinator.com/item?id=41820785
+
+## Starship Flight 5: Launch and booster catch
+
+- Video at https://twitter.com/SpaceX/status/1845152255944819015
+- https://news.ycombinator.com/item?id=41827362
+
+## X-37B begins novel space maneuver
+
+- https://www.spaceforce.mil/News/Article-Display/Article/3932137/x-37b-begins-novel-space-maneuver/
+- https://news.ycombinator.com/item?id=41809899
+
+## Gunter's Space Page
+
+- https://space.skyrocket.de
+- https://news.ycombinator.com/item?id=41769932
+
+## NASA
+
+- NASA Successfully Acquires GPS Signals on Moon
+  - https://www.nasa.gov/general/nasa-successfully-acquires-gps-signals-on-moon/
+  - https://news.ycombinator.com/item?id=43265303
+- NASA 3D Resources
+  - https://nasa3d.arc.nasa.gov
+  - https://news.ycombinator.com/item?id=41769493
+- First greenhouse gas plumes detected with NASA-designed instrument
+  - https://phys.org/news/2024-10-greenhouse-gas-plumes-nasa-instrument.html
+  - https://news.ycombinator.com/item?id=41812555
+- NASA's Inspector General Has Decided to Buy Itself Some Clearview Access
+  - https://www.techdirt.com/2024/10/11/for-whatever-reason-nasas-inspector-general-has-decided-to-buy-itself-some-clearview-access/
+  - https://news.ycombinator.com/item?id=41814145
+- NASA Investigates Laser-Beam Welding in a Vacuum for In-Space Manufacturing
+  - https://science.slashdot.org/story/24/11/10/0120249/nasa-investigates-laser-beam-welding-in-a-vacuum-for-in-space-manufacturing
+  - https://news.ycombinator.com/item?id=42103314
+
+## A Photo of the Moon
+
+- https://www.thisiscolossal.com/2024/10/darya-kawa-mirza-moon-photos/
+- https://news.ycombinator.com/item?id=41771709

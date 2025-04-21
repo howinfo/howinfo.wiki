@@ -1,0 +1,4 @@
+## Ubisoft Says Out Loud: We Want People to Get Used to Not Owning What They Bought
+
+- https://www.techdirt.com/2024/01/19/ubisoft-says-it-out-loud-we-want-people-to-get-used-to-not-owning-what-theyve-bought/
+- https://news.ycombinator.com/item?id=39067974

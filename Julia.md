@@ -1,0 +1,14 @@
+## Solving First Order Differential Equations with Julia
+
+- https://ritog.github.io/posts/1st-order-DE-julia/1st_order_DE_julia.html
+- https://news.ycombinator.com/item?id=43245172
+
+## Julia and JuliaHub: Advancing Innovation and Growth
+
+- https://info.juliahub.com/blog/julia-juliahub-advancing-innovation-and-growth
+- https://news.ycombinator.com/item?id=42915786
+
+## Julia 1.11 Highlights
+
+- https://julialang.org/blog/2024/10/julia-1.11-highlights/
+- https://news.ycombinator.com/item?id=41780848

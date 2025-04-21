@@ -1,0 +1,95 @@
+## Organic Maps migrates to Forgejo due to GitHub account blocked by Microsoft
+
+- https://mastodon.social/@organicmaps/114233788700982882
+- https://news.ycombinator.com/item?id=43525395
+
+## Map Features in OpenStreetMap with Computer Vision
+
+- https://blog.mozilla.ai/map-features-in-openstreetmap-with-computer-vision/
+- https://news.ycombinator.com/item?id=43447335
+
+## New NASA satellite mapped the oceans like never before
+
+- https://www.zmescience.com/science/oceanography/new-nasa-satellite-mapped-the-oceans-like-never-before/
+- https://news.ycombinator.com/item?id=43472515
+
+## Planes are having their GPS hacked. Could new clocks keep them safe?
+
+- https://www.bbc.com/news/articles/cq6yg204pvmo
+- https://news.ycombinator.com/item?id=43289994
+
+## History Repeating Itself? Open-Source Challenging Google Map's Dominance
+
+- https://devlogic.substack.com/p/history-repeating-itself-open-source
+- https://news.ycombinator.com/item?id=43191425
+
+## Changes to Google Maps Platform Pricing
+
+- https://developers.google.com/maps/billing-and-pricing/faq
+- https://news.ycombinator.com/item?id=42770448
+
+## Arnis: Generate cities in Minecraft from OpenStreetMap
+
+- https://github.com/louis-e/arnis
+- https://news.ycombinator.com/item?id=42561711
+
+## Organic Maps
+
+- Uses OSM
+- Website and newest Download links: https://organicmaps.app
+- Possible to download all maps of all countries, about 70 GB, needs enough disk space
+- Hacker News: Google removed Organic Maps from the Play Store. But it maybe is already back, see link above.
+  - https://news.ycombinator.com/item?id=41272925
+  - https://twitter.com/organicmapsapp/status/1824727403580596260
+  - Old install link: https://cdn.organicmaps.app/apk/OrganicMaps-24081605-GooglePlay.apk
+
+## Desert Atlas: A Self-Hosted OpenStreetMap App for Sandstorm
+
+- https://sandstorm.org/news/2023-12-05-osm-on-sandstorm
+- https://sandstorm.org/install
+- https://github.com/wekan/wekan/wiki/Sandstorm
+- https://github.com/wekan/wekan/wiki/CloudFlare
+
+## Loading the World OpenStreetMap Import in Under 4 Hours
+
+- https://www.crunchydata.com/blog/loading-the-world-openstreetmap-import-in-under-4-hours
+- https://news.ycombinator.com/item?id=42191836
+
+## VersaTiles – a complete FLOSS map stack
+
+- https://versatiles.org
+- https://news.ycombinator.com/item?id=41895356
+
+## No GPS required: our app can now locate underground trains
+
+- https://blog.transitapp.com/go-underground/
+- https://news.ycombinator.com/item?id=42122085
+
+## Map of over a Billion NYC Subway Rides Reveals Hidden Connections
+
+- https://www.untappedcities.com/new-map-of-one-billion-nyc-subway-rides-reveals-hidden-connections/
+- https://news.ycombinator.com/item?id=42117243
+
+## Route Planning in Transportation Networks (2015)
+
+- https://arxiv.org/abs/1504.05140
+- https://news.ycombinator.com/item?id=41894672
+
+## Pathfinder – An AI-Powered Itinerary Planner
+
+- https://pathfinder.fly.dev
+- https://news.ycombinator.com/item?id=42135292
+
+## Show HN: Ambulate – Detailed Trip Planning
+
+- https://ambulate.app
+- https://news.ycombinator.com/item?id=41913520
+
+## Scientists are mapping landslide risk in Alaska
+
+- https://www.nytimes.com/2024/10/21/climate/landslide-risk-alaska-maps.html
+- https://news.ycombinator.com/item?id=41955902
+
+## Related
+
+- https://lunduke.locals.com/post/6250008/i-wonder-whether-lunduke-still-recommends-openstreetmap-my-osmf-membership-fee-is-used-to-fund-the

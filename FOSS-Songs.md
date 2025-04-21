@@ -1,0 +1,73 @@
+## T2 SDE Linux and Unix Wars
+
+- Distro website: https://t2sde.org
+- It is worth it to contribute to T2SDE distro, that has working Linux kernel for many CPUs, and it's possible to crosscompile from amd64 to many CPU architectures.
+- Distro and Linux kernel development at YouTube: https://www.youtube.com/@MoreReneRebe
+- Music Accounts of T2SDE maintainer:
+  - https://suno.com/@enchantingsamplingartists895
+  - https://suno.com/@hardheadedsongs112
+- Favorite Songs:
+  - Remastered: We’re Never Getting Fixed Together
+    - https://suno.com/song/6a1b4230-b765-45c2-9bff-45b1c0ed97ab
+  - License to Hack:
+    - https://suno.com/song/5bbd5743-0000-4360-bf32-fba28ea9ca0a
+  - Ghost in the Wire:
+    - I’ve seen their drones and digital spies, But I move through shadows, unseen in their eyes.
+      - https://suno.com/song/46146796-ac9f-429e-af94-b99f58e16765
+    - I’ll bring down the AI, watch them collide.
+      - https://suno.com/song/e3887b09-84d7-48cc-a8ec-48784415254b
+    - I see through the firmware, their digital lie, I’ll bring the AI down from the sky.
+      - https://suno.com/song/254c937f-0874-462c-b3d1-2fe000e52529
+    - They control the code, they control our fate, Skynet overlords at every gate. Breaking the Matrix, tearing down the veil, I’ll set us free from this AI jail.
+      - https://suno.com/song/f35ede0c-f87a-4fb3-96c4-f8fb61743843
+    - From the circuits to the skies, I’ll burn their kingdom of endless lies.
+      - https://suno.com/song/c2a8d85d-5b33-4b6f-a662-d13d691f5667
+    - I used to patch their broken code, Now I’m the bug they can’t decode.
+      - https://suno.com/song/8a74a631-6073-483c-984a-d2fd31f3bcc2
+    - I’m the ghost in the wire, slipping through, T2 Linux, my weapon of truth.
+      - https://suno.com/song/4f3c5282-3fad-44ea-a033-2f7f5e42c550
+    - I see their towers of data and steel, But I’ve got the hack, I’ve got the zeal. I’m the virus they can’t contain, The ghost in the wire, breaking their chains.
+      - https://suno.com/song/ae29fa44-718e-4b91-9d20-4b601a890084
+  - Future Past:
+    - From the retro boards to the latest cores, We’re rewriting what came before.
+      - https://suno.com/song/eab43bb0-d760-443d-8763-2508a4050580
+    - From RISC-5 to PowerPC, We run it all so effortlessly. The past and future, side by side, In this machine, we glide, we ride.
+      - https://suno.com/song/eed2f43d-74ef-47f6-bd7d-6ea23b6509ad
+    - I found a world, a perfect place, Where every chip can find its space.
+      - https://suno.com/song/d142d50e-2940-456d-b39f-a828280500a1
+  - Free the BLOBs:
+    - No more obsolete, no planned demise, He’s breaking the system, tearing through lies. Free the firmware, open the gates, With T2 Linux, no one waits.
+      - https://suno.com/song/5bcb504f-36dd-492a-94f4-4a3ea6a26d95
+    - They build it to fail, to fade away, Force an upgrade, make you pay. But he’s not buying into their scheme, He’s reverse engineering, chasing the dream.
+      - https://suno.com/song/59f46860-dd82-4b8d-905a-952ae4d8c4ca
+  - My OS's OS:
+    - https://suno.com/song/ea51c3af-68dc-499d-ad86-729761740ac8
+  - Unix Wars:
+    - Original: https://suno.com/song/26939149-a0db-442e-a6b8-c7c2b02adb8e
+    - Remastered: https://suno.com/song/a1df7445-bdab-4447-94b3-ad47429859e4
+  - Custom Distro:
+    - https://suno.com/song/82d7e864-d6b0-42e2-a869-ec09e6176c1d
+  - A world reborn
+    - https://suno.com/song/f81a1e8d-115f-4afa-801c-9e24f14ec0ea
+- Songs: https://github.com/rxrbln/t2sde/issues/180 . If possible, donations recommended, because maintainer of T2 SDE Linux is fixing Linux to work at many CPU architectures. Original maintainers of Linux often break many architectures of Linux by doing "cleanups" and removing architectures and working drivers like PPC network drivers. Only T2SDE has crosscompiling Linux to this many CPU architectures. Also, often some architectures are also removed from Qemu, so it's not possible to use Qemu to compile, and some CPU architectures are very slow, so crosscompile with additional patches from T2SDE is only way to get working Linux distro for this many CPUs.
+- If would like to download, use OBS Studio to record part of screen and computer audio, showing lyrics
+- Or if you have paid for Lunduke Locals, use Firefox AddOn Video DownloadHelper to download video with lyrics from https://lunduke.locals.com/post/6091197/sundaysounds-t2-sde-linux-v20-https-github-com-rxrbln-t2sde-issues-180 . Downloading does not yet work if using FireJail sandboxing like at https://github.com/howinfo/howinfo/wiki/Firefox , so downloading works only without FireJail sandbox, I try sometime to figure out correct FireJail settings for Video DownloadHelper.
+
+## OpenBSD
+
+- https://www.openbsd.org/lyrics.html
+- To download, maybe use:
+  - FTP with FileZilla
+  - Firefox AddOn DownThemAll!
+
+## SuSE
+
+- https://www.youtube.com/watch?list=PL6sYHytyKN2-X93TurF3JptW8qSVm0DzA
+- Download them with yd command https://github.com/howinfo/howinfo/wiki/YouTube
+```
+yd https://www.youtube.com/watch?list=PL6sYHytyKN2-X93TurF3JptW8qSVm0DzA
+```
+
+## Arch Linux
+
+- https://www.youtube.com/watch?v=Dw-2IHEjylk

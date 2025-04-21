@@ -1,0 +1,9 @@
+## AWS data center latencies, visualized
+
+- https://benjdd.com/aws/
+- https://news.ycombinator.com/item?id=41931572
+
+## I Followed the Official AWS Amplify Guide and Was Charged $1,100
+
+- https://elliott-king.github.io/2024/10/amplify-overcharge/
+- https://news.ycombinator.com/item?id=42133700

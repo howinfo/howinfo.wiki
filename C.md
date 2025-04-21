@@ -1,0 +1,154 @@
+## Show HN: Hexi – Modern header-only network binary serialisation for C++
+
+- https://github.com/EmberEmu/Hexi
+- https://news.ycombinator.com/item?id=43508061
+
+## Algorithms Design (In C)
+
+- https://www.ime.usp.br/~pf/algorithms/
+- https://news.ycombinator.com/item?id=43536702
+
+## Taming the UB Monsters in C++
+
+- https://herbsutter.com/2025/03/30/crate-training-tiamat-un-calling-cthulhutaming-the-ub-monsters-in-c/
+- https://news.ycombinator.com/item?id=43531914
+
+## How to Secure Existing C and C++ Software Without Memory Safety
+
+- https://arxiv.org/abs/2503.21145
+- https://news.ycombinator.com/item?id=43532220
+
+## C and C++ Prioritize Performance over Correctness (2023)
+
+- https://research.swtch.com/ub
+- https://news.ycombinator.com/item?id=43509524
+
+## C Programming and Memory Management - Full Course
+
+- https://www.youtube.com/watch?v=rJrd2QMVbGM
+
+## Compiler Options Hardening Guide for C and C++
+
+- https://best.openssf.org/Compiler-Hardening-Guides/Compiler-Options-Hardening-Guide-for-C-and-C++.html
+- https://news.ycombinator.com/item?id=43533516
+
+## Optimizing Brainfuck interpreter in the C preprocessor
+
+- https://github.com/camel-cdr/bfcpp
+- https://news.ycombinator.com/item?id=43429804
+
+## Beej's Guide to C Programming
+
+- https://beej.us/guide/bgc/pdf/bgc_a4_c_1.pdf
+- https://news.ycombinator.com/item?id=43471393
+
+## C++26: Deprecating or removing library features
+
+- https://news.ycombinator.com/item?id=43420477
+- https://www.sandordargo.com/blog/2025/03/19/cpp26-deprecate-remove-library-features
+
+## A Guide to Undefined Behavior in C and C++ (2010)
+
+- https://blog.regehr.org/archives/213
+- https://news.ycombinator.com/item?id=43352503
+
+## Image Processing in C – Dwayne Phillips
+
+- https://homepages.inf.ed.ac.uk/rbf/BOOKS/PHILLIPS/cips2ed.pdf
+- https://news.ycombinator.com/item?id=43359343
+
+## I stopped everything and started writing C again
+
+- https://www.kmx.io/blog/why-stopped-everything-and-started-writing-C-again
+- https://news.ycombinator.com/item?id=43340731
+
+## C++ creator calls for help to defend programming language from 'serious attacks'
+
+- https://www.theregister.com/2025/03/02/c_creator_calls_for_action/
+- https://www.youtube.com/watch?v=nfx9iV7GuNk
+
+## Abusing C to implement JSON parsing with struct methods
+
+- https://xnacly.me/posts/2025/json-parser-in-c-with-methods/
+- https://news.ycombinator.com/item?id=43222344
+
+## Robust Wavefront OBJ model parsing in C
+
+- https://nullprogram.com/blog/2025/03/02/
+- https://news.ycombinator.com/item?id=43239699
+
+## Imposing memory security in C
+
+- https://fosdem.org/2025/schedule/event/fosdem-2025-6606-imposing-memory-security-in-c/
+- https://news.ycombinator.com/item?id=43194538
+
+## Fil-C
+
+- https://github.com/pizlonator/llvm-project-deluge/blob/deluge/gimso_semantics.md
+- https://github.com/pizlonator/llvm-project-deluge
+
+## The need for memory safety standards
+
+- https://security.googleblog.com/2025/02/securing-tomorrows-software-need-for.html
+- https://news.ycombinator.com/item?id=43186614
+
+## GenMC: Model checking for concurrent C programs
+
+- https://plv.mpi-sws.org/genmc/
+- https://news.ycombinator.com/item?id=42098466
+
+## OpenMP 6.0 Released with an Emphasis on Easier Parallel Programming
+
+- https://www.phoronix.com/news/OpenMP-6.0-Released
+- https://news.ycombinator.com/item?id=42140291
+
+## Bounded Flexible Arrays in C
+
+- https://people.kernel.org/kees/bounded-flexible-arrays-in-c
+- https://news.ycombinator.com/item?id=42010056
+
+## Show HN: Floating point arithmetic types in C++ for any size and any base
+
+- https://github.com/clemensmanert/fas
+- https://news.ycombinator.com/item?id=41881722
+
+## C++ String Conversion: Exploring std:from_chars in C++17 to C++26
+
+- https://www.cppstories.com/2018/12/fromchars/
+- https://news.ycombinator.com/item?id=41833742
+
+## Self-referential variable initialization in C
+
+- https://microblog.ahti.space/nortti/self-referential-initialization-c/
+- https://news.ycombinator.com/item?id=41833381
+
+## Compiling C in the browser using WebAssembly
+
+- https://wasmer.io/posts/clang-in-browser
+- https://news.ycombinator.com/item?id=41767644
+
+## Darkest Hour game ported to 30+ CPU/OS
+
+- https://github.com/xet7/darkesthour
+
+## C
+
+https://github.com/howinfo/howinfo/wiki/C
+
+## In C
+
+- https://en.wikipedia.org/wiki/In_C
+- https://news.ycombinator.com/item?id=41820940
+
+## Secure CGI Applications in C on BSD (2016)
+
+- https://kristaps.bsd.lv/absdcon2016/
+- https://news.ycombinator.com/item?id=41848335
+
+## Ask HN: C Language Successors
+
+- https://news.ycombinator.com/item?id=41817732
+
+## Wasm
+
+https://github.com/howinfo/howinfo/wiki/Wasm

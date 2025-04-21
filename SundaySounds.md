@@ -1,0 +1,153 @@
+- Related: [YouTube](YouTube)
+
+## Coding Songs: Rhytmic, Peaceful, POP etc
+
+- [FOSS Songs](FOSS-Songs)
+- [Anastacia](Anastacia)
+- [Paige Siegwardt](Paige-Siegwardt)
+- BoA
+  - Be the one: https://www.youtube.com/watch?v=m9zhifDm8S0
+- B.o.B
+  - Airplanes (feat. Hayley Williams of Paramore): https://www.youtube.com/watch?v=kn6-c223DUU
+- Elise Trouw
+  - Enter Sandman: https://www.youtube.com/watch?v=K6CTpN6UMKQ
+- Fort Minor
+  - Remember The Name: https://www.youtube.com/watch?v=VDvr08sCPOc
+  - Believe Me: https://www.youtube.com/watch?v=tVde2PTE3Tw
+- Imagine Dragons
+  - "Radioactive" (ft. The Macy Kate Band & Kurt Schneider) https://www.youtube.com/watch?v=P6qFCqOy3HU
+- Rag'n'Bone Man
+  - Human: https://www.youtube.com/watch?v=L3wKzyIN1yk
+- Sara Bareilles - Brave: https://www.youtube.com/watch?v=QUQsqBqxoR4
+- Sia
+  - Titanium
+    - Video: https://www.youtube.com/watch?v=JRfuAukYTKg
+  - Unstoppable
+    - Official Video: https://www.youtube.com/watch?v=YaEG2aWJnZ8
+    - Lyrics: https://www.youtube.com/watch?v=WJwGM2e-oEA
+    - Elon Musk Rocket: https://www.youtube.com/shorts/HA1h3oY97qA
+    - Thor: https://www.youtube.com/watch?v=NI59AEj6h9s
+    - Tony Stark: https://www.youtube.com/watch?v=yDmEf8knlKQ
+    - Justice League: https://www.youtube.com/watch?v=qAXxClNxFr4
+    - Runner: Usain Bolt: https://www.youtube.com/watch?v=HTrxXVSTe50
+    - Wonder Woman
+      - Movie: https://www.youtube.com/watch?v=W_9CcHC3VRs
+      - Chase Scene: https://www.youtube.com/watch?v=1lwDLjO-V7I
+      - Lyrics: https://www.youtube.com/watch?v=ydwBQhpFR1Q
+    - Madilyn Bailey: https://www.youtube.com/watch?v=DGilgJx4UGg
+    - Alita Battle Angel: https://www.youtube.com/watch?v=ekM0VflXyok
+    - Public Piano Performance: https://www.youtube.com/watch?v=7ZuHQaD62Fg
+    - Violin Cover: https://www.youtube.com/watch?v=2hjwITvDtL0
+    - KIDZ BOP Kids: https://www.youtube.com/watch?v=fs6qowdBBhI
+    - The Voice Kids 2019
+      - https://www.youtube.com/watch?v=_D2A6QLxghM
+      - https://www.youtube.com/watch?v=RKs0qLp_lWo
+  - Chandelier
+    - Dance Music Video at home: https://www.youtube.com/watch?v=2vjPBrBU-TM
+    - Madilyn Bailey (Piano Version): https://www.youtube.com/watch?v=4SYlLi5djz0
+- Tinie Timpah
+  - Labrinth - Earthquake: https://www.youtube.com/watch?v=u0fk6syQ7iY
+  - Written In The Stars ft. Eric Turner: https://www.youtube.com/watch?v=YgFyi74DVjc
+- Tiny Desk Korea
+  - https://www.youtube.com/watch?v=gtFY8jgQHrE
+- The Veronicas - Untouched: https://www.youtube.com/watch?v=ykW4rtW2eu0
+- Katy Perry - E.T. ft. Kanye West: https://www.youtube.com/watch?v=t5Sd5c4o9UM
+- First to Eleven
+  - "E.T." - Katy Perry (Rock Cover by First To Eleven) https://www.youtube.com/watch?v=AUSYML0hXo0
+  - "Poker Face" - Lady Gaga (Cover By First To Eleven) https://www.youtube.com/watch?v=w1IYWHHI2-E
+- Roxette
+  - Joyride: https://www.youtube.com/watch?v=xCorJG9mubk
+  - The Look: https://www.youtube.com/watch?v=LlVI7ZNiFlI
+  - Listen To Your Heart: https://www.youtube.com/watch?v=yCC_b5WHLX0
+- Bon Jovi
+  - It's My Life: https://www.youtube.com/watch?v=vx2u5uUu3DE
+- Evanescence
+  - Bring Me To Life: https://www.youtube.com/watch?v=3YxaaGgTQYM
+- Linkin Park
+  - In The End: https://www.youtube.com/watch?v=eVTXPUF4Oz4
+  - Numb: https://www.youtube.com/watch?v=kXYiU_JCYtU
+- Backstreet Boys
+  - Larger Than Life: https://www.youtube.com/watch?v=MEb2CecR11I
+  - Heaven: Everybody https://www.youtube.com/watch?v=iFxnjxnrRVs
+  - Horror: Everybody https://www.youtube.com/watch?v=6M6samPEMpM
+- DREAM - He Loves U Not: https://www.youtube.com/watch?v=IDjI3SD4Cr4
+- MAVE - Pandora https://www.youtube.com/watch?v=1wGOHbcQKIc
+- AESPA: 23 videos, smcu aespa lore in order
+  - https://www.youtube.com/watch?v=PtFnieJ7Imc&list=PLPsEmpgRH1jmngf6iK1I61JYePmjhbVow
+  - Warning: Some of the songs and stories are scary. Some are happy.
+  - Happy song: [Welcome to my world](Welcome-to-my-world)
+- PC Demo
+  - Farbrausch fr-063: Magellan https://www.youtube.com/watch?v=2Vguvli1Y0k
+- Amiga Demo
+  - The Black Lotus
+    - SilkCut: https://www.youtube.com/watch?v=7_H5w57R99U
+    - Starstruck: https://www.youtube.com/watch?v=eqnZH7Pa3vo
+  - Red Sector Inc - RSI Megademo: https://www.youtube.com/watch?v=oTmpqBn4dfA
+- Amiga Game Longplay
+  - Turrican II: https://www.youtube.com/watch?v=wFtLGDywZlg
+  - Pinball Dreams: https://www.youtube.com/watch?v=mPhKQBGqN1E
+  - Nitro: https://www.youtube.com/watch?v=FXKCQpavkJ4
+  - Shadow of the Beast: https://www.youtube.com/watch?v=y9BltSvKMlQ
+- Nigel Stanford
+  - Cymatics (Automatic Mix): https://www.youtube.com/watch?v=TDuFibuZNK8
+  - CYMATICS: Science Vs. Music: https://www.youtube.com/watch?v=Q3oItpVa9fs
+  - AUTOMATICA - Robots Vs. Music: https://www.youtube.com/watch?v=bAdqazixuRY
+  - One Hundred Hunters: https://www.youtube.com/watch?v=ky2rtCpbn7k
+  - Crystal Skies - 4k TimeLapse: https://www.youtube.com/watch?v=Z3xkHmC-KQE
+  - Solar Echoes: https://www.youtube.com/watch?v=8xcLKoPwRL4
+  - Icarus (Automatic Mix) Lyric Video - feat. Elizaveta: https://www.youtube.com/watch?v=nmp51np10Sw
+  - Wind it up: https://www.youtube.com/watch?v=QuX34OsRh64
+- Space Orchestral: https://www.youtube.com/watch?v=ROcups0YaHE
+- Enigma
+  - Return To Innocence: https://www.youtube.com/watch?v=Rk_sAHh9s08
+- Gregorian
+  - Moment Of Peace: https://www.youtube.com/watch?v=wLexbXOZSfE
+  - Join Me: https://www.youtube.com/watch?v=HwxH1oJZ3Vs
+  - Sadeness: https://www.youtube.com/watch?v=ZvQcX5yfTD8
+- Madonna
+  - Frozen: https://www.youtube.com/watch?v=XS088Opj9o0
+- No More Kings
+  - Playlists: https://www.youtube.com/@nomorekings/playlists
+  - Zombie Album:
+    - Zombie Me
+      - Interview: https://www.youtube.com/watch?v=iu-B0CfuQ1Y
+      - Music Video: https://www.youtube.com/watch?v=KDyqdgNm3Og
+    - NMK III Playlist: https://www.youtube.com/watch?v=-PC-zGER9jk&list=PLhKxPLap3rWd6W_qv4EWb7LJJigTPZxi5
+      - 02 New James Bond: https://www.youtube.com/watch?v=l7UuN_jgFGU&list=PLhKxPLap3rWd6W_qv4EWb7LJJigTPZxi5&index=2
+      - 07 Enter The Dragon: https://www.youtube.com/watch?v=kXxpsrzd-1k&list=PLhKxPLap3rWd6W_qv4EWb7LJJigTPZxi5&index=7
+  - Back to The Future Album:
+    - 1.21 Gigawatts (Official Lyric Video) https://www.youtube.com/watch?v=3nUSziYhqvA
+    - Trailer: 1.21 Gigawatts https://www.youtube.com/shorts/uNxTWyf7krI
+    - Trailer: I need to borrow your hoverboard https://www.youtube.com/watch?v=D_ZS9txdhJA
+- Amiga Game Music: Remix
+  - A.M.T. - Hybris : Title Music [Discovery.Software] [1987-1988] https://www.youtube.com/watch?v=0-eobrPrzJ4
+  - A.M.T. - Hybris : In-Game Music [Discovery.Software] [1987-1988] https://www.youtube.com/watch?v=N9_kZkVuuQ4
+  - A.M.T. - Turrican.II. - [Desert.Rocks] [Level.1.][Rainbow.Arts] [1991] https://www.youtube.com/watch?v=f8ZJ-E-_-UQ
+
+## Finnish Music
+
+### In English
+
+- Bombfunk MC's
+  - [Freestyler](Freestyler)
+  - Something Going On: https://www.youtube.com/watch?v=MSqDIWI__Ew
+- Future Crew Demo: [Second Reality](Second-Reality)
+- The Rasmus - In the Shadows: https://www.youtube.com/watch?v=7gwO8-oqwFw
+
+### In Finnish
+
+- Neljä Ruusua
+  - Valuva taivas: https://www.youtube.com/watch?v=K3qOS6bLVM8
+- Vesterinen Yhtyeineen
+  - Emmanuelle: https://www.youtube.com/watch?v=wHAq0XjQdq8
+- Aikakone
+  - Opettelen salaa: https://www.youtube.com/watch?v=k1A_7s0NW58
+
+## EPILEPSY FLASHING WARNING! Not for those that have Epilepsy!
+
+- Dreamcatcher(드림캐쳐)
+  - 'MAISON' MV https://www.youtube.com/watch?v=z4t9LLq1Nk0
+- Dream
+  - This Is Me: https://www.youtube.com/watch?v=PR1xUKobnIs
+- Amiga Demo
+  - Spaceballs - State of the Art: https://www.youtube.com/watch?v=89wq5EoXy-0

@@ -1,0 +1,51 @@
+[Document](Document)
+
+[Quake](Quake)
+
+[CSS](CSS)
+
+## PDF
+
+- https://github.com/ThomasRinsma/pdfdoom
+- Also see: [PDF](PDF)
+
+## SVG
+
+- https://www.chrisdalke.com/doom.svg
+- https://news.ycombinator.com/item?id=41899912
+
+## Google Sheets
+
+- https://github.com/moses297/doom-on-google-sheets
+- https://news.ycombinator.com/item?id=42978394
+
+## Microsoft Word document
+
+- Doom: https://github.com/wojciech-graj/doom-docm
+- But Word is only display, not fully running inside Word
+- https://news.ycombinator.com/item?id=42768124
+
+## TypeScript types
+
+- https://www.youtube.com/watch?v=0mCsluv5FXA
+- https://news.ycombinator.com/item?id=43184291
+- https://forum.lunduke.com/t/video-typescript-types-can-run-doom/735
+- Porting Doom to TypeScript Types Took 3.5T Lines, 90GB of RAM
+  - https://www.tomshardware.com/video-games/porting-doom-to-typescript-types-took-3-5-trillion-lines-90gb-of-ram-and-a-full-year-of-work
+  - https://news.ycombinator.com/item?id=43201207
+
+## RealDOOM: 16-bit Real Mode
+
+- https://github.com/sqpat/RealDOOM
+- https://news.ycombinator.com/item?id=43132202
+
+## fastDOOM
+
+- Why fastDOOM is fast
+  - https://fabiensanglard.net/fastdoom/
+  - https://news.ycombinator.com/item?id=43258709
+
+## Doom 2 got a Mod, featuring 2 chapters, 36 new tracks and 20 hours of gameplay
+
+- https://www.dsogaming.com/mods/after-11-years-doom-2-got-a-doom-3-mod-featuring-2-whole-chapters-36-new-tracks-and-20-hours-of-gameplay/
+- https://news.ycombinator.com/item?id=41824695

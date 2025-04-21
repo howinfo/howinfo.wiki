@@ -1,0 +1,349 @@
+## Mitochondria transplants could cure diseases and lengthen lives
+
+- https://www.economist.com/science-and-technology/2025/03/31/mitochondria-transplants-could-cure-diseases-and-lengthen-lives
+- https://news.ycombinator.com/item?id=43558727
+
+## Good drug news – More important things happening in biotechnology and medicine
+
+- https://www.worksinprogress.news/p/links-in-progress-good-drug-news
+- https://news.ycombinator.com/item?id=43469776
+
+## Feral pig meat transmits rare bacteria
+
+- https://arstechnica.com/health/2025/03/florida-man-eats-feral-pig-meat-contracts-rare-biothreat-bacteria/
+- https://news.ycombinator.com/item?id=43414743
+
+## Japanese scientists use stem cell treatment to restore movement in spinal injury
+
+- https://medicalxpress.com/news/2025-03-japanese-scientists-stem-cell-treatment.html
+- https://news.ycombinator.com/item?id=43459264
+
+## Paralysed man stands again after receiving 'reprogrammed' stem cells
+
+- https://www.nature.com/articles/d41586-025-00863-0?linkId=13622861
+- https://news.ycombinator.com/item?id=43485877
+
+## Aphantasia
+
+- I cured my Aphantasia, a detailed documentation
+  - https://old.reddit.com/r/CureAphantasia/comments/vrih14/how_i_cured_my_aphantasia_a_detailed_documentation/
+  - https://news.ycombinator.com/item?id=43421706
+
+## Stem cell therapy trial reverses "irreversible" damage to cornea
+
+- https://newatlas.com/biology/stem-cell-therapy-reverses-irreversible-damage-cornea/
+- https://news.ycombinator.com/item?id=43306734
+
+## Brain
+
+- Directly converting skin cells to brain cells yields 1k% success
+  - https://newatlas.com/biology/direct-convert-skin-brain-stem-cells-neuron/
+  - https://news.ycombinator.com/item?id=43361848
+- Melbourne startup launches 'biological computer' made of human brain cells
+  - https://www.abc.net.au/news/science/2025-03-05/cortical-labs-neuron-brain-chip/104996484
+  - https://news.ycombinator.com/item?id=43261218
+
+## I built an open source AI tool to find my autoimmune disease
+
+- https://old.reddit.com/r/selfhosted/comments/1ij7s4m/how_i_built_an_open_source_ai_tool_to_find_my/
+- https://news.ycombinator.com/item?id=42999632
+
+## Adding iodine to salt played a role in cognitive improvements: research (2013)
+
+- https://www.discovermagazine.com/health/how-adding-iodine-to-salt-boosted-americans-iq
+- https://news.ycombinator.com/item?id=42868718
+
+## AI-powered transcription tool used in hospitals invents things no one ever said
+
+- https://www.scrippsnews.com/us-news/researchers-say-an-ai-powered-transcription-tool-used-in-hospitals-invents-things-no-one-ever-said
+- https://news.ycombinator.com/item?id=41954130
+
+## Alzheimers
+
+- Alzheimers and mice
+  - https://newsroom.ucla.edu/releases/molecule-restores-cognition-memory-in-alzheimers-disease-model-mice
+  - https://news.ycombinator.com/item?id=41332682
+- Alzheimer's scientist indicted for allegedly falsifying data in $16M scheme
+  - https://arstechnica.com/science/2024/07/alzheimers-scientist-indicted-for-allegedly-falsifying-data-in-16m-scheme/
+  - https://news.ycombinator.com/item?id=40854598
+- Six top Alzheimer's researchers accused of fraud
+  - https://threadreaderapp.com/thread/1848020706082050500.html
+  - https://news.ycombinator.com/item?id=41900754
+- MomBoard: E-ink display for a parent with amnesia
+  - https://jan.miksovsky.com/posts/2024/11-12-momboard
+  - https://news.ycombinator.com/item?id=42135520
+
+## Autism
+
+- Autism's Four Core Subtypes
+  - https://www.thetransmitter.org/spectrum/untangling-biological-threads-from-autisms-phenotypic-patchwork-reveals-four-core-subtypes/
+  - https://news.ycombinator.com/item?id=41889990
+
+## Autoimmune
+
+- World-first therapy using donor cells sends autoimmune diseases into remission
+  - https://www.nature.com/articles/d41586-024-03209-4I
+  - https://news.ycombinator.com/item?id=41910309
+
+## Aging
+
+- Anti-ageing 'supermodel granny' drug extends life in mice by 25%
+  - https://www.bbc.com/news/articles/cv2gr3x3xkno
+  - https://news.ycombinator.com/item?id=40995141
+- Implausibility of radical life extension in humans in the twenty-first century
+  - https://www.nature.com/articles/s43587-024-00702-3
+  - https://news.ycombinator.com/item?id=41768448
+- No limit to maximal lifespan in humans: how to beat a 122-year-old record
+  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636159/
+- Life expectancy rise in rich countries slows down: took 30 years to prove
+  - https://www.nature.com/articles/d41586-024-03244-1
+  - https://news.ycombinator.com/item?id=41848482
+
+## Breach
+
+- Medical billing firm Medusind discloses breach affecting 360k people
+  - https://www.bleepingcomputer.com/news/security/medical-billing-firm-medusind-discloses-breach-affecting-360-000-people/
+  - https://news.ycombinator.com/item?id=42904244
+
+## Celiac or Giardia
+
+- Medical student's apparent celiac disease responded to giardiasis treatment
+  - https://www.backpacker.com/skills/outdoor-first-aid/are-those-stomach-troubles-celiac-or-giardia/
+  - https://news.ycombinator.com/item?id=41855307
+
+## Covid
+
+- Changing Views on mRNA Covid Vaccines in the Scientific Literature: 2020 – 2024
+  - http://www.paom.pl/Changing-Views-toward-mRNA-based-Covid-Vaccines-in-the-Scientific-Literature-2020,189961,0,2.html
+  - https://news.ycombinator.com/item?id=41814185
+- MRI scans show damage to brain 'control center' behind long Covid-19 symptoms
+  - https://medicalxpress.com/news/2024-10-ultra-powered-mri-scans-brain.html
+  - https://news.ycombinator.com/item?id=41840102
+
+## Cure
+
+- In a first, an orangutan was seen treating his wound with a medicinal plant
+  - https://www.nbcnews.com/science/science-news/orangutan-treated-own-wound-medicinal-plant-rcna150230
+  - https://news.ycombinator.com/item?id=40238871
+
+## Cancer
+
+- Cancer Institute Employees Can't Publish on These Topics Without Approval
+  - https://www.propublica.org/article/national-cancer-institute-flagged-topics-vaccines-autism-rfk-jr
+  - https://news.ycombinator.com/item?id=43324279
+- World-first experimental cancer treatment paves way for clinical trial
+  - https://www.wehi.edu.au/news/world-first-experimental-cancer-treatment-paves-way-for-clinical-trial/
+  - https://news.ycombinator.com/item?id=43199210
+- https://www.iflscience.com/researchers-develop-groundbreaking-technology-to-revert-cancer-cells-into-normal-cells-77394
+- A New AI Tool for Cancer
+  - https://hms.harvard.edu/news/new-artificial-intelligence-tool-cancer
+  - https://news.ycombinator.com/item?id=41893029
+- Biotech designed first-of-its-kind therapy for rare cancer; waits for patients
+  - https://www.inquirer.com/health/philadelphia-biotech-adaptimmune-cancer-tecelra-synovial-sarcoma-20241008.html
+  - https://news.ycombinator.com/item?id=41781812
+
+## Diabetes
+
+- Type 1 diabetes reversed by new cell transplantation technique
+  - https://newatlas.com/diabetes/islet-transplantation-type-1-diabetes/
+  - https://news.ycombinator.com/item?id=43160582
+- Coffee reduces risk of Type 2 Diabetes; okay to add cream, but not sweetener
+  - https://ajcn.nutrition.org/article/S0002-9165(25)00017-6/abstract
+  - https://news.ycombinator.com/item?id=43293212
+- Type 2 diabetes: New treatment eliminates insulin for 86% of patients
+  - https://scitechdaily.com/diabetes-breakthrough-new-treatment-eliminates-insulin-for-86-of-patients/
+  - https://news.ycombinator.com/item?id=41873606
+- `Smart` insulin prevents diabetic highs – and deadly lows
+  - https://www.nature.com/articles/d41586-024-03357-7#ref-CR1
+  - https://news.ycombinator.com/item?id=42008891
+
+## Exercise
+
+- Exercise as an equivalent to medication for treatment of depression and anxiety
+  - https://peterattiamd.com/exercise-versus-medication-for-depression-and-anxiety/
+  - https://news.ycombinator.com/item?id=41896465
+
+## Flesh-eating bacteria
+
+- Flesh-eating bacteria cases rise in Florida after hurricanes Helene and Milton
+  - https://www.cnn.com/2024/10/18/health/dual-hurricanes-milton-and-helene-cause-flesh-eating-bacteria-cases-to-rise-in-florida
+  - https://news.ycombinator.com/item?id=41891367
+
+## Food
+
+- Eating light: Finnish startup begins making food 'from air and solar power'
+  - https://www.theguardian.com/business/2024/apr/19/finnish-startup-food-air-solar-power-solein
+  - https://news.ycombinator.com/item?id=40191022
+- Eating less can lead to a longer life: study in mice shows why
+  - https://www.nature.com/articles/d41586-024-03277-6
+  - https://news.ycombinator.com/item?id=41792509
+
+## Gene
+
+- Jennifer Doudna on the Brave New World Being Ushered in by Gene Editing
+  - https://www.newyorker.com/books/book-currents/jennifer-doudna-on-the-brave-new-world-being-ushered-in-by-gene-editing
+  - https://news.ycombinator.com/item?id=41890943
+
+## Guys Hacked AirPods to Give Their Grandmas Hearing Aids
+
+- https://www.wired.com/story/apple-airpods-hearing-aid-hack/
+- https://news.ycombinator.com/item?id=42138476
+
+## Heart
+
+- Australian man survives 100 days with artificial heart
+  - https://www.theguardian.com/australia-news/2025/mar/12/australian-man-survives-100-days-with-artificial-heart-in-world-first-success
+  - https://news.ycombinator.com/item?id=43338596
+
+## Intelligence
+
+- Intelligence is not Enough
+  - https://www.youtube.com/watch?v=bQfJi7rjuEk
+  - https://news.ycombinator.com/item?id=41899354
+
+## RSI
+
+-  I stopped the RSI pain that almost destroyed my programming career (2016)
+  - https://codewithoutrules.com/2016/11/18/rsi-solution/
+  - https://news.ycombinator.com/item?id=41859293
+
+## Parkinsons
+
+- Parkinsons patient "feels cured" with new adaptive deep brain stimulation device
+  - https://www.bbc.com/news/articles/ckgn49r069wo
+  - https://news.ycombinator.com/item?id=42857293
+
+## Problems
+
+- Organ transplant company pressured staff to harvest organs from still-alive person
+  - https://www.wsj.com/us-news/whistleblower-fired-after-making-organ-collection-allegations-b56c1d99
+  - https://news.ycombinator.com/item?id=41870025
+- Lead drinking-water pipes must be replaced nationwide, EPA says
+  - https://www.nytimes.com/2024/10/08/climate/biden-epa-lead-pipes.html
+  - https://news.ycombinator.com/item?id=41780347
+
+## Research
+
+- Artificial cell nuclei created in living egg from purified DNA injection
+  - https://phys.org/news/2024-10-artificial-cell-nuclei-egg-purified.html
+  - https://news.ycombinator.com/item?id=41813145
+- The science behind on-the-wrist blood pressure tracking
+  - https://www.empirical.health/blog/apple-watch-blood-pressure/
+  - https://news.ycombinator.com/item?id=41799324
+- Google DeepMind scientists win Nobel chemistry prize
+  - https://www.theguardian.com/science/2024/oct/09/google-deepmind-scientists-win-nobel-chemistry-prize
+  - https://news.ycombinator.com/item?id=41786761
+- Nearly 50% of researchers quit science within a decade, huge study reveals
+  - https://www.nature.com/articles/d41586-024-03222-7
+  - https://news.ycombinator.com/item?id=41782663
+- Why conventional wisdom on health care is wrong (a primer) (2020)
+  - https://randomcriticalanalysis.com/why-conventional-wisdom-on-health-care-is-wrong-a-primer/
+  - https://news.ycombinator.com/item?id=41870858
+- Commonly used arm positions can overestimate blood pressure readings: study
+  - https://medicalxpress.com/news/2024-10-commonly-arm-positions-substantially-overestimate.html
+  - https://news.ycombinator.com/item?id=41840023
+- Promising new form of antibiotic that makes bacterial cells self-destruct
+  - https://phys.org/news/2024-10-team-antibiotic-bacterial-cells-destruct.html
+  - https://news.ycombinator.com/item?id=41885434
+- Chip-based tractor beam for biological particles
+  - https://news.mit.edu/2024/mit-engineers-create-chip-based-tractor-beam-biological-particles-1003
+  - https://news.ycombinator.com/item?id=41870603
+
+## Right to repair your body
+
+- https://fourthievesvinegar.org
+- https://www.404media.co/right-to-repair-for-your-body-the-rise-of-diy-pirated-medicine/
+- https://news.ycombinator.com/item?id=41474230
+
+## Robot
+
+- Robot Dentist
+  - https://newatlas.com/health-wellbeing/robot-dentist-world-first/
+  - https://news.ycombinator.com/item?id=41119646
+- Robot dog cleans up beaches with foot-mounted vacuums
+  - https://spectrum.ieee.org/robot-dog-vacuum
+  - https://news.ycombinator.com/item?id=41015945
+
+## Speed
+
+- 'Underwater bicycle' propels swimmers forward at superhuman speed
+  - https://newatlas.com/marine/seabike-swimming-propeller/
+  - https://news.ycombinator.com/item?id=40297748
+
+## SSRI
+
+- In SSRI withdrawal, brain zaps go from overlooked symptom to center stage (2023)
+  - https://www.psychiatrist.com/news/brain-zaps-go-from-overlooked-symptom-to-center-stage-in-ssri-withdrawal/
+  - https://news.ycombinator.com/item?id=41812876
+- Psilocybin bests SSRI for major depression in first long-term comparison
+  - https://www.medscape.com/viewarticle/psilocybin-bests-ssri-major-depression-first-long-term-2024a1000h77
+  - https://news.ycombinator.com/item?id=41818420
+
+## Stretching
+
+- Everything I knew about stretching was wrong
+  - https://tylertringas.com/mobility/
+  - https://news.ycombinator.com/item?id=40816795
+
+## Stress
+
+- Energy-based model explains how chronic stress transforms into disease over time
+  - https://www.sciencedirect.com/science/article/pii/S030645302200292X
+  - https://news.ycombinator.com/item?id=41895609
+
+## Teeth
+
+- Keeping Teeth Healthy
+  - https://kokorobot.ca/site/keeping_teeth_healthy.html
+  - https://news.ycombinator.com/item?id=41840191
+- Your showerhead and toothbrush are teeming with viruses
+  - https://www.cnn.com/2024/10/09/science/showerhead-toothbrush-viruses-phages-intl-scli/
+  - https://news.ycombinator.com/item?id=41804648
+- Routine dental X-rays are not backed by evidence
+  - https://arstechnica.com/health/2024/10/do-you-really-need-those-routine-dental-x-rays-probably-not/
+  - https://news.ycombinator.com/item?id=41842294
+- A new dental scam is to pull healthy teeth to sell you expensive fake ones
+  - https://arstechnica.com/health/2024/11/more-dentists-are-pulling-healthy-teeth-to-sell-pricy-implants-experts-warn/
+  - https://news.ycombinator.com/item?id=42017428
+
+## Tuberculosis
+
+- All Tuberculosis programs funded by the U.S. Gov were officially terminated
+  - https://bsky.app/profile/johngreensbluesky.bsky.social/post/3lj6krxlhx22d
+  - https://news.ycombinator.com/item?id=43203248
+
+## Waste
+
+- Farm waste can filter microplastics in surface runoff, prevent pollution
+  - https://phys.org/news/2024-09-farm-filter-microplastics-surface-runoff.html
+  - https://news.ycombinator.com/item?id=41869645
+- Nurdle Patrol
+  - https://www.nurdlepatrol.org/app/
+  - https://news.ycombinator.com/item?id=41806629
+- California first state to ban 'sell by' 'best before' label to reduce food waste
+  - https://fortune.com/2024/10/02/california-first-state-ban-sell-by-best-before-labels-reduce-food-waste/
+  - https://news.ycombinator.com/item?id=41775298
+
+## Weight
+
+- Weight and BMI are meaningless
+  - Muscle weights more than fat
+  - BMI classification of fat does not mean that for athletes
+  - Losing weight can mean losing muscle, and becoming weaker
+  - Amount of weight can stay the same, when body shape changes, and body fat was converted to muscle
+  - Someone looking fat can be top athlete, full of muscle only
+  - https://www.youtube.com/watch?v=t5YQ6Rdfai8
+- How long til we're all on Ozempic?
+  - https://asteriskmag.com/issues/07/how-long-til-were-all-on-ozempic
+  - https://news.ycombinator.com/item?id=41811263
+- Beef fat prevents alcoholic liver disease in the rat
+  - https://pubmed.ncbi.nlm.nih.gov/2646971/
+  - https://news.ycombinator.com/item?id=41898058
+- Time-restricted eating – a non-drug approach for managing metabolic syndrome
+  - https://www.acpjournals.org/doi/10.7326/M24-0859
+  - https://news.ycombinator.com/item?id=41890200
+- Predicting Weight Loss with Machine Learning
+  - https://www.feelingbuggy.com/p/predicting-weight-loss-with-machine
+  - https://news.ycombinator.com/item?id=41889010
+
+

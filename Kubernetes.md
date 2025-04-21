@@ -1,0 +1,19 @@
+## xlskubectl – a spreadsheet to control your Kubernetes cluster
+
+- https://github.com/learnk8s/xlskubectl
+- https://news.ycombinator.com/item?id=43349426
+
+## Zero-Downtime Kubernetes Deployments on AWS with EKS
+
+- https://glasskube.dev/blog/kubernetes-zero-downtime-deployments-aws-eks/
+- https://news.ycombinator.com/item?id=43320024
+
+## Canonical announces 12 year Kubernetes LTS
+
+- https://canonical.com/blog/12-year-lts-for-kubernetes
+- https://news.ycombinator.com/item?id=43013033
+
+## We're Leaving Kubernetes
+
+- https://www.gitpod.io/blog/we-are-leaving-kubernetes
+- https://news.ycombinator.com/item?id=42041917

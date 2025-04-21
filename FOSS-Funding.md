@@ -1,0 +1,19 @@
+## NLnet Foundation: We fund projects that help fix the internet
+
+- https://nlnet.nl
+- https://news.ycombinator.com/item?id=43246318
+
+## Delivering what's needed to make Europe sovereign
+
+- https://netzpolitik.org/2025/open-source-funding-on-the-brink-delivering-whats-needed-to-make-europe-sovereign/
+- https://news.ycombinator.com/item?id=43267520
+
+## FLOSS/fund for free and open source projects
+
+- https://floss.fund/blog/announcing-floss-fund/
+- https://news.ycombinator.com/item?id=41857032
+
+## Open-Source Software Is in Crisis
+
+- https://spectrum.ieee.org/open-source-crisis
+- https://news.ycombinator.com/item?id=42135658

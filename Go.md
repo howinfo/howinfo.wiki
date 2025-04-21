@@ -1,0 +1,82 @@
+Also see: [Email](Email)
+
+## Show HN: SafeHaven – A Minimal VPN Implementation in Go
+
+- https://github.com/kwakubiney/safehaven
+- https://news.ycombinator.com/item?id=43229569
+
+## Pion Stun: Go Implementation of Stun
+
+- https://github.com/pion/stun
+- https://news.ycombinator.com/item?id=43259974
+
+## Go-attention: A full attention mechanism and transformer in pure Go
+
+- https://github.com/takara-ai/go-attention
+- https://news.ycombinator.com/item?id=43243549
+
+## The cost of Go's panic and recover
+
+- https://jub0bs.com/posts/2025-02-28-cost-of-panic-recover/
+- https://news.ycombinator.com/item?id=43217209
+
+## Calling Rust from Cursed Go
+
+- https://pthorpe92.dev/cursed-go/
+- https://news.ycombinator.com/item?id=43191213
+
+## We replaced our React front end with Go and WebAssembly
+
+- https://dagger.io/blog/replaced-react-with-go
+- https://news.ycombinator.com/item?id=43008190
+
+## Microsoft Go 1.24 FIPS changes
+
+- https://devblogs.microsoft.com/go/go-1-24-fips-update/
+- https://news.ycombinator.com/item?id=42965404
+
+## Go is great I hate it
+
+- https://www.youtube.com/watch?v=WTAeW0wyTzA
+
+## Parallel tasks
+
+- A taskflow-like General-purpose Task-parallel Programming Framework with integrated visualizer and profiler 
+- https://github.com/noneback/go-taskflow
+- https://news.ycombinator.com/item?id=42147934
+
+## Go-Safeweb
+
+- https://github.com/google/go-safeweb
+- https://news.ycombinator.com/item?id=42132720
+
+## Writing secure Go code
+
+- https://jarosz.dev/article/writing-secure-go-code/
+- https://news.ycombinator.com/item?id=42043939
+- https://blog.stalkr.net/2015/04/golang-data-races-to-break-memory-safety.html
+
+## Why you should use Go
+
+- https://mortenvistisen.com/posts/a-love-letter-to-golang
+- https://news.ycombinator.com/item?id=41927109
+
+## Show HN: Gomponents, HTML components in pure Go
+
+- https://www.gomponents.com
+- https://news.ycombinator.com/item?id=41847587
+
+## Show HN: Go Plan9 Memo
+
+- https://pehringer.info/go_plan9_memo.html
+- https://news.ycombinator.com/item?id=41879854
+
+## Dito – an advanced Layer 7 reverse proxy server written in Go
+
+- https://github.com/andrearaponi/dito
+- https://news.ycombinator.com/item?id=41790619
+
+## Show HN: I made an SSH tunnel manager to learn Go
+
+- https://github.com/alebeck/boring
+- https://news.ycombinator.com/item?id=41785511

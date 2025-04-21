@@ -1,0 +1,2 @@
+- https://blog.tidelift.com/will-the-new-judicial-ruling-in-the-vizio-lawsuit-strengthen-the-gpl
+- https://news.ycombinator.com/item?id=39075136
