@@ -1,3 +1,8 @@
+## Compatible with non-JS web browsers
+
+- FOSS local AI server: AI chat and image generator
+  - https://github.com/LostRuins/koboldcpp/releases
+
 ## Tauri
 
 - Experimental Tauri Verso Integration
