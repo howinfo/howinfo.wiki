@@ -4,6 +4,42 @@
 
 [Sideloading](Sideloading)
 
+## Local AI to generate images
+
+- DiffusionBee: text to images, upscale, etc. Most realistic models are epicrealism and CyberRealistic.
+
+## Local AI to vibe code
+
+Here using model that works at M1 Air https://huggingface.co/mlx-community/
+
+```
+xcode-select --install
+
+brew install python cmake coreutils pkg-config pipx sentencepiece mlx
+
+pipx install mlx-lm
+
+ollama run gemma3:latest
+
+mlx_lm.server --model mlx-community/Qwen3-8B-4bit --trust-remote-code --port 8082
+```
+Install https://localforge.dev
+
+LocalForge Ollama provider settings:
+- Choose name: LocalOllama
+- Choose ollama from provider types
+- No settings required
+
+Qwen provider settings:
+- Choose any provider name such as qwen3:latest
+- Choose openai as provider type, because we are going to be using openai api v1
+- For API key put something like "not-needed"
+- For API url put: http://127.0.0.1:8082/v1/ (note the port you used in previous steps)
+
+... To be continued
+
+https://news.ycombinator.com/item?id=43856489
+
 ## Emulating an iPhone in QEMU
 
 - https://eshard.com/posts/emulating-ios-14-with-qemu
