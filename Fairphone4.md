@@ -66,7 +66,7 @@ Also other spare parts at this shop.
 ```
 
 
-1. Android 11
+1. Android 11 https://support.fairphone.com/hc/en-us/articles/18896094650513-Manually-install-Android-OS-on-your-Fairphone
 2. Update newest Android security update.
 3. Enable developer settings by clicking about build number many times.
 4. Enable USB debugging at developer settings. 
