@@ -35,7 +35,7 @@
 
 ## Amiga
 
-- Supports Amiga: AmigaOS 1.x3.x 680x0, AmigaOS 4.1 PPC, MorphOS PPC, AROS x86
+- Supports Amiga: AmigaOS 1.-x3.x 680x0, AmigaOS 4.1 PPC, MorphOS PPC, AROS x86
   - C89
   - FreePascal: https://github.com/wekan/wami
   - Lua, also used as Lua CGI at https://openwrt.org and https://github.com/wekan/wekanstudio
