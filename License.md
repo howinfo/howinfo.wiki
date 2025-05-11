@@ -1,3 +1,11 @@
+## SSPL
+
+- Redis Changed Their License AGAIN!?! https://www.youtube.com/watch?v=3NQ6L-4v04Y
+  - at 15:00: "SSPL, in practical terms, failed to be accepted by the community" => Rejected
+  - at 16:00: "Google and AWS that are sponsors of Valkey can't use AGPL."
+  - https://redis.io/legal/licenses/ "License stability is essential for the community"
+- Compare to: Trump: "Tariff stability is essential for ..."
+
 ## How enforceable are licenses
 
 - After first lost but before appeal: https://www.nextgov.com/ideas/2024/04/how-enforceable-are-software-licenses/395592/
