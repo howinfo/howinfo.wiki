@@ -1,4 +1,4 @@
-##
+## C89
 
 - C89 can compile to 30+ CPU/OS
   - https://github.com/xet7/darkesthour
@@ -24,11 +24,19 @@
   - V, but does not support as many platforms as C89
     - https://github.com/vlang/v/issues/18737
   - Node.js Javascript Engine https://nodejs.org/dist/latest/
-  - Ruby on Rails
-  - Gambas Basic
+  - Ruby on Rails https://github.com/wekan/weror
+  - Gambas Basic https://github.com/wekan/hx/tree/main/prototypes/ui/gambas
   - Ada Gnat
-  - Python
+  - Python https://py4web.com
 - Does not support s390x
   - Deno Javascript Engine https://github.com/denoland/deno/issues/20212
   - Bun Javascript Engins https://github.com/oven-sh/bun/issues/2632
   - FreePascal/Lazarus
+
+## Amiga
+
+- Supports Amiga: AmigaOS 1.x3.x 680x0, AmigaOS 4.1 PPC, MorphOS PPC, AROS x86
+  - C89
+  - FreePascal: https://github.com/wekan/wami
+  - Lua, also used as Lua CGI at https://openwrt.org and https://github.com/wekan/wekanstudio
+  - Rexx
