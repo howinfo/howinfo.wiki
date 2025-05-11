@@ -16,10 +16,19 @@
 - Rust dependencies have a lot of unnecessary code
   - https://news.ycombinator.com/item?id=43935067
 
-## V
+## s390x
 
-- V is adding support for more CPUs, but does not support as many platforms as C89
-  - https://github.com/vlang/v/issues/18737
-
-
-
+- Related: https://github.com/wekan/wekan/wiki/s390x
+- Supports s390x
+  - C89
+  - V, but does not support as many platforms as C89
+    - https://github.com/vlang/v/issues/18737
+  - Node.js Javascript Engine https://nodejs.org/dist/latest/
+  - Ruby on Rails
+  - Gambas Basic
+  - Ada Gnat
+  - Python
+- Does not support s390x
+  - Deno Javascript Engine https://github.com/denoland/deno/issues/20212
+  - Bun Javascript Engins https://github.com/oven-sh/bun/issues/2632
+  - FreePascal/Lazarus
