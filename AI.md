@@ -1,3 +1,8 @@
+## AI is draining water from areas that need it most
+
+- https://www.bloomberg.com/graphics/2025-ai-impacts-data-centers-water-data
+- https://news.ycombinator.com/item?id=43948077
+
 ## Gemini 2.5 Pro reasons about task feasibility
 
 - https://everything.intellectronica.net/p/negotiating-with-the-machine
