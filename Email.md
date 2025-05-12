@@ -1,3 +1,8 @@
+## Gmail will soon stop support for the 3DES encryption cipher for incoming SMTP
+
+- https://workspaceupdates.googleblog.com/2025/05/update-for-gmail-support-for-the-3des-encryption-cipher-for-incoming-smtp-connections.html
+- https://news.ycombinator.com/item?id=43922975
+
 ## New in Gmail: Making E2E encrypted emails easy to use for all organizations
 
 - https://workspace.google.com/blog/identity-and-security/gmail-easy-end-to-end-encryption-all-businesses
