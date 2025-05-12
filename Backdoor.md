@@ -92,6 +92,12 @@
     - https://forum.lunduke.com/t/regime-change-and-color-revolutions-coming-to-eu/409
   - [USA](USA)
 
+## Airlines
+
+- Airlines Are Selling Your Data to ICE
+  - https://jacobin.com/2025/05/airlines-data-ice-trump-immigration/
+  - https://news.ycombinator.com/item?id=43949975
+
 ## Alexa
 
 - The Alexa feature "Do Not Send Voice Recordings" you enabled no longer available
