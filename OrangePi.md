@@ -1,3 +1,8 @@
+## Armbian Updates: OMV support, boot improvents, Rockchip optimizations
+
+- https://www.armbian.com/newsflash/armbian-updates-nas-support-lands-boot-systems-improve-and-rockchip-optimizations-arrive/
+- https://news.ycombinator.com/item?id=43960577
+
 ## OrangePi 5 with 16 GB RAM
 
 <img src="https://howinfo.github.io/OrangePi/orangepi-nvme.jpg" width="60%" alt="OrangePi 5" />
