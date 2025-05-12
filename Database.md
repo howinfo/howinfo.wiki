@@ -1,3 +1,18 @@
+## Git Branching style for data
+
+- Dolt
+  - https://www.dolthub.com
+  - https://github.com/dolthub/dolt
+- Gel
+  - https://www.geldata.com
+  - https://github.com/geldata/gel
+- lakeFS
+  - https://lakefs.io
+  - https://github.com/treeverse/lakeFS
+- TerminusDB
+  - https://terminusdb.org
+  - https://github.com/terminusdb/terminusdb
+
 ## Realtime
 
 - DiceDB
