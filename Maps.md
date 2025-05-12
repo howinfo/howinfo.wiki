@@ -1,3 +1,9 @@
+## A community-led fork of Organic Maps
+
+- https://www.comaps.app/news/2025-05-12/3/
+- https://codeberg.org/comaps
+- https://news.ycombinator.com/item?id=43961908
+
 ## Organic Maps migrates to Forgejo due to GitHub account blocked by Microsoft
 
 - https://mastodon.social/@organicmaps/114233788700982882
