@@ -11,6 +11,9 @@
 
 ## Rust
 
+- Let's be real about dependencies
+  - https://wiki.alopex.li/LetsBeRealAboutDependencies
+  - https://news.ycombinator.com/item?id=43934343
 - Massive Memory Leaks in System76's Cosmic Desktop (Written in "Memory Safe" Rust)
   - https://www.youtube.com/watch?v=PG0wRb7eYms
 - Rust dependencies have a lot of unnecessary code
