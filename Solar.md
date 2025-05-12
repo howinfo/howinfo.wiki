@@ -1,3 +1,8 @@
+## DIY solar launches in US – no installers or permits needed
+
+- https://www.zdnet.com/home-and-office/energy/ecoflows-new-backyard-solar-energy-system-starts-at-599-no-installation-crews-or-permits-needed/
+- https://news.ycombinator.com/item?id=43958911
+
 ## Understanding Solar Energy
 
 - https://www.construction-physics.com/p/understanding-solar-energy
