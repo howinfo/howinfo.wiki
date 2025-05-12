@@ -1,5 +1,7 @@
 ## Lazarus 4.0
 
+- Getting Started with Lazarus 4.0: IDE Tour + Installing Packages
+  - https://www.youtube.com/watch?v=zBImv-TjIzg
 - A new Lazarus arises – for the fourth time – for Pascal programming fans
   - https://www.theregister.com/2025/05/09/new_lazarus_4/
   - https://news.ycombinator.com/item?id=43952057
