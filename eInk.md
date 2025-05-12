@@ -1,3 +1,8 @@
+## Show HN: eInk optimized manga with Kindle Comic Converter (+Kobo/ReMarkable)
+
+- https://github.com/ciromattia/kcc
+- https://news.ycombinator.com/item?id=43916956
+
 ## E Ink's color ePaper tech gets supersized for outdoor displays
 
 - https://newatlas.com/technology/e-ink-kaleido-outdoor-3-75-inch-displays/
