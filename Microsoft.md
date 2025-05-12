@@ -1,3 +1,8 @@
+## The Elite Microsoft Unit Constantly Working to Thwart Hackers
+
+- https://archive.is/QNwC1
+- https://news.ycombinator.com/item?id=43943666
+
 ## Microsoft Teams will soon block screen capture during meetings
 
 - https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-will-soon-block-screen-capture-during-meetings/
