@@ -1,3 +1,8 @@
+## VMware perpetual license holders receive cease-and-desist letters from Broadcom
+
+- https://arstechnica.com/gadgets/2025/05/broadcom-sends-cease-and-desist-letters-to-subscription-less-vmware-users/
+- https://news.ycombinator.com/item?id=43919429
+
 ## VMware Fusion and Workstation Are Now Free for All Users
 
 - https://blogs.vmware.com/cloud-foundation/2024/11/11/vmware-fusion-and-workstation-are-now-free-for-all-users/
