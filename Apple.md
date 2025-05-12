@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## Anylinuxfs – macOS mount any Linux filesystem read/write using NFS and a microVM
+
+- https://github.com/nohajc/anylinuxfs
+- https://news.ycombinator.com/item?id=43950954
+
 ## Apple's Widget Backdoor
 
 - https://www.youtube.com/watch?v=NdJ_y1c_j_I
