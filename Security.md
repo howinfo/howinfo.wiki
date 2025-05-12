@@ -38,6 +38,11 @@
   - https://github.com/LaurieWired/GhidraMCP
   - https://news.ycombinator.com/item?id=43474490
 
+## Trezor's Multi-Layer Defense Against Supply Chain Attacks
+
+- https://blog.trezor.io/trezors-multi-layer-defense-against-supply-chain-attacks-54541f410389
+- https://news.ycombinator.com/item?id=43944854
+
 ## Unmasking a slow and steady password spray attack
 
 - https://petrasecurity.substack.com/p/unmasking-a-slow-and-steady-password
