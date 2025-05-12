@@ -1,3 +1,15 @@
+## AI and jobs
+
+- The AI jobs crisis is here, now
+  - https://www.bloodinthemachine.com/p/the-ai-jobs-crisis-is-here-now
+  - https://news.ycombinator.com/item?id=43950770
+- Klarna flip from AI-first to hiring people again, Survey Reveal AI projects fail
+  - https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/
+  - https://news.ycombinator.com/item?id=43953302
+- IBM Replaced HR Workers with AI
+  - https://www.entrepreneur.com/business-news/ibm-ceo-ai-replaced-hundreds-of-human-resources-staff/491341
+  - https://news.ycombinator.com/item?id=43949592
+
 ## AI is draining water from areas that need it most
 
 - https://www.bloomberg.com/graphics/2025-ai-impacts-data-centers-water-data
