@@ -1,3 +1,8 @@
+## The OAuth 2.1 Authorization Framework
+
+- https://www.ietf.org/archive/id/draft-ietf-oauth-v2-1-12.html
+- https://news.ycombinator.com/item?id=43926516
+
 ## Gatehouse – a composable, async-friendly authorization policy framework in Rust
 
 - https://github.com/thepartly/gatehouse
