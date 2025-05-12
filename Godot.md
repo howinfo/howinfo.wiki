@@ -1,3 +1,8 @@
+## Web .NET Prototype – Godot Engine
+
+- https://godotengine.org/article/live-from-godotcon-boston-web-dotnet-prototype/
+- https://news.ycombinator.com/item?id=43944636
+
 ## Xogot – Godot for iPad
 
 - https://xogot.com
