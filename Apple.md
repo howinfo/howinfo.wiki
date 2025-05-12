@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## Apple's Widget Backdoor
+
+- https://www.youtube.com/watch?v=NdJ_y1c_j_I
+- https://news.ycombinator.com/item?id=43955788
+
 ## Local AI to generate images
 
 - DiffusionBee: text to images, upscale, etc. Most realistic models are epicrealism and CyberRealistic.
