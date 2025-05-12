@@ -1,3 +1,8 @@
+## Psibase: Protocol that enables communities to "self-host" a web app ecosystem
+
+- https://docs.psibase.io
+- https://news.ycombinator.com/item?id=43920149
+
 ## Gmail will soon stop support for the 3DES encryption cipher for incoming SMTP
 
 - https://workspaceupdates.googleblog.com/2025/05/update-for-gmail-support-for-the-3des-encryption-cipher-for-incoming-smtp-connections.html
