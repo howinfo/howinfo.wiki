@@ -1,3 +1,8 @@
+## Microsoft Teams will soon block screen capture during meetings
+
+- https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-will-soon-block-screen-capture-during-meetings/
+- https://news.ycombinator.com/item?id=43948291
+
 ## Ad-supported "Free" Office for Windows is being trialed
 
 - https://office-watch.com/2025/free-office-for-windows-is-being-trialed/
