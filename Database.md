@@ -90,11 +90,6 @@
   - https://www.eql.sh/blog/how-is-it-different-from-dune
   - https://news.ycombinator.com/item?id=41853441
 
-## ToyDB rewritten: a distributed SQL database in Rust, for education
-
-- https://github.com/erikgrinaker/toydb
-- https://news.ycombinator.com/item?id=43956547
-
 ## PostgreSQL
 
 - FerretDB
