@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Show HN: CLI that spots fake GitHub stars, risky dependencies and licence traps
+
+- https://github.com/m-ahmed-elbeskeri/Starguard
+- https://news.ycombinator.com/item?id=43962427
+
 ## MCP
 
 - Show HN: Minimal MCP server in Go showcasing project architecture
