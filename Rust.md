@@ -1,3 +1,13 @@
+## ToyDB rewritten: a distributed SQL database in Rust, for education
+
+- https://github.com/erikgrinaker/toydb
+- https://news.ycombinator.com/item?id=43956547
+
+## Don't unwrap options: There are better ways (2024)
+
+- https://corrode.dev/blog/rust-option-handling-best-practices/
+- https://news.ycombinator.com/item?id=43975785
+
 ## Flattening Rust’s learning curve
 
 - https://corrode.dev/blog/flattening-rusts-learning-curve/
