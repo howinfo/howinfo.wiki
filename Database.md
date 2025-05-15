@@ -89,6 +89,11 @@
 
 ## PostgreSQL
 
+- FerretDB
+  - https://github.com/wekan/ferretdb
+- Migrating to Postgres
+  - https://engineering.usemotion.com/migrating-to-postgres-3c93dff9c65d
+  - https://news.ycombinator.com/item?id=43989497
 - Xata Agent: AI agent expert in PostgreSQL
   - https://github.com/xataio/agent
   - https://news.ycombinator.com/item?id=43356039
