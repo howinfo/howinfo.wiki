@@ -1,3 +1,15 @@
+## Nextcloud cries foul over Google Play Store app rejection
+
+- https://nextcloud.com/blog/nextcloud-android-file-upload-issue-google/
+- https://news.ycombinator.com/item?id=43981170
+- https://www.theregister.com/2025/05/13/nextcloud_play_store_complaint/
+- https://news.ycombinator.com/item?id=43970959
+
+## Google is building its own DeX: First look at Android's Desktop Mode
+
+- https://www.androidauthority.com/android-desktop-mode-leak-3550321/
+- https://www.androidauthority.com/android-desktop-mode-leak-3550321/
+
 ## Ask HN: Which X11 server do you use on Android?
 
 - https://news.ycombinator.com/item?id=43349038
