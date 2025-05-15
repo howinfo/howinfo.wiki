@@ -1,3 +1,8 @@
+## Android and Wear OS are getting a redesign
+
+- https://blog.google/products/android/material-3-expressive-android-wearos-launch/
+- https://news.ycombinator.com/item?id=43976574
+
 ## Nextcloud cries foul over Google Play Store app rejection
 
 - https://nextcloud.com/blog/nextcloud-android-file-upload-issue-google/
