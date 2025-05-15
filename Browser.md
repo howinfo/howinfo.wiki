@@ -77,6 +77,9 @@
 
 ## Chrome
 
+- Chrome's New Embedding Model: Smaller, Faster, Same Quality
+  - https://dejan.ai/blog/chromes-new-embedding-model/
+  - https://news.ycombinator.com/item?id=43973502
 - Forking Chrome to render in a terminal (2023)
   - https://fathy.fr/carbonyl
   - https://news.ycombinator.com/item?id=43355127
