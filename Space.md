@@ -1,3 +1,8 @@
+## Starcloud
+
+- https://www.ycombinator.com/companies/starcloud
+- https://news.ycombinator.com/item?id=43977188
+
 ## Euclid opens data treasure trove, offers glimpse of deep fields
 
 - https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_opens_data_treasure_trove_offers_glimpse_of_deep_fields
