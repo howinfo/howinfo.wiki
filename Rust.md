@@ -1,3 +1,13 @@
+## Flattening Rust’s learning curve
+
+- https://corrode.dev/blog/flattening-rusts-learning-curve/
+- https://news.ycombinator.com/item?id=43978435
+
+## $20K Bounty Offered for Optimizing Rust Code in Rav1d AV1 Decoder
+
+- https://www.memorysafety.org/blog/rav1d-perf-bounty/
+- https://news.ycombinator.com/item?id=43982238
+
 ## OxiCloud – lightweight alternative to Nextcloud file sharing (Rust)
 
 - https://github.com/DioCrafts/OxiCloud
