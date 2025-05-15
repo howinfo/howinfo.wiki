@@ -30,6 +30,9 @@
 - Hierarchical CSV
   - https://github.com/Ericson2314/baccumulation/blob/main/database/hierarchical-csv.md
   - https://news.ycombinator.com/item?id=42890919
+- Show HN: CSV GB+ by Data.olllo – Open and Process CSVs Locally
+  - https://apps.microsoft.com/detail/9pfcrwp46v22?hl=en-US&gl=US
+  - https://news.ycombinator.com/item?id=43985527
 
 ## JQ
 
