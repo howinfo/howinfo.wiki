@@ -1,3 +1,8 @@
+## Rust Turns 10
+
+- https://smallcultfollowing.com/babysteps/blog/2025/05/15/10-years-of-rust/
+- https://news.ycombinator.com/item?id=44002114
+
 ## A Rust Documentation Ecosystem Review
 
 - https://www.harudagondi.space/blog/rust-documentation-ecosystem-review/
