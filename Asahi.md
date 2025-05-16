@@ -1,5 +1,10 @@
 # Asahi Linux
 
+## Progress Asahi Linux 6.15: Some drivers merged to Linux kernel!
+
+- https://asahilinux.org/2025/05/progress-report-6-15/
+- https://news.ycombinator.com/item?id=44003436
+
 ## Passing the torch on Asahi Linux
 
 - https://asahilinux.org/2025/02/passing-the-torch/
