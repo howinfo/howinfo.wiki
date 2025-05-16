@@ -1,3 +1,8 @@
+## Makepad 1.0: Rust UI Framework
+
+- https://makepad.nl
+- https://news.ycombinator.com/item?id=43971829
+
 ## Rust Life Improvement
 
 - https://llogiq.github.io/2025/05/15/life.html
