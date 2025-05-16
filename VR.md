@@ -1,3 +1,8 @@
+## Coding Without a Laptop – Two Weeks with AR Glasses and Linux on Android
+
+- https://holdtherobot.com/blog/2025/05/11/linux-on-android-with-ar-glasses/
+- https://news.ycombinator.com/item?id=43985513
+
 ## Show HN: Making AR experiences is still painful – had to make my own editor
 
 - https://ordinary.space
