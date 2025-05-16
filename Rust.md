@@ -1,3 +1,8 @@
+## Setenv() isn't threadsafe and even safe Rust didn't save us
+
+- https://www.geldata.com/blog/c-stdlib-isn-t-threadsafe-and-even-safe-rust-didn-t-save-us
+- https://news.ycombinator.com/item?id=44003104
+
 ## ToyDB rewritten: a distributed SQL database in Rust, for education
 
 - https://github.com/erikgrinaker/toydb
