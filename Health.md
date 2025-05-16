@@ -1,3 +1,7 @@
+## How Not to Be Overwhelmed
+
+- https://news.ycombinator.com/item?id=43982868
+
 ## Mitochondria transplants could cure diseases and lengthen lives
 
 - https://www.economist.com/science-and-technology/2025/03/31/mitochondria-transplants-could-cure-diseases-and-lengthen-lives
