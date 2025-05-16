@@ -1,3 +1,8 @@
+## Next.js to Htmx – A Real World Example
+
+- https://htmx.org/essays/a-real-world-nextjs-to-htmx-port/
+- https://news.ycombinator.com/item?id=43973509
+
 ## Nue
 
 - Show HN: Nue – Apps lighter than a React button
