@@ -1,3 +1,8 @@
+## I built a native Windows Todo app in pure C (278 KB, no frameworks)
+
+- https://github.com/Efeckc17/simple-todo-c
+- https://news.ycombinator.com/item?id=43954649
+
 ## Show HN: Hexi – Modern header-only network binary serialisation for C++
 
 - https://github.com/EmberEmu/Hexi
