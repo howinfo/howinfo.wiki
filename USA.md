@@ -1,3 +1,8 @@
+## Scammers are deepfaking voices of senior US Government officials, warns FBI
+
+- https://www.theregister.com/2025/05/16/fbi_deepfake_us_government_warning/
+- https://news.ycombinator.com/item?id=44004616
+
 ## 75% of US scientists who answered Nature poll are now considering leaving the US
 
 - https://www.nature.com/articles/d41586-025-00938-y
