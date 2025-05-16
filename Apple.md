@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## Show HN: KVSplit – Run 2-3x longer contexts on Apple Silicon
+
+- https://github.com/dipampaul17/KVSplit
+- https://news.ycombinator.com/item?id=44009321
+
 ## Apple to Block Mac Apps from Accessing Your Clipboard
 
 - https://www.macrumors.com/2025/05/12/apple-mac-apps-clipboard-change/
