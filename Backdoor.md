@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## Backdoor found in popular ecommerce components
+
+- https://sansec.io/research/license-backdoor
+- https://news.ycombinator.com/item?id=43953723
+
 ## Countries
 
 - Africa
