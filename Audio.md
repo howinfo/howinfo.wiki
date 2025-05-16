@@ -1,3 +1,8 @@
+## Tek – A music making program for 24-bit Unicode terminals
+
+- https://codeberg.org/unspeaker/tek
+- https://news.ycombinator.com/item?id=43998707
+
 ## Cracked – Method chaining/CSS-style selector web audio library
 
 - https://github.com/billorcutt/i_dropped_my_phone_the_screen_cracked
