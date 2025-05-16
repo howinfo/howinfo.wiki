@@ -1,3 +1,8 @@
+## Nintendo warns that it can brick Switch consoles if it detects hacking, piracy
+
+- https://arstechnica.com/gaming/2025/05/nintendo-threatens-to-brick-switch-consoles-for-hacking-piracy/
+- https://news.ycombinator.com/item?id=43972714
+
 ## Let's Make a Space Shooter with Nintendo Family Basic
 
 - https://www.leadedsolder.com/2025/03/11/family-basic-space-arcade-game-programming.html
