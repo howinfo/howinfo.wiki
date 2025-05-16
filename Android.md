@@ -1,3 +1,8 @@
+## Google's Advanced Protection for Vulnerable Users Comes to Android
+
+- https://www.wired.com/story/google-advanced-protection-vulnerable-users-lockdown-android-16/
+- https://news.ycombinator.com/item?id=44000754
+
 ## Android and Wear OS are getting a redesign
 
 - https://blog.google/products/android/material-3-expressive-android-wearos-launch/
