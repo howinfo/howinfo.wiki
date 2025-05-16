@@ -1,5 +1,10 @@
 [Browser](Browser)
 
+## Durable Object for each user, placed near user
+
+- How Durable Objects and D1 Work: A Deep Dive with Cloudflare’s Josh Howard
+  - https://www.youtube.com/watch?v=C5-741uQPVU
+
 ## Cloudflare Acquires Outerbase
 
 - https://blog.cloudflare.com/cloudflare-acquires-outerbase-database-dx/
