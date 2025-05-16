@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## New high-quality hash measures 71GB/s on M4
+
+- https://github.com/Nicoshev/rapidhash
+- https://news.ycombinator.com/item?id=43981971
+
 ## Anylinuxfs – macOS mount any Linux filesystem read/write using NFS and a microVM
 
 - https://github.com/nohajc/anylinuxfs
