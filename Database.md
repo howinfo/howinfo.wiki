@@ -94,6 +94,9 @@
 
 - FerretDB
   - https://github.com/wekan/ferretdb
+- Migrating from Postgres to CockroachDB
+  - https://engineering.squarespace.com/blog/2025/leveraging-change-data-capture-for-database-migrations-at-scale
+  - https://news.ycombinator.com/item?id=44000604
 - Migrating to Postgres
   - https://engineering.usemotion.com/migrating-to-postgres-3c93dff9c65d
   - https://news.ycombinator.com/item?id=43989497
