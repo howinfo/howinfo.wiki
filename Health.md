@@ -255,6 +255,12 @@
 - https://www.404media.co/right-to-repair-for-your-body-the-rise-of-diy-pirated-medicine/
 - https://news.ycombinator.com/item?id=41474230
 
+## RSI
+
+- Beyond the Wrist: Debugging RSI
+  - https://www.debugyourpain.org/docs/main_posts/understand/debugging_rsi/
+  - https://news.ycombinator.com/item?id=43987525
+
 ## Robot
 
 - Robot Dentist
