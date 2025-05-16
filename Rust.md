@@ -1,3 +1,8 @@
+## Rustls Server-Side Performance
+
+- https://www.memorysafety.org/blog/rustls-server-perf/
+- https://news.ycombinator.com/item?id=43972669
+
 ## Makepad 1.0: Rust UI Framework
 
 - https://makepad.nl
