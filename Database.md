@@ -80,6 +80,9 @@
 
 ## SQL
 
+- Getting AI to write good SQL
+  - https://cloud.google.com/blog/products/databases/techniques-for-improving-text-to-sql
+  - https://news.ycombinator.com/item?id=44009848
 - AtomixDB
   - https://github.com/Sahilb315/AtomixDB
   - https://news.ycombinator.com/item?id=43183891
