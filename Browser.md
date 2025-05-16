@@ -1,3 +1,8 @@
+## Show HN: Lumoar – Free SOC 2 tool for SaaS startups
+
+- https://www.lumoar.com
+- https://news.ycombinator.com/item?id=43966471
+
 ## Binary Formats are Better Than JSON in Browsers!
 
 - https://adamfaulkner.github.io/binary_formats_are_better_than_json_in_browsers.html
