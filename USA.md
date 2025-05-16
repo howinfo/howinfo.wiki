@@ -1,3 +1,8 @@
+## Chinese 'kill switches' found in US solar farms
+
+- https://www.telegraph.co.uk/business/2025/05/15/chinese-kill-switches-found-in-us-solar-farms/
+- https://news.ycombinator.com/item?id=44006818
+
 ## The Boring Company Achieves "Holy Grail" Zero-People-in-Tunnel Continuous Mining
 
 - https://gearmusk.com/2025/05/14/the-boring-company-zpit/
