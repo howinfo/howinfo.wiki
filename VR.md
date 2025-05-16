@@ -1,3 +1,8 @@
+## The HoloBoard augmented-reality system lets people type independently
+
+- https://spectrum.ieee.org/nonverbal-autism
+- https://news.ycombinator.com/item?id=43985269
+
 ## Show HN: Reactylon – A new way to build XR with React and Babylon.js
 
 - https://github.com/simonedevit/reactylon
