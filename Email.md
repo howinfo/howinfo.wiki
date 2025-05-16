@@ -1,3 +1,8 @@
+## Show HN: The missing inbox for GitHub pull requests
+
+- https://github.com/pvcnt/mergeable
+- https://news.ycombinator.com/item?id=43965453
+
 ## Psibase: Protocol that enables communities to "self-host" a web app ecosystem
 
 - https://docs.psibase.io
