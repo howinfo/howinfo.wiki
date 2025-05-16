@@ -1,3 +1,8 @@
+## Cracked – Method chaining/CSS-style selector web audio library
+
+- https://github.com/billorcutt/i_dropped_my_phone_the_screen_cracked
+- https://news.ycombinator.com/item?id=44001391
+
 ## Show HN: Make your own voice AI in two clicks
 
 - https://unmute.sh
