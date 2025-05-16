@@ -1,3 +1,8 @@
+## C is not a low-level language (2018)
+
+- https://queue.acm.org/detail.cfm?id=3212479
+- https://news.ycombinator.com/item?id=43973536
+
 ## I built a native Windows Todo app in pure C (278 KB, no frameworks)
 
 - https://github.com/Efeckc17/simple-todo-c
