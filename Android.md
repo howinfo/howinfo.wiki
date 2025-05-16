@@ -1,3 +1,8 @@
+## Material 3 Expressive
+
+- https://design.google/library/expressive-material-design-google-research
+- https://news.ycombinator.com/item?id=43975352
+
 ## Google's Advanced Protection for Vulnerable Users Comes to Android
 
 - https://www.wired.com/story/google-advanced-protection-vulnerable-users-lockdown-android-16/
