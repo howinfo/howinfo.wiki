@@ -1,3 +1,8 @@
+## I ruined my vacation by reverse engineering WSC
+
+- https://blog.es3n1n.eu/posts/how-i-ruined-my-vacation/
+- https://news.ycombinator.com/item?id=43959403
+
 ## Microsoft is testing ReFS for new Windows 11 installs
 
 - https://www.xda-developers.com/microsoft-testing-refs-file-system-new-windows-11-installs/
