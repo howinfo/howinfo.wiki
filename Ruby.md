@@ -1,3 +1,8 @@
+## Ruby 3.5 Feature: Namespace on read
+
+- https://bugs.ruby-lang.org/issues/21311
+- https://news.ycombinator.com/item?id=43962770
+
 ## Nōdo – Call Node.js from Ruby
 
 - https://github.com/mtgrosser/nodo
