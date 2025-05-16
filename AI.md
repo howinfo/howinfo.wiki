@@ -1,3 +1,8 @@
+## After months of coding with LLMs, I'm going back to using my brain
+
+- https://albertofortin.com/writing/coding-with-ai
+- https://news.ycombinator.com/item?id=44003700
+
 ## Windsurf SWE-1: Our First Frontier Models
 
 - https://windsurf.com/blog/windsurf-wave-9-swe-1
