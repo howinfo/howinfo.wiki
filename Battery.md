@@ -1,0 +1,4 @@
+## GM's LMR battery breakthrough means more range at a lower cost
+
+- https://arstechnica.com/features/2025/05/gms-new-ev-battery-will-offer-30-percent-more-range-for-less-money/
+- https://news.ycombinator.com/item?id=43973311
