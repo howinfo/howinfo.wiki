@@ -1,3 +1,9 @@
+## What if humanity forgot how to make CPUs?
+
+- https://threadreaderapp.com/thread/1922015999118680495.html
+- https://twitter.com/lauriewired/status/1922015999118680495
+- https://news.ycombinator.com/item?id=43967208
+
 ## T2SDE
 
 - GCC 15 Un-Deprecates Itanium IA-64 Linux Support
