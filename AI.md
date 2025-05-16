@@ -1,3 +1,8 @@
+## It's Breathtaking How Fast AI Is Screwing Up the Education System
+
+- https://gizmodo.com/its-breathtaking-how-fast-ai-is-screwing-up-the-education-system-2000603100
+- https://news.ycombinator.com/item?id=44007500
+
 ## Vision Now Available in Llama.cpp
 
 - https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md
