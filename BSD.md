@@ -43,6 +43,9 @@
 
 ## From Linux to BSD
 
+- FreeBSD fans rally round zVault upstart
+  - https://www.theregister.com/2025/05/12/second_preview_zvault/
+  - https://news.ycombinator.com/item?id=43978125
 - Switching customers from Linux to BSD because boring is good
   - https://www.theregister.com/2024/10/08/switching_from_linux_to_bsd/
   - https://news.ycombinator.com/item?id=41785595
