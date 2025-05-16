@@ -26,6 +26,11 @@
 - https://hardenedbsd.org/content/easy-feature-comparison
 - https://news.ycombinator.com/item?id=42036652
 
+## NetBSD 10.x Kernel Math_emulation
+
+- https://mezzantrop.wordpress.com/2025/02/04/netbsd-10-x-kernel-math_emulation/
+- https://news.ycombinator.com/item?id=43950709
+
 ## NetBSD on a JavaStation
 
 - https://fatsquirrel.org/oldfartsalmanac/netbsd-on-a-javastation/
