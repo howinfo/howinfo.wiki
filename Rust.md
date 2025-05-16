@@ -1,3 +1,8 @@
+## Rust Life Improvement
+
+- https://llogiq.github.io/2025/05/15/life.html
+- https://news.ycombinator.com/item?id=43999752
+
 ## Crust – Rust that is Fun
 
 - https://github.com/tsoding/Crust
