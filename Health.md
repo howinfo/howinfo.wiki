@@ -1,3 +1,8 @@
+## Better Air Purifiers
+
+- https://www.jefftk.com/p/better-air-purifiers
+- https://news.ycombinator.com/item?id=43955913
+
 ## How Not to Be Overwhelmed
 
 - https://news.ycombinator.com/item?id=43982868
