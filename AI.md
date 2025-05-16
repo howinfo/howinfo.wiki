@@ -1,3 +1,8 @@
+## Windsurf SWE-1: Our First Frontier Models
+
+- https://windsurf.com/blog/windsurf-wave-9-swe-1
+- https://news.ycombinator.com/item?id=43998049
+
 ## DeepSeek-V3: Achieving Efficient LLM Scaling with 2,048 GPUs
 
 - https://arxiv.org/abs/2505.09343
