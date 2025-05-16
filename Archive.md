@@ -1,3 +1,8 @@
+## Show HN: TheorIA – An Open Curated Physics Dataset (Equations,Explanations,JSON)
+
+- https://theoria-dataset.github.io/theoria-dataset/
+- https://news.ycombinator.com/item?id=43953124
+
 ## Digital Archivists: Protecting Public Data from Erasure
 
 - https://spectrum.ieee.org/digital-archive
