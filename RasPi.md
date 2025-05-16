@@ -1,3 +1,8 @@
+## Booting the RP2350 from UART
+
+- https://pfister.dev/blog/2025/rp2350-uart-bl.html
+- https://news.ycombinator.com/item?id=43954054
+
 ## Progress on Intel and Nvidia GPUs on Raspberry Pi
 
 - https://www.jeffgeerling.com/blog/2025/progress-on-intel-and-nvidia-gpus-on-raspberry-pi
