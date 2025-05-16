@@ -1,3 +1,8 @@
+## DeepSeek-V3: Achieving Efficient LLM Scaling with 2,048 GPUs
+
+- https://arxiv.org/abs/2505.09343
+- https://news.ycombinator.com/item?id=43994029
+
 ## It's Breathtaking How Fast AI Is Screwing Up the Education System
 
 - https://gizmodo.com/its-breathtaking-how-fast-ai-is-screwing-up-the-education-system-2000603100
