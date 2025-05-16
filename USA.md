@@ -1,3 +1,8 @@
+## The Boring Company Achieves "Holy Grail" Zero-People-in-Tunnel Continuous Mining
+
+- https://gearmusk.com/2025/05/14/the-boring-company-zpit/
+- https://news.ycombinator.com/item?id=43984285
+
 ## Scammers are deepfaking voices of senior US Government officials, warns FBI
 
 - https://www.theregister.com/2025/05/16/fbi_deepfake_us_government_warning/
