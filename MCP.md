@@ -1,0 +1,34 @@
+- A critical look at MCP
+  - https://raz.sh/blog/2025-05-02_a_critical_look_at_mcp
+  - https://news.ycombinator.com/item?id=43945993
+- Show HN: Minimal MCP server in Go showcasing project architecture
+  - https://github.com/TuanKiri/weather-mcp-server
+  - https://news.ycombinator.com/item?id=43614582
+- Show HN: GitMCP is an automatic MCP server for every GitHub repo
+  - https://gitmcp.io
+  - https://news.ycombinator.com/item?id=43573539
+- AWS MCP Servers
+  - https://github.com/awslabs/mcp
+  - https://news.ycombinator.com/item?id=43568036
+- MCP: The new "USB-C for AI" that's bringing fierce rivals together
+  - https://arstechnica.com/information-technology/2025/04/mcp-the-new-usb-c-for-ai-thats-bringing-fierce-rivals-together/
+  - https://news.ycombinator.com/item?id=43545877
+- Show HN: WhatsApp MCP Server
+  - https://github.com/lharries/whatsapp-mcp
+  - https://news.ycombinator.com/item?id=43532967
+- Show HN: Cloud-Ready Postgres MCP Server
+  - https://github.com/stuzero/pg-mcp
+  - https://news.ycombinator.com/item?id=43520953
+- Show HN: We made an MCP server so Cursor can debug Node.js on its own
+  - https://www.npmjs.com/package/@hyperdrive-eng/mcp-nodejs-debugger
+  - https://github.com/hyperdrive-eng/mcp-nodejs-debugger
+  - https://news.ycombinator.com/item?id=43446659
+- Playwright Tools for MCP
+  - https://github.com/microsoft/playwright-mcp
+  - https://news.ycombinator.com/item?id=43485740
+- OpenAI adds MCP support to Agents SDK
+  - https://openai.github.io/openai-agents-python/mcp/
+  - https://news.ycombinator.com/item?id=43485566
+- MCP server for Ghidra
+  - https://github.com/LaurieWired/GhidraMCP
+  - https://news.ycombinator.com/item?id=43474490
