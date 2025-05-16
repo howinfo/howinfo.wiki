@@ -1,3 +1,8 @@
+## Dutch ingenuity: A brainless soft robot running on air
+
+- https://arstechnica.com/science/2025/05/dutch-scientists-built-a-brainless-soft-robot-that-runs-on-air/
+- https://news.ycombinator.com/item?id=43972689
+
 ## Gemini Robotics
 
 - https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/
