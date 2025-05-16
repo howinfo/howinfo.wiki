@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## CPU ransomware can "bypass every traditional technology we have out there"
+
+- https://www.tomshardware.com/pc-components/cpus/worlds-first-cpu-level-ransomware-can-bypass-every-freaking-traditional-technology-we-have-out-there-new-firmware-based-attacks-could-usher-in-new-era-of-unavoidable-ransomware
+- https://news.ycombinator.com/item?id=43992838
+
 ## As US vuln-tracking falters, EU enters with its own security bug database
 
 - https://www.theregister.com/2025/05/13/eu_security_bug_database/
