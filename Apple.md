@@ -55,6 +55,10 @@ Qwen provider settings:
 
 https://news.ycombinator.com/item?id=43856489
 
+## iOS app that analyzes link behavior like nutrition label, no cloud, open source
+
+- https://news.ycombinator.com/item?id=43983907
+
 ## Emulating an iPhone in QEMU
 
 - https://eshard.com/posts/emulating-ios-14-with-qemu
