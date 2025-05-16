@@ -1,3 +1,8 @@
+## Live, 24/7 4K ultra high-def video of Earth from space
+
+- https://www.space.com/astronomy/earth/live-4k-video-from-space-see-earth-from-the-iss-with-sharp-eyed-sen-cameras
+- https://news.ycombinator.com/item?id=43984235
+
 ## Starcloud
 
 - https://www.ycombinator.com/companies/starcloud
