@@ -1,3 +1,8 @@
+## Build iOS Apps on Linux and Windows
+
+- https://forums.swift.org/t/xtool-cross-platform-xcode-replacement-build-ios-apps-on-linux-and-more/79803
+- https://news.ycombinator.com/item?id=43952239
+
 ## Swift Achieved Dynamic Linking Where Rust Couldn't
 
 - https://faultlore.com/blah/swift-abi/
