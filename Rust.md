@@ -1,3 +1,8 @@
+## Espanso – Cross-Platform Text Expander Written in Rust
+
+- https://github.com/espanso/espanso
+- https://news.ycombinator.com/item?id=43984770
+
 ## Rust Turns 10
 
 - https://smallcultfollowing.com/babysteps/blog/2025/05/15/10-years-of-rust/
