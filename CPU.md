@@ -64,6 +64,9 @@
 
 ## GPU
 
+- LithOS: An Operating System for Efficient Machine Learning on GPUs
+  - https://arxiv.org/abs/2504.15465
+  - https://news.ycombinator.com/item?id=43970897
 - Gaming on Linux - Linux GPU Configuration tool
   - https://www.gamingonlinux.com/2025/02/linux-gpu-configuration-tool-lact-upgrades-nvidia-clockspeed-configuration/
   - https://forum.lunduke.com/t/gaming-on-linux-linux-gpu-configuration-tool/742
