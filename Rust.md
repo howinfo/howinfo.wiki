@@ -1,3 +1,8 @@
+## Lock-Free Rust: How to Build a Rollercoaster While It's on Fire
+
+- https://yeet.cx/blog/lock-free-rust/
+- https://news.ycombinator.com/item?id=43974872
+
 ## Evolution of Rust Compiler Errors
 
 - https://kobzol.github.io/rust/rustc/2025/05/16/evolution-of-rustc-errors.html
