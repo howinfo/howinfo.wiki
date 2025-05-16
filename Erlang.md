@@ -1,3 +1,18 @@
+## Membrane: Media Framework for Elixir
+
+- https://membrane.stream
+- https://news.ycombinator.com/item?id=43945483
+
+## Ash Framework – Model your domain, derive the rest
+
+- https://ash-hq.org
+- https://news.ycombinator.com/item?id=43945477
+
+## Show HN: Visual flow-based programming for Erlang, inspired by Node-RED
+
+- https://github.com/gorenje/erlang-red
+- https://news.ycombinator.com/item?id=44006231
+
 ## Using Erlang hot code updates
 
 - https://underjord.io/how-i-use-erlang-hot-code-updates.html
