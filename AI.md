@@ -1,3 +1,8 @@
+## Vision Now Available in Llama.cpp
+
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md
+- https://news.ycombinator.com/item?id=43943047
+
 ## AI and jobs
 
 - The AI jobs crisis is here, now
