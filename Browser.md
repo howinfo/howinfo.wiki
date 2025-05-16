@@ -1,3 +1,8 @@
+## Show HN: Workflow Use – Deterministic, self-healing browser automation (RPA 2.0)
+
+- https://github.com/browser-use/workflow-use
+- https://news.ycombinator.com/item?id=44007065
+
 ## Ask HN: How are you cleaning and transforming data before imports/uploads?
 
 - https://news.ycombinator.com/item?id=43986417
