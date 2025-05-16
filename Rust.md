@@ -1,3 +1,8 @@
+## A Rust Documentation Ecosystem Review
+
+- https://www.harudagondi.space/blog/rust-documentation-ecosystem-review/
+- https://news.ycombinator.com/item?id=43953229
+
 ## Setenv() isn't threadsafe and even safe Rust didn't save us
 
 - https://www.geldata.com/blog/c-stdlib-isn-t-threadsafe-and-even-safe-rust-didn-t-save-us
