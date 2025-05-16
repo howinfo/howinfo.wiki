@@ -640,3 +640,9 @@ This webpage mentioned ixemul. Can someone add links, where is more info about i
 https://mjg59.dreamwidth.org/67402.html
 
 https://github.com/bebbo/ixemul
+
+
+## Amiga Video Toaster Tips
+
+- https://gekk.info/articles/amiga-toaster.htm
+- https://news.ycombinator.com/item?id=43975469
