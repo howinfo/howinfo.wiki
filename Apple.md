@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## Apple Wants People to Control Devices with Their Thoughts
+
+- https://www.wsj.com/tech/apple-brain-computer-interface-9ec69919
+- https://news.ycombinator.com/item?id=43972032
+
 ## New high-quality hash measures 71GB/s on M4
 
 - https://github.com/Nicoshev/rapidhash
