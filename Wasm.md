@@ -1,3 +1,8 @@
+## Why I Use WebAssembly
+
+- https://nasso.dev/blog/why-i-use-wasm
+- https://news.ycombinator.com/item?id=43987012
+
 ## Hyperlight WASM: Fast, secure, and OS-free
 
 - https://opensource.microsoft.com/blog/2025/03/26/hyperlight-wasm-fast-secure-and-os-free/
