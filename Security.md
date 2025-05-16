@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## As US vuln-tracking falters, EU enters with its own security bug database
+
+- https://www.theregister.com/2025/05/13/eu_security_bug_database/
+- https://news.ycombinator.com/item?id=43972438
+
 ## Show HN: CLI that spots fake GitHub stars, risky dependencies and licence traps
 
 - https://github.com/m-ahmed-elbeskeri/Starguard
