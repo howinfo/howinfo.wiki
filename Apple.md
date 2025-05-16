@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## Apple to Block Mac Apps from Accessing Your Clipboard
+
+- https://www.macrumors.com/2025/05/12/apple-mac-apps-clipboard-change/
+- https://news.ycombinator.com/item?id=43969998
+
 ## Apple Wants People to Control Devices with Their Thoughts
 
 - https://www.wsj.com/tech/apple-brain-computer-interface-9ec69919
