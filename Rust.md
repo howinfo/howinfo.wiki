@@ -1,3 +1,8 @@
+## Evolution of Rust Compiler Errors
+
+- https://kobzol.github.io/rust/rustc/2025/05/16/evolution-of-rustc-errors.html
+- https://news.ycombinator.com/item?id=44005195
+
 ## Rustls Server-Side Performance
 
 - https://www.memorysafety.org/blog/rustls-server-perf/
