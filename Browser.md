@@ -1,3 +1,9 @@
+## Small Web
+
+- https://www.complete.org/small-web/
+- https://www.complete.org/old-and-small-technology/
+- https://news.ycombinator.com/item?id=43998597
+
 ## Show HN: Lumoar – Free SOC 2 tool for SaaS startups
 
 - https://www.lumoar.com
