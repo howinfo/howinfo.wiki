@@ -3,9 +3,12 @@
 - https://blog.google/products/android/material-3-expressive-android-wearos-launch/
 - https://news.ycombinator.com/item?id=43976574
 
-## Nextcloud cries foul over Google Play Store app rejection
+## Google restores Nextcloud users file access on Android
 
-- https://nextcloud.com/blog/nextcloud-android-file-upload-issue-google/
+- Google restores Nextcloud users file access on Android
+  - https://arstechnica.com/gadgets/2025/05/nextcloud-accuses-google-of-big-tech-gatekeeping-over-android-app-permissions/
+  - https://nextcloud.com/blog/nextcloud-android-file-upload-issue-google/
+  - https://news.ycombinator.com/item?id=43998563
 - https://news.ycombinator.com/item?id=43981170
 - https://www.theregister.com/2025/05/13/nextcloud_play_store_complaint/
 - https://news.ycombinator.com/item?id=43970959
