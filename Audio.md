@@ -1,3 +1,8 @@
+## Show HN: Make your own voice AI in two clicks
+
+- https://unmute.sh
+- https://news.ycombinator.com/item?id=43971764
+
 ## BBC – Organizing music for organic discovery
 
 - https://www.bbc.co.uk/rd/articles/2025-03-orbit-music-discovery-organise-analysis/
