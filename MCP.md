@@ -1,3 +1,6 @@
+- MCP: Build Rich-Context AI Apps with Anthropic
+  - https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/
+  - https://news.ycombinator.com/item?id=43987202
 - MCP: An In-Depth Guide (With Cloudflare, Sentry, GitHub, Cline)
   - https://www.speakeasy.com/mcp/mcp-tutorial
   - https://news.ycombinator.com/item?id=43972334
