@@ -1,3 +1,6 @@
+- MCP: An In-Depth Guide (With Cloudflare, Sentry, GitHub, Cline)
+  - https://www.speakeasy.com/mcp/mcp-tutorial
+  - https://news.ycombinator.com/item?id=43972334
 - A critical look at MCP
   - https://raz.sh/blog/2025-05-02_a_critical_look_at_mcp
   - https://news.ycombinator.com/item?id=43945993
