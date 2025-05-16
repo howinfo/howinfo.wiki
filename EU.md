@@ -3,6 +3,9 @@
 - EU ruling: tracking-based advertising [...] across Europe has no legal basis
   - https://www.iccl.ie/digital-data/eu-ruling-tracking-based-advertising-by-google-microsoft-amazon-x-across-europe-has-no-legal-basis/
   - https://news.ycombinator.com/item?id=43992444
+- Appeals court rules that tracking-based online advertising is illegal in Europe
+  - https://www.engadget.com/big-tech/appeals-court-confirms-that-tracking-based-online-advertising-is-illegal-in-europe-223714124.html
+  - https://news.ycombinator.com/item?id=43992337
 
 ## AI
 
