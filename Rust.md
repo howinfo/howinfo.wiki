@@ -1,3 +1,8 @@
+## Crust – Rust that is Fun
+
+- https://github.com/tsoding/Crust
+- https://news.ycombinator.com/item?id=43999813
+
 ## Espanso – Cross-Platform Text Expander Written in Rust
 
 - https://github.com/espanso/espanso
