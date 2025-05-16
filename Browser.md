@@ -92,6 +92,9 @@
 
 ## Chrome
 
+- CSS Attr() Gets an Upgrade
+  - https://developer.chrome.com/blog/advanced-attr
+  - https://news.ycombinator.com/item?id=43985044
 - Chrome's New Embedding Model: Smaller, Faster, Same Quality
   - https://dejan.ai/blog/chromes-new-embedding-model/
   - https://news.ycombinator.com/item?id=43973502
