@@ -94,6 +94,9 @@
 
 - FerretDB
   - https://github.com/wekan/ferretdb
+- Pgwatch: PostgreSQL Monitoring Solution
+  - https://github.com/cybertec-postgresql/pgwatch
+  - https://news.ycombinator.com/item?id=43973948
 - Migrating from Postgres to CockroachDB
   - https://engineering.squarespace.com/blog/2025/leveraging-change-data-capture-for-database-migrations-at-scale
   - https://news.ycombinator.com/item?id=44000604
