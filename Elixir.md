@@ -1,3 +1,8 @@
+## Lua for Elixir
+
+- https://davelucia.com/blog/lua-elixir
+- https://news.ycombinator.com/item?id=43972485
+
 ## Everything I Was Lied to About Node.js Came True with Elixir
 
 - https://d-gate.io/blog/everything-i-was-lied-to-about-node-came-true-with-elixir
