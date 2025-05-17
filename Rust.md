@@ -1,3 +1,8 @@
+## A Rust API Inspired by Python, Powered by Serde
+
+- https://ohadravid.github.io/posts/2025-05-serde-reflect/
+- https://news.ycombinator.com/item?id=43954858
+
 ## Show HN: HelixDB – Open-source vector-graph database for AI applications (Rust)
 
 - https://github.com/HelixDB/helix-db/
