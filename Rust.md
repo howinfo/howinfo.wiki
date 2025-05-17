@@ -1,3 +1,8 @@
+## Show HN: HelixDB – Open-source vector-graph database for AI applications (Rust)
+
+- https://github.com/HelixDB/helix-db/
+- https://news.ycombinator.com/item?id=43975423
+
 ## Lock-Free Rust: How to Build a Rollercoaster While It's on Fire
 
 - https://yeet.cx/blog/lock-free-rust/
