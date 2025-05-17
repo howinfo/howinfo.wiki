@@ -1,3 +1,8 @@
+## European Alternatives
+
+- https://www.goeuropean.org
+- https://www.youtube.com/watch?v=tRhg9qKux88
+
 ## Ads
 
 - EU ruling: tracking-based advertising [...] across Europe has no legal basis
