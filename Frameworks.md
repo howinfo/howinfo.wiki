@@ -1,3 +1,8 @@
+## JavaScript's New Superpower: Explicit Resource Management
+
+- https://v8.dev/features/explicit-resource-management
+- https://news.ycombinator.com/item?id=44012227
+
 ## Next.js to Htmx – A Real World Example
 
 - https://htmx.org/essays/a-real-world-nextjs-to-htmx-port/
