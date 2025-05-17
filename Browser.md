@@ -1,3 +1,8 @@
+## Could SSL.com's Latest Vulnerability Lead to Browser Distrust?
+
+- https://trackssl.com/could-ssl-coms-latest-vulnerability-lead-to-browser-distrust/
+- https://news.ycombinator.com/item?id=44015139
+
 ## Show HN: Workflow Use – Deterministic, self-healing browser automation (RPA 2.0)
 
 - https://github.com/browser-use/workflow-use
