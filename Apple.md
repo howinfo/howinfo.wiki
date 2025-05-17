@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## XTool – Cross-platform Xcode replacement
+
+- https://github.com/xtool-org/xtool
+- https://news.ycombinator.com/item?id=44011515
+
 ## Show HN: Lumier – Run macOS VMs in a Docker
 
 - https://github.com/trycua/cua/tree/main/libs/lumier
