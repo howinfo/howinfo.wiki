@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## Show HN: Lumier – Run macOS VMs in a Docker
+
+- https://github.com/trycua/cua/tree/main/libs/lumier
+- https://news.ycombinator.com/item?id=43985624
+
 ## Show HN: KVSplit – Run 2-3x longer contexts on Apple Silicon
 
 - https://github.com/dipampaul17/KVSplit
