@@ -3,6 +3,11 @@
 - https://www.goeuropean.org
 - https://www.youtube.com/watch?v=tRhg9qKux88
 
+## Open Web Search EU
+
+- https://openwebsearch.eu
+- https://www.youtube.com/watch?v=t-NG-swtHTk
+
 ## Ads
 
 - EU ruling: tracking-based advertising [...] across Europe has no legal basis
