@@ -1,3 +1,8 @@
+## Show HN: Heygem AI – An Open Source, Free Alternative to Heygen AI
+
+- https://github.com/duixcom/Duix.Heygem/blob/main/README.md
+- https://news.ycombinator.com/item?id=43994791
+
 ## After months of coding with LLMs, I'm going back to using my brain
 
 - https://albertofortin.com/writing/coding-with-ai
