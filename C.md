@@ -1,3 +1,8 @@
+## I think about C99 strict aliasing rules
+
+- https://alanwu.space/post/strict-aliasing/
+- https://news.ycombinator.com/item?id=44009642
+
 ## C is not a low-level language (2018)
 
 - https://queue.acm.org/detail.cfm?id=3212479
