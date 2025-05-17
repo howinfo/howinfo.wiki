@@ -1,3 +1,8 @@
+## GitHub Models API now available
+
+- https://github.blog/changelog/2025-05-15-github-models-api-now-available/
+- https://news.ycombinator.com/item?id=44011997
+
 ## Run your GitHub Actions locally
 
 - https://github.com/nektos/act
