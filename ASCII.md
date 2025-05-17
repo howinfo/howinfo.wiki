@@ -30,3 +30,6 @@
 - https://www.aikido.dev/blog/youre-invited-delivering-malware-via-google-calendar-invites-and-puas
 - https://news.ycombinator.com/item?id=44013031
 
+## Whitespace Programming Language
+
+- https://en.wikipedia.org/wiki/Whitespace_(programming_language)
