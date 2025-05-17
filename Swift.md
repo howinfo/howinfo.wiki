@@ -1,3 +1,10 @@
+[Swift](Swift)
+
+## XTool – Cross-platform Xcode replacement
+
+- https://github.com/xtool-org/xtool
+- https://news.ycombinator.com/item?id=44011515
+
 ## Build iOS Apps on Linux and Windows
 
 - https://forums.swift.org/t/xtool-cross-platform-xcode-replacement-build-ios-apps-on-linux-and-more/79803
