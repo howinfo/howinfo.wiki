@@ -1,3 +1,8 @@
+## Palette lighting tricks on the Nintendo 64
+
+- https://30fps.net/pages/palette-lighting-tricks-n64/
+- https://news.ycombinator.com/item?id=44014587
+
 ## Nintendo warns that it can brick Switch consoles if it detects hacking, piracy
 
 - https://arstechnica.com/gaming/2025/05/nintendo-threatens-to-brick-switch-consoles-for-hacking-piracy/
