@@ -100,6 +100,9 @@
 
 - FerretDB
   - https://github.com/wekan/ferretdb
+- The fastest Postgres inserts
+  - https://docs.hatchet.run/blog/fastest-postgres-inserts
+  - https://news.ycombinator.com/item?id=44005899
 - Pgwatch: PostgreSQL Monitoring Solution
   - https://github.com/cybertec-postgresql/pgwatch
   - https://news.ycombinator.com/item?id=43973948
