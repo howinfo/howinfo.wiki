@@ -1,3 +1,8 @@
+## Working on complex systems: What I learned working at Google
+
+- https://www.thecoder.cafe/p/complex-systems
+- https://news.ycombinator.com/item?id=43971177
+
 ## The Frontend Treadmill
 
 - https://polotek.net/posts/the-frontend-treadmill/
