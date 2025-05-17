@@ -1,4 +1,4 @@
-[Swift](Swift)
+[Apple](Apple)
 
 ## XTool – Cross-platform Xcode replacement
 
