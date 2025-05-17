@@ -102,6 +102,9 @@
 
 ## RISC-V
 
+- Implementing a RISC-V Hypervisor
+  - https://seiya.me/blog/riscv-hypervisor
+  - https://news.ycombinator.com/item?id=44012729
 - Ask HN: Are there any open source RISC-V processors that I can buy and use?
   - https://news.ycombinator.com/item?id=42921396
 - A FPGA friendly 32 bit RISC-V CPU implementation
