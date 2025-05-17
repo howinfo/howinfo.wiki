@@ -1,3 +1,8 @@
+## How to Build a Smartwatch: Picking a Chip
+
+- https://ericmigi.com/blog/how-to-build-a-smartwatch-picking-a-chip/
+- https://news.ycombinator.com/item?id=43981680
+
 ## Windows on ARM on a Smart Watch
 
 - https://gus33000.me/fish/
