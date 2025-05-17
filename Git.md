@@ -1,3 +1,8 @@
+## Run your GitHub Actions locally
+
+- https://github.com/nektos/act
+- https://news.ycombinator.com/item?id=44003184
+
 ## Ask HN: Did GitHub UI become unbearably slow?
 
 - https://news.ycombinator.com/item?id=43961329
