@@ -27,5 +27,6 @@
 ## Malware hidden inside NPM with invisible Unicode and Google Calendar invites
 
 - https://www.youtube.com/watch?v=N8dHa2b-I5A
+- https://www.aikido.dev/blog/youre-invited-delivering-malware-via-google-calendar-invites-and-puas
 - https://news.ycombinator.com/item?id=44013031
 
