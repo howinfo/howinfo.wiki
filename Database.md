@@ -80,6 +80,9 @@
 
 ## SQL
 
+- Show HN: Convert JSON Schema to SQL DDL
+  - https://github.com/VasilVelikov00/json-schema-to-sql
+  - https://news.ycombinator.com/item?id=43999439
 - Getting AI to write good SQL
   - https://cloud.google.com/blog/products/databases/techniques-for-improving-text-to-sql
   - https://news.ycombinator.com/item?id=44009848
