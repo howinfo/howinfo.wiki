@@ -1,3 +1,8 @@
+## Really Really Simple "Pure CSS" Squircles
+
+- https://gist.github.com/pouyakary/136fafc75a14abd867e0100856add5a0
+- https://news.ycombinator.com/item?id=44010308
+
 ## The <select> element can now be customized with CSS
 
 - https://developer.chrome.com/blog/a-customizable-select
