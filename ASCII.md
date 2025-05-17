@@ -24,3 +24,8 @@
 - https://daniel.haxx.se/blog/2025/05/16/detecting-malicious-unicode/
 - https://news.ycombinator.com/item?id=44002589
 
+## Malware hidden inside NPM with invisible Unicode and Google Calendar invites
+
+- https://www.youtube.com/watch?v=N8dHa2b-I5A
+- https://news.ycombinator.com/item?id=44013031
+
