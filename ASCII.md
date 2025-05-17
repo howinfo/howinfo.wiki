@@ -18,3 +18,9 @@
 ## UNSCII
 
 - http://viznut.fi/unscii/
+
+## Detecting Malicious Unicode
+
+- https://daniel.haxx.se/blog/2025/05/16/detecting-malicious-unicode/
+- https://news.ycombinator.com/item?id=44002589
+
