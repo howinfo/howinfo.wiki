@@ -1,3 +1,8 @@
+## Common MVP mistakes: How to build smart without overbuilding
+
+- https://www.erlang-solutions.com/blog/common-mvp-mistakes-how-to-build-smart-without-overbuilding/
+- https://news.ycombinator.com/item?id=43971754
+
 ## Working on complex systems: What I learned working at Google
 
 - https://www.thecoder.cafe/p/complex-systems
