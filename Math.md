@@ -1,3 +1,10 @@
-- An open-source Mathematica. This repository contains the Python modules for WL Built-in functions, variables, core primitives, e.g. Symbol, a parser to create Expressions, and an evaluator to execute them.
+## New 'Superdiffusion' Proof Probes the Mysterious Math of Turbulence
+
+- https://www.quantamagazine.org/new-superdiffusion-proof-probes-the-mysterious-math-of-turbulence-20250516/
+- https://news.ycombinator.com/item?id=44007714
+
+## Mathics3 - An open-source Mathematica
+
+-  This repository contains the Python modules for WL Built-in functions, variables, core primitives, e.g. Symbol, a parser to create Expressions, and an evaluator to execute them.
   - https://github.com/Mathics3/mathics-core
   - https://news.ycombinator.com/item?id=42349375
