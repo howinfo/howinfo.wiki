@@ -4,6 +4,12 @@
 
 [Sandbox](Sandbox)
 
+## Coinbase says hackers bribed staff to steal customer data, demanding $20M ransom
+
+- https://www.cnbc.com/2025/05/15/coinbase-says-hackers-bribed-staff-to-steal-customer-data-and-are-demanding-20-million-ransom.html
+- https://news.ycombinator.com/item?id=43996307
+- https://www.youtube.com/watch?v=iToiiiV1OOg
+
 ## CPU ransomware can "bypass every traditional technology we have out there"
 
 - https://www.tomshardware.com/pc-components/cpus/worlds-first-cpu-level-ransomware-can-bypass-every-freaking-traditional-technology-we-have-out-there-new-firmware-based-attacks-could-usher-in-new-era-of-unavoidable-ransomware
