@@ -1,3 +1,8 @@
+## Hunting extreme microbes that redefine the limits of life
+
+- https://www.nature.com/articles/d41586-025-01464-7
+- https://news.ycombinator.com/item?id=43991500
+
 ## Better Air Purifiers
 
 - https://www.jefftk.com/p/better-air-purifiers
