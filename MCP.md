@@ -1,3 +1,6 @@
+- Gnosis Evolve MCP for Claude Desktop
+  - https://github.com/kordless/gnosis-evolve/blob/main/README.md
+  - https://news.ycombinator.com/item?id=44015614
 - Introduction to MCP Security
   - https://public.support.unisys.com/framework/publicterms.aspx?returnurl=%2faseries%2fdocs%2fClearPath-MCP-20.0%2f26211060-014%2fWebHelp%2fIntroduction_to_Security_Services%2fSecurity_Overview.htm
   - https://news.ycombinator.com/item?id=44015162
