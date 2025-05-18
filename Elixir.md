@@ -7,10 +7,14 @@
 - https://popcorn.swmansion.com
 - https://news.ycombinator.com/item?id=43997135
 
-## Ash Framework – Model your domain, derive the rest
+## Ash Framework
 
-- https://ash-hq.org
-- https://news.ycombinator.com/item?id=43945477
+- Ash Framework – Model your domain, derive the rest
+  - https://ash-hq.org
+  - https://news.ycombinator.com/item?id=43945477
+- Ash AI: A Comprehensive LLM Toolbox for Ash Framework
+  - https://alembic.com.au/ash-framework
+  - https://news.ycombinator.com/item?id=44014024
 
 ## Ask HN: Why Isn't Elixir More Popular?
 
