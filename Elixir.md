@@ -1,3 +1,12 @@
+[Erlang](Erlang)
+
+[WASM](WASM)
+
+# Popcorn: Run Elixir in WASM
+
+- https://popcorn.swmansion.com
+- https://news.ycombinator.com/item?id=43997135
+
 ## Ash Framework – Model your domain, derive the rest
 
 - https://ash-hq.org
