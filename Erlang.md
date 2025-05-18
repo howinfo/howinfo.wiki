@@ -1,5 +1,7 @@
 [Elixir](Elixir)
 
+[WASM](WASM)
+
 ## Show HN: Visual flow-based programming for Erlang, inspired by Node-RED
 
 - https://github.com/gorenje/erlang-red
