@@ -1,3 +1,8 @@
+## X X^t can be faster
+
+- https://arxiv.org/abs/2505.09814
+- https://news.ycombinator.com/item?id=44006824
+
 ## New 'Superdiffusion' Proof Probes the Mysterious Math of Turbulence
 
 - https://www.quantamagazine.org/new-superdiffusion-proof-probes-the-mysterious-math-of-turbulence-20250516/
