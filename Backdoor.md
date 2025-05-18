@@ -50,7 +50,10 @@
   - India wants backdoors into clouds, email, SaaS, for tax inspectors
     - https://www.theregister.com/2025/03/09/asia_tech_news_roundup/
     - https://news.ycombinator.com/item?id=43490888
-- Switzerland 
+- Switzerland
+  - Proton threatens to quit Switzerland over new surveillance law
+    - https://www.techradar.com/vpn/vpn-privacy-security/we-would-be-less-confidential-than-google-proton-threatens-to-quit-switzerland-over-new-surveillance-law
+    - https://news.ycombinator.com/item?id=44014808
   - Secure encryption and online anonymity are now at risk in Switzerland
     - https://www.techradar.com/vpn/vpn-privacy-security/secure-encryption-and-online-anonymity-are-now-at-risk-in-switzerland-heres-what-you-need-to-know
     - https://news.ycombinator.com/item?id=43501973
