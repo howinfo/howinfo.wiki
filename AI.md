@@ -1,3 +1,8 @@
+## Fixrleak: Fixing Java Resource Leaks with GenAI
+
+- https://www.uber.com/blog/fixrleak-fixing-java-resource-leaks-with-genai/
+- https://news.ycombinator.com/item?id=43977901
+
 ## Beyond Text: On-Demand UI Generation for Better Conversational Experiences
 
 - https://blog.fka.dev/blog/2025-05-16-beyond-text-only-ai-on-demand-ui-generation-for-better-conversational-experiences/
