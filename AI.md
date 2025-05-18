@@ -1,3 +1,8 @@
+## Beyond Text: On-Demand UI Generation for Better Conversational Experiences
+
+- https://blog.fka.dev/blog/2025-05-16-beyond-text-only-ai-on-demand-ui-generation-for-better-conversational-experiences/
+- https://news.ycombinator.com/item?id=44003347
+
 ## Show HN: Muscle-Mem, a behavior cache for AI agents
 
 - https://github.com/pig-dot-dev/muscle-mem
