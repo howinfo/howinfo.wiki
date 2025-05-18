@@ -1,3 +1,8 @@
+## Show HN: Easel – Code multiplayer games like singleplayer
+
+- https://easel.games/about
+- https://news.ycombinator.com/item?id=43982892
+
 ## Show HN: Mouse Escape – A game I made with my dad
 
 - https://www.roadcrosser.com/mouse-escape
