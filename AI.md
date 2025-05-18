@@ -1,3 +1,8 @@
+## AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms
+
+- https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
+- https://news.ycombinator.com/item?id=43985489
+
 ## I verified DeepMind's AlphaEvolve matrix multiplication breakthrough with Claude
 
 - https://github.com/PhialsBasement/AlphaEvolve-MatrixMul-Verification
