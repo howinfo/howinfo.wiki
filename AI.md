@@ -1,3 +1,8 @@
+## Show HN: Muscle-Mem, a behavior cache for AI agents
+
+- https://github.com/pig-dot-dev/muscle-mem
+- https://news.ycombinator.com/item?id=43988381
+
 ## AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms
 
 - https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
