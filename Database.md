@@ -100,6 +100,9 @@
 
 - FerretDB
   - https://github.com/wekan/ferretdb
+- PostgreSQL Lock Conflicts
+  - https://pglocks.org
+  - https://news.ycombinator.com/item?id=44018741
 - The fastest Postgres inserts
   - https://docs.hatchet.run/blog/fastest-postgres-inserts
   - https://news.ycombinator.com/item?id=44005899
