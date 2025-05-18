@@ -51,3 +51,8 @@
   - https://ronblue77.github.io/Retro-Dev-Ronen.github.io/
   - irc.retronode.org 6697, where is over 100 people retro community
   - Freenode IRC `##dos` 
+
+## What were the MS-DOS programs that the moricons.dll icons were intended for?
+
+- https://devblogs.microsoft.com/oldnewthing/20250507-00/?p=111157
+- https://news.ycombinator.com/item?id=43971616
