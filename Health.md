@@ -1,3 +1,8 @@
+## “The Mind in the Wheel” lays out a new foundation for the science of mind
+
+- https://www.experimental-history.com/p/new-paradigm-for-psychology-just
+- https://news.ycombinator.com/item?id=43997932
+
 ## Hunting extreme microbes that redefine the limits of life
 
 - https://www.nature.com/articles/d41586-025-01464-7
