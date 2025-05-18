@@ -54,6 +54,7 @@
   - Proton threatens to quit Switzerland over new surveillance law
     - https://www.techradar.com/vpn/vpn-privacy-security/we-would-be-less-confidential-than-google-proton-threatens-to-quit-switzerland-over-new-surveillance-law
     - https://news.ycombinator.com/item?id=44014808
+      - This law change died in the "Vernehmlassung" which is early in the process. It's dead with opposition from all sides of the political spectrum. It had no chance. https://www.inside-it.ch/vupf-revision-faellt-in-der-vernehmlassung-komplett-durch-20250507
   - Secure encryption and online anonymity are now at risk in Switzerland
     - https://www.techradar.com/vpn/vpn-privacy-security/secure-encryption-and-online-anonymity-are-now-at-risk-in-switzerland-heres-what-you-need-to-know
     - https://news.ycombinator.com/item?id=43501973
