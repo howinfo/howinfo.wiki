@@ -1,3 +1,8 @@
+## LPython: Novel, Fast, Retargetable Python Compiler (2023)
+
+- https://lpython.org/blog/2023/07/lpython-novel-fast-retargetable-python-compiler/
+- https://news.ycombinator.com/item?id=43970953
+
 ## Show HN: Tach – Visualize and untangle your Python codebase
 
 - https://github.com/gauge-sh/tach
