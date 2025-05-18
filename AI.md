@@ -1,3 +1,8 @@
+## Will AI systems perform poorly due to AI-generated material in training data?
+
+- https://cacm.acm.org/news/the-collapse-of-gpt/
+- https://news.ycombinator.com/item?id=44010705
+
 ## Fixrleak: Fixing Java Resource Leaks with GenAI
 
 - https://www.uber.com/blog/fixrleak-fixing-java-resource-leaks-with-genai/
