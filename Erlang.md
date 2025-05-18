@@ -1,13 +1,3 @@
-## Membrane: Media Framework for Elixir
-
-- https://membrane.stream
-- https://news.ycombinator.com/item?id=43945483
-
-## Ash Framework – Model your domain, derive the rest
-
-- https://ash-hq.org
-- https://news.ycombinator.com/item?id=43945477
-
 ## Show HN: Visual flow-based programming for Erlang, inspired by Node-RED
 
 - https://github.com/gorenje/erlang-red
@@ -26,10 +16,6 @@
 ## Erlang in Anger
 
 - https://www.erlang-in-anger.com
-
-## Ask HN: Why Isn't Elixir More Popular?
-
-- https://news.ycombinator.com/item?id=41792304
 
 ## Gleam: A Basic Introduction
 
