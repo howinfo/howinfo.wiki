@@ -1,3 +1,8 @@
+## I verified DeepMind's AlphaEvolve matrix multiplication breakthrough with Claude
+
+- https://github.com/PhialsBasement/AlphaEvolve-MatrixMul-Verification
+- https://news.ycombinator.com/item?id=44014661
+
 ## Windsurf SWE-1: Our First Frontier Models
 
 - https://windsurf.com/blog/windsurf-wave-9-swe-1
