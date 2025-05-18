@@ -1,3 +1,9 @@
+## A kernel developer plays with Home Assistant
+
+- Part 1: https://lwn.net/SubscriberLink/1017720/7155ecb9602e9ef2/
+- Part 2: https://lwn.net/SubscriberLink/1017945/93d12d28178b372e/
+- https://news.ycombinator.com/item?id=44011381
+
 ## Dutch ingenuity: A brainless soft robot running on air
 
 - https://arstechnica.com/science/2025/05/dutch-scientists-built-a-brainless-soft-robot-that-runs-on-air/
