@@ -1,3 +1,7 @@
+[Erlang](Erlang)
+
+[Elixir](Elixir)
+
 ## Why I Use WebAssembly
 
 - https://nasso.dev/blog/why-i-use-wasm
