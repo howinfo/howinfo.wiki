@@ -1,3 +1,8 @@
+## LLMs get lost in multi-turn conversation
+
+- https://arxiv.org/abs/2505.06120
+- https://news.ycombinator.com/item?id=43991256
+
 ## Will AI systems perform poorly due to AI-generated material in training data?
 
 - https://cacm.acm.org/news/the-collapse-of-gpt/
