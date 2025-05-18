@@ -1,3 +1,8 @@
+## Windsurf SWE-1: Our First Frontier Models
+
+- https://windsurf.com/blog/windsurf-wave-9-swe-1
+- https://news.ycombinator.com/item?id=43998049
+
 ## Show HN: Heygem AI – An Open Source, Free Alternative to Heygen AI
 
 - https://github.com/duixcom/Duix.Heygem/blob/main/README.md
