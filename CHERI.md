@@ -1,3 +1,8 @@
+## CHERIoT: The Last Ten Years
+
+- https://cheriot.org/cheri/history/2025/05/16/last-ten-years.html
+- https://news.ycombinator.com/item?id=44014011
+
 ## How to talk to your parents about CHERI hardware memory safety
 
 For CHERI, there is some hardware that has those hardware security features, and possibility to run some CRERI compatible operating system at Qemu.
