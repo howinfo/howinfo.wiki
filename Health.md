@@ -1,3 +1,8 @@
+## Baby is healed with first personalized gene-editing treatment
+
+- https://www.nytimes.com/2025/05/15/health/gene-editing-personalized-rare-disorders.html
+- https://news.ycombinator.com/item?id=43997636
+
 ## “The Mind in the Wheel” lays out a new foundation for the science of mind
 
 - https://www.experimental-history.com/p/new-paradigm-for-psychology-just
