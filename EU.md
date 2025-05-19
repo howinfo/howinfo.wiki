@@ -3,6 +3,16 @@
 - https://www.goeuropean.org
 - https://www.youtube.com/watch?v=tRhg9qKux88
 
+## Microsoft's ICC blockade: digital dependence comes at a cost
+
+- https://www.techzine.eu/news/privacy-compliance/131536/microsofts-icc-blockade-digital-dependence-comes-at-a-cost/
+- https://news.ycombinator.com/item?id=44032717
+
+## European Investment Bank to inject €70B in European tech
+
+- https://ioplus.nl/en/posts/european-investment-bank-to-inject-70-billion-in-european-tech
+- https://news.ycombinator.com/item?id=44031297
+
 ## Open Web Search EU
 
 - https://openwebsearch.eu
