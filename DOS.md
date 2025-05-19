@@ -1,5 +1,8 @@
 ## Microsoft Open Source
 
+- Windows Subsystem for Linux
+  - https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/
+  - https://news.ycombinator.com/item?id=44031385
 - 3D Movie Maker
   - https://github.com/microsoft/Microsoft-3D-Movie-Maker
   - https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie
