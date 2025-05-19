@@ -1,3 +1,8 @@
+## 'Significant amount' of private data stolen in UK Legal Aid hack
+
+- https://www.bbc.co.uk/news/articles/cgr5g4pv2l0o
+- https://news.ycombinator.com/item?id=44028587
+
 ## Privacy Is Also Protecting the Data of Others
 
 - https://www.privacyguides.org/articles/2025/03/10/the-privacy-of-others/
