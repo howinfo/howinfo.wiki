@@ -1,5 +1,8 @@
 ## Microsoft Open Source
 
+- Edit
+  - https://devblogs.microsoft.com/commandline/edit-is-now-open-source/
+  - https://news.ycombinator.com/item?id=44031529
 - Windows Subsystem for Linux
   - https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/
   - https://news.ycombinator.com/item?id=44031385
