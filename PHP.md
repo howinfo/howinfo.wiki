@@ -1,3 +1,8 @@
+## Show HN: I reinvented PHP in TypeScript (demo) 
+
+- https://github.com/vseplet/morph
+- https://news.ycombinator.com/item?id=43996422
+
 ## FrankenPHP
 
 - Give your PHP apps superpowers with FrankenPHP - Kévin Dunglas: https://www.youtube.com/watch?v=nuxI6MSEMEg
