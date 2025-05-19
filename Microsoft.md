@@ -1,5 +1,8 @@
 ## Microsoft Open Source
 
+- Copilot
+  - https://code.visualstudio.com/blogs/2025/05/19/openSourceAIEditor
+  - https://news.ycombinator.com/item?id=44031344
 - Edit
   - https://devblogs.microsoft.com/commandline/edit-is-now-open-source/
   - https://news.ycombinator.com/item?id=44031529
