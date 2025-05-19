@@ -1,0 +1,23 @@
+## GitHub Copilot Coding Agent
+
+- https://github.blog/changelog/2025-05-19-github-copilot-coding-agent-in-public-preview/
+- https://news.ycombinator.com/item?id=44031432
+
+## GitHub Models API now available
+
+- https://github.blog/changelog/2025-05-15-github-models-api-now-available/
+- https://news.ycombinator.com/item?id=44011997
+
+## Run your GitHub Actions locally
+
+- https://github.com/nektos/act
+- https://news.ycombinator.com/item?id=44003184
+
+## Ask HN: Did GitHub UI become unbearably slow?
+
+- https://news.ycombinator.com/item?id=43961329
+
+## GitHub trick to find the commit that deleted a file
+
+- https://devblogs.microsoft.com/oldnewthing/20240909-00/?p=110234
+
