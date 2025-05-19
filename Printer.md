@@ -1,3 +1,8 @@
+## ClawPDF – Open-Source Virtual/Network PDF Printer with OCR and Image Support 
+
+- https://github.com/clawsoftware/clawPDF
+- https://news.ycombinator.com/item?id=44029142
+
 ## HP
 
 - HP avoids monetary damages over printers in class-action settlement
