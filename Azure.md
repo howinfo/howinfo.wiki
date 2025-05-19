@@ -1,5 +1,10 @@
 Note: These links about Azure are from news about opinions of someone else. These are not opinions of maintainer of this news wiki.
 
+## xAI's Grok 3 comes to Microsoft Azure
+
+- https://techcrunch.com/2025/05/19/xais-grok-3-comes-to-microsoft-azure/
+- https://news.ycombinator.com/item?id=44031387
+
 ## 400 reasons to not use Microsoft Azure
 
 - https://azsh.it
