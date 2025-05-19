@@ -1,22 +1,3 @@
-## Microsoft Open Source
-
-- Edit
-  - https://devblogs.microsoft.com/commandline/edit-is-now-open-source/
-  - https://news.ycombinator.com/item?id=44031529
-- Windows Subsystem for Linux
-  - https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/
-  - https://news.ycombinator.com/item?id=44031385
-- 3D Movie Maker
-  - https://github.com/microsoft/Microsoft-3D-Movie-Maker
-  - https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie
-  - https://web.archive.org/web/20220504043113/https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie?s=r
-- MS-DOS
-  - https://github.com/Microsoft/MS-DOS
-- WinFile
-  - https://github.com/Microsoft/winfile
-- GW-Basic
-  -  https://github.com/microsoft/GW-BASIC
-
 ## Created Outside of Microsoft
 
 - DOS
