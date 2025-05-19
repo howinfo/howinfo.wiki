@@ -1,3 +1,8 @@
+## Show HN: Vaev – A browser engine built from scratch (It renders google.com)
+
+- https://github.com/skift-org/vaev
+- https://news.ycombinator.com/item?id=44023144
+
 ## Don't guess my language
 
 - https://vitonsky.net/blog/2025/05/17/language-detection/
