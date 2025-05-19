@@ -1,3 +1,8 @@
+## K-Scale Labs: Open-source humanoid robots, built for developers
+
+- https://www.kscale.dev
+- https://news.ycombinator.com/item?id=44023680
+
 ## A kernel developer plays with Home Assistant
 
 - Part 1: https://lwn.net/SubscriberLink/1017720/7155ecb9602e9ef2/
