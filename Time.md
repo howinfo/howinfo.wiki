@@ -1,3 +1,8 @@
+## Show HN: Python Simulator of David Deutsch’s “Constructor Theory of Time”
+
+- https://github.com/gvelesandro/constructor-theory-simulator
+- https://news.ycombinator.com/item?id=44024055
+
 ## A leap year check in three instructions
 
 - https://hueffner.de/falk/blog/a-leap-year-check-in-three-instructions.html
