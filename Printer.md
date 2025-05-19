@@ -1,5 +1,3 @@
-[HP](HP)
-
 ## HP
 
 - HP avoids monetary damages over printers in class-action settlement
