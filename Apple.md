@@ -6,6 +6,10 @@
 
 [Swift](Swift)
 
+## Kelp – simple replacement for homebrew on macOS
+
+- https://news.ycombinator.com/item?id=44030560
+
 ## Show HN: Lumier – Run macOS VMs in a Docker
 
 - https://github.com/trycua/cua/tree/main/libs/lumier
