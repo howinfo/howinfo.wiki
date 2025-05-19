@@ -1,3 +1,8 @@
+## Diffusion Models Explained Simply
+
+- https://www.seangoedecke.com/diffusion-models-explained/
+- https://news.ycombinator.com/item?id=44029435
+
 ## Show HN: Cogitator – A Python Toolkit for Chain-of-Thought Prompting 
 
 - https://github.com/habedi/cogitator
