@@ -1,3 +1,9 @@
+## Show HN: Open-Source AlphaEvolve Clone Using GPT-4.1 and Genetic Programming
+
+- https://saipraneeth.in/ml/building-evolve
+- https://github.com/think-a-tron/evolve
+- https://news.ycombinator.com/item?id=44028640
+
 ## Diffusion Models Explained Simply
 
 - https://www.seangoedecke.com/diffusion-models-explained/
