@@ -2,6 +2,11 @@
 
 https://github.com/JohnBlood/awesome-basic
 
+## Craft Basic (Windows 95 and up)
+
+- https://www.lucidapogee.com/?page=craftbasic
+- https://news.ycombinator.com/item?id=44020019
+
 ## FastBasic
 
 It’s a basic dialect that is compilable to binary, and has ports for Atari 8-bit, linux, windows, and mac, including a cross-compiler for the lot. It even supports the [FujiNet](FujiNet)!
