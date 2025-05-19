@@ -1,3 +1,8 @@
+## SDB Scans the Ruby Stack Without the GVL
+
+- https://github.com/yfractal/blog/blob/master/blog/2025-01-15-non-blocking-stack-profiler.md
+- https://news.ycombinator.com/item?id=44030696
+
 ## Ruby 3.5 Feature: Namespace on read
 
 - https://bugs.ruby-lang.org/issues/21311
