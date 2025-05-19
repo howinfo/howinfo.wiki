@@ -1,3 +1,8 @@
+## Ditching Obsidian and building my own
+
+- https://amberwilliams.io/blogs/building-my-own-pkms
+- https://news.ycombinator.com/item?id=44022448
+
 ## JustDo
 
 - Announcing the JustDo SDK challenge - $5,000 in prizes moneybag
