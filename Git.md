@@ -1,16 +1,4 @@
-## GitHub Models API now available
 
-- https://github.blog/changelog/2025-05-15-github-models-api-now-available/
-- https://news.ycombinator.com/item?id=44011997
-
-## Run your GitHub Actions locally
-
-- https://github.com/nektos/act
-- https://news.ycombinator.com/item?id=44003184
-
-## Ask HN: Did GitHub UI become unbearably slow?
-
-- https://news.ycombinator.com/item?id=43961329
 
 ## Gitea
 
@@ -36,10 +24,6 @@
 
 - https://mergiraf.org
 - https://news.ycombinator.com/item?id=42093756
-
-## GitHub trick to find the commit that deleted a file
-
-- https://devblogs.microsoft.com/oldnewthing/20240909-00/?p=110234
 
 ## Libgit2: Past, present, and future – Edward Thomson – GitMerge 2024
 
