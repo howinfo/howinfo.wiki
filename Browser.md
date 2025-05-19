@@ -1,3 +1,13 @@
+## Don't guess my language
+
+- https://vitonsky.net/blog/2025/05/17/language-detection/
+- https://news.ycombinator.com/item?id=44028153
+- You Already Have the Right Tool
+  - Every browser sends an Accept-Language header. It tells you what language the user prefers, not based on location, not based on IP, based on their OS or browser config. And yes, users can tweak it if they care enough.
+  - It looks like this: `Accept-Language: en-US,en;q=0.9,de;q=0.8`
+  - That’s your signal, use it. It’s accurate, it’s free, it’s already there, no licensing, no guesswork, no maintenance.
+  - You don’t override screen resolution or color scheme with your own guess — so why do it with language?
+
 ## Could SSL.com's Latest Vulnerability Lead to Browser Distrust?
 
 - https://trackssl.com/could-ssl-coms-latest-vulnerability-lead-to-browser-distrust/
