@@ -1,3 +1,8 @@
+## Show HN: Cogitator – A Python Toolkit for Chain-of-Thought Prompting 
+
+- https://github.com/habedi/cogitator
+- https://news.ycombinator.com/item?id=43996515
+
 ## LLMs get lost in multi-turn conversation
 
 - https://arxiv.org/abs/2505.06120
