@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Malware Attack and Counterattack
+
+- https://www.antoineschmitt.com/malware-attack-and-counterattack/
+- https://news.ycombinator.com/item?id=44030932
+
 ## Coinbase says hackers bribed staff to steal customer data, demanding $20M ransom
 
 - https://www.cnbc.com/2025/05/15/coinbase-says-hackers-bribed-staff-to-steal-customer-data-and-are-demanding-20-million-ransom.html
