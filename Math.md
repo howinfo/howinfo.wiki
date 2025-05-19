@@ -1,3 +1,8 @@
+## What does the end of mathematics look like?
+
+- https://www.awanderingmind.blog/posts/2025-05-18-what-does-the-end-of-mathematics-look-like.html
+- https://news.ycombinator.com/item?id=44027379
+
 ## X X^t can be faster
 
 - https://arxiv.org/abs/2505.09814
