@@ -1,6 +1,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Show HN: A MCP server to evaluate Python code in WASM VM using RustPython 
+  - https://github.com/tuananh/hyper-mcp/tree/main/examples/plugins/eval-py
+  - https://news.ycombinator.com/item?id=44014323
 - Terraform MCP Server
   - https://github.com/hashicorp/terraform-mcp-server
   - https://news.ycombinator.com/item?id=44035770
