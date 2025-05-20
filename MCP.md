@@ -1,6 +1,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Terraform MCP Server
+  - https://github.com/hashicorp/terraform-mcp-server
+  - https://news.ycombinator.com/item?id=44035770
 - Gnosis Evolve MCP for Claude Desktop
   - https://github.com/kordless/gnosis-evolve/blob/main/README.md
   - https://news.ycombinator.com/item?id=44015614
