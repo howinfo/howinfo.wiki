@@ -1,3 +1,8 @@
+## PHP Core Security Audit Results
+
+- https://thephp.foundation/blog/2025/04/10/php-core-security-audit-results/
+- https://news.ycombinator.com/item?id=43645315
+
 ## Show HN: I reinvented PHP in TypeScript (demo) 
 
 - https://github.com/vseplet/morph
