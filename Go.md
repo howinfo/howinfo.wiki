@@ -1,5 +1,10 @@
 Also see: [Email](Email)
 
+## Go Cryptography Security Audit
+
+- https://go.dev/blog/tob-crypto-audit
+- https://news.ycombinator.com/item?id=44032115
+
 ## Show HN: SafeHaven – A Minimal VPN Implementation in Go
 
 - https://github.com/kwakubiney/safehaven
