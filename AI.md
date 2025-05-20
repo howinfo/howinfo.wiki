@@ -1,3 +1,13 @@
+## Why I stopped using AI code editors
+
+- https://lucianonooijen.com/blog/why-i-stopped-using-ai-code-editors/
+- https://news.ycombinator.com/item?id=43565438
+
+## Opinion: How to pull your family members out of the information rabbit hole
+
+- https://www.statepress.com/article/2025/05/opinion-misinformation-rabbit-hole-saving
+- https://news.ycombinator.com/item?id=44033933
+
 ## Show HN: Open-Source AlphaEvolve Clone Using GPT-4.1 and Genetic Programming
 
 - https://saipraneeth.in/ml/building-evolve
