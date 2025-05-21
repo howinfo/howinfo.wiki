@@ -17,6 +17,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## NEW Next Gen Amiga Computer for 2025 - Mirari Announcement - MorphOS AmigaOS Linux - PowerPC
+
+- https://www.youtube.com/watch?v=0xOxPA4QPlI
+- Development progress of new Amiga computer 
+
 ## MorphOS at Qemu
 
 - This is using MorphOS trial version, that only works at 30 minutes, then it will slow down.
