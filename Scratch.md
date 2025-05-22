@@ -1,3 +1,8 @@
+## Show HN: Goboscript, text-based programming language, compiles to Scratch
+
+- https://github.com/aspizu/goboscript
+- https://news.ycombinator.com/item?id=44026799
+
 ## City simulator I made in Scratch
 
 - https://scratch.mit.edu/projects/1061728417/
