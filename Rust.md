@@ -1,3 +1,8 @@
+## Roto: A Compiled Scripting Language for Rust
+
+- https://blog.nlnetlabs.nl/introducing-roto-a-compiled-scripting-language-for-rust/
+- https://news.ycombinator.com/item?id=44050222
+
 ## A Rust API Inspired by Python, Powered by Serde
 
 - https://ohadravid.github.io/posts/2025-05-serde-reflect/
