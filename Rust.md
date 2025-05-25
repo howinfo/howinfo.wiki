@@ -105,6 +105,10 @@
 
 ## Remote Desktop
 
+- - RustDesk
+  - https://rustdesk.com
+  - https://github.com/rustdesk/rustdesk
+  - https://github.com/rustdesk/rustdesk-server
 - IronRDP: a Rust implementation of Microsoft's RDP protocol
   - https://github.com/Devolutions/IronRDP
   - https://news.ycombinator.com/item?id=43436894
