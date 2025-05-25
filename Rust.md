@@ -1,7 +1,8 @@
 ## Microsoft Creates MS-DOS EDIT.COM Clone in Rust
 
-- https://lunduke.locals.com/upost/6960949/microsoft-creates-ms-dos-edit-com-clone-in-rust
+- https://devblogs.microsoft.com/commandline/edit-is-now-open-source/
 - https://github.com/microsoft/edit
+- https://lunduke.locals.com/upost/6960949/microsoft-creates-ms-dos-edit-com-clone-in-rust
 
 ## Roto: A Compiled Scripting Language for Rust
 
