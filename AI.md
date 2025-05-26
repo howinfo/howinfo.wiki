@@ -1,3 +1,8 @@
+## How Does Claude 4 Think? – Sholto Douglas and Trenton Bricken
+
+- https://www.dwarkesh.com/p/sholto-trenton-2
+- https://news.ycombinator.com/item?id=44070324
+
 ## Trying to teach in the age of the AI homework machine
 
 - https://www.solarshades.club/p/dispatch-from-the-trenches-of-the
