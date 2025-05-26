@@ -1,3 +1,8 @@
+## Stopping AI scrapers from taking down my server
+
+- https://jade.ellis.link/blog/2025/05/18/actually-stopping-forgejo-ai-scraping
+- https://news.ycombinator.com/item?id=44095611
+
 ## Show HN: OmniTools – Self-Hosted Open-Source Swiss Army Knife for Everyday Tasks (omnitools.app)
 
 - https://omnitools.app/
