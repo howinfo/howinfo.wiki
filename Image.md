@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Show HN: Open-source protein and ligand viewer
+
+- https://github.com/David-OConnor/daedalus
+- https://news.ycombinator.com/item?id=44072929
+
 ## The latest image to text and OCR technology
 
 - https://vheer.com/image-to-text
