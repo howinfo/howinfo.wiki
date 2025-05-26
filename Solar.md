@@ -1,3 +1,8 @@
+## 'Strange metals' point to a whole new way to understand electricity
+
+- https://www.science.org/content/article/strange-metals-point-whole-new-way-understand-electricity
+- https://news.ycombinator.com/item?id=44074211
+
 ## DIY solar launches in US – no installers or permits needed
 
 - https://www.zdnet.com/home-and-office/energy/ecoflows-new-backyard-solar-energy-system-starts-at-599-no-installation-crews-or-permits-needed/
