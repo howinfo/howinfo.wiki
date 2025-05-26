@@ -1,3 +1,8 @@
+## Linux 6.15 Released With Continued Rust Integration, Bcachefs Stabilizing
+
+- https://www.phoronix.com/news/Linux-6.15-Released
+- https://news.ycombinator.com/item?id=44097301
+
 ## Microsoft Creates MS-DOS EDIT.COM Clone in Rust
 
 - https://devblogs.microsoft.com/commandline/edit-is-now-open-source/
