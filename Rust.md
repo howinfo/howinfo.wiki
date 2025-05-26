@@ -1,3 +1,8 @@
+## Ruffle – open-source Flash player
+
+- https://ruffle.rs
+- https://news.ycombinator.com/item?id=44093204
+
 ## Demoting i686-PC-windows-gnu to Tier 2
 
 - https://blog.rust-lang.org/2025/05/26/demoting-i686-pc-windows-gnu/
