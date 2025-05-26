@@ -1,3 +1,8 @@
+## Show HN: Defuddle, an HTML-to-Markdown alternative to Readability
+
+- https://github.com/kepano/defuddle
+- https://news.ycombinator.com/item?id=44067409
+
 ## Fast, Simple and Open Firebase Alternative: TrailBase
 
 - https://github.com/trailbaseio/trailbase/releases
