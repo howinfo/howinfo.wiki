@@ -55,6 +55,10 @@
   - India wants backdoors into clouds, email, SaaS, for tax inspectors
     - https://www.theregister.com/2025/03/09/asia_tech_news_roundup/
     - https://news.ycombinator.com/item?id=43490888
+- Spain
+  - Cloudflare CEO: Football piracy blocks will claim lives
+    - https://torrentfreak.com/cloudflare-ceo-football-piracy-blocks-will-claim-lives-i-pray-no-one-dies-250526/
+    - https://news.ycombinator.com/item?id=44098273
 - Switzerland
   - Proton threatens to quit Switzerland over new surveillance law
     - https://www.techradar.com/vpn/vpn-privacy-security/we-would-be-less-confidential-than-google-proton-threatens-to-quit-switzerland-over-new-surveillance-law
