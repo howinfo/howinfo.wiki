@@ -72,6 +72,9 @@
     - https://www.techradar.com/vpn/vpn-privacy-security/secure-encryption-and-online-anonymity-are-now-at-risk-in-switzerland-heres-what-you-need-to-know
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - Live facial recognition cameras may become 'commonplace' as police use soars
+    - https://www.theguardian.com/technology/2025/may/24/police-live-facial-recognition-cameras-england-and-wales
+    - https://news.ycombinator.com/item?id=44082326
   - Britain's police are restricting speech in worrying ways
     - https://www.economist.com/britain/2025/05/15/britains-police-are-restricting-speech-in-worrying-ways
     - https://news.ycombinator.com/item?id=44100552
