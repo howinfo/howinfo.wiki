@@ -92,6 +92,8 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - Cops are using AI to spy on you
+    - https://www.youtube.com/watch?v=Md3LLIaUD10
   - "The US government has the ability to access many politicians' emails in Europe"
     - https://www.republik.ch/2025/03/31/die-us-regierung-hat-die-moeglichkeit-auf-viele-politikermails-in-europa-zuzugreifen
     - https://news.ycombinator.com/item?id=43531742
