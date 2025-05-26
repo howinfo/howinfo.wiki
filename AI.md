@@ -1,3 +1,8 @@
+## AI Makes Bad Managers
+
+- https://staysaasy.com/management/2025/05/26/AI-management.html
+- https://news.ycombinator.com/item?id=44099341
+
 ## Why I stopped using AI code editors
 
 - https://lucianonooijen.com/blog/why-i-stopped-using-ai-code-editors/
