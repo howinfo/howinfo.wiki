@@ -1,3 +1,8 @@
+## Ten years of JSON Web Token and preparing for the future
+
+- https://self-issued.info/?p=2708
+- https://news.ycombinator.com/item?id=44092102
+
 ## The OAuth 2.1 Authorization Framework
 
 - https://www.ietf.org/archive/id/draft-ietf-oauth-v2-1-12.html
