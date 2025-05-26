@@ -1,3 +1,8 @@
+## Fast, Simple and Open Firebase Alternative: TrailBase
+
+- https://github.com/trailbaseio/trailbase/releases
+- https://news.ycombinator.com/item?id=44087687
+
 ## Git Branching style for data
 
 - Dolt
