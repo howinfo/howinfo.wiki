@@ -1,3 +1,8 @@
+## Claude 4 and GitHub MCP will leak your private GitHub repositories
+
+- https://twitter.com/lbeurerkellner/status/1926991491735429514
+- https://news.ycombinator.com/item?id=44100082
+
 ## GitHub Copilot Coding Agent
 
 - https://github.blog/changelog/2025-05-19-github-copilot-coding-agent-in-public-preview/
