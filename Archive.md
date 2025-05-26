@@ -7,6 +7,7 @@
 ## Audio Book Manager
 
 - https://github.com/rmcracjab/Libation
+- https://lunduke.locals.com/post/6961712/libation-liberate-your-audiobooks-omg-this-is-awesome-a-non-tech-friend-of-mine-just-sent-m
 
 ## Show HN: TheorIA – An Open Curated Physics Dataset (Equations,Explanations,JSON)
 
