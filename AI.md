@@ -1,3 +1,8 @@
+## Trying to teach in the age of the AI homework machine
+
+- https://www.solarshades.club/p/dispatch-from-the-trenches-of-the
+- https://news.ycombinator.com/item?id=44100677
+
 ## Ask HN: Anyone struggling to get value out of coding LLMs?
 
 - https://news.ycombinator.com/item?id=44095189
