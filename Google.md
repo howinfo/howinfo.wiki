@@ -1,3 +1,8 @@
+## TorrentFreak is wrong about Google DNS notification
+
+- https://write.as/bortzmeyer/no-torrentfreak-what-you-write-about-google-public-dns-is-not-true
+- https://news.ycombinator.com/item?id=44095549
+
 ## Google is burying the web alive
 
 - https://nymag.com/intelligencer/article/google-ai-mode-search-results-bury-the-web.html
