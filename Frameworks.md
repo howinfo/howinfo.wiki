@@ -1,3 +1,8 @@
+## Show HN: DaedalOS – Desktop Environment in the Browser
+
+- https://github.com/DustinBrett/daedalOS
+- https://news.ycombinator.com/item?id=44088777
+
 ## Dependency injection frameworks add confusion
 
 - http://rednafi.com/go/di_frameworks_bleh/
