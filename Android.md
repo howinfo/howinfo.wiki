@@ -1,3 +1,8 @@
+## Google shows off Android XR smart glasses with in-lens display
+
+- https://www.macrumors.com/2025/05/20/google-android-xr-smart-glasses/
+- https://news.ycombinator.com/item?id=44050178
+
 ## Material 3 Expressive
 
 - https://design.google/library/expressive-material-design-google-research
@@ -41,10 +46,6 @@
 
 - https://www.androidcentral.com/phones/google-pixel-4as-old-firmware-is-gone-trapping-users-on-the-buggy-battery-update
 - https://news.ycombinator.com/item?id=42865619
-
-## Android XR
-
-- Some new stuff coming
 
 ## Multiplatform
 
