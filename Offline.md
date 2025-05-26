@@ -1,3 +1,7 @@
+## iPhone Face, The Personal Style Crisis, & The Digital Divide
+
+- https://www.youtube.com/watch?v=pihwP2il7ZA
+
 ## Show HN: Offline SOS signaling+recovery app for disasters/wars
 
 - https://github.com/nizarmah/igatha
