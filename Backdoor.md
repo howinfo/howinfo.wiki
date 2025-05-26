@@ -4,6 +4,10 @@
 
 [Sideloading](Sideloading)
 
+## Openai user privacy nuked in court
+
+- https://www.youtube.com/watch?v=Fkb6O_TaL-g
+
 ## Data breach exposes 184M passwords for Google,Microsoft,Facebook
 
 - https://www.zdnet.com/article/massive-data-breach-exposes-184-million-passwords-for-google-microsoft-facebook-and-more/
