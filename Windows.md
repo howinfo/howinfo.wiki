@@ -1,3 +1,8 @@
+## Show HN: A Tiling Window Manager for Windows, Written in Janet
+
+- https://agent-kilo.github.io/jwno/
+- https://news.ycombinator.com/item?id=44042490
+
 ## Win98-quickinstall: A framework and installer to quickly install Windows 98
 
 - https://github.com/oerg866/win98-quickinstall
