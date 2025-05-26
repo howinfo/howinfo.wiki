@@ -1,3 +1,8 @@
+## Now you can watch the Internet Archive preserve documents in real time
+
+- https://www.theverge.com/news/672682/internet-archive-microfiche-lo-fi-beats-channel
+- https://news.ycombinator.com/item?id=44072137
+
 ## Open Source Society University – Path to a free self-taught education in CS
 
 - https://github.com/ossu/computer-science
