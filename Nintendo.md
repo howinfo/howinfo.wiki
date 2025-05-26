@@ -1,3 +1,8 @@
+## WavePhoenix – open-source implementation of the Nintendo WaveBird protocol
+
+- https://github.com/loopj/wavephoenix
+- https://news.ycombinator.com/item?id=44098442
+
 ## Palette lighting tricks on the Nintendo 64
 
 - https://30fps.net/pages/palette-lighting-tricks-n64/
