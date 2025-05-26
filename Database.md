@@ -66,12 +66,18 @@
 - Show HN: Desktop app displaying files on a 2D canvas
   - https://limandoc.com/
   - https://news.ycombinator.com/item?id=41878836
-- JSON Patch
-  - https://zuplo.com/blog/2024/10/10/unlocking-the-power-of-json-patch
-  - https://news.ycombinator.com/item?id=41871850
 - Show HN: Vortex – a high-performance columnar file format
   - https://github.com/spiraldb/vortex
   - https://news.ycombinator.com/item?id=41839773
+
+## JSON
+
+- Loading Pydantic models from JSON without running out of memory
+  - https://pythonspeed.com/articles/pydantic-json-memory/
+  - https://news.ycombinator.com/item?id=44064875
+- JSON Patch
+  - https://zuplo.com/blog/2024/10/10/unlocking-the-power-of-json-patch
+  - https://news.ycombinator.com/item?id=41871850
 
 ## SpacetimeDB
 
