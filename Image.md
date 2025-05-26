@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## The latest image to text and OCR technology
+
+- https://vheer.com/image-to-text
+- https://news.ycombinator.com/item?id=44092721
+
 ## React Photo Studio
 
 - https://github.com/chase-manning/react-photo-studio
