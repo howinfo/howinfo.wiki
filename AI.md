@@ -1,3 +1,8 @@
+## Show HN: AI Baby Monitor – local Video-LLM that beeps when safety rules break
+
+- https://github.com/zeenolife/ai-baby-monitor
+- https://news.ycombinator.com/item?id=44051386
+
 ## Ask HN: Building LLM apps? How are you handling user context?
 
 - https://news.ycombinator.com/item?id=44097699
