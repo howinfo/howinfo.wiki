@@ -100,6 +100,9 @@
 
 - FerretDB
   - https://github.com/wekan/ferretdb
+- Postgres IDE in VS Code
+  - https://techcommunity.microsoft.com/blog/adforpostgresql/announcing-a-new-ide-for-postgresql-in-vs-code-from-microsoft/4414648
+  - https://news.ycombinator.com/item?id=44073588
 - PostgreSQL Lock Conflicts
   - https://pglocks.org
   - https://news.ycombinator.com/item?id=44018741
