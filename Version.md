@@ -1,5 +1,10 @@
 # Version Control
 
+## Jjui – A Nice TUI for Jujutsu
+
+- https://github.com/idursun/jjui
+- https://news.ycombinator.com/item?id=44093334
+
 ## JJ Cheat Sheet
 
 - https://justinpombrio.net/2025/02/11/jj-cheat-sheet.html
