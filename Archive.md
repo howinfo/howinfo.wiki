@@ -1,3 +1,8 @@
+## Open Source Society University – Path to a free self-taught education in CS
+
+- https://github.com/ossu/computer-science
+- https://news.ycombinator.com/item?id=44089150
+
 ## Image manager
 
 - https://immich.app
