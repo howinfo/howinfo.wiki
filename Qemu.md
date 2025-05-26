@@ -1,3 +1,8 @@
+## TCP/IP on Windows for Workgroups 3.11 in 2025 under QEMU
+
+- https://www.uninformativ.de/blog/postings/2025-05-25/0/POSTING-en.html
+- https://news.ycombinator.com/item?id=44088806
+
 ## Parallels can run x86 versions of Windows or Linux on Apple Silicon
 
 - https://arstechnica.com/gadgets/2025/01/parallels-desktop-gains-really-slow-support-for-x86-oses-on-apple-silicon/
