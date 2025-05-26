@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## The double standard of webhook security and API security
+
+- https://www.speakeasy.com/blog/webhook-security
+- https://news.ycombinator.com/item?id=44096251
+
 ## Malware Attack and Counterattack
 
 - https://www.antoineschmitt.com/malware-attack-and-counterattack/
