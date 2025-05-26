@@ -1,3 +1,8 @@
+## Sleep apnea pill shows striking success in large clinical trial
+
+- https://www.science.org/content/article/sleep-apnea-pill-shows-striking-success-large-clinical-trial
+- https://news.ycombinator.com/item?id=44095866
+
 ## Baby is healed with first personalized gene-editing treatment
 
 - https://www.nytimes.com/2025/05/15/health/gene-editing-personalized-rare-disorders.html
