@@ -1,3 +1,8 @@
+## CSS Minecraft
+
+- https://benjaminaster.com/css-minecraft/
+- https://news.ycombinator.com/item?id=44100148
+
 ## Really Really Simple "Pure CSS" Squircles
 
 - https://gist.github.com/pouyakary/136fafc75a14abd867e0100856add5a0
