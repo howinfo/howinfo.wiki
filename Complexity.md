@@ -1,3 +1,8 @@
+## The Decline of Usability: Revisited (2023)
+
+- https://datagubbe.se/usab2/
+- https://news.ycombinator.com/item?id=44050066
+
 ## Common MVP mistakes: How to build smart without overbuilding
 
 - https://www.erlang-solutions.com/blog/common-mvp-mistakes-how-to-build-smart-without-overbuilding/
