@@ -1,3 +1,8 @@
+## Writing a Self-Mutating x86_64 C Program (2013)
+
+- https://ephemeral.cx/2013/12/writing-a-self-mutating-x86_64-c-program/
+- https://news.ycombinator.com/item?id=44089106
+
 ## I think about C99 strict aliasing rules
 
 - https://alanwu.space/post/strict-aliasing/
