@@ -1,3 +1,12 @@
+## School
+
+- AI cheating surge pushes schools into chaos
+  - https://www.axios.com/2025/05/26/ai-chatgpt-cheating-college-teachers
+  - https://news.ycombinator.com/item?id=44097090
+- Trying to teach in the age of the AI homework machine
+  - https://www.solarshades.club/p/dispatch-from-the-trenches-of-the
+  - https://news.ycombinator.com/item?id=44100677
+
 ## Show HN: AI Baby Monitor – local Video-LLM that beeps when safety rules break
 
 - https://github.com/zeenolife/ai-baby-monitor
@@ -16,11 +25,6 @@
 
 - https://www.dwarkesh.com/p/sholto-trenton-2
 - https://news.ycombinator.com/item?id=44070324
-
-## Trying to teach in the age of the AI homework machine
-
-- https://www.solarshades.club/p/dispatch-from-the-trenches-of-the
-- https://news.ycombinator.com/item?id=44100677
 
 ## Ask HN: Anyone struggling to get value out of coding LLMs?
 
