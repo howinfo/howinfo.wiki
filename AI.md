@@ -1,3 +1,7 @@
+## Ask HN: Anyone struggling to get value out of coding LLMs?
+
+- https://news.ycombinator.com/item?id=44095189
+
 ## AI Makes Bad Managers
 
 - https://staysaasy.com/management/2025/05/26/AI-management.html
