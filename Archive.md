@@ -1,3 +1,13 @@
+## Image manager
+
+- https://immich.app
+- https://github.com/immich-app/immich
+- https://www.youtube.com/watch?v=BrlOxXzs9Dg
+
+## Audio Book Manager
+
+- https://github.com/rmcracjab/Libation
+
 ## Show HN: TheorIA – An Open Curated Physics Dataset (Equations,Explanations,JSON)
 
 - https://theoria-dataset.github.io/theoria-dataset/
