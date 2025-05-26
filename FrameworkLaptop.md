@@ -12,6 +12,12 @@ https://frame.work
 - https://euroquis.nl/freebsd/2025/03/16/framework.html
 - https://news.ycombinator.com/item?id=43471096
 
+## Other desktops
+
+- 128GB RAM Ryzen AI MAX+, $1699 – Bosman Undercuts All Other Local LLM Mini-PCs
+  - https://www.hardware-corner.net/bosman-m5-local-llm-mini-pc-20250525/
+  - https://news.ycombinator.com/item?id=44088055
+
 ## Framework desktop
 
 - Video
