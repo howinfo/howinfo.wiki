@@ -1,3 +1,8 @@
+## Demoting i686-PC-windows-gnu to Tier 2
+
+- https://blog.rust-lang.org/2025/05/26/demoting-i686-pc-windows-gnu/
+- https://news.ycombinator.com/item?id=44097637
+
 ## Linux 6.15 Released With Continued Rust Integration, Bcachefs Stabilizing
 
 - https://www.phoronix.com/news/Linux-6.15-Released
