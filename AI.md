@@ -1,3 +1,8 @@
+## Claude Code does our releases now
+
+- https://www.aluxian.com/claude-code-does-our-releases-now/
+- https://news.ycombinator.com/item?id=44093675
+
 ## School
 
 - AI cheating surge pushes schools into chaos
