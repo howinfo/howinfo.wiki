@@ -1,6 +1,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- MCP is the coming of Web 2.0 2.0
+  - https://www.anildash.com//2025/05/20/mcp-web20-20/
+  - https://news.ycombinator.com/item?id=44073785
 - Trading with Claude, and writing your own MCP server
   - https://dangelov.com/blog/trading-with-claude/
   - https://news.ycombinator.com/item?id=44061614
