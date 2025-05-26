@@ -1,3 +1,8 @@
+## Contacts let you see in the dark with your eyes closed
+
+- https://scitechdaily.com/from-sci-fi-to-superpower-these-contacts-let-you-see-in-the-dark-with-your-eyes-closed/
+- https://news.ycombinator.com/item?id=44067711
+
 ## Sleep apnea pill shows striking success in large clinical trial
 
 - https://www.science.org/content/article/sleep-apnea-pill-shows-striking-success-large-clinical-trial
