@@ -64,6 +64,9 @@
 
 ## GPU
 
+- Particle Life simulation in browser using WebGPU
+  - https://lisyarus.github.io/blog/posts/particle-life-simulation-in-browser-using-webgpu.html
+  - https://news.ycombinator.com/item?id=44096808
 - LithOS: An Operating System for Efficient Machine Learning on GPUs
   - https://arxiv.org/abs/2504.15465
   - https://news.ycombinator.com/item?id=43970897
