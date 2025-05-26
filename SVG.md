@@ -1,5 +1,11 @@
 [Doom](Doom)
 
+## Glaxnimate – Fast and simple vector graphics editor
+
+- https://glaxnimate.org
+- https://invent.kde.org/graphics/glaxnimate/-/issues
+- https://news.ycombinator.com/item?id=44092472
+
 ## Lottie is an open format for animated vector graphics
 
 - https://lottie.github.io
