@@ -1,3 +1,8 @@
+## Mathpad: A mathematical keypad for students and professionals
+
+- https://github.com/Summa-Cogni/Mathpad
+- https://news.ycombinator.com/item?id=44086830
+
 ## What does the end of mathematics look like?
 
 - https://www.awanderingmind.blog/posts/2025-05-18-what-does-the-end-of-mathematics-look-like.html
