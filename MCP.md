@@ -1,6 +1,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Claude 4 and GitHub MCP will leak your private GitHub repositories
+  - https://twitter.com/lbeurerkellner/status/1926991491735429514
+  - https://news.ycombinator.com/item?id=44100082
 - Show HN: A MCP server to evaluate Python code in WASM VM using RustPython 
   - https://github.com/tuananh/hyper-mcp/tree/main/examples/plugins/eval-py
   - https://news.ycombinator.com/item?id=44014323
