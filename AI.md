@@ -1,3 +1,8 @@
+## At Amazon, some coders say their jobs have begun to resemble warehouse work
+
+- https://www.nytimes.com/2025/05/25/business/amazon-ai-coders.html
+- https://news.ycombinator.com/item?id=44087150
+
 ## How Does Claude 4 Think? – Sholto Douglas and Trenton Bricken
 
 - https://www.dwarkesh.com/p/sholto-trenton-2
