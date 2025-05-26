@@ -1,3 +1,8 @@
+## Dependency injection frameworks add confusion
+
+- http://rednafi.com/go/di_frameworks_bleh/
+- https://news.ycombinator.com/item?id=44086235
+
 ## JavaScript's New Superpower: Explicit Resource Management
 
 - https://v8.dev/features/explicit-resource-management
