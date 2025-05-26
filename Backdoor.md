@@ -58,7 +58,10 @@
   - Secure encryption and online anonymity are now at risk in Switzerland
     - https://www.techradar.com/vpn/vpn-privacy-security/secure-encryption-and-online-anonymity-are-now-at-risk-in-switzerland-heres-what-you-need-to-know
     - https://news.ycombinator.com/item?id=43501973
-- UK, Apple
+- UK
+  - Britain's police are restricting speech in worrying ways
+    - https://www.economist.com/britain/2025/05/15/britains-police-are-restricting-speech-in-worrying-ways
+    - https://news.ycombinator.com/item?id=44100552
   - Pressure grows to hold secret Apple data privacy hearing in public
     - https://www.bbc.com/news/articles/c4g0rr51gn3o
     - https://news.ycombinator.com/item?id=43361381
