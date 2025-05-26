@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## Data breach exposes 184M passwords for Google,Microsoft,Facebook
+
+- https://www.zdnet.com/article/massive-data-breach-exposes-184-million-passwords-for-google-microsoft-facebook-and-more/
+- https://news.ycombinator.com/item?id=44099008
+
 ## Backdoor found in popular ecommerce components
 
 - https://sansec.io/research/license-backdoor
