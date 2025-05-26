@@ -1,3 +1,8 @@
+## Sketchy Calendar
+
+- https://www.inkandswitch.com/ink/notes/sketchy-calendar/
+- https://news.ycombinator.com/item?id=44068204
+
 ## FlyLoop – AI Agent for Scheduling Meetings and Managing Your Calendar
 
 - https://news.ycombinator.com/item?id=43972660
