@@ -1,3 +1,8 @@
+## Quantum Picturalism
+
+- https://quantuminpictures.org
+- https://news.ycombinator.com/item?id=44045617
+
 ## Quantum state engineering, photon statistics at electromagnetic time interfaces
 
 - https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.7.013120
