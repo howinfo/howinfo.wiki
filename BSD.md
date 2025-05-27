@@ -21,6 +21,11 @@
 
 - https://github.com/DiscoverBSD/awesome-bsd
 
+## 20 years of NetBSD code bloat
+
+- http://kristerw.blogspot.com/2016/05/20-years-of-netbsd-code-bloat.html
+- https://news.ycombinator.com/item?id=44085341
+
 ## HardenedBSD Feature Comparison with OpenBSD, FreeBSD, NetBSD
 
 - https://hardenedbsd.org/content/easy-feature-comparison
