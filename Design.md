@@ -15,7 +15,7 @@
 
 ## Google
 
-- Material 3 Expressive Design
+- Material 3 Expressive Design https://m3.material.io
 
 ## Samsung
 
