@@ -167,6 +167,9 @@
 
 ## SQLite
 
+- LumoSQL
+  - https://lumosql.org/src/lumosql/doc/trunk/README.md
+  - https://news.ycombinator.com/item?id=44105619
 - Graft
   - https://sqlsync.dev/posts/stop-syncing-everything/
   - https://github.com/orbitinghail/graft
