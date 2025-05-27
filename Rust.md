@@ -1,3 +1,7 @@
+[CPU](CPU)
+
+[ConfidentialComputing](ConfidentialComputing)
+
 ## Rust Coreutils
 
 - https://github.com/uutils/coreutils/releases
