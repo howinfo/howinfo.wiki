@@ -37,6 +37,9 @@
 
 ## CSV
 
+- Display any CSV file as a searchable, filterable, pretty HTML table
+  - https://github.com/derekeder/csv-to-html-table
+  - https://news.ycombinator.com/item?id=44057612
 - Hierarchical CSV
   - https://github.com/Ericson2314/baccumulation/blob/main/database/hierarchical-csv.md
   - https://news.ycombinator.com/item?id=42890919
