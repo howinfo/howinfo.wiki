@@ -119,6 +119,9 @@
 
 - FerretDB
   - https://github.com/wekan/ferretdb
+- Making Postgres Distributed with FoundationDB
+  - https://fabianlindfors.se/blog/making-postgres-distributed/
+  - https://news.ycombinator.com/item?id=44072738
 - Postgres IDE in VS Code
   - https://techcommunity.microsoft.com/blog/adforpostgresql/announcing-a-new-ide-for-postgresql-in-vs-code-from-microsoft/4414648
   - https://news.ycombinator.com/item?id=44073588
