@@ -1,6 +1,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Clojure MCP
+  - https://github.com/bhauman/clojure-mcp
+  - https://news.ycombinator.com/item?id=44086062
 - From OpenAPI spec to MCP: How we built Xata's MCP server
   - https://xata.io/blog/built-xata-mcp-server
   - https://news.ycombinator.com/item?id=44086456
