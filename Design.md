@@ -15,4 +15,4 @@
 
 ## Samsung
 
-- OneUI 7
+- OneUI 7 at Galaxy S20+
