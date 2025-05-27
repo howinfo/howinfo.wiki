@@ -1,3 +1,8 @@
+## Rust Coreutils
+
+- https://github.com/uutils/coreutils/releases
+- https://news.ycombinator.com/item?id=44086180
+
 ## Ruffle – open-source Flash player
 
 - https://ruffle.rs
