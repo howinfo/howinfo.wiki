@@ -30,6 +30,10 @@
     - https://news.ycombinator.com/item?id=43461503
     - https://news.ycombinator.com/item?id=43458717
 - Europe
+  - EU plans new mass surveillance law mandating data retention, built-in backdoors
+    - https://ec.europa.eu/info/law/better-regulation/
+    - https://ec.europa.eu/info/law/better-regulation/have-your-say_en
+    - https://news.ycombinator.com/item?id=44095519
   - European Cloud Computing Platforms
     - https://european-alternatives.eu/category/cloud-computing-platforms
     - https://news.ycombinator.com/item?id=43318738
