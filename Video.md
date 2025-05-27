@@ -1,3 +1,8 @@
+## Veo 3 and Imagen 4, and a new tool for filmmaking called Flow
+
+- https://blog.google/technology/ai/generative-media-models-io-2025/
+- https://news.ycombinator.com/item?id=44044043
+
 ## Google VEO2
 
 For creating amazing videos.
