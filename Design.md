@@ -18,6 +18,7 @@
 ## Google
 
 - Material 3 Expressive Design https://m3.material.io
+- https://io.google/2025/explore/technical-session-24
 
 ## Samsung
 
