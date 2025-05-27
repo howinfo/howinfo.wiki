@@ -1,3 +1,8 @@
+## Gemma 3n preview: Mobile-first AI
+
+- https://developers.googleblog.com/en/introducing-gemma-3n/
+- https://news.ycombinator.com/item?id=44044199
+
 ## Claude Code does our releases now
 
 - https://www.aluxian.com/claude-code-does-our-releases-now/
