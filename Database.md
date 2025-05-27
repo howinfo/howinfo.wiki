@@ -1,3 +1,9 @@
+## Aurora
+
+- Just make it scale: An Aurora DSQL story
+  - https://www.allthingsdistributed.com/2025/05/just-make-it-scale-an-aurora-dsql-story.html
+  - https://news.ycombinator.com/item?id=44105878
+
 ## Show HN: Defuddle, an HTML-to-Markdown alternative to Readability
 
 - https://github.com/kepano/defuddle
