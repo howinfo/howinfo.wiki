@@ -1,3 +1,5 @@
+[CPU](CPU)
+
 [Rust](Rust)
 
 ## Show HN: Confidential computing for high-assurance RISC-V embedded systems
