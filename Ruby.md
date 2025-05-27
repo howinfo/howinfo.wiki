@@ -1,3 +1,8 @@
+## Fast Allocations in Ruby 3.5
+
+- https://railsatscale.com/2025-05-21-fast-allocations-in-ruby-3-5/
+- https://news.ycombinator.com/item?id=44062160
+
 ## SDB Scans the Ruby Stack Without the GVL
 
 - https://github.com/yfractal/blog/blob/master/blog/2025-01-15-non-blocking-stack-profiler.md
