@@ -2,6 +2,7 @@
 
 - Is it selected color affecting all of UI, like originally designed at Sailfish OS ? https://sailfishos.org
   - Google's M3 looks like that
+- Does motion animation graphics make accessibility worse, creating sea sicness etc?
 
 ## The UI future is colourful and dimensional
 
