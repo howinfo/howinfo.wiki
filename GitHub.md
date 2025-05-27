@@ -1,3 +1,8 @@
+## Show HN: GetStack.dev – Track GitHub open-source trends
+
+- https://getstack.dev
+- https://news.ycombinator.com/item?id=44070812
+
 ## Claude 4 and GitHub MCP will leak your private GitHub repositories
 
 - https://twitter.com/lbeurerkellner/status/1926991491735429514
