@@ -5,6 +5,7 @@
 - Does motion animation graphics make accessibility worse, creating sea sicness etc?
 - Does this mean bigger buttons?
 - Does this mean black and white images, using some selected color only, not showing full color image?
+- Or is this like ugly color designs, with big cartoon characters style?
 
 ## The UI future is colourful and dimensional
 
