@@ -1,3 +1,8 @@
+## Robin: A multi-agent system for automating scientific discovery
+
+- https://arxiv.org/abs/2505.13400
+- https://news.ycombinator.com/item?id=44043323
+
 ## Gemma 3n preview: Mobile-first AI
 
 - https://developers.googleblog.com/en/introducing-gemma-3n/
