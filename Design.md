@@ -8,6 +8,10 @@
 
 - https://www.youtube.com/watch?v=e8wJceqqDwU
 - Solarium Design: iOS 7, take 2, Skeema Mophic UI
+- At ads is the new UI, that may make someone think to buy new device that supports the new UI
+  - Used as an excuse to stop supporting some old devices, and encourage buying new device
+  - While there is no real reason to discontinue supporting older devices
+  - This trick has been used many times in the past, to market new devices, with new UI
 
 ## Google
 
