@@ -1,3 +1,8 @@
+## Comments about this new UI design
+
+- Is it selected color affecting all of UI, like originally designed at Sailfish OS ? https://sailfishos.org
+  - Google's M3 looks like that
+
 ## The UI future is colourful and dimensional
 
 - https://www.flarup.email/p/the-future-is-colourful-and-dimensional
