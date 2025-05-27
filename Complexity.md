@@ -1,3 +1,8 @@
+## Beware the Complexity Merchants
+
+- https://chrlschn.dev/blog/2025/05/beware-the-complexity-merchants/
+- https://news.ycombinator.com/item?id=44090302
+
 ## The Decline of Usability: Revisited (2023)
 
 - https://datagubbe.se/usab2/
