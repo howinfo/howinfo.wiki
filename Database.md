@@ -173,6 +173,9 @@
 
 ## SQLite
 
+- LiveStore: State management based on reactive SQLite and built-in sync engine
+  - https://livestore.dev
+  - https://news.ycombinator.com/item?id=44105412
 - LumoSQL
   - https://lumosql.org/src/lumosql/doc/trunk/README.md
   - https://news.ycombinator.com/item?id=44105619
