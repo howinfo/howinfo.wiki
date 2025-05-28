@@ -327,3 +327,52 @@ Here's how multi-user Excalidraw is typically implemented and the role of web fr
 * **Any SPA (Single Page Application) framework (React, Angular, Vue):** As long as you handle the real-time data synchronization, Excalidraw can be integrated.
 
 **In summary:** There isn't one "web framework" that *has* multi-user Excalidraw out of the box. Excalidraw is a UI component, and the "multi-user" aspect comes from integrating it with a real-time backend service. React is the most natural fit due to Excalidraw being a React component, but with effort, it can be made to work with others.
+
+---
+
+# Q: List of MIT licensed software that uses Excalidraw
+
+A: Excalidraw itself is an **MIT-licensed project**, and its core library (`@excalidraw/excalidraw`) is designed to be embedded and used in other applications. This means that any software can legally use and integrate Excalidraw, even if that software itself is not MIT licensed (e.g., proprietary software).
+
+However, you're asking specifically for **MIT-licensed software that *uses* Excalidraw**. This typically refers to other open-source projects that have chosen the MIT license for their own codebase and have integrated Excalidraw as a component.
+
+Here's a list of categories and specific examples (where known) of MIT-licensed software that uses Excalidraw:
+
+**1. Excalidraw's Own Ecosystem and Related Tools:**
+
+* **`excalidraw/excalidraw` (The Main Repository):** This is the primary project. While it's the source of the library, the `excalidraw-app` within this monorepo is the web application you see at excalidraw.com, and its source is also MIT licensed. This repository also contains various examples and internal tools that use the Excalidraw component, all under the MIT license.
+* **Excalidraw Libraries:** The libraries available at `libraries.excalidraw.com` are collections of shapes and icons that can be imported into Excalidraw. While these are data, the tools and processes for managing them, and the understanding is that content contributed there would also be freely usable, often aligning with MIT principles.
+* **`yctimlin/mcp_excalidraw` (Excalidraw MCP Server):** This is an MIT-licensed Node.js API that enables Large Language Models (LLMs) to create and manipulate Excalidraw diagrams. It uses the Excalidraw library internally to render and process the diagrams.
+
+**2. Note-Taking and Knowledge Management Tools:**
+
+Many personal knowledge management (PKM) tools or note-taking apps that are open source and MIT-licensed often integrate Excalidraw to provide drawing and diagramming capabilities directly within their environment.
+
+* **Draw (by macintushar):** This is an open-source Excalidraw wrapper that uses Supabase for data synchronization. It's explicitly mentioned as MIT licensed and is a good example of someone building a collaborative drawing app around Excalidraw with an open-source backend.
+    * GitHub: `https://github.com/macintushar/draw` (mentioned in a Reddit thread as MIT)
+* **Noteey:** While Noteey itself might be a commercial product, its "License Notices" page explicitly states that it uses Excalidraw and acknowledges its MIT License. This shows how MIT-licensed software can be incorporated into other products, even if the final product's license isn't MIT.
+
+**3. Collaborative Development and Whiteboarding Tools (Examples/Templates):**
+
+Often, open-source projects providing templates or examples for building collaborative tools will use Excalidraw.
+
+* **BoardFlow:** This is an example collaborative whiteboard app built using Next.js, Liveblocks, Convex, and Clerk. Its source code is MIT licensed, showcasing how to build a collaborative Excalidraw experience using a modern tech stack.
+    * GitHub: `https://github.com/Biplo12/BoardFlow`
+
+**4. Various Other Open-Source Projects:**
+
+Excalidraw's ease of embedding means it can pop up in a wide variety of MIT-licensed projects where a drawing surface is useful:
+
+* **Project Documentation Tools:** Some internal or open-source documentation platforms might embed Excalidraw to allow users to quickly sketch diagrams for their docs.
+* **Education Platforms:** Open-source e-learning tools could integrate Excalidraw for interactive lessons or assignments.
+* **Code Editors/IDEs (as extensions/plugins):** For instance, the Visual Studio Code Excalidraw extension is MIT licensed, allowing you to create Excalidraw diagrams directly within VS Code.
+    * GitHub: `https://github.com/excalidraw/excalidraw-vscode` (part of the Excalidraw ecosystem, but a distinct product)
+
+**How to Find More:**
+
+The best way to find more MIT-licensed software using Excalidraw is to:
+
+* **Search GitHub:** Use terms like `"uses excalidraw" license:MIT`, `"excalidraw integration" license:MIT`, or search for specific `package.json` files that list `@excalidraw/excalidraw` as a dependency and then check the project's `LICENSE` file.
+* **Explore Excalidraw's GitHub "Used By" Section:** Sometimes, the "Used By" or "Dependents" section on a GitHub repository can list other projects that integrate it, though you'd then need to manually check their licenses.
+
+Since Excalidraw is a fundamental building block for drawing, many developers appreciate its MIT license, which allows them maximum freedom to use it in their own projects, regardless of their own project's licensing.
