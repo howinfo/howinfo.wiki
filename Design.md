@@ -50,6 +50,9 @@
 - One of alternatives is mdui https://github.com/zdhxiong/mdui
 - Or just use Fluent UI, that maybe is most complete https://github.com/microsoft/fluentui/
   - https://fluent2.microsoft.design/
+- Fluid Framework
+  - https://fluidframework.com
+  - https://github.com/microsoft/FluidFramework
 
 ## Samsung
 
