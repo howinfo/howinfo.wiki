@@ -49,6 +49,7 @@
 - Web for Material 3 Expressive will not be implemented, until they have maintainers https://github.com/material-components/material-web/discussions/5642#discussioncomment-13184965
 - One of alternatives is mdui https://github.com/zdhxiong/mdui
 - Or just use Fluent UI, that maybe is most complete https://github.com/microsoft/fluentui/
+  - https://fluent2.microsoft.design/
 
 ## Samsung
 
