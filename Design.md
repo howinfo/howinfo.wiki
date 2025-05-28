@@ -44,6 +44,7 @@
   - These will be used at Gmail and FitBit
   - 35 new shapes
   - MotionSheme animations, use spring animation stack
+  - Tonal surface colors
 
 ## Samsung
 
