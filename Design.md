@@ -237,3 +237,49 @@ For the **absolute smallest amount of client-side code for *general* real-time u
 
 * **Simplest for general real-time data updates (e.g., chat, simple dashboards):** Firebase Realtime Database, Supabase Realtime.
 * **Simplest for complex, multi-user *collaborative editing* (e.g., shared documents, whiteboards):** Fluid Framework or Liveblocks (which builds on CRDTs like Yjs but provides a managed service and higher-level APIs). These abstract away the most challenging aspects of distributed state management.
+
+---
+
+# Q: List of MIT licensed whiteboard software
+
+A: Finding a comprehensive, up-to-date list of *all* MIT-licensed whiteboard software can be challenging, as new projects emerge and old ones change licenses or become inactive. However, here are some prominent examples and types of MIT-licensed whiteboard software or libraries that are commonly cited or found on GitHub:
+
+**1. Excalidraw**
+* **Description:** A popular virtual whiteboard for sketching hand-drawn like diagrams. It's known for its distinctive hand-drawn aesthetic and has excellent real-time collaboration features (the hosted version at excalidraw.com uses end-to-end encryption for collaboration). The core editor is an npm package that can be integrated into other applications.
+* **License:** MIT License
+* **Key Features:** Hand-drawn style, infinite canvas, dark mode, customizable, image support, shape libraries, export options (PNG, SVG, JSON), wide range of drawing tools, real-time collaboration, end-to-end encryption (on excalidraw.com), local-first support.
+* **GitHub:** [https://github.com/excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)
+
+**2. Cocreate Shared Whiteboard/Drawing**
+* **Description:** A web-based shared whiteboard tool focused on drawing, teaching, and brainstorming. It emphasizes instant board creation without accounts and offers unique features like pressure sensitivity and separation of pen, touch, and mouse inputs.
+* **License:** MIT License
+* **Key Features:** No accounts required, instant board creation, real-time cursor display, pressure sensitivity, LaTeX math support, image embedding, vector-based drawing, multiple pages, time travel/history.
+* **GitHub:** [https://github.com/edemaine/cocreate](https://github.com/edemaine/cocreate)
+
+**3. cracker0dks/whiteboard (Lightweight collaborative Whiteboard / Sketchboard)**
+* **Description:** A lightweight Node.js collaborative whiteboard/sketchboard that is highly customizable. It includes features like remote user cursors, undo/redo, image/PDF drag-and-drop, and a REST API.
+* **License:** MIT License
+* **Key Features:** Real-time multi-user drawing, undo/redo per user, image/PDF support, resize/move/rotate elements, sticky notes, keybindings, mobile-friendly, REST API.
+* **GitHub:** [https://github.com/cracker0dks/whiteboard](https://github.com/cracker0dks/whiteboard)
+
+**4. TheBoard (A collaborative Whiteboard powered by the Matrix protocol)**
+* **Description:** This project uses the Matrix protocol as its backend for real-time synchronization. Drawings are stored in Matrix rooms, providing robust authentication and decentralized potential.
+* **License:** MIT License
+* **Key Features:** Matrix protocol backend, real-time synchronization, authentication via Matrix accounts, object tree for fast interaction with elements, smoother paths using Paper.js.
+* **GitHub:** [https://github.com/toger5/TheBoard](https://github.com/toger5/TheBoard)
+
+**5. BoardFlow (Example using Liveblocks)**
+* **Description:** While not a standalone whiteboard application for end-users, BoardFlow is an example collaborative whiteboard app built using Next.js, Liveblocks, Convex, and Clerk. Its source code is MIT licensed and serves as an excellent reference for building your own collaborative whiteboard with modern tools. Liveblocks itself is a separate real-time collaboration infrastructure.
+* **License:** MIT License
+* **Key Features (as an example):** Real-time collaboration, text, notes, shapes, images, pencils, organization management.
+* **GitHub:** [https://github.com/Biplo12/BoardFlow](https://github.com/Biplo12/BoardFlow)
+
+**Important Considerations for MIT-Licensed Whiteboard Software:**
+
+* **Self-Hosting:** Many MIT-licensed whiteboards are designed for self-hosting. This means you'll need to set up and manage your own server to run the backend components for real-time collaboration.
+* **Feature Set:** Open-source whiteboards can vary significantly in their feature sets. Some are very basic, while others approach the capabilities of commercial tools.
+* **Maintenance and Community:** Look for projects with active development and a community, as this often indicates better support and ongoing improvements.
+* **Dependencies:** While the core software might be MIT, it may depend on other libraries or services that have their own licenses or require specific setups (e.g., a database, a real-time service like Liveblocks, or a Matrix server).
+
+When searching for MIT-licensed software, GitHub is your best friend. You can often filter by license type to discover more options.
+
