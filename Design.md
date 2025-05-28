@@ -57,3 +57,36 @@
 ## Samsung
 
 - OneUI 7 at Galaxy S20+
+
+## MS Teams
+
+Q: What component system does Microsoft use to embed chat, Excel etc to teams?
+
+A: Microsoft employs a multifaceted approach rather than a single component system to embed features like chat, Excel, and other collaborative experiences into Microsoft Teams. Several key technologies and frameworks work in concert to enable this:
+
+1.  **Fluid Framework:** This is a foundational technology for creating highly interactive and real-time collaborative experiences. Fluid components are live, shareable pieces of content (like lists, tables, or even parts of applications) that can be embedded across Microsoft 365 apps, including Teams, Outlook, and Whiteboard. Microsoft Loop components are a prominent example built on the Fluid Framework, allowing users to co-edit content seamlessly within Teams chats and channels.
+
+2.  **Live Share SDK:** Built on top of the Fluid Framework, the Live Share SDK is specifically designed to transform applications into collaborative multi-user experiences within Teams meetings. It enables developers to synchronize application state, media (co-watching videos, co-listening to audio), and even add shared inking or cursor experiences with minimal backend code. This is crucial for embedding interactive tools directly into the meeting stage.
+
+3.  **Microsoft Graph API:** This is the gateway to data and intelligence in Microsoft 365. It allows developers to access and integrate Microsoft 365 services, including Teams chat, channels, files (like Excel spreadsheets stored in SharePoint or OneDrive), user information, and calendar data. Embedding chat functionality or displaying Excel data often involves using Microsoft Graph APIs to fetch, display, and interact with this information.
+
+4.  **Teams JavaScript client library (TeamsJS SDK):** This SDK is essential for any application that runs within the Microsoft Teams client. It provides the necessary APIs for an embedded application (often a web app running in a tab) to interact with the Teams environment, such as accessing context (like the current channel or user), enabling single sign-on (SSO), and invoking Teams-specific functionalities like dialogs or task modules.
+
+5.  **Azure Communication Services (ACS):** For more custom communication scenarios, ACS can be integrated. It provides APIs for voice, video, chat, and SMS, which can be used to build custom communication experiences that can interoperate with or be embedded within Teams. For instance, a custom application might use ACS for its chat backend while integrating with Teams users and channels.
+
+6.  **SharePoint Framework (SPFx):** SPFx is a popular development model for building client-side web parts and extensions that can be hosted in SharePoint and also seamlessly exposed as tabs or personal apps within Microsoft Teams. This allows developers to build components that can leverage SharePoint's content management and data storage capabilities while providing a user interface within Teams. Embedding an Excel-like experience or a custom data visualization could be done using SPFx.
+
+7.  **Adaptive Cards:** While not a full component system in the same way as Fluid or SPFx, Adaptive Cards play a vital role in presenting rich, interactive snippets of UI within Teams chats and channels. They are an open card exchange format enabling developers to exchange UI content in a common and consistent way. Bots and connectors often use Adaptive Cards to display information and gather input from users.
+
+8.  **Tabs, Bots, and Message Extensions:** These are the core extensibility points in Microsoft Teams.
+    * **Tabs** are essentially web pages embedded within Teams channels, group chats, or personal scopes. This is a common way to embed larger applications or services, including Excel Online or custom dashboards.
+    * **Bots** allow for conversational interactions.
+    * **Message extensions** enable users to interact with external services directly from the compose box or from messages.
+
+**How Excel is typically embedded:**
+
+* **As a Tab:** Users can add an Excel file (stored in SharePoint or OneDrive) directly as a tab in a Teams channel or chat. This embeds the Excel for the web experience.
+* **Via Fluid Components/Loop:** Portions of Excel data or simple tables can be represented as Fluid components for real-time co-editing within a chat.
+* **Through Microsoft Graph:** Custom applications can use Microsoft Graph to read and write Excel data, presenting it within a custom UI embedded in Teams.
+
+In summary, Microsoft's strategy for embedding features in Teams relies on a rich ecosystem of SDKs, APIs, and frameworks that cater to different needs, from real-time collaborative components (Fluid, Live Share) to data access (Microsoft Graph) and UI integration (TeamsJS, SPFx, Adaptive Cards).
