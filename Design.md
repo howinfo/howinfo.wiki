@@ -23,7 +23,6 @@
   - Used as an excuse to stop supporting some old devices, and encourage buying new device
   - While there is no real reason to discontinue supporting older devices
   - This trick has been used many times in the past, to market new devices, with new UI
-  - 35 new shapes
 
 ## Google
 
@@ -43,6 +42,8 @@
   - Wawy snake style progress indicator, like circular progress snake indicator
   - Navigation rail for expanding buttons, adapting to various screen sizes
   - These will be used at Gmail and FitBit
+  - 35 new shapes
+  - MotionSheme animations, use spring animation stack
 
 ## Samsung
 
