@@ -33,6 +33,14 @@
   - Bigger buttons
   - Split button with menu
   - Button group with shape morph action, and connected groups
+  - Speed Dial Fab Menu
+  - Floating Action Button
+  - Floating ToolBar with animation
+    - Also vertically expandable
+  - Image Carusell updates
+  - Loading indicator as spinner selections
+  - Wawy snake style progress indicator, like circular progress snake indicator
+  - Navigation rail for expanding buttons, adapting to various screen sizes
 
 ## Samsung
 
