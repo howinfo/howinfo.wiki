@@ -60,9 +60,7 @@
 
 ---
 
-## MS Teams
-
-Q: What component system does Microsoft use to embed chat, Excel etc to teams?
+# Q: What component system does Microsoft use to embed chat, Excel etc to teams?
 
 A: Microsoft employs a multifaceted approach rather than a single component system to embed features like chat, Excel, and other collaborative experiences into Microsoft Teams. Several key technologies and frameworks work in concert to enable this:
 
@@ -92,6 +90,8 @@ A: Microsoft employs a multifaceted approach rather than a single component syst
 * **Through Microsoft Graph:** Custom applications can use Microsoft Graph to read and write Excel data, presenting it within a custom UI embedded in Teams.
 
 In summary, Microsoft's strategy for embedding features in Teams relies on a rich ecosystem of SDKs, APIs, and frameworks that cater to different needs, from real-time collaborative components (Fluid, Live Share) to data access (Microsoft Graph) and UI integration (TeamsJS, SPFx, Adaptive Cards).
+
+---
 
 # Q: How Trello integrates with Teams?
 
@@ -128,3 +128,42 @@ Integrating Trello with Microsoft Teams is a straightforward process:
 5.  **Configure Notifications:** You can configure the Trello connector to receive specific notifications within a channel. This allows you to customize which Trello activities trigger a notification in Teams.
 
 By bringing the visual and intuitive project management capabilities of Trello into the collaborative communication environment of Microsoft Teams, this integration empowers teams to stay organized, focused, and productive.
+
+---
+
+# Q: What companies are using Fluid Framework?
+
+## Microsoft and a Growing Number of Companies Embracing Fluid Framework for Collaborative Experiences
+
+Microsoft stands as the most prominent company utilizing its own Fluid Framework, integrating it across its suite of products to power real-time collaboration. However, the open-source nature of the framework is fostering a growing ecosystem of other companies adopting it to build seamless, shared experiences into their own applications.
+
+**Microsoft's extensive use of Fluid Framework** is evident in key applications within its Microsoft 365 ecosystem. This includes:
+
+* **Microsoft Teams:** Fluid components in Teams chats allow users to create and edit lists, tables, and notes in real-time, directly within the conversation flow. This eliminates the need to switch between different applications for simple collaborative tasks.
+* **Office.com and Outlook:** The framework powers collaborative features within web versions of Office applications and is being integrated into Outlook for more dynamic email and calendaring experiences.
+* **Whiteboard and Loop:** Microsoft's Whiteboard application and the newer Microsoft Loop, a dedicated collaborative workspace, are built upon the core principles of the Fluid Framework, enabling freeform, real-time co-creation.
+
+Beyond Microsoft's internal adoption, several other companies have publicly announced their use of or partnership with the Fluid Framework team. One notable example is **Mural**, a popular online visual collaboration platform. By leveraging Fluid Framework, Mural aims to enhance its real-time capabilities and provide a more seamless experience for its users engaged in virtual whiteboarding and brainstorming sessions.
+
+Another key partner is **Infragistics**, a provider of user interface (UI) and user experience (UX) tools. They have collaborated with Microsoft to create a Fluid-powered version of their design tool, **Indigo.Design**. This integration allows for real-time co-designing and prototyping, enabling multiple users to work on the same design file simultaneously.
+
+While the list of publicly announced adopters is still growing, the open-source availability of the Fluid Framework on GitHub encourages experimentation and adoption by a wide range of developers and companies. As the technology matures, it is anticipated that more organizations will leverage its capabilities to build the next generation of collaborative applications.
+## The Fluid Framework: A Growing Ecosystem of Collaborative Applications
+
+The Fluid Framework, a powerful open-source platform for building real-time collaborative applications, is steadily gaining traction across the tech industry. While still a relatively new technology, its ability to enable seamless, low-latency co-authoring experiences has led to its adoption by a range of companies, from tech giants to specialized industry leaders.
+
+**Microsoft**, as the originator of the framework, is naturally its most prominent user. The company is deeply integrating Fluid Framework into its own suite of products to power its collaborative features. Key examples include:
+
+* **Microsoft Loop:** This application is fundamentally built on the Fluid Framework, offering a flexible canvas with portable components that stay in sync across different applications.
+* **Microsoft Teams:** Fluid components are being integrated into Teams chats and meetings, allowing for real-time collaboration on lists, tables, and notes without leaving the conversation.
+* **Microsoft Whiteboard:** The digital canvas application leverages Fluid to enable simultaneous drawing and ideation for all participants.
+* **Outlook:** Fluid components are being incorporated into emails, transforming static messages into dynamic, collaborative documents.
+* **Office.com:** The web-based versions of Office applications are increasingly utilizing Fluid for their co-authoring capabilities.
+
+Beyond Microsoft's own ecosystem, the open-source nature of the Fluid Framework has encouraged its adoption by other innovative companies. Two of the most frequently cited partners are:
+
+* **Hexagon:** A global leader in digital reality solutions, Hexagon is using the Fluid Framework to build collaborative features into its software for industries like manufacturing, infrastructure, and public safety. This allows for real-time data sharing and interaction on complex 2D and 3D models.
+
+* **Autodesk:** A major player in design and engineering software, Autodesk is leveraging the Fluid Framework to enhance collaboration within its applications. This enables multiple users to work together on intricate designs and models in real-time, improving efficiency and communication in the design process.
+
+The release of Fluid Framework 2.0 is expected to further accelerate its adoption by making it even easier for developers to build and integrate collaborative experiences into their applications. As the framework matures and the developer community grows, it is anticipated that a wider and more diverse range of companies will begin to implement this powerful technology to foster more dynamic and interactive user experiences.
