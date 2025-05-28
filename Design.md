@@ -26,7 +26,7 @@
 
 ## Google
 
-- Material 3 Expressive Design https://m3.material.io
+- Material 3 Expressive Design https://m3.material.io where 15 news components
 - https://io.google/2025/explore/technical-session-24
 - https://design.google/
 
