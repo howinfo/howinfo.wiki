@@ -31,9 +31,9 @@
     - https://news.ycombinator.com/item?id=43458717
 - Europe
   - EU plans new mass surveillance law mandating data retention, built-in backdoors
-    - https://ec.europa.eu/info/law/better-regulation/
-    - https://ec.europa.eu/info/law/better-regulation/have-your-say_en
+    - https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14680-Impact-assessment-on-retention-of-data-by-service-providers-for-criminal-proceedings-_en
     - https://news.ycombinator.com/item?id=44095519
+    - https://www.linkedin.com/posts/jjlaine_eu-yritt%C3%A4%C3%A4-ajaa-l%C3%A4pi-uutta-massavalvontahanketta-activity-7332969186245197824-78lY/
   - European Cloud Computing Platforms
     - https://european-alternatives.eu/category/cloud-computing-platforms
     - https://news.ycombinator.com/item?id=43318738
