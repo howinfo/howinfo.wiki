@@ -42,6 +42,7 @@
   - Loading indicator as spinner selections
   - Wawy snake style progress indicator, like circular progress snake indicator
   - Navigation rail for expanding buttons, adapting to various screen sizes
+  - These will be used at Gmail and FitBit
 
 ## Samsung
 
