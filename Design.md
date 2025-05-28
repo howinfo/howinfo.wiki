@@ -58,6 +58,8 @@
 
 - OneUI 7 at Galaxy S20+
 
+---
+
 ## MS Teams
 
 Q: What component system does Microsoft use to embed chat, Excel etc to teams?
