@@ -283,3 +283,47 @@ A: Finding a comprehensive, up-to-date list of *all* MIT-licensed whiteboard sof
 
 When searching for MIT-licensed software, GitHub is your best friend. You can often filter by license type to discover more options.
 
+---
+
+# Q: What web framework has multi-user excalidraw
+
+A: Excalidraw itself is a **JavaScript library/component** (specifically a React component) that provides the drawing functionality. It doesn't inherently come as part of a specific web framework like React, Angular, or Vue.js.
+
+Instead, to get **multi-user Excalidraw**, you need to integrate the Excalidraw component into your chosen web framework and then add a **real-time collaboration backend**. The magic of multi-user functionality comes from how you handle the synchronization of Excalidraw's state across clients, not from the web framework itself.
+
+Here's how multi-user Excalidraw is typically implemented and the role of web frameworks:
+
+1.  **Excalidraw Core Library (`@excalidraw/excalidraw`):** This is the fundamental package that provides the drawing editor. It's a React component, meaning it's naturally at home in **React** applications.
+
+2.  **Real-time Collaboration Backend:** This is the crucial part for multi-user functionality. It's responsible for:
+    * Broadcasting changes made by one user to all other connected users.
+    * Handling conflict resolution if multiple users modify the same element simultaneously.
+    * Persisting the drawing state.
+
+    Common technologies used for this include:
+    * **WebSockets:** A direct, low-level way to establish real-time, bidirectional communication.
+    * **Real-time Database/Service:**
+        * **Firebase Realtime Database / Firestore:** Excellent for quick prototyping and scaling.
+        * **Supabase Realtime:** An open-source alternative to Firebase with real-time capabilities.
+        * **Liveblocks:** A purpose-built real-time collaboration infrastructure that integrates very smoothly with React and provides SDKs for features like presence, live cursors, and shared state (often using CRDTs internally). This is a very popular choice for Excalidraw collaboration.
+        * **Socket.IO:** A widely used library for real-time web applications, built on WebSockets.
+        * **Fluid Framework:** As discussed previously, Fluid Framework with its Distributed Data Structures (DDSes) is an excellent candidate for synchronizing complex collaborative state like an Excalidraw canvas.
+        * **Self-hosted solutions using CRDTs (e.g., Yjs, Automerge):** You can use these libraries to manage the collaborative data model and then connect them to your own WebSocket server.
+
+**How it works with web frameworks:**
+
+* **React:** Excalidraw is a React component, so integrating it into a React application is the most straightforward and idiomatic way. You'd typically manage the Excalidraw state within your React components and use React hooks to connect to your real-time backend. Many examples and guides for collaborative Excalidraw are built with React.
+* **Other Frameworks (Angular, Vue.js, Svelte, etc.):** While Excalidraw is a React component, it's possible to integrate React components into other frameworks using techniques like:
+    * **Web Components:** Wrapping the React component as a Web Component.
+    * **Framework Interoperability Layers:** Libraries or patterns designed to bridge between frameworks.
+    * **Direct DOM Manipulation (less ideal for complex apps):** Directly rendering the Excalidraw component into a DOM element.
+
+    Once integrated, the real-time collaboration logic would still be handled by a backend service and your client-side code for that framework would interact with that service to send and receive Excalidraw updates.
+
+**Examples of Web Frameworks/Environments where multi-user Excalidraw is commonly seen or built:**
+
+* **Next.js (React Framework):** A popular choice for building performant React applications, including those with real-time features.
+* **Remix (React Framework):** Another full-stack React framework that can host collaborative Excalidraw.
+* **Any SPA (Single Page Application) framework (React, Angular, Vue):** As long as you handle the real-time data synchronization, Excalidraw can be integrated.
+
+**In summary:** There isn't one "web framework" that *has* multi-user Excalidraw out of the box. Excalidraw is a UI component, and the "multi-user" aspect comes from integrating it with a real-time backend service. React is the most natural fit due to Excalidraw being a React component, but with effort, it can be made to work with others.
