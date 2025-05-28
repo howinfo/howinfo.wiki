@@ -27,10 +27,12 @@
 ## Google
 
 - Material 3 Expressive Design https://m3.material.io where 15 news components, floating toolbar that can dock to each edge
-- https://io.google/2025/explore/technical-session-24
-- https://design.google/
-- Rounded buttons to square rounded buttons
-- Bigger buttons
+  - https://io.google/2025/explore/technical-session-24
+  - https://design.google/
+  - Rounded buttons to square rounded buttons
+  - Bigger buttons
+  - Split button with menu
+  - Button group with shape morph action, and connected groups
 
 ## Samsung
 
