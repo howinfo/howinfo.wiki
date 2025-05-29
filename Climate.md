@@ -1,3 +1,8 @@
+## Weaponized AI chatbot floods Canadian city councils with climate misinformation
+
+- https://www.desmog.com/2025/05/28/a-weaponized-ai-chatbot-is-flooding-canadian-city-councils-with-climate-misinformation/
+- https://news.ycombinator.com/item?id=44121790
+
 ## Study: The ozone hole is healing, thanks to global reduction of CFCs
 
 - https://news.mit.edu/2025/study-healing-ozone-hole-global-reduction-cfcs-0305
