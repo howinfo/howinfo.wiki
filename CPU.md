@@ -52,6 +52,9 @@
 
 ## AMD
 
+- Intel versus AMD is currently an emotional decision for me
+  - https://utcc.utoronto.ca/~cks/space/blog/tech/IntelVsAMDNowEmotional
+  - https://news.ycombinator.com/item?id=44113127
 - Zen 5's AVX-512 Frequency Behavior
   - https://chipsandcheese.com/p/zen-5s-avx-512-frequency-behavior
   - https://news.ycombinator.com/item?id=43215781
