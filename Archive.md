@@ -1,3 +1,8 @@
+## Show HN: F2 – Cross-Platform CLI Batch Renaming Tool
+
+- https://github.com/ayoisaiah/f2
+- https://news.ycombinator.com/item?id=44081850
+
 ## Now you can watch the Internet Archive preserve documents in real time
 
 - https://www.theverge.com/news/672682/internet-archive-microfiche-lo-fi-beats-channel
