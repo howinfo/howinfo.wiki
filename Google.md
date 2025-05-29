@@ -1,3 +1,8 @@
+## Google is using AI to censor independent websites like mine
+
+- https://travellemming.com/perspectives/ftc-letter-google-censors-indie-publishers-with-ai/
+- https://news.ycombinator.com/item?id=44124820
+
 ## TorrentFreak is wrong about Google DNS notification
 
 - https://write.as/bortzmeyer/no-torrentfreak-what-you-write-about-google-public-dns-is-not-true
