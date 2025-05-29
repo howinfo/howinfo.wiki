@@ -4,6 +4,11 @@
 
 [Sideloading](Sideloading)
 
+## Asus router backdoors affect 9K devices, persist after firmware updates
+
+- https://www.scworld.com/news/asus-router-backdoors-affect-9k-devices-persist-after-firmware-updates
+- https://news.ycombinator.com/item?id=44125158
+
 ## Openai user privacy nuked in court
 
 - https://www.youtube.com/watch?v=Fkb6O_TaL-g
