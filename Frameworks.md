@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## ## Why are 2025/05/28 and 2025-05-28 different days in JavaScript?
+
+- https://brandondong.github.io/blog/javascript_dates/
+- https://news.ycombinator.com/item?id=44113397
+
 ## Show HN: DaedalOS – Desktop Environment in the Browser
 
 - https://github.com/DustinBrett/daedalOS
