@@ -1,3 +1,8 @@
+## AI: Accelerated Incompetence
+
+- https://www.slater.dev/accelerated-incompetence/
+- https://news.ycombinator.com/item?id=44114631
+
 ## Show HN: Maestro – A Framework to Orchestrate and Ground Competing AI Models
 
 - https://news.ycombinator.com/item?id=44109664
