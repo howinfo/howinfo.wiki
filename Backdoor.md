@@ -269,3 +269,7 @@
 - https://www.schneier.com/blog/archives/2024/02/microsoft-is-spying-on-users-of-its-ai-tools.html
 - https://news.ycombinator.com/item?id=44113468
 
+## Why AI May Be Listening in on Your Next Doctor's Appointment
+
+- https://www.wsj.com/health/healthcare/ai-ambient-listening-doctor-appointment-e7afd587
+- https://news.ycombinator.com/item?id=44122603
