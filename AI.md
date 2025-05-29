@@ -1,3 +1,9 @@
+## Local AI FOSS web interface
+
+- OpenWebUI
+  - https://docs.openwebui.com
+  - Mentioned at https://news.ycombinator.com/item?id=44106059
+
 ## AI: Accelerated Incompetence
 
 - https://www.slater.dev/accelerated-incompetence/
