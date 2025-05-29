@@ -1,4 +1,4 @@
-## Related
+## Design of 37signals: DHH and Jason Fried
 
 - UI, AI, and new SaaS models at 37signals with Jason Fried
   - https://www.youtube.com/watch?v=W11R97qUzb4
@@ -39,7 +39,7 @@
 - Does this mean black and white images, using some selected color only, not showing full color image?
 - Or is this like ugly color designs, with big cartoon characters style?
 
-## The UI future is colourful and dimensional
+## New Design like M3: The UI future is colourful and dimensional
 
 - https://www.flarup.email/p/the-future-is-colourful-and-dimensional
 - https://news.ycombinator.com/item?id=44103131
