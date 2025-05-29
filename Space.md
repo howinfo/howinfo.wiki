@@ -1,3 +1,8 @@
+## SpaceX may have solved one problem, only to find more on latest Starship flight
+
+- https://arstechnica.com/space/2025/05/spacex-may-have-solved-one-problem-only-to-find-more-on-latest-starship-flight/
+- https://news.ycombinator.com/item?id=44115254
+
 ## Live, 24/7 4K ultra high-def video of Earth from space
 
 - https://www.space.com/astronomy/earth/live-4k-video-from-space-see-earth-from-the-iss-with-sharp-eyed-sen-cameras
