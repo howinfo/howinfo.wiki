@@ -1,3 +1,7 @@
+[Algebra](Algebra)
+
+## MCP
+
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
