@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Show HN: I rewrote my Mac Electron app in Rust
+
+- https://desktopdocs.com/?v=2025
+- https://news.ycombinator.com/item?id=44118023
+
 ## Rust Coreutils
 
 - https://github.com/uutils/coreutils/releases
