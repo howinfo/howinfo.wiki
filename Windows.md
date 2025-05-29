@@ -1,3 +1,8 @@
+## Mesa3D Drivers for Windows
+
+- https://github.com/pal1000/mesa-dist-win
+- https://news.ycombinator.com/item?id=44104008
+
 ## Microsoft is starting to open Windows Update up to any third-party app
 
 - https://www.theverge.com/news/675446/microsoft-windows-update-all-apps-orchestration-platform
