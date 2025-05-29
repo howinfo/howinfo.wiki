@@ -7,7 +7,7 @@
 - The problem isn't phones. It's apps
   - https://world.hey.com/horses/the-problem-isn-t-phones-it-s-apps-c978ca26
   - https://news.ycombinator.com/item?id=44122140
-  - Notes and thoughs about that article above:
+  - Notes and thoughs about that article above, by xet7:
     - Is the problem "too many apps" ?
       - Does this mean SuperApps, like at China?
     - Game Consoles are not popular, they're going to Web Apps
@@ -27,9 +27,10 @@
       - Don't make me think
       - Make it easy
       - Unique experiences
-    - ...
 
-## Comments about this new UI design
+---
+
+## Comments about below new UI design like M3, by xet7
 
 - Is it selected color affecting all of UI, like originally designed at Sailfish OS ? https://sailfishos.org
   - Google's M3 looks like that
