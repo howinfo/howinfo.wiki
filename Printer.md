@@ -1,3 +1,8 @@
+## Writing your own CUPS printer driver in 100 lines of Python (2018)
+
+- https://behind.pretix.eu/2018/01/20/cups-driver/
+- https://news.ycombinator.com/item?id=44088682
+
 ## ClawPDF – Open-Source Virtual/Network PDF Printer with OCR and Image Support 
 
 - https://github.com/clawsoftware/clawPDF
