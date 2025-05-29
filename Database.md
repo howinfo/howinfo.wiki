@@ -97,6 +97,9 @@
 
 ## JSON
 
+- Ten years of JSON Web Token and preparing for the future
+  - https://self-issued.info/?p=2708
+  - https://news.ycombinator.com/item?id=44092102
 - Loading Pydantic models from JSON without running out of memory
   - https://pythonspeed.com/articles/pydantic-json-memory/
   - https://news.ycombinator.com/item?id=44064875
