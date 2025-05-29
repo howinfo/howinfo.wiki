@@ -1,3 +1,8 @@
+## JupyterLite – Jupyter in the Browser
+
+- https://github.com/jupyterlite/jupyterlite
+- https://news.ycombinator.com/item?id=44097423
+
 ## Show HN: Vaev – A browser engine built from scratch (It renders google.com)
 
 - https://github.com/skift-org/vaev
