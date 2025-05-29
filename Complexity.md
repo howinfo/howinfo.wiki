@@ -1,3 +1,8 @@
+## Theory of Stupidity
+
+- https://www.onthewing.org/user/Bonhoeffer%20-%20Theory%20of%20Stupidity.pdf
+- https://news.ycombinator.com/item?id=44112265
+
 ## Beware the Complexity Merchants
 
 - https://chrlschn.dev/blog/2025/05/beware-the-complexity-merchants/
