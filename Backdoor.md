@@ -263,3 +263,9 @@
 
 - https://peabee.substack.com/p/everyone-knows-what-apps-you-use
 - https://news.ycombinator.com/item?id=43518866
+
+## Microsoft Is Spying on Users of Its AI Tools (2024)
+
+- https://www.schneier.com/blog/archives/2024/02/microsoft-is-spying-on-users-of-its-ai-tools.html
+- https://news.ycombinator.com/item?id=44113468
+
