@@ -4,6 +4,12 @@
   - https://www.allthingsdistributed.com/2025/05/just-make-it-scale-an-aurora-dsql-story.html
   - https://news.ycombinator.com/item?id=44105878
 
+## DSL
+
+- New DSL "MassQL" lets scientists query mass spectrometry data
+  - https://news.ucr.edu/articles/2025/05/12/new-computer-language-helps-spot-hidden-pollutants
+  - https://news.ycombinator.com/item?id=44068945
+
 ## Show HN: Defuddle, an HTML-to-Markdown alternative to Readability
 
 - https://github.com/kepano/defuddle
