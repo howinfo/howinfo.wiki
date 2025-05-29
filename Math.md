@@ -1,3 +1,8 @@
+## Grid-Free Approach to Partial Differential Equations on Volumetric Domains
+
+- http://rohansawhney.io/RohanSawhneyPhDThesis.pdf
+- https://news.ycombinator.com/item?id=44104653
+
 ## Mathpad: A mathematical keypad for students and professionals
 
 - https://github.com/Summa-Cogni/Mathpad
