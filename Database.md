@@ -185,9 +185,12 @@
 - Show HN: SQLite JavaScript - extend your database with JavaScript
   - https://github.com/sqliteai/sqlite-js
   - https://news.ycombinator.com/item?id=44061836
-- LiveStore: State management based on reactive SQLite and built-in sync engine
-  - https://livestore.dev
-  - https://news.ycombinator.com/item?id=44105412
+- LiveStore
+  - LiveStore: State management based on reactive SQLite and built-in sync engine
+    - https://livestore.dev
+    - https://news.ycombinator.com/item?id=44105412
+  - From Prisma Founder to LiveStore: Building local-first apps with Johannes Schickling
+    - https://www.youtube.com/watch?v=aKTbGIrkrLE
 - LumoSQL
   - https://lumosql.org/src/lumosql/doc/trunk/README.md
   - https://news.ycombinator.com/item?id=44105619
