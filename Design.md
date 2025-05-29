@@ -23,6 +23,9 @@
   - Used as an excuse to stop supporting some old devices, and encourage buying new device
   - While there is no real reason to discontinue supporting older devices
   - This trick has been used many times in the past, to market new devices, with new UI
+- Apple is reportedly going to rename all of its operating systems to have year after OS name
+  - https://www.theverge.com/news/675945/apple-operating-systems-new-name-year-ios-macos
+  - https://news.ycombinator.com/item?id=44126413
 
 ## Google
 
