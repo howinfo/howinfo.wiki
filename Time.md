@@ -1,3 +1,8 @@
+## Why are 2025/05/28 and 2025-05-28 different days in JavaScript?
+
+- https://brandondong.github.io/blog/javascript_dates/
+- https://news.ycombinator.com/item?id=44113397
+
 ## Denmark to raise retirement age to 70
 
 - https://www.telegraph.co.uk/world-news/2025/05/23/denmark-raise-retirement-age-70/
