@@ -1,3 +1,30 @@
+## Related
+
+- The problem isn't phones. It's apps
+  - https://world.hey.com/horses/the-problem-isn-t-phones-it-s-apps-c978ca26
+  - https://news.ycombinator.com/item?id=44122140
+- Notes and thoughs about that article above:
+  - Is the problem "too many apps" ?
+    - Does this mean SuperApps, like at China?
+  - Game Consoles are not popular, they're going to Web Apps
+  - "AI is a general-purpose tool intended to erode more precise tools' functionality."
+    - Is this back to MS-DOS text input only?
+    - Kanban is general purpose tool
+  - Cooking app Mela
+   - People bought it, at age people do not usually buy
+   - Gorgeous, useful, new functionality others do not have
+   - Clever computing tricks with thoughful human-first design
+   - Makes things easy
+  - HEY Email
+  - Arc browser: Needs better grouping interface
+  - Kagi: Better search engine https://kagi.com
+  - Solution:
+    - Mimimize it
+    - Don't make me think
+    - Make it easy
+    - Unique experiences
+  - ...
+
 ## Comments about this new UI design
 
 - Is it selected color affecting all of UI, like originally designed at Sailfish OS ? https://sailfishos.org
