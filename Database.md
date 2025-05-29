@@ -189,8 +189,18 @@
   - LiveStore: State management based on reactive SQLite and built-in sync engine
     - https://livestore.dev
     - https://news.ycombinator.com/item?id=44105412
-  - From Prisma Founder to LiveStore: Building local-first apps with Johannes Schickling
+  - From Prisma Founder to LiveStore: Building local-first apps with Johannes
+Schickling
     - https://www.youtube.com/watch?v=aKTbGIrkrLE
+    - LiveStore voi synkata selaimen tabit myös offline? Broadcast channel, give name to it to post, to cross-tabs. Or localstorage. Or indexDB. Or shared worker, used at LiveStore
+    - LiveStore can sync browser tabs also offline. Ways:
+      - Use shared worker, this is what LiveStore uses. Other ways would be:
+      - Add broadcast channel, give name to it, post to cross-tabs
+      - Use localstorage from all tabs
+      - Use IndexDB
+    - Pull or push requests for events since time something, or rebase. Just persist event log to D1, turso, postgres, elsewhere.
+    - Store can be CloudFlare Workers, using web sockets get realtime feedback, receives events, lets everyone know. Replicache is similar architecture.
+    - LocalFirstFM podcast has more info
 - LumoSQL
   - https://lumosql.org/src/lumosql/doc/trunk/README.md
   - https://news.ycombinator.com/item?id=44105619
