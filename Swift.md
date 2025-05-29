@@ -1,5 +1,10 @@
 [Apple](Apple)
 
+## RSyncUI – A SwiftUI based macOS GUI for rsync
+
+- https://github.com/rsyncOSX/RsyncUI
+- https://news.ycombinator.com/item?id=44123289
+
 ## XTool – Cross-platform Xcode replacement
 
 - https://github.com/xtool-org/xtool
