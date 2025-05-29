@@ -179,6 +179,9 @@
 
 ## SQLite
 
+- Show HN: SQLite JavaScript - extend your database with JavaScript
+  - https://github.com/sqliteai/sqlite-js
+  - https://news.ycombinator.com/item?id=44061836
 - LiveStore: State management based on reactive SQLite and built-in sync engine
   - https://livestore.dev
   - https://news.ycombinator.com/item?id=44105412
