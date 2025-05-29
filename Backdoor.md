@@ -112,6 +112,9 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - The US Is Storing Migrant Children's DNA in a Criminal Database
+    - https://www.wired.com/story/cbp-dna-migrant-children-fbi-codis/
+    - https://news.ycombinator.com/item?id=44126812
   - Cops are using AI to spy on you
     - https://www.youtube.com/watch?v=Md3LLIaUD10
   - "The US government has the ability to access many politicians' emails in Europe"
