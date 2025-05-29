@@ -34,7 +34,7 @@
 
 - Is it selected color affecting all of UI, like originally designed at Sailfish OS ? https://sailfishos.org
   - Google's M3 looks like that
-- Does motion animation graphics make accessibility worse, creating sea sicness etc?
+- Does motion animation graphics make accessibility worse, creating sea sickness etc?
 - Larger buttons etc UI elements, clearer hierarchy of UI elements
 - Does this mean black and white images, using some selected color only, not showing full color image?
 - Or is this like ugly color designs, with big cartoon characters style?
