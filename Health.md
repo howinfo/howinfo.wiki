@@ -47,10 +47,14 @@
 - https://arstechnica.com/health/2025/03/florida-man-eats-feral-pig-meat-contracts-rare-biothreat-bacteria/
 - https://news.ycombinator.com/item?id=43414743
 
-## Japanese scientists use stem cell treatment to restore movement in spinal injury
+## Spinal injury
 
-- https://medicalxpress.com/news/2025-03-japanese-scientists-stem-cell-treatment.html
-- https://news.ycombinator.com/item?id=43459264
+- First therapy to reverse spinal cord injury enters human trial
+  - https://newatlas.com/chronic-pain/spinal-cord-injury-cell-therapy/
+  - https://news.ycombinator.com/item?id=44122599
+- Japanese scientists use stem cell treatment to restore movement in spinal injury
+  - https://medicalxpress.com/news/2025-03-japanese-scientists-stem-cell-treatment.html
+  - https://news.ycombinator.com/item?id=43459264
 
 ## Paralysed man stands again after receiving 'reprogrammed' stem cells
 
