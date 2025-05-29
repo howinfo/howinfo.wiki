@@ -1,3 +1,8 @@
+## Veronica makes all her videos using Linux. Here's how.
+
+- https://www.youtube.com/watch?v=PEFqdqRr18E
+- https://lunduke.locals.com/post/6973124/editvideo-linux-veronica-makes-all-her-videos-using-linux-heres-how-https-www-youtube
+
 ## Veo 3 and Imagen 4, and a new tool for filmmaking called Flow
 
 - https://blog.google/technology/ai/generative-media-models-io-2025/
