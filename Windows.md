@@ -1,3 +1,8 @@
+## Microsoft is starting to open Windows Update up to any third-party app
+
+- https://www.theverge.com/news/675446/microsoft-windows-update-all-apps-orchestration-platform
+- https://news.ycombinator.com/item?id=44114621
+
 ## Show HN: A Tiling Window Manager for Windows, Written in Janet
 
 - https://agent-kilo.github.io/jwno/
