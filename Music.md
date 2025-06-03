@@ -1,3 +1,8 @@
+## Photos taken inside musical instruments
+
+- https://www.dpreview.com/photography/5400934096/probe-lenses-and-focus-stacking-the-secrets-to-incredible-photos-taken-inside-instruments
+- https://news.ycombinator.com/item?id=44139626
+
 ## Show HN: Sonauto API – Generative music for developers
 
 - https://sonauto.ai/developers
