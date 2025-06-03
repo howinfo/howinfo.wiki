@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Hypervisors for Memory Introspection and Reverse Engineering
+
+- https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html
+- https://news.ycombinator.com/item?id=44156625
+
 ## Root shell on a credit card terminal
 
 - https://stefan-gloor.ch/yomani-hack
