@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Reducing Cargo target directory size with -Zno-embed-metadata
+
+- https://kobzol.github.io/rust/rustc/2025/06/02/reduce-cargo-target-dir-size-with-z-no-embed-metadata.html
+- https://news.ycombinator.com/item?id=44158720
+
 ## Show HN: I rewrote my Mac Electron app in Rust
 
 - https://desktopdocs.com/?v=2025
