@@ -1,3 +1,8 @@
+## Designing Pareto-optimal RAG workflows with syftr
+
+- https://www.datarobot.com/blog/pareto-optimized-ai-workflows-syftr/
+- https://news.ycombinator.com/item?id=44116130
+
 ## Large-Scale Research with Historical Newspapers: A Turning Point Through Gen AI
 
 - https://dhlab.hypotheses.org/4938
