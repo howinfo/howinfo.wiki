@@ -1,3 +1,8 @@
+## Large-Scale Research with Historical Newspapers: A Turning Point Through Gen AI
+
+- https://dhlab.hypotheses.org/4938
+- https://news.ycombinator.com/item?id=44162972
+
 ## Human coders are still better than LLMs
 
 - https://antirez.com/news/153
