@@ -1,3 +1,8 @@
+## UK's Vertical VX4 eVTOL flies outside Kemble circuit for first time
+
+- https://flyer.co.uk/feature/uks-vertical-vx4-evtol-flies-outside-kemble-circuit-for-first-time/
+- https://news.ycombinator.com/item?id=44113891
+
 ## Fuel
 
 - https://www.bbc.com/news/uk-england-gloucestershire-67771640
