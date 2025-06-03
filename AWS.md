@@ -3,6 +3,11 @@
 - https://github.com/ubicloud/ubicloud
 - https://news.ycombinator.com/item?id=44167607
 
+## Systems Correctness Practices at Amazon Web Services
+
+- https://cacm.acm.org/practice/systems-correctness-practices-at-amazon-web-services/
+- https://news.ycombinator.com/item?id=44135638
+
 ## AWS data center latencies, visualized
 
 - https://benjdd.com/aws/
