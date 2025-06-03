@@ -1,3 +1,8 @@
+## A new generation of Tailscale access controls
+
+- https://tailscale.com/blog/grants-ga
+- https://news.ycombinator.com/item?id=44128751
+
 ## Ten years of JSON Web Token and preparing for the future
 
 - https://self-issued.info/?p=2708
