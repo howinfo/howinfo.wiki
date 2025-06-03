@@ -1,3 +1,5 @@
+[Robot](Robot)
+
 ## Ask HN: How do I learn practical electronic repair?
 
 - https://news.ycombinator.com/item?id=44142224
