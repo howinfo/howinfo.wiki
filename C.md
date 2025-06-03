@@ -1,3 +1,8 @@
+## Hip: C++ Heterogeneous-Compute Interface for Portability
+
+- https://github.com/ROCm/hip
+- https://news.ycombinator.com/item?id=44142650
+
 ## UndoDB – The interactive time travel debugger for Linux C/C++ for debugging
 
 - https://undo.io
