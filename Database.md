@@ -97,6 +97,9 @@
 
 ## JSON
 
+- Show HN: Convert JSON Schema to SQL DDL
+  - https://github.com/VasilVelikov00/json-schema-to-sql
+  - https://news.ycombinator.com/item?id=43999439
 - Ten years of JSON Web Token and preparing for the future
   - https://self-issued.info/?p=2708
   - https://news.ycombinator.com/item?id=44092102
@@ -118,9 +121,6 @@
   - https://www.heidisql.com/forum.php?t=44068
   - https://news.ycombinator.com/item?id=44125793
   - [Lazarus](Lazarus)
-- Show HN: Convert JSON Schema to SQL DDL
-  - https://github.com/VasilVelikov00/json-schema-to-sql
-  - https://news.ycombinator.com/item?id=43999439
 - Getting AI to write good SQL
   - https://cloud.google.com/blog/products/databases/techniques-for-improving-text-to-sql
   - https://news.ycombinator.com/item?id=44009848
