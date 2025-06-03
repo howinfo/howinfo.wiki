@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Hardening fixes lead to hard questions
+
+- https://lwn.net/SubscriberLink/1023502/8a46fb7ef3630140/
+- https://news.ycombinator.com/item?id=44163460
+
 ## Disaster awaits if we don't secure IoT now
 
 - https://spectrum.ieee.org/iot-security-root-of-trust
