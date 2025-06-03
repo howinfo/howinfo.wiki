@@ -1,3 +1,8 @@
+## The rise of judgement over technical skill
+
+- https://notsocommonthoughts.com/blog/ai-and-judgement/
+- https://news.ycombinator.com/item?id=44153732
+
 ## Theory of Stupidity
 
 - https://www.onthewing.org/user/Bonhoeffer%20-%20Theory%20of%20Stupidity.pdf
