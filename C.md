@@ -1,3 +1,8 @@
+## Atomics and Concurrency
+
+- https://redixhumayun.github.io/systems/2024/01/03/atomics-and-concurrency.html
+- https://news.ycombinator.com/item?id=44113706
+
 ## Ask HN: Who is using C?
 
 - https://news.ycombinator.com/item?id=44171789
