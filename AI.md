@@ -1,3 +1,8 @@
+## The Darwin Gödel Machine: AI that improves itself by rewriting its own code
+
+- https://sakana.ai/dgm/
+- https://news.ycombinator.com/item?id=44135369
+
 ## Google AI Edge – On-device cross-platform AI deployment
 
 - https://ai.google.dev/edge
