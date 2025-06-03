@@ -1,3 +1,8 @@
+## "I vibe coded and shipped an app in three days. It got hacked. Twice."
+
+- https://threadreaderapp.com/thread/1929017755136561402.html
+- https://news.ycombinator.com/item?id=44157131
+
 ## Local AI FOSS web interface
 
 - OpenWebUI
