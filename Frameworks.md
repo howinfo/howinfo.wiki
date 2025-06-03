@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Streaming HTML out of order without JavaScript
+
+- https://lamplightdev.com/blog/2024/01/10/streaming-html-out-of-order-without-javascript/
+- https://news.ycombinator.com/item?id=44158336
+
 ## MonsterUI: Python library for building front end UIs quickly in FastHTML apps
 
 - https://www.answer.ai/posts/2025-01-15-monsterui.html
