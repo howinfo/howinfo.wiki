@@ -1,3 +1,8 @@
+## Show HN: W++ – A Python-style scripting language for .NET with NuGet support
+
+- https://github.com/sinisterMage/WPlusPlus
+- https://news.ycombinator.com/item?id=44136884
+
 ## Ovld – Efficient and featureful multiple dispatch for Python
 
 - https://github.com/breuleux/ovld
