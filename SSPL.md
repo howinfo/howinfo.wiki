@@ -15,3 +15,4 @@
 - SSPL license is more strict than AGPLv3
 - SSPL is much more strict and viral than freedoms required and given by GPL 
 - SSPL more pure https://copyfree.org permissive than FSF Trisquel where all source code is available and no binary blobs
+- While not necessarily mentioned at SSPL license, SSPL is designed to make Big Tech not able to provide MongoDB as service, because it's very rare and hard to have some OS and hardware where all is permissive always available source code.
