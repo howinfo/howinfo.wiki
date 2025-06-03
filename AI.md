@@ -3,6 +3,11 @@
 - https://threadreaderapp.com/thread/1929017755136561402.html
 - https://news.ycombinator.com/item?id=44157131
 
+## The Unreliability of LLMs and What Lies Ahead
+
+- https://verissimo.substack.com/p/verissimo-monthly-may-2025
+- https://news.ycombinator.com/item?id=44160573
+
 ## Local AI FOSS web interface
 
 - OpenWebUI
