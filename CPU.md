@@ -1,3 +1,9 @@
+## AVX
+
+- Beating Google's kernelCTF PoW using AVX512
+  - https://anemato.de/blog/kctf-vdf
+  - https://news.ycombinator.com/item?id=44137715
+
 ## What if humanity forgot how to make CPUs?
 
 - https://threadreaderapp.com/thread/1922015999118680495.html
