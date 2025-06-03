@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Disaster awaits if we don't secure IoT now
+
+- https://spectrum.ieee.org/iot-security-root-of-trust
+- https://news.ycombinator.com/item?id=44161271
+
 ## Do-It-Yourself Cyberattack Tools Are Booming
 
 - https://archive.ph/jBBKm
