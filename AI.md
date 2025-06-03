@@ -1,3 +1,8 @@
+## The Trackers and SDKs in ChatGPT, Claude, Grok and Perplexity
+
+- https://jamesoclaire.com/2025/05/31/the-trackers-and-sdks-in-chatgpt-claude-grok-and-perplexity/
+- https://news.ycombinator.com/item?id=44142839
+
 ## The Darwin Gödel Machine: AI that improves itself by rewriting its own code
 
 - https://sakana.ai/dgm/
