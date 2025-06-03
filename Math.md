@@ -1,3 +1,8 @@
+## De Bruijn notation, and why it's useful
+
+- https://blueberrywren.dev/blog/debruijn-explanation/
+- https://news.ycombinator.com/item?id=44137439
+
 ## The radix 2^51 trick (2017)
 
 - https://www.chosenplaintext.ca/articles/radix-2-51-trick.html
