@@ -1,3 +1,7 @@
+## Ask HN: Who is using C?
+
+- https://news.ycombinator.com/item?id=44171789
+
 ## TPDE: A Fast Adaptable Compiler Back-End Framework
 
 - https://arxiv.org/abs/2505.22610
