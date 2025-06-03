@@ -40,6 +40,9 @@
 
 ## School
 
+- Why we still can't stop plagiarism in undergraduate computer science (2018)
+  - https://kevinchen.co/blog/cant-stop-plagiarism-in-computer-science/
+  - https://news.ycombinator.com/item?id=44146599
 - AI cheating surge pushes schools into chaos
   - https://www.axios.com/2025/05/26/ai-chatgpt-cheating-college-teachers
   - https://news.ycombinator.com/item?id=44097090
