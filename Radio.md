@@ -1,3 +1,8 @@
+## Radio Astronomy Software Defined Radio (Rasdr)
+
+- https://radio-astronomy.org/rasdr
+- https://news.ycombinator.com/item?id=44134364
+
 ## Wow@Home – Network of Amateur Radio Telescopes
 
 - https://phl.upr.edu/wow/outreach
