@@ -1,3 +1,8 @@
+## Snake on a Globe
+
+- https://engaging-data.com/snake-globe/
+- https://news.ycombinator.com/item?id=44129233
+
 ## Making maps with noise functions (2022)
 
 - https://www.redblobgames.com/maps/terrain-from-noise/
