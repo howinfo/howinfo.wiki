@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Nova: A JavaScript and WebAssembly engine written in Rust
+
+- https://trynova.dev
+- https://news.ycombinator.com/item?id=44126264
+
 ## C++ to Rust Phrasebook
 
 - https://cel.cs.brown.edu/crp/
