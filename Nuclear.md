@@ -1,3 +1,8 @@
+## The Atomic Airplane
+
+- https://whatisnuclear.com/the-story-of-the-atomic-airplane.html
+- https://news.ycombinator.com/item?id=44130915
+
 ## The World Has a New Most Powerful Supercomputer. It's Going to Build Nukes
 
 - https://gizmodo.com/the-world-has-a-new-most-powerful-supercomputer-its-going-to-build-nukes-2000526043
