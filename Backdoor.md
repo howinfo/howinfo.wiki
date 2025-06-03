@@ -37,6 +37,9 @@
     - https://news.ycombinator.com/item?id=43461503
     - https://news.ycombinator.com/item?id=43458717
 - Europe
+  - EU Commission refuses to disclose authors behind its mass surveillance proposal
+    - https://old.reddit.com/r/europe/comments/1l2655n/the_eu_commission_refuses_to_disclose_the/
+    - https://news.ycombinator.com/item?id=44168134
   - EU plans new mass surveillance law mandating data retention, built-in backdoors
     - https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14680-Impact-assessment-on-retention-of-data-by-service-providers-for-criminal-proceedings-_en
     - https://news.ycombinator.com/item?id=44095519
