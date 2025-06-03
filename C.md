@@ -1,3 +1,8 @@
+## An optimizing compiler doesn't help much with long instruction dependencies
+
+- https://johnnysswlab.com/an-optimizing-compiler-doesnt-help-much-with-long-instruction-dependencies/
+- https://news.ycombinator.com/item?id=44149185
+
 ## Atomics and Concurrency
 
 - https://redixhumayun.github.io/systems/2024/01/03/atomics-and-concurrency.html
