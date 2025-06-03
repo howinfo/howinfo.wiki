@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## C++ to Rust Phrasebook
+
+- https://cel.cs.brown.edu/crp/
+- https://news.ycombinator.com/item?id=44140349
+
 ## Revisiting Loop Recognition in C++ in Rust
 
 - https://blomqu.ist/posts/2025/loop-recognition/
