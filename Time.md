@@ -1,3 +1,8 @@
+## Show HN: Moon Phase Algorithms for C, Lua, Awk, JavaScript, etc.
+
+- https://github.com/oliverkwebb/moonphase
+- https://news.ycombinator.com/item?id=44154511
+
 ## Why are 2025/05/28 and 2025-05-28 different days in JavaScript?
 
 - https://brandondong.github.io/blog/javascript_dates/
