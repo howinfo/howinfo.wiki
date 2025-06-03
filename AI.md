@@ -1,3 +1,13 @@
+## AI Is Learning to Escape Human Control
+
+- https://www.wsj.com/opinion/ai-is-learning-to-escape-human-control-technology-model-code-programming-066b3ec5
+- https://news.ycombinator.com/item?id=44161256
+
+## Surprisingly fast AI-generated kernels we didn't mean to publish yet
+
+- https://crfm.stanford.edu/2025/05/28/fast-kernels.html
+- https://news.ycombinator.com/item?id=44139454
+
 ## How can AI researchers save energy? By going backward
 
 - https://www.quantamagazine.org/how-can-ai-researchers-save-energy-by-going-backward-20250530/
