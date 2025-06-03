@@ -1,3 +1,5 @@
+[Weather](Weather)
+
 ## Weaponized AI chatbot floods Canadian city councils with climate misinformation
 
 - https://www.desmog.com/2025/05/28/a-weaponized-ai-chatbot-is-flooding-canadian-city-councils-with-climate-misinformation/
