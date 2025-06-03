@@ -152,6 +152,9 @@
 
 - FerretDB
   - https://github.com/wekan/ferretdb
+- How to run cron jobs in Postgres without extra infrastructure
+  - https://wasp.sh/blog/2025/05/28/how-to-run-cron-jobs-in-postgress-without-extra-infrastructure
+  - https://news.ycombinator.com/item?id=44114436
 - Making Postgres Distributed with FoundationDB
   - https://fabianlindfors.se/blog/making-postgres-distributed/
   - https://news.ycombinator.com/item?id=44072738
