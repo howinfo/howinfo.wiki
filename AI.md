@@ -1,3 +1,8 @@
+## Google AI Edge – On-device cross-platform AI deployment
+
+- https://ai.google.dev/edge
+- https://news.ycombinator.com/item?id=44149019
+
 ## AI testing: IDEs vs. testing platforms
 
 - https://www.octomind.dev/blog/cursor-vs-octomind
