@@ -1,3 +1,8 @@
+## Simple programming language with offline usable browser IDE
+
+- https://tiki.li/apps/tut_learn.html?v=2505e
+- https://news.ycombinator.com/item?id=44124808
+
 ## iPhone Face, The Personal Style Crisis, & The Digital Divide
 
 - https://www.youtube.com/watch?v=pihwP2il7ZA
