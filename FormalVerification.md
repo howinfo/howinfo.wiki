@@ -1,3 +1,8 @@
+## Teaching Program Verification in Dafny at Amazon (2023)
+
+- https://dafny.org/blog/2023/12/15/teaching-program-verification-in-dafny-at-amazon/
+- https://news.ycombinator.com/item?id=44163618
+
 ## A Lean companion to Analysis I
 
 - https://terrytao.wordpress.com/2025/05/31/a-lean-companion-to-analysis-i/
