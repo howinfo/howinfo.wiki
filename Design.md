@@ -1,3 +1,8 @@
+## UX Debt: The Hidden Cost of Shipping Fast
+
+- https://gigacore.substack.com/p/ux-debt-the-hidden-cost-of-shipping
+- https://news.ycombinator.com/item?id=44155942
+
 ## The Uline print catalog is impeccably designed
 
 - https://ashwinsundar.com/posts/uline-design/
