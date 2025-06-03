@@ -1,3 +1,8 @@
+## Arcol simplifies building design with browser-based modeling
+
+- https://www.arcol.io
+- https://news.ycombinator.com/item?id=44160358
+
 ## Magic Ink: Information Software and the Graphical Interface
 
 - https://worrydream.com/MagicInk/
