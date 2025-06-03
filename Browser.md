@@ -1,3 +1,8 @@
+## The flip phone web: browsing with the original Opera Mini
+
+- https://www.spacebar.news/the-flip-phone-web-browsing-with-the-original-opera-mini/
+- https://news.ycombinator.com/item?id=44127027
+
 ## Show HN: Page Magic: Use AI to customize any web page
 
 - https://github.com/khaledh/pagemagic
