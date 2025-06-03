@@ -1,3 +1,8 @@
+## Show HN: Onlook – Open-source, visual-first Cursor for designers
+
+- https://github.com/onlook-dev/onlook
+- https://news.ycombinator.com/item?id=44127653
+
 ## A Complete Guide to Meta Prompting
 
 - https://www.prompthub.us/blog/a-complete-guide-to-meta-prompting
