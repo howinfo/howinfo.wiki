@@ -1,3 +1,8 @@
+## Reviving Astoria – Windows's Lost Android
+
+- https://trungnt2910.com/astoria-windows-android/
+- https://news.ycombinator.com/item?id=44148781
+
 ## Show HN: MBCompass – Android Compass App
 
 - https://github.com/MubarakNative/MBCompass
