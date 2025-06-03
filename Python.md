@@ -1,3 +1,8 @@
+## Ovld – Efficient and featureful multiple dispatch for Python
+
+- https://github.com/breuleux/ovld
+- https://news.ycombinator.com/item?id=44129567
+
 ## LPython: Novel, Fast, Retargetable Python Compiler (2023)
 
 - https://lpython.org/blog/2023/07/lpython-novel-fast-retargetable-python-compiler/
