@@ -1,3 +1,8 @@
+## Browser extension (Firefox, Chrome, Opera, Edge) to redirect URLs based on regex
+
+- https://github.com/einaregilsson/Redirector
+- https://news.ycombinator.com/item?id=44149177
+
 ## JupyterLite – Jupyter in the Browser
 
 - https://github.com/jupyterlite/jupyterlite
