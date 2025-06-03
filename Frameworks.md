@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Is It JavaScript?
+
+- https://blog.jim-nielsen.com/2025/is-it-javascript/
+- https://news.ycombinator.com/item?id=44156092
+
 ## Web dev is still fun if you want it to be
 
 - https://github.com/jchester/bobotw
