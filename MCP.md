@@ -1,10 +1,6 @@
 [Algebra](Algebra)
 
-## Agent
-
-- Show HN: Agno – A full-stack framework for building Multi-Agent Systems
-  - https://github.com/agno-agi/agno
-  - https://news.ycombinator.com/item?id=44155074
+[Agent](Agent)
 
 ## MCP
 
