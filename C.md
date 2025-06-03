@@ -1,3 +1,8 @@
+## Show HN: Fast Random Library for C++17
+
+- https://github.com/DmitriBogdanov/UTL/blob/master/docs/module_random.md
+- https://news.ycombinator.com/item?id=44157584
+
 ## Hip: C++ Heterogeneous-Compute Interface for Portability
 
 - https://github.com/ROCm/hip
