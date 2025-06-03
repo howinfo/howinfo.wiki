@@ -1,5 +1,10 @@
 Also see: [Email](Email)
 
+## Structured Errors in Go (2022)
+
+- https://southcla.ws/structured-errors-in-go
+- https://news.ycombinator.com/item?id=44148734
+
 ## Go Cryptography Security Audit
 
 - https://go.dev/blog/tob-crypto-audit
