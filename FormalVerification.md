@@ -1,3 +1,8 @@
+## ReasoningGym: Reasoning Environments for RL with Verifiable Rewards
+
+- https://arxiv.org/abs/2505.24760
+- https://news.ycombinator.com/item?id=44157077
+
 ## Teaching Program Verification in Dafny at Amazon (2023)
 
 - https://dafny.org/blog/2023/12/15/teaching-program-verification-in-dafny-at-amazon/
