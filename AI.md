@@ -1,3 +1,8 @@
+## Running Qwen3:30B MoE on an RTX 3070 laptop with Ollama
+
+- https://blog.kekepower.com/blog/2025/jun/02/optimizing_qwen3_large_language_models_on_a_consumer_rtx_3070_laptop.html
+- https://news.ycombinator.com/item?id=44162878
+
 ## Show HN: Onlook – Open-source, visual-first Cursor for designers
 
 - https://github.com/onlook-dev/onlook
