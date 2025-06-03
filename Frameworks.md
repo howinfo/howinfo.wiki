@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Show HN: I build one absurd web project every month
+
+- https://absurd.website
+- https://news.ycombinator.com/item?id=44162363
+
 ## Is It JavaScript?
 
 - https://blog.jim-nielsen.com/2025/is-it-javascript/
