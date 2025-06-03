@@ -1,3 +1,10 @@
+[CloudFlare](CloudFlare)
+
+## CloudFlare builds OAuth with Claude and publishes all the prompts
+
+- https://github.com/cloudflare/workers-oauth-provider/
+- https://news.ycombinator.com/item?id=44159166
+
 ## Implementing TOTP two-factor authentication in 2025
 
 - https://feeding.cloud.geek.nz/posts/totp-in-2025/
