@@ -1,3 +1,7 @@
+## Ask HN: How do I learn robotics in 2025?
+
+- https://news.ycombinator.com/item?id=44158353
+
 ## K-Scale Labs: Open-source humanoid robots, built for developers
 
 - https://www.kscale.dev
