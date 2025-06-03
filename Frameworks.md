@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Web dev is still fun if you want it to be
+
+- https://github.com/jchester/bobotw
+- https://news.ycombinator.com/item?id=44142254
+
 ## Practical /dev/TCP in the HTTPS Era
 
 - https://blog.pkgforge.dev/https-via-http
