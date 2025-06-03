@@ -1,3 +1,8 @@
+## Tokenization for language modeling: BPE vs. Unigram Language Modeling (2020)
+
+- https://ndingwall.github.io/blog/tokenization
+- https://news.ycombinator.com/item?id=44134290
+
 ## Mystical
 
 - https://suberic.net/~dmm/projects/mystical/README.html
