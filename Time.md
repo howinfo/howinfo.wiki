@@ -1,3 +1,8 @@
+## My five-year experiment with UTC
+
+- https://timestripe.com/magazine/blog/timezone/
+- https://news.ycombinator.com/item?id=44144224
+
 ## Show HN: Moon Phase Algorithms for C, Lua, Awk, JavaScript, etc.
 
 - https://github.com/oliverkwebb/moonphase
