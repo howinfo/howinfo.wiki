@@ -1,3 +1,8 @@
+## A Lean companion to Analysis I
+
+- https://terrytao.wordpress.com/2025/05/31/a-lean-companion-to-analysis-i/
+- https://news.ycombinator.com/item?id=44145517
+
 ## What works (and doesn't) selling formal methods
 
 - https://www.galois.com/articles/what-works-and-doesnt-selling-formal-methods
