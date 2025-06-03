@@ -1,3 +1,8 @@
+## OneDrive File Picker Flaw Provides Apps Full Read Access Entire OneDrive
+
+- https://www.oasis.security/blog/onedrive-file-picker-security-flaw-oasis-research
+- https://news.ycombinator.com/item?id=44153569
+
 ## Mesa3D Drivers for Windows
 
 - https://github.com/pal1000/mesa-dist-win
