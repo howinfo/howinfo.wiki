@@ -1,3 +1,13 @@
+## How the little-known 'dark roof' lobby may be making US cities hotter
+
+- https://www.theguardian.com/environment/2025/jun/01/dark-roof-lobby
+- https://news.ycombinator.com/item?id=44168788
+
+## Chinese 'kill switches' found in US solar farms
+
+- https://www.telegraph.co.uk/business/2025/05/15/chinese-kill-switches-found-in-us-solar-farms/
+- https://news.ycombinator.com/item?id=44006818
+
 ## 'Strange metals' point to a whole new way to understand electricity
 
 - https://www.science.org/content/article/strange-metals-point-whole-new-way-understand-electricity
