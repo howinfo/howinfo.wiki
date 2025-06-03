@@ -1,3 +1,8 @@
+## The radix 2^51 trick (2017)
+
+- https://www.chosenplaintext.ca/articles/radix-2-51-trick.html
+- https://news.ycombinator.com/item?id=44132673
+
 ## The Two Ideals of Fields
 
 - https://susam.net/two-ideals-of-fields.html
