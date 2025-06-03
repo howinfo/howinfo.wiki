@@ -1,3 +1,8 @@
+## I started a little math club in Bangalore
+
+- https://teachyourselfmath.app/club
+- https://news.ycombinator.com/item?id=44125489
+
 ## De Bruijn notation, and why it's useful
 
 - https://blueberrywren.dev/blog/debruijn-explanation/
