@@ -1,3 +1,8 @@
+## Making maps with noise functions (2022)
+
+- https://www.redblobgames.com/maps/terrain-from-noise/
+- https://news.ycombinator.com/item?id=44122864
+
 ## A community-led fork of Organic Maps
 
 - https://www.comaps.app/news/2025-05-12/3/
