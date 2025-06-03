@@ -1,3 +1,8 @@
+## Magic Ink: Information Software and the Graphical Interface
+
+- https://worrydream.com/MagicInk/
+- https://news.ycombinator.com/item?id=44142519
+
 ## Design of 37signals: DHH and Jason Fried
 
 - UI, AI, and new SaaS models at 37signals with Jason Fried
