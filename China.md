@@ -1,11 +1,14 @@
+[Quantum](Quantum)
+
 ## Wallbleed: A Memory Disclosure Vulnerability in the Great Firewall of China
 
 - https://gfw.report/publications/ndss25/data/paper/wallbleed.pdf
 - https://news.ycombinator.com/item?id=43265156
 
-## Quantum
+## U.S. sanctions may be inadvertently accelerating China's semiconductor ambitions
 
-https://github.com/howinfo/howinfo/wiki/Quantum
+- https://www.tomshardware.com/tech-industry/semiconductors/instead-of-crippling-chinas-semiconductor-ambitions-u-s-sanctions-may-be-inadvertently-accelerating-them-report-claims-washington-measures-could-be-bolstering-chinas-chip-market
+- https://news.ycombinator.com/item?id=44167942
 
 ## China's infosec leads accuse Intel of NSA backdoor, cite chip security flaws
 
