@@ -1,3 +1,8 @@
+## Show HN: I wrote a Java decompiler in pure C language
+
+- https://github.com/neocanable/garlic
+- https://news.ycombinator.com/item?id=44169132
+
 ## Show HN: Fast Random Library for C++17
 
 - https://github.com/DmitriBogdanov/UTL/blob/master/docs/module_random.md
