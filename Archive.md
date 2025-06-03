@@ -1,3 +1,8 @@
+## 'It's thrilling': almost three centuries of the Belfast News Letter go online
+
+- https://www.theguardian.com/media/2025/jun/01/worlds-oldest-daily-belfast-news-letter-go-digital
+- https://news.ycombinator.com/item?id=44167462
+
 ## LibriVox
 
 - https://librivox.org
