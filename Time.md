@@ -1,3 +1,8 @@
+## Precision Clock Mk IV
+
+- https://mitxela.com/projects/precision_clock_mk_iv
+- https://news.ycombinator.com/item?id=44144750
+
 ## Atlas: Learning to Optimally Memorize the Context at Test Time
 
 - https://arxiv.org/abs/2505.23735
