@@ -15,6 +15,14 @@
 - https://github.com/kepano/defuddle
 - https://news.ycombinator.com/item?id=44067409
 
+## TLA+
+
+- Conformance checking at MongoDB: Testing that our code matches our TLA+ specs
+  - https://www.mongodb.com/blog/post/engineering/conformance-checking-at-mongodb-testing-our-code-matches-our-tla-specs
+- A High-Level View of TLA+
+  - https://lamport.azurewebsites.net/tla/high-level-view.html
+  - https://news.ycombinator.com/item?id=44142592
+
 ## Fast, Simple and Open Firebase Alternative: TrailBase
 
 - https://github.com/trailbaseio/trailbase/releases
