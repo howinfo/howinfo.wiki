@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Hypervisors for Memory Introspection and Reverse Engineering
+
+- https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html
+- https://news.ycombinator.com/item?id=44156625
+
 ## Codex CLI is going native
 
 - https://github.com/openai/codex/discussions/1174
