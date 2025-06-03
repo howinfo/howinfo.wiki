@@ -4,4 +4,6 @@ It's not about who was violent against somebody first, or about who is calling s
 
 It's just, stop and prevent all violence, thanks!
 
-Calm down, take a deep breath, and relax. Take a break, take a walk, appreciate wonderful life.
+Calm down, take a deep breath, and relax.
+
+Take a break, take a walk, appreciate life, nature, and all the wonders of the world.
