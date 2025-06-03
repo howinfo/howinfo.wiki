@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Root shell on a credit card terminal
+
+- https://stefan-gloor.ch/yomani-hack
+- https://news.ycombinator.com/item?id=44150803
+
 ## Hardening fixes lead to hard questions
 
 - https://lwn.net/SubscriberLink/1023502/8a46fb7ef3630140/
