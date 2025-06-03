@@ -1,3 +1,8 @@
+## Implementing TOTP two-factor authentication in 2025
+
+- https://feeding.cloud.geek.nz/posts/totp-in-2025/
+- https://news.ycombinator.com/item?id=44154856
+
 ## A new generation of Tailscale access controls
 
 - https://tailscale.com/blog/grants-ga
