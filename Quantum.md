@@ -1,3 +1,8 @@
+## Quantum Computing and the Hidden Subgroup Problem
+
+- https://www.daniellowengrub.com/blog/2025/04/23/hidden-subgroup
+- https://news.ycombinator.com/item?id=44128089
+
 ## Quantum Picturalism
 
 - https://quantuminpictures.org
