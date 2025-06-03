@@ -253,6 +253,11 @@ Schickling
   - https://sqlite.org/wasm/doc/trunk/index.md
   - https://news.ycombinator.com/item?id=41851051
 
+## Valkey Turns One: Community fork of Redis
+
+- https://www.gomomento.com/blog/valkey-turns-one-how-the-community-fork-left-redis-in-the-dust/
+- https://news.ycombinator.com/item?id=44140379
+
 ## Vector
 
 - The PlanetScale vectors public beta
