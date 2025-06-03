@@ -1,5 +1,7 @@
 [Apple](Apple)
 
+[Privacy](Privacy)
+
 [Security](Security)
 
 [Sideloading](Sideloading)
