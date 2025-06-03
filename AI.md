@@ -1,3 +1,8 @@
+## A Complete Guide to Meta Prompting
+
+- https://www.prompthub.us/blog/a-complete-guide-to-meta-prompting
+- https://news.ycombinator.com/item?id=44142991
+
 ## AI Is Learning to Escape Human Control
 
 - https://www.wsj.com/opinion/ai-is-learning-to-escape-human-control-technology-model-code-programming-066b3ec5
