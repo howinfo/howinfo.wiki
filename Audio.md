@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## High-quality OLED displays now enabling integrated thin and multichannel audio
+
+- https://www.sciencedaily.com/releases/2025/05/250521125055.htm
+- https://news.ycombinator.com/item?id=44112149
+
 ## Tek – A music making program for 24-bit Unicode terminals
 
 - https://codeberg.org/unspeaker/tek
