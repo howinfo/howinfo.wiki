@@ -2,6 +2,11 @@
 
 - [Forever](Forever)
 
+## Atari Means Business with the Mega ST
+
+- https://www.goto10retro.com/p/atari-means-business-with-the-mega
+- https://news.ycombinator.com/item?id=44150002
+
 ## Atari Mega STe Upgrades for 2025 - TOS 2.06 ROM & UltraSatan - XBoot - Geneva - Neodesk - 16/32 Bit
 
 - https://www.youtube.com/watch?v=FSGQzrI-d7c
