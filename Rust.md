@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Revisiting Loop Recognition in C++ in Rust
+
+- https://blomqu.ist/posts/2025/loop-recognition/
+- https://news.ycombinator.com/item?id=44131307
+
 ## Designing Error Types in Rust Libraries
 
 - https://d34dl0ck.me/rust-bites-designing-error-types-in-rust-libraries/
