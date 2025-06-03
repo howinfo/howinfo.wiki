@@ -1,3 +1,8 @@
+## Plutonium Mountain: The 17-year mission to guard remains of Soviet nuclear tests
+
+- https://www.belfercenter.org/publication/plutonium-mountain-inside-17-year-mission-secure-legacy-soviet-nuclear-testing
+- https://news.ycombinator.com/item?id=44168265
+
 ## The Atomic Airplane
 
 - https://whatisnuclear.com/the-story-of-the-atomic-airplane.html
