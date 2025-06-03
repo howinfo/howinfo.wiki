@@ -1,3 +1,13 @@
+## LLMs Are Cheap
+
+- https://www.snellman.net/blog/archive/2025-06-02-llms-are-cheap/
+- https://news.ycombinator.com/item?id=44162160
+
+## Why DeepSeek is cheap at scale but expensive to run locally
+
+- https://www.seangoedecke.com/inference-batching-and-deepseek/
+- https://news.ycombinator.com/item?id=44149238
+
 ## AI on verge of eight-hour job shift without burnout or break
 
 - https://www.cnbc.com/2025/06/03/ai-jobs-work-anthropic-human-replacement.html
