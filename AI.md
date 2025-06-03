@@ -1,3 +1,8 @@
+## Human coders are still better than LLMs
+
+- https://antirez.com/news/153
+- https://news.ycombinator.com/item?id=44127739
+
 ## Image AI: FLUX.1 Kontext
 
 - https://bfl.ai/models/flux-kontext
