@@ -1,3 +1,8 @@
+## Image AI: FLUX.1 Kontext
+
+- https://bfl.ai/models/flux-kontext
+- https://news.ycombinator.com/item?id=44128322
+
 ## GenAI Is Our Polyester
 
 - https://culture.ghost.io/genai-is-our-polyester/
