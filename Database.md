@@ -114,6 +114,10 @@
 
 ## SQL
 
+- HeidiSQL Available Also for Linux
+  - https://www.heidisql.com/forum.php?t=44068
+  - https://news.ycombinator.com/item?id=44125793
+  - [Lazarus](Lazarus)
 - Show HN: Convert JSON Schema to SQL DDL
   - https://github.com/VasilVelikov00/json-schema-to-sql
   - https://news.ycombinator.com/item?id=43999439
