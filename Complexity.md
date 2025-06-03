@@ -1,3 +1,8 @@
+## What does “Undecidable” mean, anyway
+
+- https://buttondown.com/hillelwayne/archive/what-does-undecidable-mean-anyway/
+- https://news.ycombinator.com/item?id=44119890
+
 ## The rise of judgement over technical skill
 
 - https://notsocommonthoughts.com/blog/ai-and-judgement/
