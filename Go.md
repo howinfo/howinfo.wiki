@@ -1,5 +1,10 @@
 Also see: [Email](Email)
 
+## Simpler Backoff
+
+- https://commaok.xyz/post/simple-backoff/
+- https://news.ycombinator.com/item?id=44141887
+
 ## Structured Errors in Go (2022)
 
 - https://southcla.ws/structured-errors-in-go
