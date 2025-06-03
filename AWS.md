@@ -1,3 +1,8 @@
+## Ubicloud: Open-Source Alternative to AWS
+
+- https://github.com/ubicloud/ubicloud
+- https://news.ycombinator.com/item?id=44167607
+
 ## AWS data center latencies, visualized
 
 - https://benjdd.com/aws/
