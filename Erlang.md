@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## AtomVM, the Erlang virtual machine for IoT devices
+
+- https://www.atomvm.net
+- https://news.ycombinator.com/item?id=44115897
+
 ## Show HN: Visual flow-based programming for Erlang, inspired by Node-RED
 
 - https://github.com/gorenje/erlang-red
