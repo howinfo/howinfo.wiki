@@ -288,3 +288,9 @@
 
 - https://www.wsj.com/health/healthcare/ai-ambient-listening-doctor-appointment-e7afd587
 - https://news.ycombinator.com/item?id=44122603
+
+## Meta
+
+- Meta and Yandex are de-anonymizing Android users' web browsing identifiers
+  - https://arstechnica.com/security/2025/06/headline-to-come/
+  - https://news.ycombinator.com/item?id=44169115
