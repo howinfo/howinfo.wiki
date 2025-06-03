@@ -1,3 +1,7 @@
+## Ask HN: How do I learn practical electronic repair?
+
+- https://news.ycombinator.com/item?id=44142224
+
 ## Fixing my monitor's power button
 
 - https://www.lkhrs.com/blog/2025/monitor-repair/
