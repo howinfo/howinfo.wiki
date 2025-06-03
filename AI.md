@@ -1,3 +1,8 @@
+## How can AI researchers save energy? By going backward
+
+- https://www.quantamagazine.org/how-can-ai-researchers-save-energy-by-going-backward-20250530/
+- https://news.ycombinator.com/item?id=44155391
+
 ## The ‘white-collar bloodbath’ is all part of the AI hype machine
 
 - https://www.cnn.com/2025/05/30/business/anthropic-amodei-ai-jobs-nightcap
