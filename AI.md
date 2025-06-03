@@ -1,3 +1,8 @@
+## AI on verge of eight-hour job shift without burnout or break
+
+- https://www.cnbc.com/2025/06/03/ai-jobs-work-anthropic-human-replacement.html
+- https://news.ycombinator.com/item?id=44170655
+
 ## Lessons From Cursor's System Prompt
 
 - https://byteatatime.dev/posts/cursor-prompt-analysis/
