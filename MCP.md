@@ -11,6 +11,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Show HN: MCP Server SDK in Bash
+  - https://github.com/muthuishere/mcp-server-bash-sdk
+  - https://news.ycombinator.com/item?id=44132823
 - Clojure MCP
   - https://github.com/bhauman/clojure-mcp
   - https://news.ycombinator.com/item?id=44086062
