@@ -1,5 +1,10 @@
 [Robot](Robot)
 
+## Show HN: Patio – Rent tools, learn DIY, reduce waste
+
+- https://patio.so
+- https://news.ycombinator.com/item?id=44147803
+
 ## Ask HN: How do I learn practical electronic repair?
 
 - https://news.ycombinator.com/item?id=44142224
