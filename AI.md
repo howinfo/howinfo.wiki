@@ -1,3 +1,8 @@
+## AI testing: IDEs vs. testing platforms
+
+- https://www.octomind.dev/blog/cursor-vs-octomind
+- https://news.ycombinator.com/item?id=44158871
+
 ## When Fine-Tuning Makes Sense: A Developer's Guide
 
 - https://getkiln.ai/blog/why_fine_tune_LLM_models_and_how_to_get_started
