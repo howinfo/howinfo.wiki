@@ -1,3 +1,8 @@
+## Gurus of 90s Web Design: Zeldman, Siegel, Nielsen
+
+- https://cybercultural.com/p/web-design-1997/
+- https://news.ycombinator.com/item?id=44123852
+
 ## UX Debt: The Hidden Cost of Shipping Fast
 
 - https://gigacore.substack.com/p/ux-debt-the-hidden-cost-of-shipping
