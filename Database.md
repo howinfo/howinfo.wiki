@@ -105,6 +105,9 @@
 
 ## JSON
 
+- Progressive JSON
+  - https://overreacted.io/progressive-json/
+  - https://news.ycombinator.com/item?id=44147945
 - Show HN: Convert JSON Schema to SQL DDL
   - https://github.com/VasilVelikov00/json-schema-to-sql
   - https://news.ycombinator.com/item?id=43999439
