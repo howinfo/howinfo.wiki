@@ -247,6 +247,9 @@
 
 ## Parkinsons
 
+- A Pen with Magnetic Ink Could Test for Parkinson's Disease
+  - https://spectrum.ieee.org/parkinsons-disease-pen
+  - https://news.ycombinator.com/item?id=44161375
 - Parkinsons patient "feels cured" with new adaptive deep brain stimulation device
   - https://www.bbc.com/news/articles/ckgn49r069wo
   - https://news.ycombinator.com/item?id=42857293
