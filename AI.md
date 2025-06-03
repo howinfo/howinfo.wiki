@@ -1,3 +1,8 @@
+## GenAI Is Our Polyester
+
+- https://culture.ghost.io/genai-is-our-polyester/
+- https://news.ycombinator.com/item?id=44165346
+
 ## LLMs Are Cheap
 
 - https://www.snellman.net/blog/archive/2025-06-02-llms-are-cheap/
