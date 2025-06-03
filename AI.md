@@ -1,3 +1,8 @@
+## Lessons From Cursor's System Prompt
+
+- https://byteatatime.dev/posts/cursor-prompt-analysis/
+- https://news.ycombinator.com/item?id=44154962
+
 ## Running Qwen3:30B MoE on an RTX 3070 laptop with Ollama
 
 - https://blog.kekepower.com/blog/2025/jun/02/optimizing_qwen3_large_language_models_on_a_consumer_rtx_3070_laptop.html
