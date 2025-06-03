@@ -1,3 +1,8 @@
+## Show HN: Page Magic: Use AI to customize any web page
+
+- https://github.com/khaledh/pagemagic
+- https://news.ycombinator.com/item?id=44164893
+
 ## Java Virtual Threads Ate My Memory: A Web Crawler's Tale of Speed vs. Memory
 
 - https://dariobalinzo.medium.com/virtual-threads-ate-my-memory-a-web-crawlers-tale-of-speed-vs-memory-a92fc75085f6
