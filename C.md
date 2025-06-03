@@ -1,3 +1,8 @@
+## TPDE: A Fast Adaptable Compiler Back-End Framework
+
+- https://arxiv.org/abs/2505.22610
+- https://news.ycombinator.com/item?id=44155069
+
 ## Writing your own C++ standard library part 2
 
 - https://nibblestew.blogspot.com/2025/05/writing-your-own-c-standard-library.html
