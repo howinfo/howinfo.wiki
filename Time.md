@@ -1,3 +1,8 @@
+## Atlas: Learning to Optimally Memorize the Context at Test Time
+
+- https://arxiv.org/abs/2505.23735
+- https://news.ycombinator.com/item?id=44144407
+
 ## My five-year experiment with UTC
 
 - https://timestripe.com/magazine/blog/timezone/
