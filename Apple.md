@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Show HN: I built an AI Agent that uses the iPhone
+
+- https://github.com/rounak/PhoneAgent
+- https://news.ycombinator.com/item?id=44155426
+
 ## Kelp – simple replacement for homebrew on macOS
 
 - https://news.ycombinator.com/item?id=44030560
