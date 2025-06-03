@@ -1,4 +1,7 @@
+## Show HN: Git-Add–Interactive with Enhancements
 
+- https://github.com/cwarden/git-add-interactive
+- https://news.ycombinator.com/item?id=44135738
 
 ## Gitea
 
