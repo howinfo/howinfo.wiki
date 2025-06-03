@@ -1,3 +1,8 @@
+## LFSR CPU Running Forth
+
+- https://github.com/howerj/lfsr-vhdl
+- https://news.ycombinator.com/item?id=44155635
+
 ## Implementing a Forth
 
 - https://ratfactor.com/forth/implementing
