@@ -1,3 +1,5 @@
+[Repair](Repair)
+
 ## Ask HN: How do I learn robotics in 2025?
 
 - https://news.ycombinator.com/item?id=44158353
