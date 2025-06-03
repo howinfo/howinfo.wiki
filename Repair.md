@@ -1,5 +1,10 @@
 [Robot](Robot)
 
+## Silicon Valley finally has a big electronics retailer again: Micro Center opens
+
+- https://www.microcenter.com/site/mc-news/article/micro-center-santa-clara-photos.aspx
+- https://news.ycombinator.com/item?id=44140378
+
 ## Show HN: Patio – Rent tools, learn DIY, reduce waste
 
 - https://patio.so
