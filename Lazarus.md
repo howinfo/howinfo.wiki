@@ -1,3 +1,8 @@
+## HeidiSQL Available Also for Linux
+
+- https://www.heidisql.com/forum.php?t=44068
+- https://news.ycombinator.com/item?id=44125793
+
 ## Lazarus 4.0
 
 - Getting Started with Lazarus 4.0: IDE Tour + Installing Packages
