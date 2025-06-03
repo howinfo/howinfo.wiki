@@ -1,3 +1,8 @@
+## Show HN: Icepi Zero – The FPGA Raspberry Pi Zero Equivalent
+
+- https://github.com/cheyao/icepi-zero
+- https://news.ycombinator.com/item?id=44115853
+
 ## Booting the RP2350 from UART
 
 - https://pfister.dev/blog/2025/rp2350-uart-bl.html
