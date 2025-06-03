@@ -256,6 +256,9 @@
 
 ## Scam
 
+- U.S. sanctions cloud provider 'Funnull' as top source of 'pig butchering' scams
+  - https://krebsonsecurity.com/2025/05/u-s-sanctions-cloud-provider-funnull-as-top-source-of-pig-butchering-scams/
+  - https://news.ycombinator.com/item?id=44132075
 - Show HN: I built a tool to detect scams
   - https://scamchecknow.com
   - https://news.ycombinator.com/item?id=43301481
