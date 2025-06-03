@@ -87,6 +87,9 @@
 
 ## DuckDB
 
+- Radio for DuckDB – DuckDB Now Talks to WebSockets and Redis Pub/Sub
+  - https://query.farm/duckdb_extension_radio.html
+  - https://news.ycombinator.com/item?id=44170755
 - DuckDB: Development Roadmap
   - https://duckdb.org/docs/stable/dev/roadmap.html
   - https://news.ycombinator.com/item?id=43480816
