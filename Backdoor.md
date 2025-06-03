@@ -73,6 +73,9 @@
     - https://torrentfreak.com/cloudflare-ceo-football-piracy-blocks-will-claim-lives-i-pray-no-one-dies-250526/
     - https://news.ycombinator.com/item?id=44098273
 - Switzerland
+  - US restricts Switzerland’s access to AI chips
+    - https://www.swissinfo.ch/eng/multinational-companies/us-restricts-switzerlands-access-to-ai-chips/88781270
+    - https://en.wikipedia.org/wiki/Crypto_Wars
   - Proton threatens to quit Switzerland over new surveillance law
     - https://www.techradar.com/vpn/vpn-privacy-security/we-would-be-less-confidential-than-google-proton-threatens-to-quit-switzerland-over-new-surveillance-law
     - https://news.ycombinator.com/item?id=44014808
@@ -81,6 +84,9 @@
     - https://www.techradar.com/vpn/vpn-privacy-security/secure-encryption-and-online-anonymity-are-now-at-risk-in-switzerland-heres-what-you-need-to-know
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - British ICC chief prosecutor lost access to email and has bank accounts frozen after Trump sanctions on top court
+    - https://www.lbc.co.uk/world-news/british-icc-chief-prosecutor-lost-email-bank-accounts-frozen-trump-sanctions/
+    - https://news.ycombinator.com/item?id=44167069
   - Live facial recognition cameras may become 'commonplace' as police use soars
     - https://www.theguardian.com/technology/2025/may/24/police-live-facial-recognition-cameras-england-and-wales
     - https://news.ycombinator.com/item?id=44082326
@@ -112,6 +118,12 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - US restricts Switzerland’s access to AI chips
+    - https://www.swissinfo.ch/eng/multinational-companies/us-restricts-switzerlands-access-to-ai-chips/88781270
+  - https://en.wikipedia.org/wiki/Crypto_Wars
+  - British ICC chief prosecutor lost access to email and has bank accounts frozen after Trump sanctions on top court
+    - https://www.lbc.co.uk/world-news/british-icc-chief-prosecutor-lost-email-bank-accounts-frozen-trump-sanctions/
+    - https://news.ycombinator.com/item?id=44167069
   - The US Is Storing Migrant Children's DNA in a Criminal Database
     - https://www.wired.com/story/cbp-dna-migrant-children-fbi-codis/
     - https://news.ycombinator.com/item?id=44126812
