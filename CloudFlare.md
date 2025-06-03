@@ -1,3 +1,5 @@
+[Auth](Auth)
+
 [Browser](Browser)
 
 ## Durable Object for each user, placed near user
