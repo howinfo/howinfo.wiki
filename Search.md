@@ -1,3 +1,8 @@
+## How Generative Engine Optimization (GEO) rewrites the rules of search
+
+- https://a16z.com/geo-over-seo/
+- https://news.ycombinator.com/item?id=44133279
+
 ## Ecosia is teaming up with Qwant to build a European search index
 
 - https://blog.ecosia.org/eusp/
