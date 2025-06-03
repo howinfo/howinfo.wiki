@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Practical /dev/TCP in the HTTPS Era
+
+- https://blog.pkgforge.dev/https-via-http
+- https://news.ycombinator.com/item?id=44158756
+
 ## Streaming HTML out of order without JavaScript
 
 - https://lamplightdev.com/blog/2024/01/10/streaming-html-out-of-order-without-javascript/
