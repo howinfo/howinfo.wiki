@@ -1,3 +1,8 @@
+## Microsoft wants a version of USB-C that "just works" consistently across all PCs
+
+- https://arstechnica.com/gadgets/2025/06/microsoft-belatedly-attempts-to-tame-usb-c-confusion-with-its-rules-for-pc-oems/
+- https://news.ycombinator.com/item?id=44170597
+
 ## Microsoft Open Source
 
 - Copilot
