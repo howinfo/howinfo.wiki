@@ -1,3 +1,8 @@
+## New adaptive optics shows details of our star's atmosphere
+
+- https://nso.edu/press-release/new-adaptive-optics-shows-stunning-details-of-our-stars-atmosphere/
+- https://news.ycombinator.com/item?id=44147573
+
 ## SpaceX may have solved one problem, only to find more on latest Starship flight
 
 - https://arstechnica.com/space/2025/05/spacex-may-have-solved-one-problem-only-to-find-more-on-latest-starship-flight/
