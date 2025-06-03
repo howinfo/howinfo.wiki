@@ -17,6 +17,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Learning from the Amiga API/ABI
+
+- https://asm-basic-coder.neocities.org/rants/amigaapilearn
+- https://news.ycombinator.com/item?id=44151086
+
 ## NEW Next Gen Amiga Computer for 2025 - Mirari Announcement - MorphOS AmigaOS Linux - PowerPC
 
 - https://www.youtube.com/watch?v=0xOxPA4QPlI
