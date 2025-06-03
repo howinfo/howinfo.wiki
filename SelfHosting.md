@@ -1,3 +1,8 @@
+## Using lots of little tools to aggressively reject the bots
+
+- https://lambdacreate.com/posts/68
+- https://news.ycombinator.com/item?id=44142761
+
 ## Stopping AI scrapers from taking down my server
 
 - https://jade.ellis.link/blog/2025/05/18/actually-stopping-forgejo-ai-scraping
