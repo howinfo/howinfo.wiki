@@ -5,6 +5,11 @@
 - https://github.com/cloudflare/workers-oauth-provider/
 - https://news.ycombinator.com/item?id=44159166
 
+## OAuth 2.0 Flows
+
+- https://www.workflows.guru/resources/oauth2-flows-explained
+- https://news.ycombinator.com/item?id=44154281
+
 ## Implementing TOTP two-factor authentication in 2025
 
 - https://feeding.cloud.geek.nz/posts/totp-in-2025/
