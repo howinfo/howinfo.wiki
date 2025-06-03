@@ -1,3 +1,8 @@
+## Whatever happened to cheap eReaders?
+
+- https://shkspr.mobi/blog/2025/05/whatever-happened-to-cheap-ereaders/
+- https://news.ycombinator.com/item?id=44157701
+
 ## Show HN: eInk optimized manga with Kindle Comic Converter (+Kobo/ReMarkable)
 
 - https://github.com/ciromattia/kcc
