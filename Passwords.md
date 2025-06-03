@@ -1,3 +1,8 @@
+## OpenBao Namespaces
+
+- https://openbao.org/blog/namespaces-announcement/
+- https://news.ycombinator.com/item?id=44132486
+
 ## Passwords
 
 - KeePassXC Reboot
