@@ -203,6 +203,9 @@
 
 ## SQLite
 
+- Show HN: SoloDB – A document database build on top of SQLite with JSONB
+  - https://github.com/Unconcurrent/SoloDB
+  - https://news.ycombinator.com/item?id=44145801
 - Show HN: SQLite JavaScript - extend your database with JavaScript
   - https://github.com/sqliteai/sqlite-js
   - https://news.ycombinator.com/item?id=44061836
