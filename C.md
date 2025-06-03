@@ -1,3 +1,8 @@
+## Writing your own C++ standard library part 2
+
+- https://nibblestew.blogspot.com/2025/05/writing-your-own-c-standard-library.html
+- https://news.ycombinator.com/item?id=44142359
+
 ## Show HN: I wrote a Java decompiler in pure C language
 
 - https://github.com/neocanable/garlic
