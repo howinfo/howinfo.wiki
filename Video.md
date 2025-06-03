@@ -1,3 +1,8 @@
+## Bing gets a free Sora-powered AI video generator
+
+- https://techcrunch.com/2025/06/02/microsoft-bing-gets-a-free-sora-powered-ai-video-generator/
+- https://news.ycombinator.com/item?id=44166956
+
 ## Veronica makes all her videos using Linux. Here's how.
 
 - https://www.youtube.com/watch?v=PEFqdqRr18E
