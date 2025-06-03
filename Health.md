@@ -1,3 +1,8 @@
+## Japanese scientists develop artificial blood compatible with all blood types
+
+- https://www.tokyoweekender.com/entertainment/tech-trends/japanese-scientists-develop-artificial-blood/
+- https://news.ycombinator.com/item?id=44163428
+
 ## Contacts let you see in the dark with your eyes closed
 
 - https://scitechdaily.com/from-sci-fi-to-superpower-these-contacts-let-you-see-in-the-dark-with-your-eyes-closed/
