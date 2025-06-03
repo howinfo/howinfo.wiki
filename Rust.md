@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Designing Error Types in Rust Libraries
+
+- https://d34dl0ck.me/rust-bites-designing-error-types-in-rust-libraries/
+- https://news.ycombinator.com/item?id=44156843
+
 ## Hypervisors for Memory Introspection and Reverse Engineering
 
 - https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html
