@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## MonsterUI: Python library for building front end UIs quickly in FastHTML apps
+
+- https://www.answer.ai/posts/2025-01-15-monsterui.html
+- https://news.ycombinator.com/item?id=44162814
+
 ## Why are 2025/05/28 and 2025-05-28 different days in JavaScript?
 
 - https://brandondong.github.io/blog/javascript_dates/
