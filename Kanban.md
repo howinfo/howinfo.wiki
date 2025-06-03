@@ -1,3 +1,29 @@
+## Kan.bn
+
+- https://github.com/kanbn/kan
+- https://news.ycombinator.com/item?id=44157177
+
+## SQLite streaming backup
+
+- https://litestream.io
+
+## Gitea
+
+- https://about.gitea.com
+
+## Task Master
+
+- https://www.task-master.dev
+
+## Flagsmith
+
+- https://github.com/Flagsmith/flagsmith
+
+## AFFiNE
+
+- https://github.com/toeverything/AFFiNE
+- https://github.com/toeverything/AFFiNE/blob/canary/packages/backend/server/LICENSE
+
 ## Ditching Obsidian and building my own
 
 - https://amberwilliams.io/blogs/building-my-own-pkms
