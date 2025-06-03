@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Do-It-Yourself Cyberattack Tools Are Booming
+
+- https://archive.ph/jBBKm
+- https://news.ycombinator.com/item?id=44161369
+
 ## The double standard of webhook security and API security
 
 - https://www.speakeasy.com/blog/webhook-security
