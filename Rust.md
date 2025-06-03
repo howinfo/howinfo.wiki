@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Codex CLI is going native
+
+- https://github.com/openai/codex/discussions/1174
+- https://news.ycombinator.com/item?id=44150093
+
 ## Reducing Cargo target directory size with -Zno-embed-metadata
 
 - https://kobzol.github.io/rust/rustc/2025/06/02/reduce-cargo-target-dir-size-with-z-no-embed-metadata.html
