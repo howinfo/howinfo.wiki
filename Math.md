@@ -1,3 +1,8 @@
+## The Two Ideals of Fields
+
+- https://susam.net/two-ideals-of-fields.html
+- https://news.ycombinator.com/item?id=44144331
+
 ## Estimating Logarithms
 
 - https://obrhubr.org/logarithm-estimation
