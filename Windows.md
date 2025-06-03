@@ -1,3 +1,8 @@
+## Show HN: Asdf Overlay – High performance in-game overlay library for Windows
+
+- https://github.com/storycraft/asdf-overlay
+- https://news.ycombinator.com/item?id=44138775
+
 ## OneDrive File Picker Flaw Provides Apps Full Read Access Entire OneDrive
 
 - https://www.oasis.security/blog/onedrive-file-picker-security-flaw-oasis-research
