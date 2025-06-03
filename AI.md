@@ -1,3 +1,8 @@
+## When Fine-Tuning Makes Sense: A Developer's Guide
+
+- https://getkiln.ai/blog/why_fine_tune_LLM_models_and_how_to_get_started
+- https://news.ycombinator.com/item?id=44129495
+
 ## "I vibe coded and shipped an app in three days. It got hacked. Twice."
 
 - https://threadreaderapp.com/thread/1929017755136561402.html
