@@ -1,3 +1,8 @@
+## The ‘white-collar bloodbath’ is all part of the AI hype machine
+
+- https://www.cnn.com/2025/05/30/business/anthropic-amodei-ai-jobs-nightcap
+- https://news.ycombinator.com/item?id=44136117
+
 ## The Trackers and SDKs in ChatGPT, Claude, Grok and Perplexity
 
 - https://jamesoclaire.com/2025/05/31/the-trackers-and-sdks-in-chatgpt-claude-grok-and-perplexity/
