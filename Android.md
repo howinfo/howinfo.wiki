@@ -1,3 +1,8 @@
+## Show HN: MBCompass – Android Compass App
+
+- https://github.com/MubarakNative/MBCompass
+- https://news.ycombinator.com/item?id=44155741
+
 ## Google shows off Android XR smart glasses with in-lens display
 
 - https://www.macrumors.com/2025/05/20/google-android-xr-smart-glasses/
