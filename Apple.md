@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Show HN: Smart Silence – Remind your iPhone to stay quiet in quiet places
+
+- https://testflight.apple.com/join/47CJ31VK
+- https://news.ycombinator.com/item?id=44116044
+
 ## Show HN: I built an AI Agent that uses the iPhone
 
 - https://github.com/rounak/PhoneAgent
