@@ -21,6 +21,11 @@
 
 - https://github.com/DiscoverBSD/awesome-bsd
 
+## A critical look at NetBSD’s installer
+
+- https://eerielinux.wordpress.com/2025/05/31/installing-bsd-in-2025-part-3-a-critical-look-at-netbsds-installer/
+- https://news.ycombinator.com/item?id=44176919
+
 ## 20 years of NetBSD code bloat
 
 - http://kristerw.blogspot.com/2016/05/20-years-of-netbsd-code-bloat.html
