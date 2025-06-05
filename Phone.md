@@ -1,3 +1,8 @@
+## Old payphones get new life, thanks to Vermont engineer
+
+- https://www.core77.com/posts/137183/Engineer-Fixes-and-Re-Installs-Old-Payphones-Provides-Free-Calls-to-the-Public
+- https://news.ycombinator.com/item?id=44188204
+
 ## Show HN: Rotary Phone Dial Linux Kernel Driver
 
 - https://gitlab.com/sephalon/rotary_dial_kmod
