@@ -123,6 +123,9 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - Austin to halt police license plate reader program after public pushback
+    - https://communityimpact.com/austin/south-central-austin/government/2025/06/04/austin-to-halt-police-license-plate-reader-program-after-public-pushback/
+    - https://news.ycombinator.com/item?id=44190838
   - US restricts Switzerland’s access to AI chips
     - https://www.swissinfo.ch/eng/multinational-companies/us-restricts-switzerlands-access-to-ai-chips/88781270
   - https://en.wikipedia.org/wiki/Crypto_Wars
