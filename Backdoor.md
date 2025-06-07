@@ -130,14 +130,17 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - The US is turning into a mass techno-surveillance state
+    - https://news.ycombinator.com/item?id=44213301
+  - Trump appears to be building unprecedented spy machine tht could track Americans
+    - https://www.msnbc.com/top-stories/latest/trump-palantir-surveillance-americans-rcna210017
+    - https://news.ycombinator.com/item?id=44174799
   - VC money is fueling a global boom in worker surveillance tech
     - https://restofworld.org/2025/employee-surveillance-software-vc-funding/
     - https://news.ycombinator.com/item?id=44182582
   - Selling Surveillance as Convenience
     - https://www.privacyguides.org/articles/2025/06/07/selling-surveillance-as-convenience/
     - https://news.ycombinator.com/item?id=44211591
-  - The US is turning into a mass techno-surveillance state
-    - https://news.ycombinator.com/item?id=44213301
   - How Palantir Is Expanding the Surveillance State
     - https://reason.com/2025/06/02/palantir-paves-way-for-trump-police-state/
     - https://news.ycombinator.com/item?id=44160410
