@@ -254,6 +254,9 @@
     - UK Online Safety Act: Ofcom pressured to enforce censorship and surveillance
       - https://news.ycombinator.com/item?id=43968281
   - USA
+    - Apple is hitting back in the war over internet age-gating
+      - https://www.cnn.com/2025/05/01/tech/proposed-legislation-app-store-age-verification-lee-james
+      - https://news.ycombinator.com/item?id=44082902
     - Texas Requires Apple and Google to Verify Ages for App Downloads
       - https://www.nytimes.com/2025/05/27/technology/apple-google-age-verification-apps-texas.html
       - https://news.ycombinator.com/item?id=44114750
