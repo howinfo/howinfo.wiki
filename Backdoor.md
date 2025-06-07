@@ -249,7 +249,11 @@
       - https://dawn.fi/uutiset/2025/06/02/aikuisviihde-ikaraja-vahvistus-sovellus
   - France
     - Porn sites go dark in France over new age verification rules
+      - https://www.rfi.fr/en/france/20250604-porn-sites-go-dark-in-france-over-new-age-verification-rules
       - https://news.ycombinator.com/item?id=44179455
+    - Pornhub pulls out of France over age verification law
+      - https://www.bbc.com/news/articles/c5yelvlnzveo
+      - https://news.ycombinator.com/item?id=44198762
   - UK
     - UK Online Safety Act: Ofcom pressured to enforce censorship and surveillance
       - https://news.ycombinator.com/item?id=43968281
