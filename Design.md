@@ -1,3 +1,10 @@
+## 2025 Design Fashion: "get sh*t done"
+
+Dates when noticed this design fashion phrase "get sh*t done" appearing to these webpages:
+
+- 2025-05-15 https://trello.com/pricing
+- 2025-06-07 https://www.mozilla.org/en-US/firefox/new/
+
 ## Gurus of 90s Web Design: Zeldman, Siegel, Nielsen
 
 - https://cybercultural.com/p/web-design-1997/
