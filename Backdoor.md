@@ -231,6 +231,15 @@
 
 ## Age
 
+- Finland
+  - Suomi ottaa käyttöön ikärajan vahvistavan sovelluksen aikuisviihteelle
+    - https://dawn.fi/uutiset/2025/06/02/aikuisviihde-ikaraja-vahvistus-sovellus
+  - Overall architecture - European Age Verification Solution
+    - https://ageverification.dev/Technical%20Specification/architecture-and-technical-specifications/
+  - Build Your Solution
+    - https://ageverification.dev/Build/
+- The Government Wants Your Face
+  - https://www.youtube.com/watch?v=9A-dTz5FsXA
 - Age Verification Laws: A Backdoor to Surveillance
   - https://www.eff.org/deeplinks/2025/03/first-porn-now-skin-cream-age-verification-bills-are-out-control
   - https://news.ycombinator.com/item?id=43292820
