@@ -127,6 +127,15 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - How Palantir Is Expanding the Surveillance State
+    - https://reason.com/2025/06/02/palantir-paves-way-for-trump-police-state/
+    - https://news.ycombinator.com/item?id=44160410
+  - Illinois Cops Gave ICE Access to More Than 5k Surveillance Cameras Nationwide
+    - https://reason.com/2025/05/29/illinois-cops-gave-ice-access-to-more-than-5000-surveillance-cameras-nationwide/
+    - https://news.ycombinator.com/item?id=44149145
+  - Statement on California State Senate Advancing Dangerous Surveillance Bill
+    - https://www.eff.org/deeplinks/2025/06/statement-california-state-senate-advancing-dangerous-surveillance-bill
+    - https://news.ycombinator.com/item?id=44194118
   - Austin to halt police license plate reader program after public pushback
     - https://communityimpact.com/austin/south-central-austin/government/2025/06/04/austin-to-halt-police-license-plate-reader-program-after-public-pushback/
     - https://news.ycombinator.com/item?id=44190838
