@@ -40,6 +40,10 @@
     - https://www.wired.com/story/australia-encryption-law-global-impact/
     - https://news.ycombinator.com/item?id=43461503
     - https://news.ycombinator.com/item?id=43458717
+- Canada
+  - Canada's "Strong Borders Act" (Bill C-2) Contains Four Surveillance Provisions
+    - https://easydns.com/blog/2025/06/05/canadas-strong-borders-act-bill-c-2-contains-four-surveillance-trojans/
+    - https://news.ycombinator.com/item?id=44195056
 - Europe
   - EU Commission refuses to disclose authors behind its mass surveillance proposal
     - https://old.reddit.com/r/europe/comments/1l2655n/the_eu_commission_refuses_to_disclose_the/
@@ -74,6 +78,9 @@
   - Example of data collection by the German government
     - https://privacysniffs.com/data-retention-law/germany/
 - India
+  - India's alarm over Chinese spying rocks the surveillance industry
+    - https://www.reuters.com/world/china/indias-alarm-over-chinese-spying-rocks-surveillance-industry-2025-05-28/
+    - https://news.ycombinator.com/item?id=44161806
   - India wants backdoors into clouds, email, SaaS, for tax inspectors
     - https://www.theregister.com/2025/03/09/asia_tech_news_roundup/
     - https://news.ycombinator.com/item?id=43490888
