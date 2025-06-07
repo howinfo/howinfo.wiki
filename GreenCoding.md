@@ -11,3 +11,6 @@
   - https://arxiv.org/html/2410.05460v1
   - https://arxiv.org/pdf/2410.05460v1
   - https://howinfo.github.io/greencoding/2410.05460v1.pdf
+- Energy Efficiency across Programming Languages
+  - https://greenlab.di.uminho.pt/wp-content/uploads/2017/09/paperSLE.pdf
+  - https://howinfo.github.io/greencoding/paperSLE.pdf
