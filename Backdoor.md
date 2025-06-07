@@ -27,10 +27,6 @@
 
 ## Countries
 
-- Global
-  - VC money is fueling a global boom in worker surveillance tech
-    - https://restofworld.org/2025/employee-surveillance-software-vc-funding/
-    - https://news.ycombinator.com/item?id=44182582
 - Africa
   - Internet shutdowns at record high in Africa as access 'weaponised'
     - https://www.theguardian.com/technology/2025/mar/09/internet-shutdowns-record-high-africa-2024-access-weaponised
@@ -134,6 +130,12 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - VC money is fueling a global boom in worker surveillance tech
+    - https://restofworld.org/2025/employee-surveillance-software-vc-funding/
+    - https://news.ycombinator.com/item?id=44182582
+  - Selling Surveillance as Convenience
+    - https://www.privacyguides.org/articles/2025/06/07/selling-surveillance-as-convenience/
+    - https://news.ycombinator.com/item?id=44211591
   - The US is turning into a mass techno-surveillance state
     - https://news.ycombinator.com/item?id=44213301
   - How Palantir Is Expanding the Surveillance State
