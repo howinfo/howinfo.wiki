@@ -27,6 +27,10 @@
 
 ## Countries
 
+- Global
+  - VC money is fueling a global boom in worker surveillance tech
+    - https://restofworld.org/2025/employee-surveillance-software-vc-funding/
+    - https://news.ycombinator.com/item?id=44182582
 - Africa
   - Internet shutdowns at record high in Africa as access 'weaponised'
     - https://www.theguardian.com/technology/2025/mar/09/internet-shutdowns-record-high-africa-2024-access-weaponised
@@ -231,6 +235,9 @@
 
 ## Age
 
+- Our kids are under surveillance: The hidden privacy crisis in Ed Tech
+  - https://proton.me/blog/ed-tech-trackers
+  - https://news.ycombinator.com/item?id=44204670
 - The Government Wants Your Face
   - "You need to verify your age to use the Internet"
   - https://www.youtube.com/watch?v=9A-dTz5FsXA
