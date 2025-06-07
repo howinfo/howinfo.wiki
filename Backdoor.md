@@ -127,6 +127,8 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - The US is turning into a mass techno-surveillance state
+    - https://news.ycombinator.com/item?id=44213301
   - How Palantir Is Expanding the Surveillance State
     - https://reason.com/2025/06/02/palantir-paves-way-for-trump-police-state/
     - https://news.ycombinator.com/item?id=44160410
