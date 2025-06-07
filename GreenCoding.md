@@ -7,3 +7,7 @@
   - https://www.youtube.com/watch?v=JRZ_CI5lzFY
 - A case study about Languages' Energy Consumption | Aleksander Lisiecki | Lambda Days 2022
   - https://www.youtube.com/watch?v=HZyVMTudAtc
+- On the Energy Efficiency of Programming Languages
+  - https://arxiv.org/html/2410.05460v1
+  - https://arxiv.org/pdf/2410.05460v1
+  - https://howinfo.github.io/greencoding/2410.05460v1.pdf
