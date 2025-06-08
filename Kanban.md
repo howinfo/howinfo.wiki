@@ -1,3 +1,8 @@
+## Why Understanding Software Cycle Time Is Messy, Not Magic
+
+- https://arxiv.org/abs/2503.05040
+- https://news.ycombinator.com/item?id=44212650
+
 ## Kan.bn
 
 - https://github.com/kanbn/kan
