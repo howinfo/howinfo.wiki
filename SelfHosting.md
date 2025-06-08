@@ -1,3 +1,8 @@
+## Self-hosting your own media considered harmful according to YouTube
+
+- https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful
+- https://news.ycombinator.com/item?id=44197932
+
 ## Self-Host and Tech Independence: The Joy of Building Your Own
 
 - https://www.ssp.sh/blog/self-host-self-independence/
