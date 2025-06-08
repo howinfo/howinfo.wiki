@@ -6,6 +6,11 @@
 
 [Sideloading](Sideloading)
 
+## AI can now stalk you with just a single vacation photo
+
+- https://www.vox.com/future-perfect/415646/artificial-intelligencer-chatgpt-claude-privacy-surveillance
+- https://news.ycombinator.com/item?id=44203146
+
 ## Asus router backdoors affect 9K devices, persist after firmware updates
 
 - https://www.scworld.com/news/asus-router-backdoors-affect-9k-devices-persist-after-firmware-updates
@@ -297,6 +302,9 @@
     - Texas enacts age-verification law for app stores
       - https://www.engadget.com/big-tech/texas-enacts-age-verification-law-for-app-stores-190603522.html
       - https://news.ycombinator.com/item?id=44109967
+    - Law enforcement used license-plate readers to search for woman who had abortion
+      - https://www.theguardian.com/commentisfree/2025/may/31/a-dystopian-surveillance-fear-has-become-reality-in-texas
+      - https://news.ycombinator.com/item?id=44150433
 
 ## Bluetooth
 
