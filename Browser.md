@@ -1,3 +1,8 @@
+## A proposal to restrict sites from accessing a users’ local network
+
+- https://github.com/explainers-by-googlers/local-network-access
+- https://news.ycombinator.com/item?id=44183799
+
 ## The flip phone web: browsing with the original Opera Mini
 
 - https://www.spacebar.news/the-flip-phone-web-browsing-with-the-original-opera-mini/
