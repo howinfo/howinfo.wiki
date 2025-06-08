@@ -1,3 +1,8 @@
+## Self-Host and Tech Independence: The Joy of Building Your Own
+
+- https://www.ssp.sh/blog/self-host-self-independence/
+- https://news.ycombinator.com/item?id=44211273
+
 ## Using lots of little tools to aggressively reject the bots
 
 - https://lambdacreate.com/posts/68
