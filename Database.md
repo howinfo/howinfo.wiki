@@ -1,3 +1,9 @@
+## TigerBeetle
+
+- Jepsen: TigerBeetle 0.16.11
+  - https://jepsen.io/analyses/tigerbeetle-0.16.11
+  - https://news.ycombinator.com/item?id=44199592
+
 ## Show HN: NanoTS – Fast, embeddable, tiny time series database
 
 - https://github.com/dicroce/nanots
