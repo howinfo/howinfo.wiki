@@ -90,6 +90,9 @@
     - https://torrentfreak.com/cloudflare-ceo-football-piracy-blocks-will-claim-lives-i-pray-no-one-dies-250526/
     - https://news.ycombinator.com/item?id=44098273
 - Switzerland
+  - Switzerland Drifts Toward a Surveillance State Due to New Controversial Laws
+    - https://news.itsfoss.com/swiss-privacy-bill-controversy/
+    - https://news.ycombinator.com/item?id=44184366
   - US restricts Switzerland’s access to AI chips
     - https://www.swissinfo.ch/eng/multinational-companies/us-restricts-switzerlands-access-to-ai-chips/88781270
     - https://en.wikipedia.org/wiki/Crypto_Wars
