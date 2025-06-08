@@ -1,3 +1,8 @@
+## Show HN: NanoTS – Fast, embeddable, tiny time series database
+
+- https://github.com/dicroce/nanots
+- https://news.ycombinator.com/item?id=44209269
+
 ## Aurora
 
 - Just make it scale: An Aurora DSQL story
