@@ -6,6 +6,11 @@
 
 [Sideloading](Sideloading)
 
+## Meta: Shut down your invasive AI Discover feed
+
+- https://www.mozillafoundation.org/en/campaigns/meta-shut-down-your-invasive-ai-discover-feed-now/
+- https://news.ycombinator.com/item?id=44201872
+
 ## AI can now stalk you with just a single vacation photo
 
 - https://www.vox.com/future-perfect/415646/artificial-intelligencer-chatgpt-claude-privacy-surveillance
