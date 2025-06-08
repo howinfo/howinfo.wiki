@@ -135,6 +135,9 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - University of Michigan using undercover investigators to surveil Gaza protestors
+    - https://www.theguardian.com/us-news/2025/jun/06/michigan-university-gaza-surveillance
+    - https://news.ycombinator.com/item?id=44205912
   - The US is turning into a mass techno-surveillance state
     - https://news.ycombinator.com/item?id=44213301
   - Trump appears to be building unprecedented spy machine tht could track Americans
