@@ -143,6 +143,9 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - Supreme Court allows DOGE to access social security data
+    - https://www.nbcnews.com/politics/supreme-court/supreme-court-trump-doge-social-security-data-access-elon-musk-rcna206515
+    - https://news.ycombinator.com/item?id=44205060
   - University of Michigan using undercover investigators to surveil Gaza protestors
     - https://www.theguardian.com/us-news/2025/jun/06/michigan-university-gaza-surveillance
     - https://news.ycombinator.com/item?id=44205912
