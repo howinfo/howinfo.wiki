@@ -11,6 +11,11 @@
 - https://arstechnica.com/gadgets/2025/06/apple-details-the-end-of-intel-mac-support-and-a-phaseout-for-rosetta-2/
 - https://news.ycombinator.com/item?id=44230509
 
+## Containerization is a Swift package for running Linux containers on macOS
+
+- https://github.com/apple/containerization
+- https://news.ycombinator.com/item?id=44229348
+
 ## Show HN: Smart Silence – Remind your iPhone to stay quiet in quiet places
 
 - https://testflight.apple.com/join/47CJ31VK
