@@ -7,6 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Show HN: Ask-human-mcp – zero-config human-in-loop hatch to stop hallucinations
+  - https://masonyarbrough.com/blog/ask-human
+  - https://news.ycombinator.com/item?id=44196433
 - Show HN: A MCP server and client implementing the latest spec
   - https://github.com/hemanth/paws-on-mcp
   - https://news.ycombinator.com/item?id=44233315
