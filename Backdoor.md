@@ -6,6 +6,11 @@
 
 [Sideloading](Sideloading)
 
+## "Localhost tracking" explained. It could cost Meta €32B
+
+- https://www.zeropartydata.es/p/localhost-tracking-explained-it-could
+- https://news.ycombinator.com/item?id=44235467
+
 ## Meta: Shut down your invasive AI Discover feed
 
 - https://www.mozillafoundation.org/en/campaigns/meta-shut-down-your-invasive-ai-discover-feed-now/
