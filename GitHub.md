@@ -1,3 +1,8 @@
+## Weaponizing Dependabot: Pwn Request at its finest
+
+- https://boostsecurity.io/blog/weaponizing-dependabot-pwn-request-at-its-finest
+- https://news.ycombinator.com/item?id=44199597
+
 ## Bypassing GitHub Actions policies in the dumbest way possible
 
 - https://blog.yossarian.net/2025/06/11/github-actions-policies-dumb-bypass
