@@ -10,6 +10,7 @@
 
 - https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
 - https://news.ycombinator.com/item?id=44226612
+- https://github.com/howinfo/howinfo/wiki/Design#q-does-apple-new-liquid-glass-design-affect-accessibility
 
 ## Apple details the end of Intel Mac support and a phaseout for Rosetta 2
 
