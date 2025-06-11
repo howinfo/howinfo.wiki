@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Apple announces Foundation Models and Containerization frameworks, etc
+
+- https://www.apple.com/newsroom/2025/06/apple-supercharges-its-tools-and-technologies-for-developers/
+- https://news.ycombinator.com/item?id=44226978
+
 ## Apple details the end of Intel Mac support and a phaseout for Rosetta 2
 
 - https://arstechnica.com/gadgets/2025/06/apple-details-the-end-of-intel-mac-support-and-a-phaseout-for-rosetta-2/
