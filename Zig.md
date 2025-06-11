@@ -1,3 +1,8 @@
+## Low-Level Optimization with Zig
+
+- https://alloc.dev/2025/06/07/zig_optimization
+- https://news.ycombinator.com/item?id=44208060
+
 ## Show HN: Zli – A Batteries-Included CLI Framework for Zig
 
 - https://github.com/xcaeser/zli
