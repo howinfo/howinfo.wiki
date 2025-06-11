@@ -7,6 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Show HN: A “Course” as an MCP Server
+  - https://mastra.ai/course
+  - https://news.ycombinator.com/item?id=44241202
 - Show HN: MCP Server SDK in Bash
   - https://github.com/muthuishere/mcp-server-bash-sdk
   - https://news.ycombinator.com/item?id=44132823
