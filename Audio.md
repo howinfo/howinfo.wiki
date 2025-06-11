@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Researchers recreate ancient Egyptian blues
+
+- https://news.wsu.edu/press-release/2025/06/02/researchers-recreate-ancient-egyptian-blues/
+- https://news.ycombinator.com/item?id=44206694
+
 ## High-quality OLED displays now enabling integrated thin and multichannel audio
 
 - https://www.sciencedaily.com/releases/2025/05/250521125055.htm
