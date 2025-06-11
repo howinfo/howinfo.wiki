@@ -143,6 +143,7 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - https://en.wikipedia.org/wiki/Gag_order
   - Supreme Court allows DOGE to access social security data
     - https://www.nbcnews.com/politics/supreme-court/supreme-court-trump-doge-social-security-data-access-elon-musk-rcna206515
     - https://news.ycombinator.com/item?id=44205060
@@ -297,6 +298,7 @@
     - Suomi ottaa käyttöön ikärajan vahvistavan sovelluksen aikuisviihteelle
       - https://dawn.fi/uutiset/2025/06/02/aikuisviihde-ikaraja-vahvistus-sovellus
   - France
+    - https://rumble.com/v6uj4t7-pavel-durov-speaks-out-for-the-first-time-since-his-politically-motivated-a.html
     - Porn sites go dark in France over new age verification rules
       - https://www.rfi.fr/en/france/20250604-porn-sites-go-dark-in-france-over-new-age-verification-rules
       - https://news.ycombinator.com/item?id=44179455
