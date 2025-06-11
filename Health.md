@@ -171,6 +171,9 @@
 
 ## Cancer
 
+- Pancreatic Cancer Vaccines Eradicate Disease in Preclinical Studies
+  - https://bioengineer.org/pancreatic-cancer-vaccines-eradicate-disease-in-preclinical-studies/
+  - https://news.ycombinator.com/item?id=44246489
 - We’re secretly winning the war on cancer
   - https://www.vox.com/health/415812/cancer-death-rates-myeloma-immunotherapy-smoking
   - https://news.ycombinator.com/item?id=44219379
