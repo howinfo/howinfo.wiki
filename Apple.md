@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## My first attempt at iOS app development
+
+- https://mgx.me/my-first-attempt-at-ios-app-development
+- https://news.ycombinator.com/item?id=44188214
+
 ## Apple introduces a universal design across platforms
 
 - https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
