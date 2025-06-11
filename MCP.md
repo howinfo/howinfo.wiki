@@ -7,6 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Poison everywhere: No output from your MCP server is safe
+  - https://www.cyberark.com/resources/threat-research-blog/poison-everywhere-no-output-from-your-mcp-server-is-safe
+  - https://news.ycombinator.com/item?id=44219755
 - Show HN: A “Course” as an MCP Server
   - https://mastra.ai/course
   - https://news.ycombinator.com/item?id=44241202
