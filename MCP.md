@@ -7,6 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Mapbox Geospatial MCP Server
+  - https://github.com/mapbox/mcp-server
+  - https://news.ycombinator.com/item?id=44247124
 - Poison everywhere: No output from your MCP server is safe
   - https://www.cyberark.com/resources/threat-research-blog/poison-everywhere-no-output-from-your-mcp-server-is-safe
   - https://news.ycombinator.com/item?id=44219755
