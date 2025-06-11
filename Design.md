@@ -2,6 +2,10 @@
 
 ## Q: Does Apple new Liquid Glass design affect accessibility?
 
+- Apple introduces a universal design across platforms
+  - https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
+  - https://news.ycombinator.com/item?id=44226612
+
 A: (by Google Gemini)
 
 Apple's new "Liquid Glass" design, introduced with iOS 26 and other operating systems, aims to create a more dynamic, translucent, and expressive user interface. While visually striking, it does have potential implications for accessibility, particularly for users with visual impairments.
