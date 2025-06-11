@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## A tool for burning visible pictures on a compact disc surface (2022)
+
+- https://github.com/arduinocelentano/cdimage
+- https://news.ycombinator.com/item?id=44208283
+
 ## Show HN: Open-source protein and ligand viewer
 
 - https://github.com/David-OConnor/daedalus
