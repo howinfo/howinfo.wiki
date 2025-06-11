@@ -1,3 +1,8 @@
+## Web designs are getting too complicated
+
+- https://websmith.studio/blog/website-designs-are-getting-too-complicated/
+- https://news.ycombinator.com/item?id=44221430
+
 ## What does “Undecidable” mean, anyway
 
 - https://buttondown.com/hillelwayne/archive/what-does-undecidable-mean-anyway/
