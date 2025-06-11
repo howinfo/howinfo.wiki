@@ -1,3 +1,8 @@
+## Show HN: Munal OS: a graphical experimental OS with WASM sandboxing
+
+- https://github.com/Askannz/munal-os
+- https://news.ycombinator.com/item?id=44226879
+
 ## Oniux: Kernel-level Tor isolation for any Linux app
 
 - https://blog.torproject.org/introducing-oniux-tor-isolation-using-linux-namespaces/
