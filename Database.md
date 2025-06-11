@@ -98,6 +98,9 @@
 
 ## DuckDB
 
+- DuckDB Is a Protocol
+  - https://www.summer.io/blog/duckdb-is-a-protocol
+  - https://news.ycombinator.com/item?id=44247545
 - Radio for DuckDB – DuckDB Now Talks to WebSockets and Redis Pub/Sub
   - https://query.farm/duckdb_extension_radio.html
   - https://news.ycombinator.com/item?id=44170755
