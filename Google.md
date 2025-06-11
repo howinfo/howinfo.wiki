@@ -1,3 +1,8 @@
+## Bruteforcing the phone number of any Google user
+
+- https://brutecat.com/articles/leaking-google-phones
+- https://news.ycombinator.com/item?id=44224684
+
 ## Google is using AI to censor independent websites like mine
 
 - https://travellemming.com/perspectives/ftc-letter-google-censors-indie-publishers-with-ai/
