@@ -1,3 +1,8 @@
+## ChatGPT Lost a Chess Game to an Atari 2600
+
+- https://www.extremetech.com/computing/chatgpt-lost-a-chess-game-to-an-atari-2600
+- https://news.ycombinator.com/item?id=44246610
+
 ## Designing Pareto-optimal RAG workflows with syftr
 
 - https://www.datarobot.com/blog/pareto-optimized-ai-workflows-syftr/
