@@ -171,6 +171,9 @@
 
 ## Cancer
 
+- We’re secretly winning the war on cancer
+  - https://www.vox.com/health/415812/cancer-death-rates-myeloma-immunotherapy-smoking
+  - https://news.ycombinator.com/item?id=44219379
 - Cancer Institute Employees Can't Publish on These Topics Without Approval
   - https://www.propublica.org/article/national-cancer-institute-flagged-topics-vaccines-autism-rfk-jr
   - https://news.ycombinator.com/item?id=43324279
