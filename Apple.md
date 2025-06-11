@@ -6,15 +6,20 @@
 
 [Swift](Swift)
 
-## Apple announces Foundation Models and Containerization frameworks, etc
+## Apple introduces a universal design across platforms
 
-- https://www.apple.com/newsroom/2025/06/apple-supercharges-its-tools-and-technologies-for-developers/
-- https://news.ycombinator.com/item?id=44226978
+- https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
+- https://news.ycombinator.com/item?id=44226612
 
 ## Apple details the end of Intel Mac support and a phaseout for Rosetta 2
 
 - https://arstechnica.com/gadgets/2025/06/apple-details-the-end-of-intel-mac-support-and-a-phaseout-for-rosetta-2/
 - https://news.ycombinator.com/item?id=44230509
+
+## Apple announces Foundation Models and Containerization frameworks, etc
+
+- https://www.apple.com/newsroom/2025/06/apple-supercharges-its-tools-and-technologies-for-developers/
+- https://news.ycombinator.com/item?id=44226978
 
 ## Containerization is a Swift package for running Linux containers on macOS
 
