@@ -1,3 +1,10 @@
+## The FAIR Package Manager: Decentralized WordPress infrastructure
+
+- https://joost.blog/path-forward-for-wordpress/
+- https://github.com/fairpm
+- https://www.linuxfoundation.org/press/linux-foundation-announces-the-fair-package-manager-project-for-open-source-content-management-system-stability
+- https://news.ycombinator.com/item?id=44207503
+
 ## Matt Mullenweg talks succession – 'I don't want to pass it to a committee'
 
 - https://techcrunch.com/2025/03/04/automattic-ceo-matt-mullenweg-talks-succession-i-dont-want-to-pass-it-to-a-committee/
