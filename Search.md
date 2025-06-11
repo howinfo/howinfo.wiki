@@ -1,3 +1,8 @@
+## Show HN: I am making an app to rival "Everything"
+
+- https://drimiteros.github.io/Da-Deep-Search-Website/
+- https://news.ycombinator.com/item?id=44231524
+
 ## How Generative Engine Optimization (GEO) rewrites the rules of search
 
 - https://a16z.com/geo-over-seo/
