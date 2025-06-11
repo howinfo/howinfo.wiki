@@ -1,3 +1,8 @@
+## Bypassing GitHub Actions policies in the dumbest way possible
+
+- https://blog.yossarian.net/2025/06/11/github-actions-policies-dumb-bypass
+- https://news.ycombinator.com/item?id=44247881
+
 ## Show HN: GetStack.dev – Track GitHub open-source trends
 
 - https://getstack.dev
