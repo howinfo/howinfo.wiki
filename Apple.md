@@ -21,6 +21,8 @@
 
 - https://arstechnica.com/gadgets/2025/06/apple-details-the-end-of-intel-mac-support-and-a-phaseout-for-rosetta-2/
 - https://news.ycombinator.com/item?id=44230509
+- https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment
+- https://news.ycombinator.com/item?id=44230820
 
 ## Apple announces Foundation Models and Containerization frameworks, etc
 
