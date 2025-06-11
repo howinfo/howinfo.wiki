@@ -1,3 +1,8 @@
+## Shell Scripting in C
+
+- https://sebastiano.tronto.net/blog/2024-09-20-c-scripting/
+- https://news.ycombinator.com/item?id=44215559
+
 ## An optimizing compiler doesn't help much with long instruction dependencies
 
 - https://johnnysswlab.com/an-optimizing-compiler-doesnt-help-much-with-long-instruction-dependencies/
