@@ -1,3 +1,8 @@
+## Code development platform for open source projects by the EU
+
+- https://code.europa.eu/info/about/-/blob/master/README.md
+- https://news.ycombinator.com/item?id=44222932
+
 ## European Alternatives
 
 - https://www.goeuropean.org
