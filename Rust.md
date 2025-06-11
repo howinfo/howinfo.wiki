@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## R9: Plan 9 in Rust
+
+- https://github.com/r9os/r9
+- https://news.ycombinator.com/item?id=44242978
+
 ## Nova: A JavaScript and WebAssembly engine written in Rust
 
 - https://trynova.dev
