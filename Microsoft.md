@@ -1,3 +1,8 @@
+## EchoLeak – 0-Click AI Vulnerability Enabling Data Exfiltration from 365 Copilot
+
+- https://www.aim.security/lp/aim-labs-echoleak-blogpost
+- https://news.ycombinator.com/item?id=44250774
+
 ## Microsoft wants a version of USB-C that "just works" consistently across all PCs
 
 - https://arstechnica.com/gadgets/2025/06/microsoft-belatedly-attempts-to-tame-usb-c-confusion-with-its-rules-for-pc-oems/
