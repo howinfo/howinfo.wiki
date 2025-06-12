@@ -1,3 +1,7 @@
+## Why Vertical AI Agents May Replace RPA in Complex Enterprise Workflows
+
+- https://news.ycombinator.com/item?id=44245754
+
 ## Go is a good fit for agents
 
 - https://docs.hatchet.run/blog/go-agents
