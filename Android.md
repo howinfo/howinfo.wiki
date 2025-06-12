@@ -1,3 +1,8 @@
+## Google Pixels are no longer the AOSP reference device
+
+- https://9to5google.com/2025/06/12/android-open-source-project-pixel-change/
+- https://news.ycombinator.com/item?id=44259921
+
 ## AOSP project is coming to an end
 
 - https://old.reddit.com/r/StallmanWasRight/comments/1l8rhon/aosp_project_is_coming_to_an_end/
