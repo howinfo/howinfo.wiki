@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Show HN: Glowstick – type level tensor shapes in stable Rust
+
+- https://github.com/nicksenger/glowstick
+- https://news.ycombinator.com/item?id=44225922
+
 ## Introduction to embedded development with Rust: Overview of the ecosystem
 
 - https://kerkour.com/introduction-to-embedded-development-with-rust
