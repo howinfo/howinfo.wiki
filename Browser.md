@@ -1,3 +1,8 @@
+## Show HN: Somo – a human friendly alternative to netstat
+
+- https://github.com/theopfr/somo
+- https://news.ycombinator.com/item?id=44227207
+
 ## Show HN: StopX – AI-powered content blocker with 99.7%
 
 - https://stopx.today
