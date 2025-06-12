@@ -1,3 +1,8 @@
+## Show HN: StopX – AI-powered content blocker with 99.7%
+
+- https://stopx.today
+- https://news.ycombinator.com/item?id=44245011
+
 ## A proposal to restrict sites from accessing a users’ local network
 
 - https://github.com/explainers-by-googlers/local-network-access
