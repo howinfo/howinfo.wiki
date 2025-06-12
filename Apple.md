@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## iPhone 11 emulation done in QEMU
+
+- https://github.com/ChefKissInc/QEMUAppleSilicon
+- https://news.ycombinator.com/item?id=44258670
+
 ## macOS Tahoe brings a new disk image format
 
 - https://eclecticlight.co/2025/06/12/macos-tahoe-brings-a-new-disk-image-format/
