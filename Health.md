@@ -48,6 +48,12 @@
 - https://www.economist.com/science-and-technology/2025/03/31/mitochondria-transplants-could-cure-diseases-and-lengthen-lives
 - https://news.ycombinator.com/item?id=43558727
 
+## Obesity
+
+- Glucagon-Like Peptide-1 Receptor Agonists and Risk of Macular Degeneration
+  - https://jamanetwork.com/journals/jamaophthalmology/article-abstract/2834964
+  - https://news.ycombinator.com/item?id=44247768
+
 ## Good drug news – More important things happening in biotechnology and medicine
 
 - https://www.worksinprogress.news/p/links-in-progress-good-drug-news
