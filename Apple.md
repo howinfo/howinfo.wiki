@@ -24,15 +24,17 @@
 - https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment
 - https://news.ycombinator.com/item?id=44230820
 
-## Apple announces Foundation Models and Containerization frameworks, etc
+## Apple Containers
 
-- https://www.apple.com/newsroom/2025/06/apple-supercharges-its-tools-and-technologies-for-developers/
-- https://news.ycombinator.com/item?id=44226978
-
-## Containerization is a Swift package for running Linux containers on macOS
-
-- https://github.com/apple/containerization
-- https://news.ycombinator.com/item?id=44229348
+- Apple Container Walkthrough/Example
+  - https://blog.shadabmohammad.com/apple-brings-a-container-revolution-open-source-docker-alternative-build-in-swift-c2d3ebc076fa
+  - https://news.ycombinator.com/item?id=44250557
+- Apple announces Foundation Models and Containerization frameworks, etc
+  - https://www.apple.com/newsroom/2025/06/apple-supercharges-its-tools-and-technologies-for-developers/
+  - https://news.ycombinator.com/item?id=44226978
+- Containerization is a Swift package for running Linux containers on macOS
+  - https://github.com/apple/containerization
+  - https://news.ycombinator.com/item?id=44229348
 
 ## Show HN: Smart Silence – Remind your iPhone to stay quiet in quiet places
 
