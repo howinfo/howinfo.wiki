@@ -1,3 +1,8 @@
+## Maximizing Battery Storage Profits via High-Frequency Intraday Trading
+
+- https://arxiv.org/abs/2504.06932
+- https://news.ycombinator.com/item?id=44255728
+
 ## Zinc Microcapacitors Are the Best of Both Worlds
 
 - https://spectrum.ieee.org/zinc-microcapacitor
