@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## macOS Tahoe brings a new disk image format
+
+- https://eclecticlight.co/2025/06/12/macos-tahoe-brings-a-new-disk-image-format/
+- https://news.ycombinator.com/item?id=44259132
+
 ## My first attempt at iOS app development
 
 - https://mgx.me/my-first-attempt-at-ios-app-development
