@@ -1,3 +1,8 @@
+## Lightweight Diagramming for Lightweight Formal Methods
+
+- https://blog.brownplt.org/2025/06/09/copeanddrag.html
+- https://news.ycombinator.com/item?id=44227651
+
 ## ReasoningGym: Reasoning Environments for RL with Verifiable Rewards
 
 - https://arxiv.org/abs/2505.24760
