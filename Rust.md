@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Introduction to embedded development with Rust: Overview of the ecosystem
+
+- https://kerkour.com/introduction-to-embedded-development-with-rust
+- https://news.ycombinator.com/item?id=44249883
+
 ## R9: Plan 9 in Rust
 
 - https://github.com/r9os/r9
