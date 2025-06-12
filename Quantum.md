@@ -1,3 +1,8 @@
+## New Quantum Algorithm Factors Numbers with One Qubit
+
+- https://www.quantamagazine.org/new-quantum-algorithm-factors-numbers-with-one-qubit-20250609/
+- https://news.ycombinator.com/item?id=44235035
+
 ## Quantum Computing and the Hidden Subgroup Problem
 
 - https://www.daniellowengrub.com/blog/2025/04/23/hidden-subgroup
