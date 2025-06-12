@@ -1,3 +1,8 @@
+## AOSP isn't dead, but Google just landed a blow to custom ROM developers
+
+- https://www.androidauthority.com/google-not-killing-aosp-3566882/
+- https://news.ycombinator.com/item?id=44256604
+
 ## Google Pixels are no longer the AOSP reference device
 
 - https://9to5google.com/2025/06/12/android-open-source-project-pixel-change/
