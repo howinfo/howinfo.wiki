@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Rust compiler performance
+
+- https://kobzol.github.io/rust/rustc/2025/06/09/why-doesnt-rust-care-more-about-compiler-performance.html
+- https://news.ycombinator.com/item?id=44234080
+
 ## Show HN: Glowstick – type level tensor shapes in stable Rust
 
 - https://github.com/nicksenger/glowstick
