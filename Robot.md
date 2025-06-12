@@ -1,5 +1,9 @@
 [Repair](Repair)
 
+## Ask HN: What cool skill or project interests you, but feels out of reach?
+
+- https://news.ycombinator.com/item?id=44223879
+
 ## Farmers fuming over California's ban on driverless tractors, other robots
 
 - https://www.nbcbayarea.com/news/local/autonomous-farming-agriculture-equipment-california/3878319/
