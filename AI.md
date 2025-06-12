@@ -1,3 +1,7 @@
+## Ask HN: Dear Product Managers – How do you use LLM's in your day to day work?
+
+- https://news.ycombinator.com/item?id=44246342
+
 ## ChatGPT Lost a Chess Game to an Atari 2600
 
 - https://www.extremetech.com/computing/chatgpt-lost-a-chess-game-to-an-atari-2600
