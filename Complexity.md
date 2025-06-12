@@ -1,3 +1,8 @@
+## The Concurrency Trap: How an Atomic Counter Stalled a Pipeline
+
+- https://www.conviva.com/platform/the-concurrency-trap-how-an-atomic-counter-stalled-a-pipeline/
+- https://news.ycombinator.com/item?id=44208938
+
 ## Web designs are getting too complicated
 
 - https://websmith.studio/blog/website-designs-are-getting-too-complicated/
