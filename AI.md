@@ -1,3 +1,8 @@
+## Workhorse LLMs: Why Open Source Models Dominate Closed Source for Batch Tasks
+
+- https://sutro.sh/blog/workhorse-llms-why-open-source-models-win-for-batch-tasks
+- https://news.ycombinator.com/item?id=44203732
+
 ## Ask HN: Dear Product Managers – How do you use LLM's in your day to day work?
 
 - https://news.ycombinator.com/item?id=44246342
