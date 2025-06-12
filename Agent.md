@@ -1,3 +1,13 @@
+## Go is a good fit for agents
+
+- https://docs.hatchet.run/blog/go-agents
+- https://news.ycombinator.com/item?id=44179889
+
+## Why agents are bad pair programmers
+
+- https://justin.searls.co/posts/why-agents-are-bad-pair-programmers/
+- https://news.ycombinator.com/item?id=44230838
+
 ## How I Program with Agents
 
 - https://crawshaw.io/blog/programming-with-agents
