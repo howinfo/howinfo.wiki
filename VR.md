@@ -1,5 +1,10 @@
 [React](React)
 
+## Show HN: DIY virtual HDMI monitor using "AR" glasses
+
+- https://github.com/mgschwan/viture_virtual_display
+- https://news.ycombinator.com/item?id=44245709
+
 ## The HoloBoard augmented-reality system lets people type independently
 
 - https://spectrum.ieee.org/nonverbal-autism
