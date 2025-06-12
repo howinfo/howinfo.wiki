@@ -1,3 +1,8 @@
+## You Weren't Meant to Have a Boss (2008)
+
+- https://www.paulgraham.com/boss.html
+- https://news.ycombinator.com/item?id=44221826
+
 ## The Concurrency Trap: How an Atomic Counter Stalled a Pipeline
 
 - https://www.conviva.com/platform/the-concurrency-trap-how-an-atomic-counter-stalled-a-pipeline/
