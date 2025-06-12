@@ -1,3 +1,8 @@
+## Another Crack in the Chain of Trust: Uncovering (Yet Another) Secure Boot Bypass
+
+- https://www.binarly.io/blog/another-crack-in-the-chain-of-trust
+- https://news.ycombinator.com/item?id=44240770
+
 ## Show HN: Asdf Overlay – High performance in-game overlay library for Windows
 
 - https://github.com/storycraft/asdf-overlay
