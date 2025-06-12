@@ -1,3 +1,14 @@
+## Braxman discusses various search alternatives
+
+Braxman discusses what each search does, what each is, and what each offers. Choose the right one for you need.
+
+To cut to the chase, Brax recommends using a public SearxNG meta search does engine instance. He provides a link at brax.me. This instance uses 146 sources and has no AI.
+
+For AI, he recommends Phind.com. It is an AI search tool focused in coding, but which is also great for general tech search.
+
+- https://rumble.com/v6ujpdx-choosing-a-privacy-safe-search-strategy-options-in-2025.html
+- https://lunduke.locals.com/post/7011041/braxman-discusses-what-each-search-does-what-each-is-and-what-each-offers-choose-the-right-one-fo
+
 ## Show HN: I am making an app to rival "Everything"
 
 - https://drimiteros.github.io/Da-Deep-Search-Website/
