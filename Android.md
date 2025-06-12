@@ -1,3 +1,8 @@
+## AOSP project is coming to an end
+
+- https://old.reddit.com/r/StallmanWasRight/comments/1l8rhon/aosp_project_is_coming_to_an_end/
+- https://news.ycombinator.com/item?id=44254540
+
 ## Reviving Astoria – Windows's Lost Android
 
 - https://trungnt2910.com/astoria-windows-android/
