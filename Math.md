@@ -1,3 +1,8 @@
+## Gaussian integration is cool
+
+- https://rohangautam.github.io/blog/chebyshev_gauss/
+- https://news.ycombinator.com/item?id=44215603
+
 ## I started a little math club in Bangalore
 
 - https://teachyourselfmath.app/club
