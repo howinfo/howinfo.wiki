@@ -1,8 +1,3 @@
-## Demystifying Debuggers
-
-- https://www.rfleury.com/p/demystifying-debuggers-part-1-a-busy
-- https://news.ycombinator.com/item?id=44215236
-
 ## Shell Scripting in C
 
 - https://sebastiano.tronto.net/blog/2024-09-20-c-scripting/
