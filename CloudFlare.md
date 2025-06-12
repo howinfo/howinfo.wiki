@@ -2,6 +2,11 @@
 
 [Browser](Browser)
 
+## We shipped FinalizationRegistry in Workers: why you should never use it
+
+- https://blog.cloudflare.com/we-shipped-finalizationregistry-in-workers-why-you-should-never-use-it/
+- https://news.ycombinator.com/item?id=44247428
+
 ## Durable Object for each user, placed near user
 
 - How Durable Objects and D1 Work: A Deep Dive with Cloudflare’s Josh Howard
