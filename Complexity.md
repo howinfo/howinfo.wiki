@@ -1,3 +1,8 @@
+## Basecamp will become simpler and more direct
+
+- https://www.youtube.com/shorts/V_WkIbqhGQ4
+- Less clicks to do something, etc
+
 ## You Weren't Meant to Have a Boss (2008)
 
 - https://www.paulgraham.com/boss.html
