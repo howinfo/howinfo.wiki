@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Farmers fuming over California's ban on driverless tractors, other robots
+
+- https://www.nbcbayarea.com/news/local/autonomous-farming-agriculture-equipment-california/3878319/
+- https://news.ycombinator.com/item?id=44250170
+
 ## Ask HN: How do I learn robotics in 2025?
 
 - https://news.ycombinator.com/item?id=44158353
