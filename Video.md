@@ -1,3 +1,8 @@
+## Seedance 1.0
+
+- https://seed.bytedance.com/en/seedance
+- https://news.ycombinator.com/item?id=44258213
+
 ## Bing gets a free Sora-powered AI video generator
 
 - https://techcrunch.com/2025/06/02/microsoft-bing-gets-a-free-sora-powered-ai-video-generator/
