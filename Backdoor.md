@@ -58,6 +58,9 @@
     - https://easydns.com/blog/2025/06/05/canadas-strong-borders-act-bill-c-2-contains-four-surveillance-trojans/
     - https://news.ycombinator.com/item?id=44195056
 - Europe
+  - Researchers confirm two journalists were hacked with Paragon spyware
+    - https://techcrunch.com/2025/06/12/researchers-confirm-two-journalists-were-hacked-with-paragon-spyware/
+    - https://news.ycombinator.com/item?id=44259039
   - US-backed Israeli company's spyware used to target European journalists
     - https://apnews.com/article/spyware-italy-paragon-meloni-pegasus-f36dd32106f44398ee24001317ccf2bb
     - https://news.ycombinator.com/item?id=44259398
