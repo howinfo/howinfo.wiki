@@ -1,3 +1,8 @@
+## Binfmtc – binfmt_misc C scripting interface
+
+- https://www.netfort.gr.jp/~dancer/software/binfmtc.html.en
+- https://news.ycombinator.com/item?id=44216630
+
 ## Shell Scripting in C
 
 - https://sebastiano.tronto.net/blog/2024-09-20-c-scripting/
