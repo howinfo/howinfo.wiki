@@ -53,6 +53,33 @@ ls /*/*/tcl*
 ls /*/*/*/tcl*
 ```
 
+## Issues download with Git-Bug
+
+1. Install newest Go from https://go.dev/dl and install https://go.dev/doc/install
+
+Docs: https://github.com/git-bug/git-bug/blob/trunk/doc/usage/third-party.md
+```
+cd ~/repos
+
+git clone https://github.com/git-bug/git-bug
+
+cd git-bug
+
+make
+
+sudo cp git-bug /usr/bin/
+
+cd ~/repos
+
+git clone git@github.com:wekan/wekan
+
+cd wekan
+
+git-bug bridge new wekan
+
+git-bug bridge pull wekan
+```
+
 ## Git to Fossil
 
 Re-encoding is needed because fossil complained about character sets, that are not UTF-8.
