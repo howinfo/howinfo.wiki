@@ -23,6 +23,12 @@
 - https://www.experimental-history.com/p/new-paradigm-for-psychology-just
 - https://news.ycombinator.com/item?id=43997932
 
+## HIV
+
+- Efficient mRNA delivery to resting T cells to reverse HIV latency
+  - https://www.nature.com/articles/s41467-025-60001-2
+  - https://news.ycombinator.com/item?id=44189966
+
 ## Hunting extreme microbes that redefine the limits of life
 
 - https://www.nature.com/articles/d41586-025-01464-7
