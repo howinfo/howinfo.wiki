@@ -1,5 +1,10 @@
 [Sht](Sht)
 
+## Apple's Liquid Glass is prep work for AR interfaces, not just a design refresh
+
+- https://omc345.substack.com/p/from-skeuomorphic-to-liquid-glass
+- https://news.ycombinator.com/item?id=44271630
+
 ## Q: Does Apple new Liquid Glass design affect accessibility?
 
 - Apple introduces a universal design across platforms
