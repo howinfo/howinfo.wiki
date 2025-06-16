@@ -6,7 +6,7 @@
 
 [Swift](Swift)
 
-## WWDC INTERVIEW: Craig & Joz on Why Siri's Not Ready, AI Vision and iPadOS
+## WWDC Interview: Craig & Joz on Why Siri's Not Ready, AI Vision and iPadOS
 
 - https://www.youtube.com/watch?v=Pt3qAWxIbrU
 - https://odysee.com/@Coldfusion:f/apple%E2%80%99s-ai-disaster-a-rare-failure:a
