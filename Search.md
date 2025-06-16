@@ -1,3 +1,8 @@
+## RAG Is a Fancy, Lying Search Engine
+
+- https://labs.stardog.ai/rag-is-a-fancy-lying-search-engine
+- https://news.ycombinator.com/item?id=44277902
+
 ## Braxman discusses various search alternatives
 
 Braxman discusses what each search does, what each is, and what each offers. Choose the right one for you need.
