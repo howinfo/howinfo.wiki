@@ -1,5 +1,14 @@
 [Archive](Archive)
 
+## OCR
+
+- Nanonets-OCR-s – OCR model that transforms documents into structured markdown
+  - https://huggingface.co/nanonets/Nanonets-OCR-s
+  - https://news.ycombinator.com/item?id=44287043
+- The latest image to text and OCR technology
+  - https://vheer.com/image-to-text
+  - https://news.ycombinator.com/item?id=44092721
+
 ## Show HN: Meow – An Image File Format I made because PNGs and JPEGs suck for AI
 
 - https://github.com/Kuberwastaken/meow
@@ -19,11 +28,6 @@
 
 - https://github.com/David-OConnor/daedalus
 - https://news.ycombinator.com/item?id=44072929
-
-## The latest image to text and OCR technology
-
-- https://vheer.com/image-to-text
-- https://news.ycombinator.com/item?id=44092721
 
 ## React Photo Studio
 
