@@ -1,3 +1,8 @@
+## Quantum Computation Lecture Notes (2022)
+
+- https://math.mit.edu/~shor/435-LN/
+- https://news.ycombinator.com/item?id=44222307
+
 ## New Quantum Algorithm Factors Numbers with One Qubit
 
 - https://www.quantamagazine.org/new-quantum-algorithm-factors-numbers-with-one-qubit-20250609/
