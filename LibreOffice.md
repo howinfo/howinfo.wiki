@@ -7,6 +7,11 @@
   - https://www.neowin.net/news/libreoffice-narrows-gap-with-microsoft-office-in-258-beta-1/
   - https://news.ycombinator.com/item?id=44274333
 
+## Word
+
+- Ask HN: Have you run Microsoft Word in headless mode?
+  - https://news.ycombinator.com/item?id=40893865
+
 ## Zeta
 
 - ZetaOffice, a new LibreOffice Technology product for web, mobile and desktop
@@ -26,7 +31,11 @@
 
 - Because of security vulnerabilities: LibreOffice advises against OpenOffice
   - https://www.heise.de/en/news/Because-of-security-vulnerabilities-LibreOffice-advises-against-OpenOffice-10375105.html
-  - https://news.ycombinator.com/item?id=43938268
+    - https://news.ycombinator.com/item?id=43938268
+  - OpenOffice still being recommended despite year-old unfixed security issues
+    - https://fosstodon.org/@libreoffice/114457065586781781
+    - https://news.ycombinator.com/item?id=43904257
+    - https://news.ycombinator.com/item?id=43924991
 
 ## LibreOffice downloads on the rise as users look to avoid subscription costs
 
