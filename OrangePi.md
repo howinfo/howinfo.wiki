@@ -1,3 +1,8 @@
+## OrangePi Equips Board with RISC-V Processor, 4x RJ45 Ports, and OpenWRT Support
+
+- https://linuxgizmos.com/orangepi-equips-gateway-board-with-risc-v-processor-four-rj45-ports-and-openwrt-support/
+- https://news.ycombinator.com/item?id=44285463
+
 ## Armbian Updates: OMV support, boot improvents, Rockchip optimizations
 
 - https://www.armbian.com/newsflash/armbian-updates-nas-support-lands-boot-systems-improve-and-rockchip-optimizations-arrive/
