@@ -1,21 +1,54 @@
-## End of Windows 10 is approaching, so it's time to consider Linux and LibreOffice
+## Windows
 
-- https://blog.documentfoundation.org/blog/2025/06/11/the-end-of-windows-10/
-- https://news.ycombinator.com/item?id=44289231
+- End of Windows 10 is approaching, so it's time to consider Linux and LibreOffice
+  - https://blog.documentfoundation.org/blog/2025/06/11/the-end-of-windows-10/
+  - https://news.ycombinator.com/item?id=44289231
+- LibreOffice drops support for Windows 7, 8 and 8.1
+  - https://www.neowin.net/news/libreoffice-narrows-gap-with-microsoft-office-in-258-beta-1/
+  - https://news.ycombinator.com/item?id=44274333
 
-## LibreOffice MCP Server
+## ZetaOffice
 
-- https://mcpmarket.com/en/server/libreoffice
-- https://news.ycombinator.com/item?id=44136228
+- ZetaOffice, a new LibreOffice Technology product for web, mobile and desktop
+  - https://blog.allotropia.de/2024/11/08/announcing-zetaoffice-a-new-libreoffice-technology-product-for-web-mobile-desktop/
+  - https://news.ycombinator.com/item?id=42086492
 
-## LibreOffice drops support for Windows 7, 8 and 8.1
+## OpenOffice
 
-- https://www.neowin.net/news/libreoffice-narrows-gap-with-microsoft-office-in-258-beta-1/
-- https://news.ycombinator.com/item?id=44274333
+- Because of security vulnerabilities: LibreOffice advises against OpenOffice
+  - https://www.heise.de/en/news/Because-of-security-vulnerabilities-LibreOffice-advises-against-OpenOffice-10375105.html
+  - https://news.ycombinator.com/item?id=43938268
 
-## LibreOffice 25.8 Beta Released for Testing
+## LibreOffice downloads on the rise as users look to avoid subscription costs
+
+- https://www.computerworld.com/article/3840480/libreoffice-downloads-on-the-rise-as-users-look-to-avoid-subscription-costs.html
+  - https://news.ycombinator.com/item?id=43499860
+- LibreOffice 400M Downloads, and Counting
+  - https://blog.documentfoundation.org/blog/2025/01/30/400-million-downloads-and-counting/
+  - https://news.ycombinator.com/item?id=42876998
+
+## LibreOffice development
+
+- LibreOffice 25.8 Beta Released for Testing
   - https://www.phoronix.com/news/LibreOffice-25.8-Beta-1
   - https://news.ycombinator.com/item?id=44270752
+- LibreOffice MCP Server
+  - https://mcpmarket.com/en/server/libreoffice
+  - https://news.ycombinator.com/item?id=44136228
+- LibreOfficeKit API in action: new API to access LibreOffice functionalities
+  - https://dev.blog.documentfoundation.org/2024/06/27/libreofficekit-api-in-action/
+  - https://news.ycombinator.com/item?id=40904006
+- LibreOffice Timeline
+  - https://www.libreoffice.org/about-us/libreoffice-timeline/
+  - https://news.ycombinator.com/item?id=41445060
+- Python
+  - LibrePythonista allows running IPython code in a LibreOffice spreadsheet
+    - https://github.com/Amourspirit/python_libre_pythonista_ext
+    - https://news.ycombinator.com/item?id=41443012
+  - Python in LibreOffice (LibrePythonista Extension)
+    - https://extensions.libreoffice.org/en/extensions/show/99231
+    - https://news.ycombinator.com/item?id=44085046
+
 
 ## From Windows and MS365 to Linux and LibreOffice
 
@@ -34,8 +67,6 @@
     - https://news.ycombinator.com/item?id=44266213
   - Denmark Wants to Dump Microsoft Software for Linux, LibreOffice
     - https://news.ycombinator.com/item?id=44266854
-
-- https://news.ycombinator.com/item?id=44255352
 - Germany
   - Schleswig-Holstein
     - Yet another European government is ditching Microsoft for Linux – here's why
