@@ -1,3 +1,8 @@
+## Transparent peer review to be extended to all of Nature's research papers
+
+- https://www.nature.com/articles/d41586-025-01880-9
+- https://news.ycombinator.com/item?id=44292342
+
 ## Structured Etymology Dataset
 
 - https://github.com/droher/etymology-db
