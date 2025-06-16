@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Retrobootstrapping Rust for some reason
+
+- https://graydon2.dreamwidth.org/317484.html
+- https://news.ycombinator.com/item?id=44293044
+
 ## Rust compiler performance
 
 - https://kobzol.github.io/rust/rustc/2025/06/09/why-doesnt-rust-care-more-about-compiler-performance.html
