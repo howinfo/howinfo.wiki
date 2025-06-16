@@ -1,3 +1,8 @@
+## Wrong ways to use the databases, when the pendulum swung too far
+
+- https://www.luu.io/posts/2025-database-pendulum
+- https://news.ycombinator.com/item?id=44260964
+
 ## TigerBeetle
 
 - Jepsen: TigerBeetle 0.16.11
