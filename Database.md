@@ -222,6 +222,9 @@
 
 ## SQLite
 
+- Show HN: gRPSQLite – A SQLite VFS for remote databases via gRPC
+  - https://github.com/danthegoodman1/gRPSQLite
+  - https://news.ycombinator.com/item?id=44282620
 - Show HN: SoloDB – A document database build on top of SQLite with JSONB
   - https://github.com/Unconcurrent/SoloDB
   - https://news.ycombinator.com/item?id=44145801
