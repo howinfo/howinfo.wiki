@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Show HN: Zeekstd – Rust Implementation of the ZSTD Seekable Format
+
+- https://github.com/rorosen/zeekstd
+- https://news.ycombinator.com/item?id=44284871
+
 ## Retrobootstrapping Rust for some reason
 
 - https://graydon2.dreamwidth.org/317484.html
