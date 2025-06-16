@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Show HN: Meow – An Image File Format I made because PNGs and JPEGs suck for AI
+
+- https://github.com/Kuberwastaken/meow
+- https://news.ycombinator.com/item?id=44281958
+
 ## I have reimplemented Stable Diffusion 3.5 from scratch in pure PyTorch
 
 - https://github.com/yousef-rafat/miniDiffusion
