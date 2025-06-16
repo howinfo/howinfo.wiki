@@ -8,6 +8,13 @@
 
 ## Meta
 
+- Meta pauses mobile port tracking tech on Android after researchers cry foul
+  - https://www.theregister.com/2025/06/03/meta_pauses_android_tracking_tech
+  - https://news.ycombinator.com/item?id=44175940
+  - Covert web-to-app tracking via localhost on Android
+  - https://localmess.github.io
+  - https://news.ycombinator.com/item?id=44169115
+  - https://news.ycombinator.com/item?id=44288252
 - Show HN: Update to my meta glasses API "Hey Meta send a message to ChatGPT"
   - https://github.com/dcrebbin/meta-vision-api
   - https://news.ycombinator.com/item?id=44217502
