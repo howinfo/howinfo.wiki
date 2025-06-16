@@ -65,5 +65,3 @@
 - EU OS takes a 'layered' approach to its new Linux distro for the public sector
   - https://www.zdnet.com/article/eu-os-takes-a-layered-approach-to-its-new-linux-distro-for-the-public-sector/
   - https://news.ycombinator.com/item?id=43484572
-
-
