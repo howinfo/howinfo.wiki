@@ -1,3 +1,48 @@
+## End of Windows 10 is approaching, so it's time to consider Linux and LibreOffice
+
+- https://blog.documentfoundation.org/blog/2025/06/11/the-end-of-windows-10/
+- https://news.ycombinator.com/item?id=44289231
+
+## LibreOffice MCP Server
+
+- https://mcpmarket.com/en/server/libreoffice
+- https://news.ycombinator.com/item?id=44136228
+
+## LibreOffice drops support for Windows 7, 8 and 8.1
+
+- https://www.neowin.net/news/libreoffice-narrows-gap-with-microsoft-office-in-258-beta-1/
+- https://news.ycombinator.com/item?id=44274333
+
+## LibreOffice 25.8 Beta Released for Testing
+  - https://www.phoronix.com/news/LibreOffice-25.8-Beta-1
+  - https://news.ycombinator.com/item?id=44270752
+
+## From Windows and MS365 to Linux and LibreOffice
+
+- Denmark
+  - Danish Ministry Replaces Windows and Microsoft Office with Linux and LibreOffice
+    - https://www.heise.de/en/news/From-Word-and-Excel-to-LibreOffice-Danish-ministry-says-goodbye-to-Microsoft-10438942.html
+    - https://news.ycombinator.com/item?id=44255352
+  - The Danish Ministry of Digitalization Is Switching to Linux and LibreOffice
+    - https://news.ycombinator.com/item?id=44234552
+    - https://politiken.dk/viden/tech/art10437680/Caroline-Stage-udfaser-Microsoft-i-Digitaliseringsministeriet
+  - Denmark Wants to Dump Microsoft Software for Linux, LibreOffice
+    - https://uk.pcmag.com/office-suites/158570/denmark-wants-to-dump-microsoft-software-for-linux-libreoffice
+    - https://news.ycombinator.com/item?id=44273056
+  - Why Denmark Is Dumping Microsoft Office and Windows for LibreOffice and Linux
+    - https://news.ycombinator.com/item?id=44251222
+    - https://news.ycombinator.com/item?id=44266213
+  - Denmark Wants to Dump Microsoft Software for Linux, LibreOffice
+    - https://news.ycombinator.com/item?id=44266854
+
+- https://news.ycombinator.com/item?id=44255352
+- Germany
+  - Schleswig-Holstein
+    - Yet another European government is ditching Microsoft for Linux – here's why
+      - https://economictimes.indiatimes.com/news/international/us/after-danish-cities-germanys-schleswig-holstein-state-government-to-ban-microsoft-programs-at-work/articleshow/121833653.cms
+      - https://www.zdnet.com/article/the-german-state-schleswig-holstein-uninstalls-windows/
+      - https://news.ycombinator.com/item?id=44290878
+
 ## LibreOffice Splash Screen fix
 
 Someone wrote:
