@@ -1,3 +1,8 @@
+## Ruby on Rails Audit Complete
+
+- https://ostif.org/ruby-on-rails-audit-complete/
+- https://news.ycombinator.com/item?id=44255232
+
 ## Fast Allocations in Ruby 3.5
 
 - https://railsatscale.com/2025-05-21-fast-allocations-in-ruby-3-5/
