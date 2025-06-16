@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## ZjsComponent: A Pragmatic Approach to Reusable UI Fragments for Web Development
+
+- https://arxiv.org/abs/2506.11016
+- https://news.ycombinator.com/item?id=44290315
+
 ## Show HN: I build one absurd web project every month
 
 - https://absurd.website
