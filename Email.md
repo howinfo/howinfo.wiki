@@ -1,3 +1,8 @@
+## Meta ignores RFC 2920; ZuckMail can't send mail to servers running OpenSMTPD
+
+- https://marc.info/?l=openbsd-misc&m=174990790228139&w=2
+- https://news.ycombinator.com/item?id=44291670
+
 ## Show HN: The missing inbox for GitHub pull requests
 
 - https://github.com/pvcnt/mergeable
