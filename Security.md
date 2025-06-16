@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## CVE-2025-5689: New authd users logging in via SSH are members of the root group
+
+- https://github.com/ubuntu/authd/security/advisories/GHSA-g8qw-mgjx-rwjr
+- https://news.ycombinator.com/item?id=44289498
+
 ## Hypervisors for Memory Introspection and Reverse Engineering
 
 - https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html
