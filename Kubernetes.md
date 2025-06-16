@@ -1,3 +1,8 @@
+## Show HN: Canine – A Heroku alternative built on Kubernetes
+
+- https://github.com/czhu12/canine
+- https://news.ycombinator.com/item?id=44292103
+
 ## xlskubectl – a spreadsheet to control your Kubernetes cluster
 
 - https://github.com/learnk8s/xlskubectl
