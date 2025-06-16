@@ -6,6 +6,12 @@
 
 [Swift](Swift)
 
+## umac Macintosh emulator on a Pi Pico Zero with a tiny LCD in a replica Macintosh
+
+- https://github.com/all2coolnick/pico-mac-nano
+- https://lunduke.locals.com/post/7020784/im-just-gonna-leave-this-here-https-github-com-all2coolnick-pico-mac-nano
+- PicoMacNano looks like Mactini https://www.youtube.com/watch?v=BGGOn-H7s3Q
+
 ## iPhone 11 emulation done in QEMU
 
 - https://github.com/ChefKissInc/QEMUAppleSilicon
