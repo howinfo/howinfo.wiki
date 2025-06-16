@@ -7,11 +7,20 @@
   - https://www.neowin.net/news/libreoffice-narrows-gap-with-microsoft-office-in-258-beta-1/
   - https://news.ycombinator.com/item?id=44274333
 
-## ZetaOffice
+## Zeta
 
 - ZetaOffice, a new LibreOffice Technology product for web, mobile and desktop
   - https://blog.allotropia.de/2024/11/08/announcing-zetaoffice-a-new-libreoffice-technology-product-for-web-mobile-desktop/
   - https://news.ycombinator.com/item?id=42086492
+- Show HN: ZetaJS – client-side LibreOffice widget and automation in the browser
+  - https://github.com/allotropia/zetajs
+  - https://news.ycombinator.com/item?id=42087201
+
+## Unoserver
+
+- Unoserver: Using LibreOffice as a server for converting documents
+  - https://github.com/unoconv/unoserver
+  - https://news.ycombinator.com/item?id=42964142
 
 ## OpenOffice
 
