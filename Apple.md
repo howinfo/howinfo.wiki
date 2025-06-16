@@ -6,6 +6,12 @@
 
 [Swift](Swift)
 
+## WWDC INTERVIEW: Craig & Joz on Why Siri's Not Ready, AI Vision and iPadOS
+
+- https://www.youtube.com/watch?v=Pt3qAWxIbrU
+- https://odysee.com/@Coldfusion:f/apple%E2%80%99s-ai-disaster-a-rare-failure:a
+- https://lunduke.locals.com/post/7013391/according-to-tech-reviewers-and-former-engineers-apple-has-dropped-the-ball-on-ai-their-demos-used
+
 ## umac Macintosh emulator on a Pi Pico Zero with a tiny LCD in a replica Macintosh
 
 - https://github.com/all2coolnick/pico-mac-nano
