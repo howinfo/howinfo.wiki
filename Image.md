@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## I have reimplemented Stable Diffusion 3.5 from scratch in pure PyTorch
+
+- https://github.com/yousef-rafat/miniDiffusion
+- https://news.ycombinator.com/item?id=44276476
+
 ## A tool for burning visible pictures on a compact disc surface (2022)
 
 - https://github.com/arduinocelentano/cdimage
