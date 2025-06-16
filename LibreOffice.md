@@ -36,14 +36,44 @@
   - https://blog.documentfoundation.org/blog/2025/01/30/400-million-downloads-and-counting/
   - https://news.ycombinator.com/item?id=42876998
 
+## AI
+
+- Localwriter: A LibreOffice Writer extension for local generative AI
+  - https://github.com/balisujohn/localwriter
+  - https://news.ycombinator.com/item?id=42884012
+
+## MCP
+
+- LibreOffice MCP Server
+  - https://mcpmarket.com/en/server/libreoffice
+  - https://news.ycombinator.com/item?id=44136228
+
+## LibreOffice Base and Firebird – a special relationship
+
+- https://blog.documentfoundation.org/blog/2025/03/28/libreoffice-base-and-firebird-a-special-relationship/
+- https://news.ycombinator.com/item?id=43549378
+
+## Ask HN: What do you use to quickly generate charts & graphs?
+
+- https://news.ycombinator.com/item?id=41738209
+
+## AutoDocument
+
+- Show HN: AutoDocument – Multi-Source Document Generation
+  - https://autodocument.app
+  - https://news.ycombinator.com/item?id=41197673
+
 ## LibreOffice development
 
 - LibreOffice 25.8 Beta Released for Testing
   - https://www.phoronix.com/news/LibreOffice-25.8-Beta-1
   - https://news.ycombinator.com/item?id=44270752
-- LibreOffice MCP Server
-  - https://mcpmarket.com/en/server/libreoffice
-  - https://news.ycombinator.com/item?id=44136228
+- LibreOffice 25.2 RC1 Brings Many Open-Source Office Suite Improvements
+  - https://www.phoronix.com/news/LibreOffice-25.2-RC1
+  - https://news.ycombinator.com/item?id=42595947
+- LibreOffice Forms: Buttons Support for Opening Forms, Reports, Tables, Queries
+  - https://bugs.documentfoundation.org/show_bug.cgi?id=155175
+  - https://news.ycombinator.com/item?id=40715651
 - LibreOfficeKit API in action: new API to access LibreOffice functionalities
   - https://dev.blog.documentfoundation.org/2024/06/27/libreofficekit-api-in-action/
   - https://news.ycombinator.com/item?id=40904006
