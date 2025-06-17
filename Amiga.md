@@ -17,6 +17,12 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Agar GUI library
+
+- https://libagar.org
+- https://aminet.net/package/dev/lib/agar-1.3.3-68k
+- https://aminet.net/search?query=agar&ord=DESC&sort=date
+
 ## Learning from the Amiga API/ABI
 
 - https://asm-basic-coder.neocities.org/rants/amigaapilearn
