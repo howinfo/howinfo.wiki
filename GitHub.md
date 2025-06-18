@@ -1,3 +1,8 @@
+## GitHub CI/CD observability with OpenTelemetry step by step guide
+
+- https://signoz.io/blog/cicd-observability-with-opentelemetry/
+- https://news.ycombinator.com/item?id=44247020
+
 ## Weaponizing Dependabot: Pwn Request at its finest
 
 - https://boostsecurity.io/blog/weaponizing-dependabot-pwn-request-at-its-finest
