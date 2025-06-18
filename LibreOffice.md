@@ -1,3 +1,8 @@
+## Fossify – A suite of open-source, ad-free apps
+
+- https://github.com/FossifyOrg
+- https://news.ycombinator.com/item?id=44296564
+
 ## Windows
 
 - End of Windows 10 is approaching, so it's time to consider Linux and LibreOffice
