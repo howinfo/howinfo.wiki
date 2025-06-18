@@ -1,3 +1,7 @@
+## Google’s AI Crackdown: What It Means & How to Stay Safe
+
+- https://www.youtube.com/watch?v=Pqk0dD1PQgQ
+
 ## Google De-Indexing Millions of Pages: What’s Happening?
 
 - https://www.youtube.com/watch?v=Sks6wt_CKZU
