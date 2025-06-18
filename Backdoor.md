@@ -8,6 +8,9 @@
 
 ## Meta
 
+- Facebook announces that all videos on its platform will soon be shared as reels
+  - https://techcrunch.com/2025/06/17/facebook-announces-that-all-videos-on-its-platform-will-soon-be-shared-as-reels/
+  - https://news.ycombinator.com/item?id=44302893
 - Meta pauses mobile port tracking tech on Android after researchers cry foul
   - https://www.theregister.com/2025/06/03/meta_pauses_android_tracking_tech
   - https://news.ycombinator.com/item?id=44175940
