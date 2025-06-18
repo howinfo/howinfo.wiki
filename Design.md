@@ -1,5 +1,10 @@
 [Sht](Sht)
 
+## The hamburger-menu icon today: Is it recognizable?
+
+- https://www.nngroup.com/articles/hamburger-menu-icon-recognizability/
+- https://news.ycombinator.com/item?id=44299354
+
 ## Apple's Liquid Glass is prep work for AR interfaces, not just a design refresh
 
 - https://omc345.substack.com/p/from-skeuomorphic-to-liquid-glass
