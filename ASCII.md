@@ -1,7 +1,7 @@
 ## ChatGPT uses special characters at text output
 
 - This causes AI generated text to not be included to search results
-- This was mentioned at at 6min 9sec at https://www.youtube.com/watch?v=Pqk0dD1PQgQ 
+- This was mentioned at at 6min 19sec at https://www.youtube.com/watch?v=Pqk0dD1PQgQ 
 
 ## ASCII
 
