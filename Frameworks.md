@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Should we design for iffy internet?
+
+- https://bytes.zone/posts/should-we-design-for-iffy-internet/
+- https://news.ycombinator.com/item?id=44290580
+
 ## ZjsComponent: A Pragmatic Approach to Reusable UI Fragments for Web Development
 
 - https://arxiv.org/abs/2506.11016
