@@ -1,3 +1,8 @@
+## Privacy implications of browsers’ (mis)implementations of Widevine EME (2023)
+
+- https://hal.science/hal-04179324v1/document
+- https://news.ycombinator.com/item?id=44293837
+
 ## Show HN: Somo – a human friendly alternative to netstat
 
 - https://github.com/theopfr/somo
