@@ -12,6 +12,12 @@
 ## ASCII
 
 - https://en.wikipedia.org/wiki/ASCII
+- https://www.goto80.com/ascii
+
+## ANSCII
+
+- https://www.allacronyms.com/ANSCII/American_National_Standard_Code_for_Information_Interchange
+- https://www.goto80.com/my-new-anscii-collection
 
 ## CASCII
 
