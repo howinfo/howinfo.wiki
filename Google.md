@@ -1,3 +1,7 @@
+## Google De-Indexing Millions of Pages: What’s Happening?
+
+- https://www.youtube.com/watch?v=Sks6wt_CKZU
+
 ## Bruteforcing the phone number of any Google user
 
 - https://brutecat.com/articles/leaking-google-phones
