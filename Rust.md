@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Datalog in Rust
+
+- https://github.com/frankmcsherry/blog/blob/master/posts/2025-06-03.md
+- https://news.ycombinator.com/item?id=44281727
+
 ## Show HN: Zeekstd – Rust Implementation of the ZSTD Seekable Format
 
 - https://github.com/rorosen/zeekstd
