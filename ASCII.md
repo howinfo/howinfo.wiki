@@ -1,6 +1,12 @@
 ## ChatGPT uses special characters at text output
 
-- This causes AI generated text to not be included to search results
+- This causes AI generated text to be auto flagged and removed at SubReddit like r/SEO.
+- If special characters are removed, then posting to Reddit works
+- This also happens when using em dashes.
+
+> An em dash (—) is a punctuation mark used to indicate a break in thought, a parenthetical aside, or an emphatic pause in a sentence.
+
+- May also happen with buzzwords and emojis
 - This was mentioned at at 6min 19sec at https://www.youtube.com/watch?v=Pqk0dD1PQgQ 
 
 ## ASCII
