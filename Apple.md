@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## iOS 26 Will Let You Add Your U.S. Passport to Wallet for Identity Verification
+
+- https://www.macrumors.com/2025/06/10/ios-26-passport-wallet-identity-verification/
+- https://news.ycombinator.com/item?id=44297464
+
 ## WWDC Interview: Craig & Joz on Why Siri's Not Ready, AI Vision and iPadOS
 
 - https://www.youtube.com/watch?v=Pt3qAWxIbrU
