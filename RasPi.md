@@ -1,3 +1,8 @@
+## Modifying an HDMI dummy plug's EDID using a Raspberry Pi
+
+- https://www.downtowndougbrown.com/2025/06/modifying-an-hdmi-dummy-plugs-edid-using-a-raspberry-pi/
+- https://news.ycombinator.com/item?id=44282998
+
 ## Show HN: Icepi Zero – The FPGA Raspberry Pi Zero Equivalent
 
 - https://github.com/cheyao/icepi-zero
