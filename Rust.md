@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Show HN: Lstr – A modern, interactive tree command written in Rust
+
+- https://github.com/bgreenwell/lstr
+- https://news.ycombinator.com/item?id=44306041
+
 ## Datalog in Rust
 
 - https://github.com/frankmcsherry/blog/blob/master/posts/2025-06-03.md
