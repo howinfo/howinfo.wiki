@@ -1,5 +1,10 @@
 [CloudFlare](CloudFlare)
 
+## Identity Assertion Authorization Grant
+
+- https://www.ietf.org/archive/id/draft-parecki-oauth-identity-assertion-authz-grant-03.html
+- https://news.ycombinator.com/item?id=44265071
+
 ## CloudFlare builds OAuth with Claude and publishes all the prompts
 
 - https://github.com/cloudflare/workers-oauth-provider/
