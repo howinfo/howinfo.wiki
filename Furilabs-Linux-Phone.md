@@ -1,3 +1,5 @@
+[Phone](Phone)
+
 ## Furilabs Linux Phone
 
 - https://furilabs.com/shop/flx1/
