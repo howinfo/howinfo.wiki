@@ -1,3 +1,5 @@
+[Phone](Phone)
+
 ## Description
 
 - Website: https://www.fairphone.com
