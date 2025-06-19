@@ -1,3 +1,9 @@
+## I feel open source has turned into two worlds
+
+- https://utcc.utoronto.ca/~cks/space/blog/tech/OpenSourceTwoWorlds
+- https://news.ycombinator.com/item?id=44315179
+- https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
+
 ## Digital Minister wants open standards and open source as guiding principle
 
 - https://www.heise.de/en/news/Digital-Minister-wants-open-standards-and-open-source-as-guiding-principle-10414632.html
