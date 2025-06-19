@@ -1,3 +1,8 @@
+## Locally hosting an internet-connected server
+
+- https://mjg59.dreamwidth.org/72095.html
+- https://news.ycombinator.com/item?id=44306792
+
 ## Self-hosting your own media considered harmful according to YouTube
 
 - https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful
