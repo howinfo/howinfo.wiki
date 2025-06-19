@@ -1,3 +1,12 @@
+## Other phone wiki pages
+
+- [Brax3Phone](Brax3Phone)
+- [DIY Smartphone](DIY-Smartphone)
+- [Fairphone 4](Fairphone4)
+- [Fairphone 5](Fairphone5)
+- [Folding Smartphone](FoldingSmartphone)
+- [LiberuxNexx](LiberuxNexx)
+
 ## Old payphones get new life, thanks to Vermont engineer
 
 - https://www.core77.com/posts/137183/Engineer-Fixes-and-Re-Installs-Old-Payphones-Provides-Free-Calls-to-the-Public
