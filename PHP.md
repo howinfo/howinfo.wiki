@@ -10,8 +10,12 @@
 
 ## FrankenPHP
 
-- Give your PHP apps superpowers with FrankenPHP - Kévin Dunglas: https://www.youtube.com/watch?v=nuxI6MSEMEg
-- LARACON EU 2024 // KÉVIN DUNGLAS :: RUNNING LARAVEL APPS WITH FRANKENPHP: https://www.youtube.com/watch?v=PzOLyz1vr5I
+- FrankenPHP: the future of PHP? // PHPverse 2025
+  - https://www.youtube.com/watch?v=k-UwH91XnAo
+- Give your PHP apps superpowers with FrankenPHP - Kévin Dunglas
+  - https://www.youtube.com/watch?v=nuxI6MSEMEg
+- LARACON EU 2024 // KÉVIN DUNGLAS :: RUNNING LARAVEL APPS WITH FRANKENPHP
+  - https://www.youtube.com/watch?v=PzOLyz1vr5I
 
 ## How to create your own telnet app in PHP
 
