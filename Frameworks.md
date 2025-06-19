@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## More Front End Web Tricks
+
+- https://kaiwenwang.com/writing/more-frontend-web-tricks
+- https://news.ycombinator.com/item?id=44316263
+
 ## ZjsComponent: A Pragmatic Approach to Reusable UI Fragments for Web Development
 
 - https://arxiv.org/abs/2506.11016
