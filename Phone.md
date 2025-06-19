@@ -5,6 +5,7 @@
 - [Fairphone 4](Fairphone4)
 - [Fairphone 5](Fairphone5)
 - [Folding Smartphone](FoldingSmartphone)
+- [Furilabs Linux Phone](Furilabs-Linux-Phone)
 - [LiberuxNexx](LiberuxNexx)
 
 ## Old payphones get new life, thanks to Vermont engineer
