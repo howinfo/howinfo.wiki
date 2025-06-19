@@ -4,6 +4,10 @@
 
 [Sandbox](Sandbox)
 
+## Show HN: Free local security checks for AI coding in VSCode, Cursor and Windsurf
+
+- https://news.ycombinator.com/item?id=44309393
+
 ## CVE-2025-5689: New authd users logging in via SSH are members of the root group
 
 - https://github.com/ubuntu/authd/security/advisories/GHSA-g8qw-mgjx-rwjr
