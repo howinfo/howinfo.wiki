@@ -38,9 +38,13 @@
 - https://www.scworld.com/news/asus-router-backdoors-affect-9k-devices-persist-after-firmware-updates
 - https://news.ycombinator.com/item?id=44125158
 
-## OpenAI user privacy nuked in court
+## OpenAI and ChatGPT
 
-- https://www.youtube.com/watch?v=Fkb6O_TaL-g
+- Leaked ChatGPT Strategy Document & Data Nightmare
+  - https://www.youtube.com/watch?v=5PuofaVqXNI
+  - The court order to retain data plays to their advantage. Almost as if they and the judge....
+- OpenAI user privacy nuked in court
+  - https://www.youtube.com/watch?v=Fkb6O_TaL-g
 
 ## Data breach exposes 184M passwords for Google,Microsoft,Facebook
 
