@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Infinite Mac can now emulate early Mac OS X in the browser
+
+- https://blog.persistent.info/2025/03/infinite-mac-os-x.html
+- https://news.ycombinator.com/item?id=43463289
+
 ## iOS 26 Will Let You Add Your U.S. Passport to Wallet for Identity Verification
 
 - https://www.macrumors.com/2025/06/10/ios-26-passport-wallet-identity-verification/
