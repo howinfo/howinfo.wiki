@@ -1,3 +1,8 @@
+## EU Eyes Ditching Microsoft Azure for France's OVHcloud
+
+- https://www.euractiv.com/section/tech/news/scoop-commission-eyes-ditching-microsoft-azure-for-frances-ovhcloud-over-digital-sovereignty-fears/
+- https://news.ycombinator.com/item?id=44331045
+
 ## Code development platform for open source projects by the EU
 
 - https://code.europa.eu/info/about/-/blob/master/README.md
