@@ -1,6 +1,6 @@
 Related: [Browsers](Browsers)
 
-> Killed by Big Tech is the new normal for software
+> Killed by Big Tech is the new normal for software and hardware
 
 ## Amazon
 
