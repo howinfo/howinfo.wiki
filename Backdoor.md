@@ -43,6 +43,7 @@
 - Leaked ChatGPT Strategy Document & Data Nightmare
   - https://www.youtube.com/watch?v=5PuofaVqXNI
   - The court order to retain data plays to their advantage. Almost as if they and the judge....
+  - https://lunduke.locals.com/post/7038876/the-court-order-to-retain-data-plays-to-their-advantage-almost-as-if-they-and-the-judge-leake
 - OpenAI user privacy nuked in court
   - https://www.youtube.com/watch?v=Fkb6O_TaL-g
 
