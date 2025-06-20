@@ -52,6 +52,9 @@
 - 16 Billion Apple, Facebook, Google And Other Passwords Leaked — Act Now
   - https://www.forbes.com/sites/daveywinder/2025/06/19/16-billion-apple-facebook-google-passwords-leaked---change-yours-now/
   - https://lunduke.locals.com/post/7037334/16-billion-apple-facebook-google-and-other-passwords-leaked-act-now-not-even-big-tech-is-s
+  - No, the 16 billion credentials leak is not a new data breach
+  - https://www.bleepingcomputer.com/news/security/no-the-16-billion-credentials-leak-is-not-a-new-data-breach/
+  - https://x.com/vxunderground/status/1935836749277606027
 - Data breach exposes 184M passwords for Google,Microsoft,Facebook
   - https://www.zdnet.com/article/massive-data-breach-exposes-184-million-passwords-for-google-microsoft-facebook-and-more/
   - https://news.ycombinator.com/item?id=44099008
