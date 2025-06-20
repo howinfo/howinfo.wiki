@@ -15,6 +15,9 @@ Related: [Browsers](Browsers)
 ## Microsoft
 
 - https://killedbymicrosoft.info
+- Microsoft Is Deleting Old Drivers from Windows Update and It Might Break Your PC
+  - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
+  - https://news.ycombinator.com/item?id=44330422
 - Skype
   - Microsoft is killing Skype
     - https://www.windowscentral.com/microsoft/microsoft-is-reportedly-killing-skype-after-14-years-of-neglect
@@ -62,3 +65,18 @@ Related: [Browsers](Browsers)
 - Developer sabotaged ex-employer with kill switch that activated when fired
   - https://www.theregister.com/2025/03/08/developer_server_kill_switch/
   - https://news.ycombinator.com/item?id=43296738
+
+## Open Source
+
+- X11
+  - Phoronix Suggests Open Source Projects Should be Controlled by Big Tech
+    - https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
+  - Fedora Silences Support for Xorg Fork, But Other Distros Voice Support
+    - https://lunduke.locals.com/post/7032757/fedora-silences-support-for-xorg-fork-but-other-distros-voice-support
+  - Is Older Software... Better Software?
+    - https://lunduke.locals.com/post/7028403/is-older-software-better-software
+  - Open Source People are Fighting to Kill Open Source Projects
+    - https://lunduke.locals.com/post/7012706/open-source-people-are-fighting-to-kill-open-source-projects
+
+
+
