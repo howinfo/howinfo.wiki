@@ -13,6 +13,8 @@ Related: [Browsers](Browsers)
   - https://news.ycombinator.com/item?id=44230509
   - https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment
   - https://news.ycombinator.com/item?id=44230820
+- Other info
+  - [Apple](Apple)
 
 ## Atlassian
 
@@ -40,10 +42,15 @@ Related: [Browsers](Browsers)
   - Microsoft Publisher will no longer be supported after October 2026
     - https://support.microsoft.com/en-gb/office/microsoft-publisher-will-no-longer-be-supported-after-october-2026-ee6302a2-4bc7-4841-babf-8e9be3acbfd7
     - https://news.ycombinator.com/item?id=43262044
+- Other info
+  - [OS](OS)
 
 ## Google
 
 - https://killedbygoogle.com
+- Other info
+  - [Google](Google)
+  - [Android](Android)
 
 ## CloudFlare
 
@@ -67,6 +74,8 @@ Related: [Browsers](Browsers)
   - Blocked by Cloudflare
     - https://jrhawley.ca/2023/08/07/blocked-by-cloudflare
     - https://news.ycombinator.com/item?id=37049016
+- Other info
+  - [CloudFlare](CloudFlare)
 
 ## Developer
 
@@ -85,6 +94,3 @@ Related: [Browsers](Browsers)
     - https://lunduke.locals.com/post/7028403/is-older-software-better-software
   - Open Source People are Fighting to Kill Open Source Projects
     - https://lunduke.locals.com/post/7012706/open-source-people-are-fighting-to-kill-open-source-projects
-
-
-
