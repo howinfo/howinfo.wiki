@@ -8,7 +8,7 @@
 
 ## Apple
 
-- [Apple](Apple]
+- [Apple](Apple)
 - [iOS](iOS)
 
 ## Windows
