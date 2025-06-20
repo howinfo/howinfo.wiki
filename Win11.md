@@ -1,3 +1,8 @@
+## Microsoft Is Deleting Old Drivers from Windows Update and It Might Break Your PC
+
+- https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
+- https://news.ycombinator.com/item?id=44330422
+
 ## I ruined my vacation by reverse engineering WSC
 
 - https://blog.es3n1n.eu/posts/how-i-ruined-my-vacation/
