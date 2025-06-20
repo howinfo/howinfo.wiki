@@ -2,6 +2,8 @@ Related: [Browsers](Browsers)
 
 > Killed by Big Tech is the new normal for software and hardware
 
+- 2025-06-20
+
 ## Amazon
 
 - Amazon shuts down Chime, its Zoom alternative
