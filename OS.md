@@ -1,0 +1,61 @@
+## Emu
+
+- [Qemu](Qemu)
+
+## BIOS
+
+- [BIOS](BIOS)
+
+## Apple
+
+- [Apple](Apple]
+- [iOS](iOS)
+
+## Windows
+
+- [Microsoft](Microsoft)
+- [Windows](Windows)
+- [Win11arm](Win11arm)
+- [Win11](Win11)
+- [Win11dev](Win11dev)
+- [Win10](Win10)
+- [Win95](Win95)
+- [Win311](Win311)
+- [ReactOS](ReactOS) Not by Microsoft
+- [Wine](Wine) Not by Microsoft
+
+## DOS
+
+- [DOS](DOS)
+- [FreeDOS](FreeDOS) Not by Microsoft
+
+## OS/2
+
+- [OS/2](OS2)
+
+## Unix
+
+- [Posix](Posix)
+- [Linux](Linux)
+- [BSD](BSD)
+- [Android](Android) has Linux kernel
+- [HarmonyOS](HarmonyOS)
+- [HelenOS](HelenOS)
+
+## Haiku
+
+- [Haiku](Haiku)
+
+## RISC OS
+
+- [RISC OS](RISC-OS)
+
+## Rust
+
+- [RedoxOS](RedoxOS)
+- [Rust](Rust)
+
+## Embedded
+
+- [RTOS](RTOS)
+
