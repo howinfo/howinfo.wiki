@@ -6,6 +6,14 @@ Related: [Browsers](Browsers)
   - https://techcrunch.com/2025/02/20/amazon-shuts-down-chime-its-zoom-alternative/
   - https://news.ycombinator.com/item?id=43198235
 
+## Apple
+
+- Apple details the end of Intel Mac support and a phaseout for Rosetta 2
+  - https://arstechnica.com/gadgets/2025/06/apple-details-the-end-of-intel-mac-support-and-a-phaseout-for-rosetta-2/
+  - https://news.ycombinator.com/item?id=44230509
+  - https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment
+  - https://news.ycombinator.com/item?id=44230820
+
 ## Atlassian
 
 - Atlassian announces end of support for Opsgenie
