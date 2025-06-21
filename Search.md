@@ -1,3 +1,7 @@
+[Browser](Browser)
+
+[SmallWeb](SmallWeb)
+
 ## Braxman discusses various search alternatives
 
 Braxman discusses what each search does, what each is, and what each offers. Choose the right one for you need.
@@ -72,15 +76,3 @@ For AI, he recommends Phind.com. It is an AI search tool focused in coding, but 
 - Kagi Update: AI Image Filter for Search Results
   - https://help.kagi.com/kagi/features/exclude-ai-images.html
   - https://news.ycombinator.com/item?id=41873204
-
-## Web Search works Javascript disabled at what browser?
-
-Search Engine | Not working | Works | Javascript enabled required
------------- | ------------- | ------------- | -------------
-[Google Search](http://google.com) | Netsurf | Amiga IBrowse | Chrome, Edge, Firefox, Safari, Opera
-[DuckDuckGo](http://html.duckduckgo.com/html) | | Netsurf, Amiga IBrowse |
-[Bing](https://www.bing.com/search?=) | Netsurf, Amiga IBrowse | |
-[Brave](http://search.brave.com) | | Netsurf, Amiga IBrowse |
-[Yahoo](http://search.yahoo.com) | | Netsurf, Amiga IBrowse |
-
-<img src="https://howinfo.github.io/search/ibrowse-netsurf.png" width="100%" alt="Google Search IBrowse and Netsurf" />
