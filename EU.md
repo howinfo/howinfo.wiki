@@ -1,3 +1,8 @@
+## Denmark
+
+- Europe is Dumping Microsoft
+  - https://www.youtube.com/watch?v=7g1eCC05Ud0
+
 ## Show HN: We moved from AWS to Hetzner, saved 90%, kept ISO 27001 with Ansible
 
 - https://medium.com/@accounts_73078/goodbye-aws-how-we-kept-iso-27001-slashed-costs-by-90-914ccb4b89fc
