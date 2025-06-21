@@ -1,3 +1,8 @@
+## Agentic Misalignment: How LLMs could be insider threats
+
+- https://www.anthropic.com/research/agentic-misalignment
+- https://news.ycombinator.com/item?id=44331150
+
 ## Why Vertical AI Agents May Replace RPA in Complex Enterprise Workflows
 
 - https://news.ycombinator.com/item?id=44245754
