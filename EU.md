@@ -1,6 +1,6 @@
 ## Countries Dumping Microsoft
 
-- Denmark
+- Denmark, France, Germany
   - Europe is Dumping Microsoft
     - https://www.youtube.com/watch?v=7g1eCC05Ud0
 
