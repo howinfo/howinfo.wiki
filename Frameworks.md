@@ -6,7 +6,7 @@ I'm actually here thinking about a big web framework, that I changed to my own c
 
 While reinventing the wheel, am I happy with:
 
-a) Reinventing and maintaining a big wheel to new custom tiny wheel? I did already choose this, and did take many steps this way.
+a) Reinventing a big wheel to be a new custom tiny wheel, and maintaining my new custom tiny wheel? I did already choose this, and did take many steps this way.
 
 b) I tried to upgrade current big wheel (failed many times),  and tried to change to different big wheel (failed many times), that is already security audited. Big wheels would not fit my new custom tiny vehicle, and I do not really need anymore a new big vehicle and mortage, with all the bells and whistles. Am I relieved of the less weight, or will I miss the massive weight of a big wheel, mortage, and it's big friendly wheel club members?
 
