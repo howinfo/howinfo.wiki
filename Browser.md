@@ -1,3 +1,8 @@
+## Show HN: Nxtscape – an open-source agentic browser
+
+- https://github.com/nxtscape/nxtscape
+- https://news.ycombinator.com/item?id=44329457
+
 ## Privacy implications of browsers’ (mis)implementations of Widevine EME (2023)
 
 - https://hal.science/hal-04179324v1/document
