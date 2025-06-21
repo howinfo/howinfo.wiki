@@ -2,6 +2,11 @@
 
 - https://www.haiku-os.org
 
+## Cosmoe: BeOS Class Library on Top of Wayland
+
+- https://cosmoe.org
+- https://news.ycombinator.com/item?id=44335907
+
 ## Calling all Haiku OS Fans (and anyone else who has heard of BeOS/Haiku)
 
 For the last couple of days, I've been posting articles from Australian MacUser magazine about the purchase of NeXT and how the new software should be integrated. The same issue also took a look at BeOS with the idea that if the new version of Mac OS was a steaming pile of dog :poop: , then PowerPC users could switch to BeOS. Enjoy.
