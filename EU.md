@@ -1,3 +1,8 @@
+## Show HN: We moved from AWS to Hetzner, saved 90%, kept ISO 27001 with Ansible
+
+- https://medium.com/@accounts_73078/goodbye-aws-how-we-kept-iso-27001-slashed-costs-by-90-914ccb4b89fc
+- https://news.ycombinator.com/item?id=44335920
+
 ## EU Eyes Ditching Microsoft Azure for France's OVHcloud
 
 - https://www.euractiv.com/section/tech/news/scoop-commission-eyes-ditching-microsoft-azure-for-frances-ovhcloud-over-digital-sovereignty-fears/
