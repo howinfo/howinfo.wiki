@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Asterinas: A new Linux-compatible kernel project
+
+- https://lwn.net/SubscriberLink/1022920/ad60263cd13c8a13/
+- https://news.ycombinator.com/item?id=44324084
+
 ## Show HN: Lstr – A modern, interactive tree command written in Rust
 
 - https://github.com/bgreenwell/lstr
