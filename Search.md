@@ -1,8 +1,3 @@
-## RAG Is a Fancy, Lying Search Engine
-
-- https://labs.stardog.ai/rag-is-a-fancy-lying-search-engine
-- https://news.ycombinator.com/item?id=44277902
-
 ## Braxman discusses various search alternatives
 
 Braxman discusses what each search does, what each is, and what each offers. Choose the right one for you need.
@@ -13,6 +8,17 @@ For AI, he recommends Phind.com. It is an AI search tool focused in coding, but 
 
 - https://rumble.com/v6ujpdx-choosing-a-privacy-safe-search-strategy-options-in-2025.html
 - https://lunduke.locals.com/post/7011041/braxman-discusses-what-each-search-does-what-each-is-and-what-each-offers-choose-the-right-one-fo
+
+## Search
+
+- BigSearch Browser Extension
+  - https://github.com/garywill/BigSearch
+  - https://news.ycombinator.com/item?id=41804983
+
+## RAG Is a Fancy, Lying Search Engine
+
+- https://labs.stardog.ai/rag-is-a-fancy-lying-search-engine
+- https://news.ycombinator.com/item?id=44277902
 
 ## Show HN: I am making an app to rival "Everything"
 
@@ -54,6 +60,18 @@ For AI, he recommends Phind.com. It is an AI search tool focused in coding, but 
 
 - https://github.com/felladrin/MiniSearch
 - https://news.ycombinator.com/item?id=41832057
+
+## Kagi
+
+- Why Kagi launched "no use, no pay"
+  - https://getlago.substack.com/p/why-kagi-launched-no-use-no-pay
+  - https://news.ycombinator.com/item?id=43545335
+- Kagi Snaps
+  - https://help.kagi.com/kagi/features/snaps.html
+  - https://news.ycombinator.com/item?id=41813676
+- Kagi Update: AI Image Filter for Search Results
+  - https://help.kagi.com/kagi/features/exclude-ai-images.html
+  - https://news.ycombinator.com/item?id=41873204
 
 ## Web Search works Javascript disabled at what browser?
 
