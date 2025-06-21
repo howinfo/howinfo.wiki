@@ -3,6 +3,11 @@
 - https://ostif.org/ruby-on-rails-audit-complete/
 - https://news.ycombinator.com/item?id=44255232
 
+## Reworking Memory Management in CRuby
+
+- https://blog.peterzhu.ca/assets/ismm_2025.pdf
+- https://news.ycombinator.com/item?id=44303011
+
 ## Fast Allocations in Ruby 3.5
 
 - https://railsatscale.com/2025-05-21-fast-allocations-in-ruby-3-5/
