@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Fix "pulsing" sensation when charging MacBook
+
+- https://old.reddit.com/r/apple/comments/1lgaw7m/psa_if_when_charging_your_macbook_you_get_a/
+- https://news.ycombinator.com/item?id=44333085
+
 ## Infinite Mac can now emulate early Mac OS X in the browser
 
 - https://blog.persistent.info/2025/03/infinite-mac-os-x.html
