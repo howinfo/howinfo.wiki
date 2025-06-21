@@ -70,6 +70,10 @@
   - Internet shutdowns at record high in Africa as access 'weaponised'
     - https://www.theguardian.com/technology/2025/mar/09/internet-shutdowns-record-high-africa-2024-access-weaponised
     - https://news.ycombinator.com/item?id=43325628
+- West Asia and North Africa (WANA)
+  - Samsung Embeds IronSource Spyware App on Phones Across WANA
+    - https://smex.org/open-letter-to-samsung-end-forced-israeli-app-installations-in-the-wana-region/
+    - https://news.ycombinator.com/item?id=44334167
 - Australia
   - Australia's Encryption-Busting Law
     - https://www.wired.com/story/australia-encryption-law-global-impact/
