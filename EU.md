@@ -1,7 +1,8 @@
-## Denmark
+## Countries Dumping Microsoft
 
-- Europe is Dumping Microsoft
-  - https://www.youtube.com/watch?v=7g1eCC05Ud0
+- Denmark
+  - Europe is Dumping Microsoft
+    - https://www.youtube.com/watch?v=7g1eCC05Ud0
 
 ## Show HN: We moved from AWS to Hetzner, saved 90%, kept ISO 27001 with Ansible
 
