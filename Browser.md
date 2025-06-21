@@ -146,6 +146,7 @@
   - Microsoft is blocking Google Chrome through its family safety feature
     - https://www.theverge.com/news/690179/microsoft-block-google-chrome-family-safety-feature
     - https://news.ycombinator.com/item?id=44330532
+    - https://www.youtube.com/watch?v=NUSfeQKhZYE
   - CSS Attr() Gets an Upgrade
     - https://developer.chrome.com/blog/advanced-attr
     - https://news.ycombinator.com/item?id=43985044
