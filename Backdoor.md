@@ -146,6 +146,8 @@
   - How Palantir Is Expanding the Surveillance State
     - https://reason.com/2025/06/02/palantir-paves-way-for-trump-police-state/
     - https://news.ycombinator.com/item?id=44160410
+  - Cops are using AI to spy on you
+    - https://www.youtube.com/watch?v=Md3LLIaUD10
   - Illinois Cops Gave ICE Access to More Than 5k Surveillance Cameras Nationwide
     - https://reason.com/2025/05/29/illinois-cops-gave-ice-access-to-more-than-5000-surveillance-cameras-nationwide/
     - https://news.ycombinator.com/item?id=44149145
@@ -186,8 +188,6 @@
 - AI can now stalk you with just a single vacation photo
   - https://www.vox.com/future-perfect/415646/artificial-intelligencer-chatgpt-claude-privacy-surveillance
   - https://news.ycombinator.com/item?id=44203146
-- Cops are using AI to spy on you
-  - https://www.youtube.com/watch?v=Md3LLIaUD10
 - OpenAI and ChatGPT
   - Leaked ChatGPT Strategy Document & Data Nightmare
     - https://www.youtube.com/watch?v=5PuofaVqXNI
