@@ -1,3 +1,8 @@
+## YouTube's new anti-adblock measures
+
+- https://iter.ca/post/yt-adblock/
+- https://news.ycombinator.com/item?id=44329712
+
 ## YouTube DRM added on ALL videos with TV (TVHTML5) clients
 
 - https://github.com/yt-dlp/yt-dlp/issues/12563
