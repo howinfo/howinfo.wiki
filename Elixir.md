@@ -2,7 +2,7 @@
 
 [WASM](WASM)
 
-# Popcorn: Run Elixir in WASM
+## Popcorn: Run Elixir in WASM
 
 - https://popcorn.swmansion.com
 - https://news.ycombinator.com/item?id=43997135
@@ -45,3 +45,8 @@
 
 - https://r.ena.to/blog/avoiding-recompilation-hell-in-elixir-with-mix-xref/
 - https://news.ycombinator.com/item?id=42017312
+
+## Show HN: I wrote a new BitTorrent tracker in Elixir
+
+- https://github.com/Dahrkael/ExTracker
+- https://news.ycombinator.com/item?id=44323253
