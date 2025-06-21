@@ -1,13 +1,19 @@
-## Other phone wiki pages
+## Phone
 
 - [Brax3Phone](Brax3Phone)
-- [DIY Smartphone](DIY-Smartphone)
 - [Fairphone 4](Fairphone4)
 - [Fairphone 5](Fairphone5)
 - [Folding Smartphone](FoldingSmartphone)
 - [Furilabs Linux Phone](Furilabs-Linux-Phone)
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx)
+
+## Smart
+
+- [DIY Smartphone](DIY-Smartphone)
+- [FoldingSmartphone](FoldingSmartphone)
+- [SmartRing](SmartRing)
+- [SmartGlasses](SmartGlasses)
 
 ## Old payphones get new life, thanks to Vermont engineer
 
