@@ -312,6 +312,7 @@
 
 ## Meta
 
+- [SmartGlasses](SmartGlasses)
 - Meta and Yandex are de-anonymizing Android users' web browsing identifiers
   - https://arstechnica.com/security/2025/06/headline-to-come/
   - https://news.ycombinator.com/item?id=44169115
