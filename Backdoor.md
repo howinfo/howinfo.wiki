@@ -6,63 +6,6 @@
 
 [Sideloading](Sideloading)
 
-## Meta
-
-- Facebook announces that all videos on its platform will soon be shared as reels
-  - https://techcrunch.com/2025/06/17/facebook-announces-that-all-videos-on-its-platform-will-soon-be-shared-as-reels/
-  - https://news.ycombinator.com/item?id=44302893
-- Meta pauses mobile port tracking tech on Android after researchers cry foul
-  - https://www.theregister.com/2025/06/03/meta_pauses_android_tracking_tech
-  - https://news.ycombinator.com/item?id=44175940
-  - Covert web-to-app tracking via localhost on Android
-  - https://localmess.github.io
-  - https://news.ycombinator.com/item?id=44169115
-  - https://news.ycombinator.com/item?id=44288252
-- Show HN: Update to my meta glasses API "Hey Meta send a message to ChatGPT"
-  - https://github.com/dcrebbin/meta-vision-api
-  - https://news.ycombinator.com/item?id=44217502
-- "Localhost tracking" explained. It could cost Meta €32B
-  - https://www.zeropartydata.es/p/localhost-tracking-explained-it-could
-  - https://news.ycombinator.com/item?id=44235467
-- Meta: Shut down your invasive AI Discover feed
-  - https://www.mozillafoundation.org/en/campaigns/meta-shut-down-your-invasive-ai-discover-feed-now/
-  - https://news.ycombinator.com/item?id=44201872
-
-## AI can now stalk you with just a single vacation photo
-
-- https://www.vox.com/future-perfect/415646/artificial-intelligencer-chatgpt-claude-privacy-surveillance
-- https://news.ycombinator.com/item?id=44203146
-
-## Asus router backdoors affect 9K devices, persist after firmware updates
-
-- https://www.scworld.com/news/asus-router-backdoors-affect-9k-devices-persist-after-firmware-updates
-- https://news.ycombinator.com/item?id=44125158
-
-## OpenAI and ChatGPT
-
-- Leaked ChatGPT Strategy Document & Data Nightmare
-  - https://www.youtube.com/watch?v=5PuofaVqXNI
-  - The court order to retain data plays to their advantage. Almost as if they and the judge....
-  - https://lunduke.locals.com/post/7038876/the-court-order-to-retain-data-plays-to-their-advantage-almost-as-if-they-and-the-judge-leake
-- OpenAI user privacy nuked in court
-  - https://www.youtube.com/watch?v=Fkb6O_TaL-g
-
-## Leaked passwords
-
-- 16 Billion Apple, Facebook, Google And Other Passwords Leaked — Act Now
-  - https://www.forbes.com/sites/daveywinder/2025/06/19/16-billion-apple-facebook-google-passwords-leaked---change-yours-now/
-  - https://lunduke.locals.com/post/7037334/16-billion-apple-facebook-google-and-other-passwords-leaked-act-now-not-even-big-tech-is-s
-  - No, the 16 billion credentials leak is not a new data breach
-  - https://www.bleepingcomputer.com/news/security/no-the-16-billion-credentials-leak-is-not-a-new-data-breach/
-  - https://x.com/vxunderground/status/1935836749277606027
-- Data breach exposes 184M passwords for Google,Microsoft,Facebook
-  - https://www.zdnet.com/article/massive-data-breach-exposes-184-million-passwords-for-google-microsoft-facebook-and-more/
-  - https://news.ycombinator.com/item?id=44099008
-
-## Backdoor found in popular ecommerce components
-
-- https://sansec.io/research/license-backdoor
-- https://news.ycombinator.com/item?id=43953723
 
 ## Countries
 
@@ -221,8 +164,6 @@
   - The US Is Storing Migrant Children's DNA in a Criminal Database
     - https://www.wired.com/story/cbp-dna-migrant-children-fbi-codis/
     - https://news.ycombinator.com/item?id=44126812
-  - Cops are using AI to spy on you
-    - https://www.youtube.com/watch?v=Md3LLIaUD10
   - "The US government has the ability to access many politicians' emails in Europe"
     - https://www.republik.ch/2025/03/31/die-us-regierung-hat-die-moeglichkeit-auf-viele-politikermails-in-europa-zuzugreifen
     - https://news.ycombinator.com/item?id=43531742
@@ -239,6 +180,51 @@
     - https://voz.us/en/politics/250215/21114/the-full-transcript-of-jd-vance-s-speech-that-shook-europe.html
     - https://forum.lunduke.com/t/regime-change-and-color-revolutions-coming-to-eu/409
   - [USA](USA)
+
+## AI
+
+- AI can now stalk you with just a single vacation photo
+  - https://www.vox.com/future-perfect/415646/artificial-intelligencer-chatgpt-claude-privacy-surveillance
+  - https://news.ycombinator.com/item?id=44203146
+- Cops are using AI to spy on you
+  - https://www.youtube.com/watch?v=Md3LLIaUD10
+- OpenAI and ChatGPT
+  - Leaked ChatGPT Strategy Document & Data Nightmare
+    - https://www.youtube.com/watch?v=5PuofaVqXNI
+    - The court order to retain data plays to their advantage. Almost as if they and the judge....
+    - https://lunduke.locals.com/post/7038876/the-court-order-to-retain-data-plays-to-their-advantage-almost-as-if-they-and-the-judge-leake
+  - OpenAI user privacy nuked in court
+    - https://www.youtube.com/watch?v=Fkb6O_TaL-g
+
+## Meta
+
+- Meta and Yandex are de-anonymizing Android users' web browsing identifiers
+  - https://arstechnica.com/security/2025/06/headline-to-come/
+  - https://news.ycombinator.com/item?id=44169115
+- Facebook announces that all videos on its platform will soon be shared as reels
+  - https://techcrunch.com/2025/06/17/facebook-announces-that-all-videos-on-its-platform-will-soon-be-shared-as-reels/
+  - https://news.ycombinator.com/item?id=44302893
+- Meta pauses mobile port tracking tech on Android after researchers cry foul
+  - https://www.theregister.com/2025/06/03/meta_pauses_android_tracking_tech
+  - https://news.ycombinator.com/item?id=44175940
+  - Covert web-to-app tracking via localhost on Android
+  - https://localmess.github.io
+  - https://news.ycombinator.com/item?id=44169115
+  - https://news.ycombinator.com/item?id=44288252
+- Show HN: Update to my meta glasses API "Hey Meta send a message to ChatGPT"
+  - https://github.com/dcrebbin/meta-vision-api
+  - https://news.ycombinator.com/item?id=44217502
+- "Localhost tracking" explained. It could cost Meta €32B
+  - https://www.zeropartydata.es/p/localhost-tracking-explained-it-could
+  - https://news.ycombinator.com/item?id=44235467
+- Meta: Shut down your invasive AI Discover feed
+  - https://www.mozillafoundation.org/en/campaigns/meta-shut-down-your-invasive-ai-discover-feed-now/
+  - https://news.ycombinator.com/item?id=44201872
+
+## Asus router backdoors affect 9K devices, persist after firmware updates
+
+- https://www.scworld.com/news/asus-router-backdoors-affect-9k-devices-persist-after-firmware-updates
+- https://news.ycombinator.com/item?id=44125158
 
 ## Airlines
 
@@ -260,6 +246,23 @@
 - Xcode constantly phones home
   - https://lapcatsoftware.com/articles/2025/2/5.html
   - https://news.ycombinator.com/item?id=43223075
+
+## Leaked passwords
+
+- 16 Billion Apple, Facebook, Google And Other Passwords Leaked — Act Now
+  - https://www.forbes.com/sites/daveywinder/2025/06/19/16-billion-apple-facebook-google-passwords-leaked---change-yours-now/
+  - https://lunduke.locals.com/post/7037334/16-billion-apple-facebook-google-and-other-passwords-leaked-act-now-not-even-big-tech-is-s
+  - No, the 16 billion credentials leak is not a new data breach
+  - https://www.bleepingcomputer.com/news/security/no-the-16-billion-credentials-leak-is-not-a-new-data-breach/
+  - https://x.com/vxunderground/status/1935836749277606027
+- Data breach exposes 184M passwords for Google,Microsoft,Facebook
+  - https://www.zdnet.com/article/massive-data-breach-exposes-184-million-passwords-for-google-microsoft-facebook-and-more/
+  - https://news.ycombinator.com/item?id=44099008
+
+## Backdoor found in popular ecommerce components
+
+- https://sansec.io/research/license-backdoor
+- https://news.ycombinator.com/item?id=43953723
 
 ## Signal
 
@@ -425,9 +428,3 @@
 
 - https://www.wsj.com/health/healthcare/ai-ambient-listening-doctor-appointment-e7afd587
 - https://news.ycombinator.com/item?id=44122603
-
-## Meta
-
-- Meta and Yandex are de-anonymizing Android users' web browsing identifiers
-  - https://arstechnica.com/security/2025/06/headline-to-come/
-  - https://news.ycombinator.com/item?id=44169115
