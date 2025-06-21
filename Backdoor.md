@@ -183,141 +183,6 @@
     - https://forum.lunduke.com/t/regime-change-and-color-revolutions-coming-to-eu/409
   - [USA](USA)
 
-## AI
-
-- AI can now stalk you with just a single vacation photo
-  - https://www.vox.com/future-perfect/415646/artificial-intelligencer-chatgpt-claude-privacy-surveillance
-  - https://news.ycombinator.com/item?id=44203146
-- OpenAI and ChatGPT
-  - Leaked ChatGPT Strategy Document & Data Nightmare
-    - https://www.youtube.com/watch?v=5PuofaVqXNI
-    - The court order to retain data plays to their advantage. Almost as if they and the judge....
-    - https://lunduke.locals.com/post/7038876/the-court-order-to-retain-data-plays-to-their-advantage-almost-as-if-they-and-the-judge-leake
-  - OpenAI user privacy nuked in court
-    - https://www.youtube.com/watch?v=Fkb6O_TaL-g
-
-## Meta
-
-- Meta and Yandex are de-anonymizing Android users' web browsing identifiers
-  - https://arstechnica.com/security/2025/06/headline-to-come/
-  - https://news.ycombinator.com/item?id=44169115
-- Facebook announces that all videos on its platform will soon be shared as reels
-  - https://techcrunch.com/2025/06/17/facebook-announces-that-all-videos-on-its-platform-will-soon-be-shared-as-reels/
-  - https://news.ycombinator.com/item?id=44302893
-- Meta pauses mobile port tracking tech on Android after researchers cry foul
-  - https://www.theregister.com/2025/06/03/meta_pauses_android_tracking_tech
-  - https://news.ycombinator.com/item?id=44175940
-  - Covert web-to-app tracking via localhost on Android
-  - https://localmess.github.io
-  - https://news.ycombinator.com/item?id=44169115
-  - https://news.ycombinator.com/item?id=44288252
-- Show HN: Update to my meta glasses API "Hey Meta send a message to ChatGPT"
-  - https://github.com/dcrebbin/meta-vision-api
-  - https://news.ycombinator.com/item?id=44217502
-- "Localhost tracking" explained. It could cost Meta €32B
-  - https://www.zeropartydata.es/p/localhost-tracking-explained-it-could
-  - https://news.ycombinator.com/item?id=44235467
-- Meta: Shut down your invasive AI Discover feed
-  - https://www.mozillafoundation.org/en/campaigns/meta-shut-down-your-invasive-ai-discover-feed-now/
-  - https://news.ycombinator.com/item?id=44201872
-
-## Asus router backdoors affect 9K devices, persist after firmware updates
-
-- https://www.scworld.com/news/asus-router-backdoors-affect-9k-devices-persist-after-firmware-updates
-- https://news.ycombinator.com/item?id=44125158
-
-## Airlines
-
-- Airlines Are Selling Your Data to ICE
-  - https://jacobin.com/2025/05/airlines-data-ice-trump-immigration/
-  - https://news.ycombinator.com/item?id=43949975
-
-## Alexa
-
-- The Alexa feature "Do Not Send Voice Recordings" you enabled no longer available
-  - https://discuss.systems/@dev/114161826926246661
-  - https://news.ycombinator.com/item?id=43385268
-
-## Apple
-
-- Apple to Support Encrypted RCS Messaging in Future Software Update
-  - https://www.macrumors.com/2025/03/14/apple-encrypted-rcs-messaging-software-update/
-  - https://news.ycombinator.com/item?id=43361204
-- Xcode constantly phones home
-  - https://lapcatsoftware.com/articles/2025/2/5.html
-  - https://news.ycombinator.com/item?id=43223075
-
-## Leaked passwords
-
-- 16 Billion Apple, Facebook, Google And Other Passwords Leaked — Act Now
-  - https://www.forbes.com/sites/daveywinder/2025/06/19/16-billion-apple-facebook-google-passwords-leaked---change-yours-now/
-  - https://lunduke.locals.com/post/7037334/16-billion-apple-facebook-google-and-other-passwords-leaked-act-now-not-even-big-tech-is-s
-  - No, the 16 billion credentials leak is not a new data breach
-  - https://www.bleepingcomputer.com/news/security/no-the-16-billion-credentials-leak-is-not-a-new-data-breach/
-  - https://x.com/vxunderground/status/1935836749277606027
-- Data breach exposes 184M passwords for Google,Microsoft,Facebook
-  - https://www.zdnet.com/article/massive-data-breach-exposes-184-million-passwords-for-google-microsoft-facebook-and-more/
-  - https://news.ycombinator.com/item?id=44099008
-
-## Backdoor found in popular ecommerce components
-
-- https://sansec.io/research/license-backdoor
-- https://news.ycombinator.com/item?id=43953723
-
-## Signal
-
-- A Signal Update Fends Off a Phishing Technique Used in Russian Espionage
-  - https://www.wired.com/story/russia-signal-qr-code-phishing-attack/
-  - https://news.ycombinator.com/item?id=43473864
-- Signal threatens to leave Sweden if encrypted comms are compromised
-  - https://cybernews.com/news/signal-sweden-encryption-backdoor-police/
-- "We will not walk back" – Signal would rather leave the UK and Sweden than remove encryption protections
-  -  https://www.techradar.com/computing/cyber-security/we-will-not-walk-back-signal-would-rather-leave-the-uk-and-sweden-than-remove-encryption-protections
-- Signal to leave Sweden if backdoor law passes
-  - https://swedenherald.com/article/signals-ceo-then-were-leaving-sweden
-  - https://news.ycombinator.com/item?id=43171205
-
-## Android
-
-- Google is publishing the home addresses of developers without their consent
-  - https://news.ycombinator.com/item?id=43503720
-- Google makes Android development private, will continue open source releases
-  - https://arstechnica.com/gadgets/2025/03/google-makes-android-development-private-will-continue-open-source-releases/
-  - https://news.ycombinator.com/item?id=43485950
-- Google will develop Android OS behind closed doors starting next week
-  - https://9to5google.com/2025/03/26/google-android-aosp-developement-private/
-  - https://news.ycombinator.com/item?id=43484927
-- 1M Third-Party Android Devices Have a Secret Backdoor for Scammers
-  - https://www.wired.com/story/1-million-third-party-android-devices-badbox-2/
-  - https://news.ycombinator.com/item?id=43268580
-
-## Google
-
-- Google's Unannounced Update Scans All Your Photos
-  - https://www.forbes.com/sites/zakdoffman/2025/02/28/google-starts-scanning-your-photos-without-any-warning/
-  - https://news.ycombinator.com/item?id=43228390
-- Client Side Scanning - See What You See - The Matrix is Complete!
-  - https://www.youtube.com/watch?v=6bPJzLXdEcA
-  - "Can confirm, Google is perfectly happy to install new spyware on my completely unsupported Pixel 5a."
-    - https://forum.lunduke.com/t/what-do-we-think-of-braxmans-newest-video/540/3
-
-## Firefox
-
-- Mozilla's new Terms of Use causes confusion among Firefox users
-  - https://www.ghacks.net/2025/02/27/mozillas-new-terms-of-use-causes-confusion-among-firefox-users/
-  - https://news.ycombinator.com/item?id=43201837
-  - https://www.omgubuntu.co.uk/2025/02/mozilla-introducing-terms-of-use-to-firefox
-  - https://forum.lunduke.com/t/more-mozilla-firefox-fun/677
-- Mozilla owns "information you input through Firefox"
-  - https://www.mozilla.org/en-US/about/legal/terms/firefox/
-  - https://news.ycombinator.com/item?id=43200065
-- Mozilla deletes promise to never sell Firefox data
-  - https://twitter.com/LundukeJournal/status/1895249805338886591
-  - https://news.ycombinator.com/item?id=43203096
-- Use Firefox? Mozilla Says it Can Use Your Data However it Wants.
-  - https://lunduke.locals.com/post/6708198/use-firefox-mozilla-says-it-can-use-your-data-however-it-wants
-  - Firefox is collecting and sending all data to Mozilla and selling your data to anyone.
-
 ## Age
 
 - Our kids are under surveillance: The hidden privacy crisis in Ed Tech
@@ -364,6 +229,42 @@
       - https://www.theguardian.com/commentisfree/2025/may/31/a-dystopian-surveillance-fear-has-become-reality-in-texas
       - https://news.ycombinator.com/item?id=44150433
 
+## AI
+
+- AI can now stalk you with just a single vacation photo
+  - https://www.vox.com/future-perfect/415646/artificial-intelligencer-chatgpt-claude-privacy-surveillance
+  - https://news.ycombinator.com/item?id=44203146
+- OpenAI and ChatGPT
+  - Leaked ChatGPT Strategy Document & Data Nightmare
+    - https://www.youtube.com/watch?v=5PuofaVqXNI
+    - The court order to retain data plays to their advantage. Almost as if they and the judge....
+    - https://lunduke.locals.com/post/7038876/the-court-order-to-retain-data-plays-to-their-advantage-almost-as-if-they-and-the-judge-leake
+  - OpenAI user privacy nuked in court
+    - https://www.youtube.com/watch?v=Fkb6O_TaL-g
+- Microsoft Is Spying on Users of Its AI Tools (2024)
+  - https://www.schneier.com/blog/archives/2024/02/microsoft-is-spying-on-users-of-its-ai-tools.html
+  - https://news.ycombinator.com/item?id=44113468
+- Why AI May Be Listening in on Your Next Doctor's Appointment
+  - https://www.wsj.com/health/healthcare/ai-ambient-listening-doctor-appointment-e7afd587
+  - https://news.ycombinator.com/item?id=44122603
+
+## Alexa
+
+- The Alexa feature "Do Not Send Voice Recordings" you enabled no longer available
+  - https://discuss.systems/@dev/114161826926246661
+  - https://news.ycombinator.com/item?id=43385268
+
+## Airlines
+
+- Airlines Are Selling Your Data to ICE
+  - https://jacobin.com/2025/05/airlines-data-ice-trump-immigration/
+  - https://news.ycombinator.com/item?id=43949975
+
+## Asus router backdoors affect 9K devices, persist after firmware updates
+
+- https://www.scworld.com/news/asus-router-backdoors-affect-9k-devices-persist-after-firmware-updates
+- https://news.ycombinator.com/item?id=44125158
+
 ## Bluetooth
 
 - There is no backdoor at Bluetooth at ESP32 devices
@@ -373,6 +274,112 @@
     - Undocumented backdoor found in Bluetooth chip used by a billion devices
       - https://www.bleepingcomputer.com/news/security/undocumented-backdoor-found-in-bluetooth-chip-used-by-a-billion-devices/
       - https://news.ycombinator.com/item?id=43301369
+
+## Ecommerce
+
+- Backdoor found in popular ecommerce components
+  - https://sansec.io/research/license-backdoor
+  - https://news.ycombinator.com/item?id=43953723
+
+## Firefox
+
+- Mozilla's new Terms of Use causes confusion among Firefox users
+  - https://www.ghacks.net/2025/02/27/mozillas-new-terms-of-use-causes-confusion-among-firefox-users/
+  - https://news.ycombinator.com/item?id=43201837
+  - https://www.omgubuntu.co.uk/2025/02/mozilla-introducing-terms-of-use-to-firefox
+  - https://forum.lunduke.com/t/more-mozilla-firefox-fun/677
+- Mozilla owns "information you input through Firefox"
+  - https://www.mozilla.org/en-US/about/legal/terms/firefox/
+  - https://news.ycombinator.com/item?id=43200065
+- Mozilla deletes promise to never sell Firefox data
+  - https://twitter.com/LundukeJournal/status/1895249805338886591
+  - https://news.ycombinator.com/item?id=43203096
+- Use Firefox? Mozilla Says it Can Use Your Data However it Wants.
+  - https://lunduke.locals.com/post/6708198/use-firefox-mozilla-says-it-can-use-your-data-however-it-wants
+  - Firefox is collecting and sending all data to Mozilla and selling your data to anyone.
+
+## Leaked passwords
+
+- 16 Billion Apple, Facebook, Google And Other Passwords Leaked — Act Now
+  - https://www.forbes.com/sites/daveywinder/2025/06/19/16-billion-apple-facebook-google-passwords-leaked---change-yours-now/
+  - https://lunduke.locals.com/post/7037334/16-billion-apple-facebook-google-and-other-passwords-leaked-act-now-not-even-big-tech-is-s
+  - No, the 16 billion credentials leak is not a new data breach
+  - https://www.bleepingcomputer.com/news/security/no-the-16-billion-credentials-leak-is-not-a-new-data-breach/
+  - https://x.com/vxunderground/status/1935836749277606027
+- Data breach exposes 184M passwords for Google,Microsoft,Facebook
+  - https://www.zdnet.com/article/massive-data-breach-exposes-184-million-passwords-for-google-microsoft-facebook-and-more/
+  - https://news.ycombinator.com/item?id=44099008
+
+## Meta
+
+- Meta and Yandex are de-anonymizing Android users' web browsing identifiers
+  - https://arstechnica.com/security/2025/06/headline-to-come/
+  - https://news.ycombinator.com/item?id=44169115
+- Facebook announces that all videos on its platform will soon be shared as reels
+  - https://techcrunch.com/2025/06/17/facebook-announces-that-all-videos-on-its-platform-will-soon-be-shared-as-reels/
+  - https://news.ycombinator.com/item?id=44302893
+- Meta pauses mobile port tracking tech on Android after researchers cry foul
+  - https://www.theregister.com/2025/06/03/meta_pauses_android_tracking_tech
+  - https://news.ycombinator.com/item?id=44175940
+  - Covert web-to-app tracking via localhost on Android
+  - https://localmess.github.io
+  - https://news.ycombinator.com/item?id=44169115
+  - https://news.ycombinator.com/item?id=44288252
+- Show HN: Update to my meta glasses API "Hey Meta send a message to ChatGPT"
+  - https://github.com/dcrebbin/meta-vision-api
+  - https://news.ycombinator.com/item?id=44217502
+- "Localhost tracking" explained. It could cost Meta €32B
+  - https://www.zeropartydata.es/p/localhost-tracking-explained-it-could
+  - https://news.ycombinator.com/item?id=44235467
+- Meta: Shut down your invasive AI Discover feed
+  - https://www.mozillafoundation.org/en/campaigns/meta-shut-down-your-invasive-ai-discover-feed-now/
+  - https://news.ycombinator.com/item?id=44201872
+
+## Mobile
+
+- Conducting forensics of mobile devices to find signs of a potential compromise
+  - https://github.com/mvt-project/mvt
+  - https://news.ycombinator.com/item?id=43384894
+- Everyone knows all the apps on your phone
+  - https://peabee.substack.com/p/everyone-knows-what-apps-you-use
+  - https://news.ycombinator.com/item?id=43518866
+- Android
+  - Google is publishing the home addresses of developers without their consent
+    - https://news.ycombinator.com/item?id=43503720
+  - Google makes Android development private, will continue open source releases
+    - https://arstechnica.com/gadgets/2025/03/google-makes-android-development-private-will-continue-open-source-releases/
+    - https://news.ycombinator.com/item?id=43485950
+  - Google will develop Android OS behind closed doors starting next week
+    - https://9to5google.com/2025/03/26/google-android-aosp-developement-private/
+    - https://news.ycombinator.com/item?id=43484927
+  - 1M Third-Party Android Devices Have a Secret Backdoor for Scammers
+    - https://www.wired.com/story/1-million-third-party-android-devices-badbox-2/
+    - https://news.ycombinator.com/item?id=43268580
+  - Google's Unannounced Update Scans All Your Photos
+    - https://www.forbes.com/sites/zakdoffman/2025/02/28/google-starts-scanning-your-photos-without-any-warning/
+    - https://news.ycombinator.com/item?id=43228390
+  - Client Side Scanning - See What You See - The Matrix is Complete!
+    - https://www.youtube.com/watch?v=6bPJzLXdEcA
+    - "Can confirm, Google is perfectly happy to install new spyware on my completely unsupported Pixel 5a."
+      - https://forum.lunduke.com/t/what-do-we-think-of-braxmans-newest-video/540/3
+- Apple
+  - Apple to Support Encrypted RCS Messaging in Future Software Update
+    - https://www.macrumors.com/2025/03/14/apple-encrypted-rcs-messaging-software-update/
+    - https://news.ycombinator.com/item?id=43361204
+  - Xcode constantly phones home
+    - https://lapcatsoftware.com/articles/2025/2/5.html
+    - https://news.ycombinator.com/item?id=43223075
+- Signal
+  - A Signal Update Fends Off a Phishing Technique Used in Russian Espionage
+    - https://www.wired.com/story/russia-signal-qr-code-phishing-attack/
+    - https://news.ycombinator.com/item?id=43473864
+  - Signal threatens to leave Sweden if encrypted comms are compromised
+    - https://cybernews.com/news/signal-sweden-encryption-backdoor-police/
+  - "We will not walk back" – Signal would rather leave the UK and Sweden than remove encryption protections
+    -  https://www.techradar.com/computing/cyber-security/we-will-not-walk-back-signal-would-rather-leave-the-uk-and-sweden-than-remove-encryption-protections
+  - Signal to leave Sweden if backdoor law passes
+    - https://swedenherald.com/article/signals-ceo-then-were-leaving-sweden
+    - https://news.ycombinator.com/item?id=43171205
 
 ## NPM
 
@@ -399,32 +406,13 @@
     - https://www.bentasker.co.uk/posts/blog/security/seducing-a-romance-scammer.html
     - https://news.ycombinator.com/item?id=43339212
 
-## Conducting forensics of mobile devices to find signs of a potential compromise
-
-- https://github.com/mvt-project/mvt
-- https://news.ycombinator.com/item?id=43384894
-
-## Surveilling the Masses with Wi-Fi Positioning Systems
-
-- https://www.youtube.com/watch?v=hlbjUvkoyBA
-- https://news.ycombinator.com/item?id=43274320
-
 ## Grease: An Open-Source Tool for Uncovering Hidden Vulnerabilities in Binary Code
 
 - https://www.galois.com/articles/introducing-grease
 - https://news.ycombinator.com/item?id=43423523
 
-## Everyone knows all the apps on your phone
+## Wi-Fi
 
-- https://peabee.substack.com/p/everyone-knows-what-apps-you-use
-- https://news.ycombinator.com/item?id=43518866
-
-## Microsoft Is Spying on Users of Its AI Tools (2024)
-
-- https://www.schneier.com/blog/archives/2024/02/microsoft-is-spying-on-users-of-its-ai-tools.html
-- https://news.ycombinator.com/item?id=44113468
-
-## Why AI May Be Listening in on Your Next Doctor's Appointment
-
-- https://www.wsj.com/health/healthcare/ai-ambient-listening-doctor-appointment-e7afd587
-- https://news.ycombinator.com/item?id=44122603
+- Surveilling the Masses with Wi-Fi Positioning Systems
+  - https://www.youtube.com/watch?v=hlbjUvkoyBA
+  - https://news.ycombinator.com/item?id=43274320
