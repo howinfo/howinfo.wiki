@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Minimal auto-differentiation engine in Rust
+
+- https://github.com/e3ntity/nanograd
+- https://news.ycombinator.com/item?id=44327759
+
 ## Asterinas: A new Linux-compatible kernel project
 
 - https://lwn.net/SubscriberLink/1022920/ad60263cd13c8a13/
