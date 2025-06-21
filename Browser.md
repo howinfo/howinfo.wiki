@@ -143,6 +143,9 @@
     - https://www.neowin.net/news/microsoft-begins-turning-off-ublock-origin-and-other-extensions-in-edge/
     - https://news.ycombinator.com/item?id=43201974
 - Chrome
+  - Microsoft is blocking Google Chrome through its family safety feature
+    - https://www.theverge.com/news/690179/microsoft-block-google-chrome-family-safety-feature
+    - https://news.ycombinator.com/item?id=44330532
   - CSS Attr() Gets an Upgrade
     - https://developer.chrome.com/blog/advanced-attr
     - https://news.ycombinator.com/item?id=43985044
