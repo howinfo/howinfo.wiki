@@ -117,6 +117,9 @@
     - https://github.com/gosub-io/gosub-engine
     - https://news.ycombinator.com/item?id=41835040
 - Safari
+  - uBlock Origin Lite Beta for Safari iOS
+    - https://testflight.apple.com/join/JjTcThrV
+    - https://news.ycombinator.com/item?id=44335664
   - WebKit Features in Safari 18.4
     - https://webkit.org/blog/16574/webkit-features-in-safari-18-4/
     - https://news.ycombinator.com/item?id=43538722
