@@ -1,3 +1,5 @@
+[Search](Search)
+
 ## Small Web
 
 - Developers should embrace creative coding again
