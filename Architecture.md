@@ -1,3 +1,9 @@
+## How to Design Programs 2nd Ed (2024)
+
+- https://htdp.org
+- https://htdp.org/2024-11-6/Book/index.html
+- https://news.ycombinator.com/item?id=44328904
+
 ## Ceramic powders with Archimedean shapes resist extreme heat and oxidation
 
 - https://phys.org/news/2025-02-ceramic-powders-archimedean-resist-extreme.html
