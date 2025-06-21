@@ -1,3 +1,89 @@
+## Small Web
+
+- Developers should embrace creative coding again
+  - https://www.figma.com/blog/why-developers-should-embrace-creative-coding-again/
+  - https://news.ycombinator.com/item?id=42845660
+  - But, I would instead hope creative coding to support all browsers, and work also without Javascript
+- The flip phone web: browsing with the original Opera Mini
+  - https://www.spacebar.news/the-flip-phone-web-browsing-with-the-original-opera-mini/
+  - https://news.ycombinator.com/item?id=44127027
+- Small Web
+  - https://www.complete.org/small-web/
+  - https://www.complete.org/old-and-small-technology/
+  - https://news.ycombinator.com/item?id=43998597
+- Compatible with non-JS web browsers
+  - FOSS local AI server: AI chat and image generator
+    - https://github.com/LostRuins/koboldcpp/releases
+- Show HN: MacProxy Plus – Surf the Modern Web on Vintage Computers
+  - https://github.com/hunterirving/macproxy_plus
+  - https://news.ycombinator.com/item?id=41847948
+
+
+## Accessibility
+
+- Don't guess my language
+  - https://vitonsky.net/blog/2025/05/17/language-detection/
+  - https://news.ycombinator.com/item?id=44028153
+  - You Already Have the Right Tool
+    - Every browser sends an Accept-Language header. It tells you what language the user prefers, not based on location, not based on IP, based on their OS or browser config. And yes, users can tweak it if they care enough.
+    - It looks like this: `Accept-Language: en-US,en;q=0.9,de;q=0.8`
+    - That’s your signal, use it. It’s accurate, it’s free, it’s already there, no licensing, no guesswork, no maintenance.
+    - You don’t override screen resolution or color scheme with your own guess — so why do it with language?
+- Launch HN: Browser Use (YC W25) – open-source web agents
+  - Make websites accessible for AI agents
+    - https://browser-use.com
+    - https://github.com/browser-use/browser-use
+    - https://news.ycombinator.com/item?id=43173378
+
+## Development
+
+- Binary Formats are Better Than JSON in Browsers!
+  - https://adamfaulkner.github.io/binary_formats_are_better_than_json_in_browsers.html
+  - https://news.ycombinator.com/item?id=43978476
+- Heic-To: Convert HEIC/HEIF Images to JPEG, PNG in Browser
+  - https://github.com/hoppergee/heic-to
+  - https://news.ycombinator.com/item?id=41888086
+- Using S3 presigned upload URLs with Hetzners's new object storage
+  - https://www.launchway.dev/blog/hetzner-presigned-urls
+  - https://news.ycombinator.com/item?id=41887484
+- React Native
+  - New Architecture is here
+    - https://reactnative.dev/blog/2024/10/23/the-new-architecture-is-here
+    - https://news.ycombinator.com/item?id=41937591
+- WASM Wayland Web (WWW) 
+  - https://joeyh.name/blog/entry/WASM_Wayland_Web_WWW/
+  - https://news.ycombinator.com/item?id=43202773
+  - [WASM](WASM)
+- Jypyter
+  - JupyterLite – Jupyter in the Browser
+    - https://github.com/jupyterlite/jupyterlite
+    - https://news.ycombinator.com/item?id=44097423
+- Userscripts
+  - https://forum.lunduke.com/t/userscripts-and-the-web/678
+
+## Speed
+
+- Terminal bandwidth utilization tool
+  - https://github.com/imsnif/bandwhich
+- Show HN: Somo – a human friendly alternative to netstat
+  - https://github.com/theopfr/somo
+  - https://news.ycombinator.com/item?id=44227207
+- A Distributed Systems Reading List (2014)
+  - https://dancres.github.io/Pages
+  - https://news.ycombinator.com/item?id=41889076
+- 938 Gb/s, 5–150 GHz Ultra-Wideband Transmission Over the Air
+  - https://ieeexplore.ieee.org/document/10643251
+  - https://news.ycombinator.com/item?id=41869569
+- A deep-sea 'emergency service' keeps the internet running
+  - https://www.bbc.com/future/article/20241014-the-deep-sea-emergency-service-that-keeps-the-internet-running
+  - https://news.ycombinator.com/item?id=41846876
+- All-optical switch device paves way for faster fiber-optic communication
+  - https://phys.org/news/2024-10-optical-device-paves-faster-fiber.html
+  - https://news.ycombinator.com/item?id=41897962
+-  QUIC is not quick enough over fast internet
+  - https://arxiv.org/abs/2310.09423
+  - https://news.ycombinator.com/item?id=41890784
+
 ## How web browsers work
 
 - Web Browser Engineering (2021)
@@ -54,7 +140,6 @@
   - The Safari bug that punishes you for using content blockers
     - https://benhollis.net/blog/2025/01/04/the-safari-bug-that-punishes-you-for-using-content-blockers/
     - https://news.ycombinator.com/item?id=43495689
-
 - Ladybird
   - The Ladybird browser is replacing C++ with... Swift?
     - https://www.youtube.com/watch?v=DSEZ2ZYLdHg
@@ -127,38 +212,6 @@
 6. Ladybird released for Google TV, Android, iOS, Amiga, etc. Maybe?
 7. Profit to Google, because Google is not allowed to pay anyone else. Maybe?
 
-## Small Web
-
-- The flip phone web: browsing with the original Opera Mini
-  - https://www.spacebar.news/the-flip-phone-web-browsing-with-the-original-opera-mini/
-  - https://news.ycombinator.com/item?id=44127027
-- Small Web
-  - https://www.complete.org/small-web/
-  - https://www.complete.org/old-and-small-technology/
-  - https://news.ycombinator.com/item?id=43998597
-- Compatible with non-JS web browsers
-  - FOSS local AI server: AI chat and image generator
-    - https://github.com/LostRuins/koboldcpp/releases
-- Show HN: MacProxy Plus – Surf the Modern Web on Vintage Computers
-  - https://github.com/hunterirving/macproxy_plus
-  - https://news.ycombinator.com/item?id=41847948
-
-## Accessibility
-
-- Don't guess my language
-  - https://vitonsky.net/blog/2025/05/17/language-detection/
-  - https://news.ycombinator.com/item?id=44028153
-  - You Already Have the Right Tool
-    - Every browser sends an Accept-Language header. It tells you what language the user prefers, not based on location, not based on IP, based on their OS or browser config. And yes, users can tweak it if they care enough.
-    - It looks like this: `Accept-Language: en-US,en;q=0.9,de;q=0.8`
-    - That’s your signal, use it. It’s accurate, it’s free, it’s already there, no licensing, no guesswork, no maintenance.
-    - You don’t override screen resolution or color scheme with your own guess — so why do it with language?
-- Launch HN: Browser Use (YC W25) – open-source web agents
-  - Make websites accessible for AI agents
-    - https://browser-use.com
-    - https://github.com/browser-use/browser-use
-    - https://news.ycombinator.com/item?id=43173378
-
 ## Compliance
 
 - Show HN: Lumoar – Free SOC 2 tool for SaaS startups
@@ -167,6 +220,9 @@
 
 ## Privacy
 
+- A proposal to restrict sites from accessing a users’ local network
+  - https://github.com/explainers-by-googlers/local-network-access
+  - https://news.ycombinator.com/item?id=44183799
 - Privacy implications of browsers’ (mis)implementations of Widevine EME (2023)
   - https://hal.science/hal-04179324v1/document
   - https://news.ycombinator.com/item?id=44293837
@@ -219,111 +275,8 @@
   - https://dariobalinzo.medium.com/virtual-threads-ate-my-memory-a-web-crawlers-tale-of-speed-vs-memory-a92fc75085f6
   - https://news.ycombinator.com/item?id=44125734
 
-## Network
-
-- Show HN: Somo – a human friendly alternative to netstat
-  - https://github.com/theopfr/somo
-  - https://news.ycombinator.com/item?id=44227207
-- A proposal to restrict sites from accessing a users’ local network
-  - https://github.com/explainers-by-googlers/local-network-access
-  - https://news.ycombinator.com/item?id=44183799
-
 ## Redirect
 
 - Browser extension (Firefox, Chrome, Opera, Edge) to redirect URLs based on regex
   - https://github.com/einaregilsson/Redirector
   - https://news.ycombinator.com/item?id=44149177
-
-## Jypyter
-
-- JupyterLite – Jupyter in the Browser
-  - https://github.com/jupyterlite/jupyterlite
-  - https://news.ycombinator.com/item?id=44097423
-
-## Binary Formats are Better Than JSON in Browsers!
-
-- https://adamfaulkner.github.io/binary_formats_are_better_than_json_in_browsers.html
-- https://news.ycombinator.com/item?id=43978476
-
-## Userscripts
-
-- https://forum.lunduke.com/t/userscripts-and-the-web/678
-
-## Developers should embrace creative coding again
-
-- https://www.figma.com/blog/why-developers-should-embrace-creative-coding-again/
-- https://news.ycombinator.com/item?id=42845660
-- But, I would instead hope creative coding to support all browsers, and work also without Javascript
-
-## Kagi
-
-- Why Kagi launched "no use, no pay"
-  - https://getlago.substack.com/p/why-kagi-launched-no-use-no-pay
-  - https://news.ycombinator.com/item?id=43545335
-- Kagi Snaps
-  - https://help.kagi.com/kagi/features/snaps.html
-  - https://news.ycombinator.com/item?id=41813676
-- Kagi Update: AI Image Filter for Search Results
-  - https://help.kagi.com/kagi/features/exclude-ai-images.html
-  - https://news.ycombinator.com/item?id=41873204
-
-## WASM Wayland Web (WWW) 
-
-- https://joeyh.name/blog/entry/WASM_Wayland_Web_WWW/
-- https://news.ycombinator.com/item?id=43202773
-- [WASM](WASM)
-
-***
-
-## Convert
-
-- Heic-To: Convert HEIC/HEIF Images to JPEG, PNG in Browser
-  - https://github.com/hoppergee/heic-to
-  - https://news.ycombinator.com/item?id=41888086
-
-## React Native
-
-- New Architecture is here
-  - https://reactnative.dev/blog/2024/10/23/the-new-architecture-is-here
-  - https://news.ycombinator.com/item?id=41937591
-
-## S3
-
-- Using S3 presigned upload URLs with Hetzners's new object storage
-  - https://www.launchway.dev/blog/hetzner-presigned-urls
-  - https://news.ycombinator.com/item?id=41887484
-
-## Search
-
-- BigSearch Browser Extension
-  - https://github.com/garywill/BigSearch
-  - https://news.ycombinator.com/item?id=41804983
-
-## Speed
-
--  QUIC is not quick enough over fast internet
-  - https://arxiv.org/abs/2310.09423
-  - https://news.ycombinator.com/item?id=41890784
-- Terminal bandwidth utilization tool
-  - https://github.com/imsnif/bandwhich
-- A Distributed Systems Reading List (2014)
-  - https://dancres.github.io/Pages
-  - https://news.ycombinator.com/item?id=41889076
-
-## Optical
-
-- All-optical switch device paves way for faster fiber-optic communication
-  - https://phys.org/news/2024-10-optical-device-paves-faster-fiber.html
-  - https://news.ycombinator.com/item?id=41897962
-
-## Sea
-
-- A deep-sea 'emergency service' keeps the internet running
-  - https://www.bbc.com/future/article/20241014-the-deep-sea-emergency-service-that-keeps-the-internet-running
-  - https://news.ycombinator.com/item?id=41846876
-
-## Wireless
-
-- 938 Gb/s, 5–150 GHz Ultra-Wideband Transmission Over the Air
-  - https://ieeexplore.ieee.org/document/10643251
-  - https://news.ycombinator.com/item?id=41869569
