@@ -1,3 +1,5 @@
+[Architecture](Architecture)
+
 ## Basecamp will become simpler and more direct
 
 - https://www.youtube.com/shorts/V_WkIbqhGQ4
