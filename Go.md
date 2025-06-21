@@ -1,5 +1,10 @@
 Also see: [Email](Email)
 
+## Unexpected security footguns in Go's parsers
+
+- https://blog.trailofbits.com/2025/06/17/unexpected-security-footguns-in-gos-parsers/
+- https://news.ycombinator.com/item?id=44308953
+
 ## Simpler Backoff
 
 - https://commaok.xyz/post/simple-backoff/
