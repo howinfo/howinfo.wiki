@@ -1,3 +1,7 @@
+## YouTube yt-dlp not working 2025-06-22
+
+- https://github.com/yt-dlp/yt-dlp/issues/12482
+
 ## YouTube's new anti-adblock measures
 
 - https://iter.ca/post/yt-adblock/
