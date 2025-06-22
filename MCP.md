@@ -7,6 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- GitHub MCP exploited: Accessing private repositories via MCP
+  - https://invariantlabs.ai/blog/mcp-github-vulnerability
+  - https://news.ycombinator.com/item?id=44097390
 - Show HN: Ask-human-mcp – zero-config human-in-loop hatch to stop hallucinations
   - https://masonyarbrough.com/blog/ask-human
   - https://news.ycombinator.com/item?id=44196433
