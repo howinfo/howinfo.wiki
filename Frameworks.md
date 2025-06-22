@@ -1,5 +1,13 @@
 [GitHub](GitHub)
 
+## Multithreading in JavaScript with Web Workers
+
+- https://www.honeybadger.io/blog/javascript-web-workers-multithreading/
+- https://news.ycombinator.com/item?id=11367139
+- https://news.ycombinator.com/item?id=38697065
+- https://news.ycombinator.com/item?id=16531744
+- https://news.ycombinator.com/item?id=1864579
+
 ## Thoughts about Reinventing the Wheel
 
 I'm actually here thinking about a big web framework, that I changed to my own custom tiny web framework, here below thinking philosophically about it, like web framework would be a wheel.
