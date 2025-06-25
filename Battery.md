@@ -1,3 +1,8 @@
+## Battery-electric "Infinity Train" will charge itself using gravity
+
+- https://newatlas.com/transport/fortescue-wae-infinity-train-electric/
+- https://news.ycombinator.com/item?id=44345845
+
 ## Maximizing Battery Storage Profits via High-Frequency Intraday Trading
 
 - https://arxiv.org/abs/2504.06932
