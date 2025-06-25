@@ -3,6 +3,10 @@
 - Denmark, France, Germany
   - Europe is Dumping Microsoft
     - https://www.youtube.com/watch?v=7g1eCC05Ud0
+- France
+  - Lyon
+    - https://digitrendz.blog/newswire/business/19813/lyon-drops-microsoft-office-to-boost-digital-sovereignty/
+    - https://news.ycombinator.com/item?id=44375121
 
 ## Show HN: We moved from AWS to Hetzner, saved 90%, kept ISO 27001 with Ansible
 
