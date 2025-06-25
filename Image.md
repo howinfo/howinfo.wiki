@@ -3,8 +3,7 @@
 ## A new PNG spec
 
 - https://www.programmax.net/articles/png-is-back/
-- 
-https://news.ycombinator.com/item?id=44373504
+- https://news.ycombinator.com/item?id=44373504
 
 ## OCR
 
