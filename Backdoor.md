@@ -262,6 +262,7 @@
 
 ## Asus router backdoors affect 9K devices, persist after firmware updates
 
+- https://www.youtube.com/watch?v=7mKbH2-eLEg
 - https://www.scworld.com/news/asus-router-backdoors-affect-9k-devices-persist-after-firmware-updates
 - https://news.ycombinator.com/item?id=44125158
 
