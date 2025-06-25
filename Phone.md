@@ -1,8 +1,9 @@
 ## Phone
 
 - [Brax3Phone](Brax3Phone)
-- [Fairphone 4](Fairphone4)
+- [Fairphone 4](Fairphone4) Great phone, I have 2 of these
 - [Fairphone 5](Fairphone5)
+- [Fairphone 6](Fairphone6)
 - [Folding Smartphone](FoldingSmartphone)
 - [Furilabs Linux Phone](Furilabs-Linux-Phone)
 - [Jolla](Jolla)
