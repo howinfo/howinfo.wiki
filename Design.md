@@ -1,5 +1,9 @@
 [Sht](Sht)
 
+## The Decline Of Usability
+
+- https://www.youtube.com/watch?v=8nGjb_GbCwM
+
 ## Should we design for iffy internet?
 
 - https://bytes.zone/posts/should-we-design-for-iffy-internet/
