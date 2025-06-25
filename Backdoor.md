@@ -125,6 +125,8 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - AI Bots Are Brainwashing Users In Reddit
+    - https://www.youtube.com/watch?v=qfQRxl1rCDU
   - https://en.wikipedia.org/wiki/Gag_order
   - Supreme Court allows DOGE to access social security data
     - https://www.nbcnews.com/politics/supreme-court/supreme-court-trump-doge-social-security-data-access-elon-musk-rcna206515
