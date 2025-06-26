@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## DeepSpeech Is Discontinued (2020)
+
+- https://github.com/mozilla/DeepSpeech
+- https://news.ycombinator.com/item?id=44379688
+
 ## They Can Steal Your Passwords Just From Fan Noise
 
 - https://www.youtube.com/watch?v=kDMfDN7iuQY
