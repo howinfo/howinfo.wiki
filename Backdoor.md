@@ -8,6 +8,11 @@
 
 ## Backdoor wars
 
+### OpenADP, needs volunteers to help prevent mass secret surveillance
+
+- https://openadp.org
+- https://news.ycombinator.com/item?id=44372918
+
 ### Countries
 
 - Africa
