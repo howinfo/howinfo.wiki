@@ -1,3 +1,8 @@
+## NLNet: 62 new projects contribute to digital commons
+
+- https://nlnet.nl/news/2025/20250624-announcement-grants-CommonsFund.html
+- https://news.ycombinator.com/item?id=44380500
+
 ## NLnet Foundation: We fund projects that help fix the internet
 
 - https://nlnet.nl
