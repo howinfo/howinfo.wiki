@@ -9,6 +9,11 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx)
 
+## Resurrecting flip phone typing as a Linux driver
+
+- https://github.com/FoxMoss/libt9
+- https://news.ycombinator.com/item?id=44358944
+
 ## Circular Microcomputers embedded and powered by repurposed smartphone components
 
 - https://citronics.eu
