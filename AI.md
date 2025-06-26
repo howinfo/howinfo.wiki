@@ -131,6 +131,7 @@
 - ChatGPT Lost a Chess Game to an Atari 2600
   - https://www.extremetech.com/computing/chatgpt-lost-a-chess-game-to-an-atari-2600
   - https://news.ycombinator.com/item?id=44246610
+- https://lunduke.locals.com/post/7038876/the-court-order-to-retain-data-plays-to-their-advantage-almost-as-if-they-and-the-judge-leake
 
 ## RAG
 
