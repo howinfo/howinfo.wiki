@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Fixrleak: Fixing Java Resource Leaks with GenAI
+
+- https://www.uber.com/blog/fixrleak-fixing-java-resource-leaks-with-genai/
+- https://news.ycombinator.com/item?id=43977901
+
 ## Show HN: Free local security checks for AI coding in VSCode, Cursor and Windsurf
 
 - https://news.ycombinator.com/item?id=44309393
