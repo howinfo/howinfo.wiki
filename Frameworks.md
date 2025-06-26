@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Ecma International approves ECMAScript 2025: What's new?
+
+- https://2ality.com/2025/06/ecmascript-2025.html
+- https://news.ycombinator.com/item?id=44387534
+
 ## Iroh: A library to establish direct connection between peers
 
 - https://github.com/n0-computer/iroh
