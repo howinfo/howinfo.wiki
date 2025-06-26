@@ -1,5 +1,9 @@
 [Architecture](Architecture)
 
+## Why Does Software Keep Breaking?
+
+- https://www.youtube.com/watch?v=Aqj1Z1vgE6I
+
 ## Basecamp will become simpler and more direct
 
 - https://www.youtube.com/shorts/V_WkIbqhGQ4
