@@ -1,3 +1,8 @@
+## Vera C. Rubin Observatory first images
+
+- https://rubinobservatory.org/news/rubin-first-look/cosmic-treasure-chest
+- https://news.ycombinator.com/item?id=44356890
+
 ## New adaptive optics shows details of our star's atmosphere
 
 - https://nso.edu/press-release/new-adaptive-optics-shows-stunning-details-of-our-stars-atmosphere/
