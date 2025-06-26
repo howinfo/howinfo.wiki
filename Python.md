@@ -1,3 +1,12 @@
+## uv: Python package manager, made with Rust
+
+- Fun with uv and PEP 723
+  - https://www.cottongeeks.com/articles/2025-06-24-fun-with-uv-and-pep-723
+  - https://news.ycombinator.com/item?id=44369388
+- Switching Pip to Uv in a Dockerized Flask / Django App
+  - https://nickjanetakis.com/blog/switching-pip-to-uv-in-a-dockerized-flask-or-django-app
+  - https://news.ycombinator.com/item?id=44364406
+
 ## Show HN: W++ – A Python-style scripting language for .NET with NuGet support
 
 - https://github.com/sinisterMage/WPlusPlus
