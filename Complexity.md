@@ -1,5 +1,10 @@
 [Architecture](Architecture)
 
+## Primitive Kolmogorov complexity is computable
+
+- https://lewish.io/posts/primitive-kolmogorov-complexity-is-computable
+- https://news.ycombinator.com/item?id=44354852
+
 ## Why Does Software Keep Breaking?
 
 - https://www.youtube.com/watch?v=Aqj1Z1vgE6I
