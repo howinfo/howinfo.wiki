@@ -1,3 +1,8 @@
+## California's Corporate Cover-Up Act Is a Privacy Nightmare
+
+- https://www.eff.org/deeplinks/2025/06/californias-corporate-cover-act-privacy-nightmare
+- https://news.ycombinator.com/item?id=44380610
+
 ## 'Significant amount' of private data stolen in UK Legal Aid hack
 
 - https://www.bbc.co.uk/news/articles/cgr5g4pv2l0o
