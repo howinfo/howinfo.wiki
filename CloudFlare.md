@@ -2,6 +2,13 @@
 
 [Browser](Browser)
 
+[Sandbox](Sandbox)
+
+## Cloudflare Sandboxes
+
+- https://developers.cloudflare.com/changelog/2025-06-24-announcing-sandboxes/
+- https://news.ycombinator.com/item?id=44384002
+
 ## How Cloudflare blocked a monumental 7.3 Tbps DDoS attack
 
 - https://blog.cloudflare.com/defending-the-internet-how-cloudflare-blocked-a-monumental-7-3-tbps-ddos/
