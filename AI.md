@@ -1,3 +1,9 @@
+## Local AI FOSS web interface
+
+- OpenWebUI
+  - https://docs.openwebui.com
+  - Mentioned at https://news.ycombinator.com/item?id=44106059
+
 ## Pros
 
 - Workhorse LLMs: Why Open Source Models Dominate Closed Source for Batch Tasks
@@ -15,6 +21,12 @@
 
 ## Cons
 
+- "I vibe coded and shipped an app in three days. It got hacked. Twice."
+  - https://threadreaderapp.com/thread/1929017755136561402.html
+  - https://news.ycombinator.com/item?id=44157131
+- The Unreliability of LLMs and What Lies Ahead
+  - https://verissimo.substack.com/p/verissimo-monthly-may-2025
+  - https://news.ycombinator.com/item?id=44160573
 - LLM code generation may lead to an erosion of trust
   - https://jaysthoughts.com/aithoughts1
   - https://news.ycombinator.com/item?id=44384610
@@ -44,6 +56,12 @@
 - Surprisingly fast AI-generated kernels we didn't mean to publish yet
   - https://crfm.stanford.edu/2025/05/28/fast-kernels.html
   - https://news.ycombinator.com/item?id=44139454
+
+## Edge
+
+- Google AI Edge – On-device cross-platform AI deployment
+  - https://ai.google.dev/edge
+  - https://news.ycombinator.com/item?id=44149019
 
 ## Jobs
 
@@ -96,31 +114,10 @@
 - https://jamesoclaire.com/2025/05/31/the-trackers-and-sdks-in-chatgpt-claude-grok-and-perplexity/
 - https://news.ycombinator.com/item?id=44142839
 
-## Google AI Edge – On-device cross-platform AI deployment
-
-- https://ai.google.dev/edge
-- https://news.ycombinator.com/item?id=44149019
-
 ## When Fine-Tuning Makes Sense: A Developer's Guide
 
 - https://getkiln.ai/blog/why_fine_tune_LLM_models_and_how_to_get_started
 - https://news.ycombinator.com/item?id=44129495
-
-## "I vibe coded and shipped an app in three days. It got hacked. Twice."
-
-- https://threadreaderapp.com/thread/1929017755136561402.html
-- https://news.ycombinator.com/item?id=44157131
-
-## The Unreliability of LLMs and What Lies Ahead
-
-- https://verissimo.substack.com/p/verissimo-monthly-may-2025
-- https://news.ycombinator.com/item?id=44160573
-
-## Local AI FOSS web interface
-
-- OpenWebUI
-  - https://docs.openwebui.com
-  - Mentioned at https://news.ycombinator.com/item?id=44106059
 
 ## AI: Accelerated Incompetence
 
