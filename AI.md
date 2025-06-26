@@ -1,3 +1,27 @@
+## Pros
+
+- Workhorse LLMs: Why Open Source Models Dominate Closed Source for Batch Tasks
+  - https://sutro.sh/blog/workhorse-llms-why-open-source-models-win-for-batch-tasks
+  - https://news.ycombinator.com/item?id=44203732
+- Large-Scale Research with Historical Newspapers: A Turning Point Through Gen AI
+  - https://dhlab.hypotheses.org/4938
+  - https://news.ycombinator.com/item?id=44162972
+- The Darwin Gödel Machine: AI that improves itself by rewriting its own code
+  - https://sakana.ai/dgm/
+  - https://news.ycombinator.com/item?id=44135369
+
+## Cons
+
+- LLM code generation may lead to an erosion of trust
+  - https://jaysthoughts.com/aithoughts1
+  - https://news.ycombinator.com/item?id=44384610
+- Why DeepSeek is cheap at scale but expensive to run locally
+  - https://www.seangoedecke.com/inference-batching-and-deepseek/
+  - https://news.ycombinator.com/item?id=44149238
+- AI Is Learning to Escape Human Control
+  - https://www.wsj.com/opinion/ai-is-learning-to-escape-human-control-technology-model-code-programming-066b3ec5
+  - https://news.ycombinator.com/item?id=44161256
+
 ## Pricing wars
 
 - Gemini CLI
@@ -6,39 +30,34 @@
   - The coding agents code royale
   - https://news.ycombinator.com/item?id=44376919
 
-## Workhorse LLMs: Why Open Source Models Dominate Closed Source for Batch Tasks
+## Energy
 
-- https://sutro.sh/blog/workhorse-llms-why-open-source-models-win-for-batch-tasks
-- https://news.ycombinator.com/item?id=44203732
+- How can AI researchers save energy? By going backward
+  - https://www.quantamagazine.org/how-can-ai-researchers-save-energy-by-going-backward-20250530/
+  - https://news.ycombinator.com/item?id=44155391
 
-## Ask HN: Dear Product Managers – How do you use LLM's in your day to day work?
+## Jobs
 
-- https://news.ycombinator.com/item?id=44246342
+- Human coders are still better than LLMs
+  - https://antirez.com/news/153
+  - https://news.ycombinator.com/item?id=44127739
+- AI on verge of eight-hour job shift without burnout or break
+  - https://www.cnbc.com/2025/06/03/ai-jobs-work-anthropic-human-replacement.html
+  - https://news.ycombinator.com/item?id=44170655
+- Ask HN: Dear Product Managers – How do you use LLM's in your day to day work?
+  - https://news.ycombinator.com/item?id=44246342
 
-## ChatGPT Lost a Chess Game to an Atari 2600
+## ChatGPT
 
-- https://www.extremetech.com/computing/chatgpt-lost-a-chess-game-to-an-atari-2600
-- https://news.ycombinator.com/item?id=44246610
+- ChatGPT Lost a Chess Game to an Atari 2600
+  - https://www.extremetech.com/computing/chatgpt-lost-a-chess-game-to-an-atari-2600
+  - https://news.ycombinator.com/item?id=44246610
 
-## Designing Pareto-optimal RAG workflows with syftr
+## RAG
 
-- https://www.datarobot.com/blog/pareto-optimized-ai-workflows-syftr/
-- https://news.ycombinator.com/item?id=44116130
-
-## Large-Scale Research with Historical Newspapers: A Turning Point Through Gen AI
-
-- https://dhlab.hypotheses.org/4938
-- https://news.ycombinator.com/item?id=44162972
-
-## Human coders are still better than LLMs
-
-- https://antirez.com/news/153
-- https://news.ycombinator.com/item?id=44127739
-
-## Image AI: FLUX.1 Kontext
-
-- https://bfl.ai/models/flux-kontext
-- https://news.ycombinator.com/item?id=44128322
+- Designing Pareto-optimal RAG workflows with syftr
+  - https://www.datarobot.com/blog/pareto-optimized-ai-workflows-syftr/
+  - https://news.ycombinator.com/item?id=44116130
 
 ## GenAI Is Our Polyester
 
@@ -50,16 +69,6 @@
 - https://www.snellman.net/blog/archive/2025-06-02-llms-are-cheap/
 - https://news.ycombinator.com/item?id=44162160
 
-## Why DeepSeek is cheap at scale but expensive to run locally
-
-- https://www.seangoedecke.com/inference-batching-and-deepseek/
-- https://news.ycombinator.com/item?id=44149238
-
-## AI on verge of eight-hour job shift without burnout or break
-
-- https://www.cnbc.com/2025/06/03/ai-jobs-work-anthropic-human-replacement.html
-- https://news.ycombinator.com/item?id=44170655
-
 ## Lessons From Cursor's System Prompt
 
 - https://byteatatime.dev/posts/cursor-prompt-analysis/
@@ -70,30 +79,15 @@
 - https://blog.kekepower.com/blog/2025/jun/02/optimizing_qwen3_large_language_models_on_a_consumer_rtx_3070_laptop.html
 - https://news.ycombinator.com/item?id=44162878
 
-## Show HN: Onlook – Open-source, visual-first Cursor for designers
-
-- https://github.com/onlook-dev/onlook
-- https://news.ycombinator.com/item?id=44127653
-
 ## A Complete Guide to Meta Prompting
 
 - https://www.prompthub.us/blog/a-complete-guide-to-meta-prompting
 - https://news.ycombinator.com/item?id=44142991
 
-## AI Is Learning to Escape Human Control
-
-- https://www.wsj.com/opinion/ai-is-learning-to-escape-human-control-technology-model-code-programming-066b3ec5
-- https://news.ycombinator.com/item?id=44161256
-
 ## Surprisingly fast AI-generated kernels we didn't mean to publish yet
 
 - https://crfm.stanford.edu/2025/05/28/fast-kernels.html
 - https://news.ycombinator.com/item?id=44139454
-
-## How can AI researchers save energy? By going backward
-
-- https://www.quantamagazine.org/how-can-ai-researchers-save-energy-by-going-backward-20250530/
-- https://news.ycombinator.com/item?id=44155391
 
 ## The ‘white-collar bloodbath’ is all part of the AI hype machine
 
@@ -104,11 +98,6 @@
 
 - https://jamesoclaire.com/2025/05/31/the-trackers-and-sdks-in-chatgpt-claude-grok-and-perplexity/
 - https://news.ycombinator.com/item?id=44142839
-
-## The Darwin Gödel Machine: AI that improves itself by rewriting its own code
-
-- https://sakana.ai/dgm/
-- https://news.ycombinator.com/item?id=44135369
 
 ## Google AI Edge – On-device cross-platform AI deployment
 
