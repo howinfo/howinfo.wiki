@@ -24,6 +24,9 @@
 - "I vibe coded and shipped an app in three days. It got hacked. Twice."
   - https://threadreaderapp.com/thread/1929017755136561402.html
   - https://news.ycombinator.com/item?id=44157131
+- AI: Accelerated Incompetence
+  - https://www.slater.dev/accelerated-incompetence/
+  - https://news.ycombinator.com/item?id=44114631
 - The Unreliability of LLMs and What Lies Ahead
   - https://verissimo.substack.com/p/verissimo-monthly-may-2025
   - https://news.ycombinator.com/item?id=44160573
@@ -76,6 +79,9 @@
 - The ‘white-collar bloodbath’ is all part of the AI hype machine
   - https://www.cnn.com/2025/05/30/business/anthropic-amodei-ai-jobs-nightcap
   - https://news.ycombinator.com/item?id=44136117
+- At Amazon, some coders say their jobs have begun to resemble warehouse work
+  - https://www.nytimes.com/2025/05/25/business/amazon-ai-coders.html
+  - https://news.ycombinator.com/item?id=44087150
 
 ## ChatGPT
 
@@ -119,24 +125,9 @@
 - https://getkiln.ai/blog/why_fine_tune_LLM_models_and_how_to_get_started
 - https://news.ycombinator.com/item?id=44129495
 
-## AI: Accelerated Incompetence
-
-- https://www.slater.dev/accelerated-incompetence/
-- https://news.ycombinator.com/item?id=44114631
-
 ## Show HN: Maestro – A Framework to Orchestrate and Ground Competing AI Models
 
 - https://news.ycombinator.com/item?id=44109664
-
-## Robin: A multi-agent system for automating scientific discovery
-
-- https://arxiv.org/abs/2505.13400
-- https://news.ycombinator.com/item?id=44043323
-
-## Gemma 3n preview: Mobile-first AI
-
-- https://developers.googleblog.com/en/introducing-gemma-3n/
-- https://news.ycombinator.com/item?id=44044199
 
 ## Claude
 
@@ -159,19 +150,9 @@
   - https://www.solarshades.club/p/dispatch-from-the-trenches-of-the
   - https://news.ycombinator.com/item?id=44100677
 
-## Show HN: AI Baby Monitor – local Video-LLM that beeps when safety rules break
-
-- https://github.com/zeenolife/ai-baby-monitor
-- https://news.ycombinator.com/item?id=44051386
-
 ## Ask HN: Building LLM apps? How are you handling user context?
 
 - https://news.ycombinator.com/item?id=44097699
-
-## At Amazon, some coders say their jobs have begun to resemble warehouse work
-
-- https://www.nytimes.com/2025/05/25/business/amazon-ai-coders.html
-- https://news.ycombinator.com/item?id=44087150
 
 ## How Does Claude 4 Think? – Sholto Douglas and Trenton Bricken
 
