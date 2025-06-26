@@ -1,3 +1,8 @@
+## Bot or human? Creating an invisible Turing test for the internet
+
+- https://research.roundtable.ai/proof-of-human/
+- https://news.ycombinator.com/item?id=44378127
+
 ## Locally hosting an internet-connected server
 
 - https://mjg59.dreamwidth.org/72095.html
