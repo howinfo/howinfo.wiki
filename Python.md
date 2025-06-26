@@ -1,5 +1,8 @@
 ## uv: Python package manager, made with Rust
 
+- uv: An extremely fast Python package and project manager, written in Rust
+  - https://github.com/astral-sh/uv
+  - https://news.ycombinator.com/item?id=44357411
 - Fun with uv and PEP 723
   - https://www.cottongeeks.com/articles/2025-06-24-fun-with-uv-and-pep-723
   - https://news.ycombinator.com/item?id=44369388
