@@ -1,3 +1,8 @@
+## Show HN: Elelem, a tool-calling CLI for Ollama and DeepSeek in C
+
+- https://codeberg.org/politebot/elelem
+- https://news.ycombinator.com/item?id=44378254
+
 ## Reflecting JSON into C++ Objects
 
 - https://brevzin.github.io/c++/2025/06/26/json-reflection/
