@@ -58,6 +58,9 @@
 
 ## Memory
 
+- Nordic Semiconductor Acquires Memfault
+  - https://www.nordicsemi.com/Nordic-news/2025/06/Nordic-Semiconductor-acquires-Memfault
+  - https://news.ycombinator.com/item?id=44367071
 - IBM's Dmitry Krotov wants to crack the 'physics' of memory
   - https://research.ibm.com/blog/dmitry-krotov-ai-physics
   - https://news.ycombinator.com/item?id=44382367
