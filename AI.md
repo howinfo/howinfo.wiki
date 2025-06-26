@@ -96,6 +96,9 @@
 
 ## Jobs
 
+- Young People Face a Hiring Crisis. AI Is Making It Worse
+  - https://derekthompson.substack.com/p/young-people-face-a-hiring-crisis
+  - https://news.ycombinator.com/item?id=44388321
 - AI Makes Bad Managers
   - https://staysaasy.com/management/2025/05/26/AI-management.html
   - https://news.ycombinator.com/item?id=44099341
