@@ -10,6 +10,11 @@
   - https://nickjanetakis.com/blog/switching-pip-to-uv-in-a-dockerized-flask-or-django-app
   - https://news.ycombinator.com/item?id=44364406
 
+## PyTorch Reshaping with None
+
+- https://blog.detorch.xyz/post/2025-06-21-pytorch-reshaping-with-none.md
+- https://news.ycombinator.com/item?id=44338134
+
 ## Show HN: W++ – A Python-style scripting language for .NET with NuGet support
 
 - https://github.com/sinisterMage/WPlusPlus
