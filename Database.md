@@ -189,6 +189,7 @@
   - https://github.com/plv8/pljs/blob/main/docs/BENCHMARKS.md
   - https://github.com/plv8/pljs/blob/main/docs/ROADMAP.md
   - https://news.ycombinator.com/item?id=44381091
+  - https://discord.gg/XYGSCfVNBC
 - How to run cron jobs in Postgres without extra infrastructure
   - https://wasp.sh/blog/2025/05/28/how-to-run-cron-jobs-in-postgress-without-extra-infrastructure
   - https://news.ycombinator.com/item?id=44114436
