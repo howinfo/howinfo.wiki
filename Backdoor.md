@@ -416,6 +416,13 @@
 - https://www.galois.com/articles/introducing-grease
 - https://news.ycombinator.com/item?id=43423523
 
+## Browser extension against surveillance
+
+- https://www.youtube.com/watch?v=V5ad6y5sixU
+- https://github.com/DoingFedTime/PrivacyPlease
+- https://addons.mozilla.org/en-US/firefox/addon/privacy-please/
+- https://chromewebstore.google.com/detail/privacy-please/pelceacokglomngpmedefbnlmmmpnlea
+
 ## Wi-Fi
 
 - Surveilling the Masses with Wi-Fi Positioning Systems
