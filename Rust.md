@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Microsoft Edit
+
+- https://github.com/microsoft/edit
+- https://news.ycombinator.com/item?id=44372380
+
 ## Minimal auto-differentiation engine in Rust
 
 - https://github.com/e3ntity/nanograd
