@@ -1,3 +1,8 @@
+## Cloudflare Sandboxes
+
+- https://developers.cloudflare.com/changelog/2025-06-24-announcing-sandboxes/
+- https://news.ycombinator.com/item?id=44384002
+
 ## Apptainer: Application Containers for Linux
 
 - https://apptainer.org
