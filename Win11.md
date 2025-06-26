@@ -1,3 +1,8 @@
+## Games run faster on SteamOS than Windows 11, Ars testing finds
+
+- https://arstechnica.com/gaming/2025/06/games-run-faster-on-steamos-than-windows-11-ars-testing-finds/
+- https://news.ycombinator.com/item?id=44381144
+
 ## Microsoft Is Deleting Old Drivers from Windows Update and It Might Break Your PC
 
 - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
