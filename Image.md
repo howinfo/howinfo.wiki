@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Image AI: FLUX.1 Kontext
+
+- https://bfl.ai/models/flux-kontext
+- https://news.ycombinator.com/item?id=44128322
+
 ## Immich: Open Source self-hosted Photo and Video app, like Google Photos or iOS/macOS Photos
 
 - https://immich.app
