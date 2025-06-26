@@ -8,6 +8,12 @@
     - https://digitrendz.blog/newswire/business/19813/lyon-drops-microsoft-office-to-boost-digital-sovereignty/
     - https://news.ycombinator.com/item?id=44375121
 
+## Fujitsu
+
+- Brit politicians question Fujitsu's continued role in public sector contracts
+  - https://www.theregister.com/2025/06/25/fujitsu_public_sector_contracts/
+  - https://news.ycombinator.com/item?id=44376939
+
 ## Microsoft Dependency Has Risks
 
 - https://blog.miloslavhomer.cz/p/microsoft-dependency-has-risks
