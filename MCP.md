@@ -7,6 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- MCP is eating the world
+  - https://www.stainless.com/blog/mcp-is-eating-the-world--and-its-here-to-stay
+  - https://news.ycombinator.com/item?id=44338793
 - MCP in LM Studio
   - https://lmstudio.ai/blog/lmstudio-v0.3.17
   - https://news.ycombinator.com/item?id=44379792
