@@ -1,3 +1,8 @@
+## Robin: A multi-agent system for automating scientific discovery
+
+- https://arxiv.org/abs/2505.13400
+- https://news.ycombinator.com/item?id=44043323
+
 ## Agentic Misalignment: How LLMs could be insider threats
 
 - https://www.anthropic.com/research/agentic-misalignment
