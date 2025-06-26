@@ -1,3 +1,9 @@
+## E-cigarette
+
+- Elevated toxic element emissions from popular disposable e-cigarettes
+  - https://www.ucdavis.edu/news/disposable-e-cigarettes-more-toxic-traditional-cigarettes
+  - https://news.ycombinator.com/item?id=44376530
+
 ## Japanese scientists develop artificial blood compatible with all blood types
 
 - https://www.tokyoweekender.com/entertainment/tech-trends/japanese-scientists-develop-artificial-blood/
