@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## XBOW, an autonomous penetration tester, has reached the top spot on HackerOne
+
+- https://xbow.com/blog/top-1-how-xbow-did-it/
+- https://news.ycombinator.com/item?id=44367548
+
 ## Fixrleak: Fixing Java Resource Leaks with GenAI
 
 - https://www.uber.com/blog/fixrleak-fixing-java-resource-leaks-with-genai/
