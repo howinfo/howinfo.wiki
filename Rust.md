@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Subsecond: A runtime hotpatching engine for Rust hot-reloading
+
+- https://docs.rs/subsecond/0.7.0-alpha.1/subsecond/
+- https://news.ycombinator.com/item?id=44369642
+
 ## Microsoft Edit
 
 - https://github.com/microsoft/edit
