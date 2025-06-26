@@ -1,3 +1,8 @@
+## The Offline Club
+
+- https://www.theoffline-club.com
+- https://news.ycombinator.com/item?id=44381168
+
 ## Simple programming language with offline usable browser IDE
 
 - https://tiki.li/apps/tut_learn.html?v=2505e
