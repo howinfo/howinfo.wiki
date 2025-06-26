@@ -23,6 +23,9 @@
 
 ## Anthropic
 
+- A federal judge sides with Anthropic in lawsuit over training AI on books
+  - https://techcrunch.com/2025/06/24/a-federal-judge-sides-with-anthropic-in-lawsuit-over-training-ai-on-books-without-authors-permission/
+  - https://news.ycombinator.com/item?id=44367850
 - Anthropic wins fair use victory for AI – but still in trouble for stealing books
   - https://simonwillison.net/2025/Jun/24/anthropic-training/
   - https://news.ycombinator.com/item?id=44381639
