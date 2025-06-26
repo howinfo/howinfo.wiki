@@ -423,9 +423,13 @@ Q: It never will be.
 - https://github.com/QDScholium/ScholiumAI
 - https://news.ycombinator.com/item?id=43261014
 
-## OpenAI Fights Back (GPT 4.5 is wild)
+## OpenAPI
 
-- https://www.youtube.com/watch?v=alVXklTohTU
+- OpenAI charges by the minute, so speed up your audio
+  - https://george.mand.is/2025/06/openai-charges-by-the-minute-so-make-the-minutes-shorter/
+  - https://news.ycombinator.com/item?id=44376989
+- OpenAI Fights Back (GPT 4.5 is wild)
+  - https://www.youtube.com/watch?v=alVXklTohTU
 
 ## AI current status
 
