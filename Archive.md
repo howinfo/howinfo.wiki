@@ -16,10 +16,14 @@
 - https://www.nbcnews.com/tech/tech-news/federal-judge-rules-copyrighted-books-are-fair-use-ai-training-rcna214766
 - https://lunduke.locals.com/post/7054131/training-on-copyrighted-books-is-fair-use-this-wills-surely-go-to-the-supreme-court-its-the-r
 
-## Anthropic wins fair use victory for AI – but still in trouble for stealing books
+## Anthropic
 
-- https://simonwillison.net/2025/Jun/24/anthropic-training/
-- https://news.ycombinator.com/item?id=44381639
+- Anthropic wins fair use victory for AI – but still in trouble for stealing books
+  - https://simonwillison.net/2025/Jun/24/anthropic-training/
+  - https://news.ycombinator.com/item?id=44381639
+- Anthropic destroyed millions of print books to build its AI models
+  - https://arstechnica.com/ai/2025/06/anthropic-destroyed-millions-of-print-books-to-build-its-ai-models/
+  - https://news.ycombinator.com/item?id=44381838
 
 ## Transparent peer review to be extended to all of Nature's research papers
 
