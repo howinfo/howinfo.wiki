@@ -1,3 +1,8 @@
+## Define policy forbidding use of AI code generators
+
+- https://github.com/qemu/qemu/commit/3d40db0efc22520fa6c399cf73960dced423b048
+- https://news.ycombinator.com/item?id=44382752
+
 ## TCP/IP on Windows for Workgroups 3.11 in 2025 under QEMU
 
 - https://www.uninformativ.de/blog/postings/2025-05-25/0/POSTING-en.html
