@@ -1,3 +1,8 @@
+## Developing a Retro-Roguelike Game for Multiple Platforms in C
+
+- https://retrogamecoders.com/roguelike-multiplatform/
+- https://news.ycombinator.com/item?id=44337088
+
 ## Show HN: Elelem, a tool-calling CLI for Ollama and DeepSeek in C
 
 - https://codeberg.org/politebot/elelem
