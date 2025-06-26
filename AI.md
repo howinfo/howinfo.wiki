@@ -116,6 +116,9 @@
 
 ## Jobs
 
+- Show HN: Comparator - I built a free, open-source app to compare job offers
+  - https://comparator-one.vercel.app
+  - https://news.ycombinator.com/item?id=44361475
 - Young People Face a Hiring Crisis. AI Is Making It Worse
   - https://derekthompson.substack.com/p/young-people-face-a-hiring-crisis
   - https://news.ycombinator.com/item?id=44388321
