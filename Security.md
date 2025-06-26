@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## PicoEMP – A low-cost Electromagnetic Fault Injection (EMFI) tool
+
+- https://github.com/newaetech/chipshouter-picoemp
+- https://news.ycombinator.com/item?id=44373319
+
 ## XBOW, an autonomous penetration tester, has reached the top spot on HackerOne
 
 - https://xbow.com/blog/top-1-how-xbow-did-it/
