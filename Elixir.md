@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## Phoenix.new – Remote AI Runtime for Phoenix
+
+- https://fly.io/blog/phoenix-new-the-remote-ai-runtime/
+- https://news.ycombinator.com/item?id=44328326
+
 ## Popcorn: Run Elixir in WASM
 
 - https://popcorn.swmansion.com
