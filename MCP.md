@@ -7,6 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Advanced Python Function Debugging with MCP Integration
+  - https://github.com/kordless/gnosis-mystic
+  - https://news.ycombinator.com/item?id=44349379
 - MCP is eating the world
   - https://www.stainless.com/blog/mcp-is-eating-the-world--and-its-here-to-stay
   - https://news.ycombinator.com/item?id=44338793
