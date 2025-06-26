@@ -9,6 +9,11 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx)
 
+## Gemma 3n preview: Mobile-first AI
+
+- https://developers.googleblog.com/en/introducing-gemma-3n/
+- https://news.ycombinator.com/item?id=44044199
+
 ## Smart
 
 - [DIY Smartphone](DIY-Smartphone)
