@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Finding a 27-year-old easter egg in the Power Mac G3 ROM
+
+- https://www.downtowndougbrown.com/2025/06/finding-a-27-year-old-easter-egg-in-the-power-mac-g3-rom/
+- https://news.ycombinator.com/item?id=44365806
+
 ## Snow - Classic Macintosh emulator
 
 - https://snowemu.com
