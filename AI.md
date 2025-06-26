@@ -100,16 +100,22 @@
   - https://ai.google.dev/edge
   - https://news.ycombinator.com/item?id=44149019
 
-## Jobs
+## Managers
 
-- Young People Face a Hiring Crisis. AI Is Making It Worse
-  - https://derekthompson.substack.com/p/young-people-face-a-hiring-crisis
-  - https://news.ycombinator.com/item?id=44388321
 - AI Makes Bad Managers
   - https://staysaasy.com/management/2025/05/26/AI-management.html
   - https://news.ycombinator.com/item?id=44099341
 - Ask HN: Dear Product Managers – How do you use LLM's in your day to day work?
   - https://news.ycombinator.com/item?id=44246342
+- Why Engineers Hate Their Managers (and What to Do About It)
+  - https://terriblesoftware.org/2025/06/24/why-engineers-hate-their-managers-and-what-to-do-about-it/
+  - https://news.ycombinator.com/item?id=44368005
+
+## Jobs
+
+- Young People Face a Hiring Crisis. AI Is Making It Worse
+  - https://derekthompson.substack.com/p/young-people-face-a-hiring-crisis
+  - https://news.ycombinator.com/item?id=44388321
 - AI on verge of eight-hour job shift without burnout or break
   - https://www.cnbc.com/2025/06/03/ai-jobs-work-anthropic-human-replacement.html
   - https://news.ycombinator.com/item?id=44170655
