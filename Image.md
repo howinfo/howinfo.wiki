@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Excalidraw+ Is Now SoC 2 Certified
+
+- https://plus.excalidraw.com/blog/excalidraw-soc2
+- https://news.ycombinator.com/item?id=44362165
+
 ## Image AI: FLUX.1 Kontext
 
 - https://bfl.ai/models/flux-kontext
