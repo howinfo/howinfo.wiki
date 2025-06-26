@@ -1,3 +1,8 @@
+## Why is my Raspberry Pi 4 too slow as a server?
+
+- https://ergaster.org/posts/2025/06/24-why-restore-raspi-slow/
+- https://news.ycombinator.com/item?id=44368571
+
 ## Modifying an HDMI dummy plug's EDID using a Raspberry Pi
 
 - https://www.downtowndougbrown.com/2025/06/modifying-an-hdmi-dummy-plugs-edid-using-a-raspberry-pi/
