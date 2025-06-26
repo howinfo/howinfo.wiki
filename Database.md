@@ -297,3 +297,8 @@ Schickling
   - https://www.timescale.com/blog/vector-databases-are-the-wrong-abstraction/
   - https://news.ycombinator.com/item?id=41985176
 
+## XML
+
+- Libxml2's "no security embargoes" policy
+  - https://lwn.net/SubscriberLink/1025971/73f269ad3695186d/
+  - https://news.ycombinator.com/item?id=44381093
