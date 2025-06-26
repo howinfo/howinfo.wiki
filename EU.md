@@ -8,6 +8,11 @@
     - https://digitrendz.blog/newswire/business/19813/lyon-drops-microsoft-office-to-boost-digital-sovereignty/
     - https://news.ycombinator.com/item?id=44375121
 
+## Microsoft Dependency Has Risks
+
+- https://blog.miloslavhomer.cz/p/microsoft-dependency-has-risks
+- https://news.ycombinator.com/item?id=44381358
+
 ## Show HN: We moved from AWS to Hetzner, saved 90%, kept ISO 27001 with Ansible
 
 - https://medium.com/@accounts_73078/goodbye-aws-how-we-kept-iso-27001-slashed-costs-by-90-914ccb4b89fc
