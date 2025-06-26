@@ -1,3 +1,8 @@
+## Mapping LLMs over excel saved my passion for game dev
+
+- https://danieltan.weblog.lol/2025/06/map-llms-excel-saved-my-passion-for-game-dev
+- https://news.ycombinator.com/item?id=44338933
+
 ## Show HN: Easel – Code multiplayer games like singleplayer
 
 - https://easel.games/about
