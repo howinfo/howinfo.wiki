@@ -6,6 +6,14 @@
 
 ## Pros
 
+- Diffusion Models Explained Simply
+  - https://www.seangoedecke.com/diffusion-models-explained/
+  - https://news.ycombinator.com/item?id=44029435
+- When Fine-Tuning Makes Sense: A Developer's Guide
+  - https://getkiln.ai/blog/why_fine_tune_LLM_models_and_how_to_get_started
+  - https://news.ycombinator.com/item?id=44129495
+- Show HN: Maestro – A Framework to Orchestrate and Ground Competing AI Models
+  - https://news.ycombinator.com/item?id=44109664
 - Workhorse LLMs: Why Open Source Models Dominate Closed Source for Batch Tasks
   - https://sutro.sh/blog/workhorse-llms-why-open-source-models-win-for-batch-tasks
   - https://news.ycombinator.com/item?id=44203732
@@ -39,6 +47,23 @@
 - AI Is Learning to Escape Human Control
   - https://www.wsj.com/opinion/ai-is-learning-to-escape-human-control-technology-model-code-programming-066b3ec5
   - https://news.ycombinator.com/item?id=44161256
+- Ask HN: Anyone struggling to get value out of coding LLMs?
+  - https://news.ycombinator.com/item?id=44095189
+- Why I stopped using AI code editors
+  - https://lucianonooijen.com/blog/why-i-stopped-using-ai-code-editors/
+  - https://news.ycombinator.com/item?id=43565438
+- Opinion: How to pull your family members out of the information rabbit hole
+  - https://www.statepress.com/article/2025/05/opinion-misinformation-rabbit-hole-saving
+  - https://news.ycombinator.com/item?id=44033933
+
+## Memory
+
+- Show HN: Muscle-Mem, a behavior cache for AI agents
+  - https://github.com/pig-dot-dev/muscle-mem
+  - https://news.ycombinator.com/item?id=43988381
+- LLMs get lost in multi-turn conversation
+  - https://arxiv.org/abs/2505.06120
+  - https://news.ycombinator.com/item?id=43991256
 
 ## Pricing wars
 
@@ -68,11 +93,14 @@
 
 ## Jobs
 
+- AI Makes Bad Managers
+  - https://staysaasy.com/management/2025/05/26/AI-management.html
+  - https://news.ycombinator.com/item?id=44099341
+- Ask HN: Dear Product Managers – How do you use LLM's in your day to day work?
+  - https://news.ycombinator.com/item?id=44246342
 - AI on verge of eight-hour job shift without burnout or break
   - https://www.cnbc.com/2025/06/03/ai-jobs-work-anthropic-human-replacement.html
   - https://news.ycombinator.com/item?id=44170655
-- Ask HN: Dear Product Managers – How do you use LLM's in your day to day work?
-  - https://news.ycombinator.com/item?id=44246342
 - Human coders are still better than LLMs
   - https://antirez.com/news/153
   - https://news.ycombinator.com/item?id=44127739
@@ -132,15 +160,6 @@
 - https://jamesoclaire.com/2025/05/31/the-trackers-and-sdks-in-chatgpt-claude-grok-and-perplexity/
 - https://news.ycombinator.com/item?id=44142839
 
-## When Fine-Tuning Makes Sense: A Developer's Guide
-
-- https://getkiln.ai/blog/why_fine_tune_LLM_models_and_how_to_get_started
-- https://news.ycombinator.com/item?id=44129495
-
-## Show HN: Maestro – A Framework to Orchestrate and Ground Competing AI Models
-
-- https://news.ycombinator.com/item?id=44109664
-
 ## Claude
 
 - Build and Host AI-Powered Apps with Claude – No Deployment Needed
@@ -159,65 +178,21 @@
 - https://www.dwarkesh.com/p/sholto-trenton-2
 - https://news.ycombinator.com/item?id=44070324
 
-## Ask HN: Anyone struggling to get value out of coding LLMs?
-
-- https://news.ycombinator.com/item?id=44095189
-
-## AI Makes Bad Managers
-
-- https://staysaasy.com/management/2025/05/26/AI-management.html
-- https://news.ycombinator.com/item?id=44099341
-
-## Why I stopped using AI code editors
-
-- https://lucianonooijen.com/blog/why-i-stopped-using-ai-code-editors/
-- https://news.ycombinator.com/item?id=43565438
-
-## Opinion: How to pull your family members out of the information rabbit hole
-
-- https://www.statepress.com/article/2025/05/opinion-misinformation-rabbit-hole-saving
-- https://news.ycombinator.com/item?id=44033933
-
 ## Show HN: Open-Source AlphaEvolve Clone Using GPT-4.1 and Genetic Programming
 
 - https://saipraneeth.in/ml/building-evolve
 - https://github.com/think-a-tron/evolve
 - https://news.ycombinator.com/item?id=44028640
 
-## Diffusion Models Explained Simply
-
-- https://www.seangoedecke.com/diffusion-models-explained/
-- https://news.ycombinator.com/item?id=44029435
-
 ## Show HN: Cogitator – A Python Toolkit for Chain-of-Thought Prompting 
 
 - https://github.com/habedi/cogitator
 - https://news.ycombinator.com/item?id=43996515
 
-## LLMs get lost in multi-turn conversation
-
-- https://arxiv.org/abs/2505.06120
-- https://news.ycombinator.com/item?id=43991256
-
 ## Will AI systems perform poorly due to AI-generated material in training data?
 
 - https://cacm.acm.org/news/the-collapse-of-gpt/
 - https://news.ycombinator.com/item?id=44010705
-
-## Fixrleak: Fixing Java Resource Leaks with GenAI
-
-- https://www.uber.com/blog/fixrleak-fixing-java-resource-leaks-with-genai/
-- https://news.ycombinator.com/item?id=43977901
-
-## Beyond Text: On-Demand UI Generation for Better Conversational Experiences
-
-- https://blog.fka.dev/blog/2025-05-16-beyond-text-only-ai-on-demand-ui-generation-for-better-conversational-experiences/
-- https://news.ycombinator.com/item?id=44003347
-
-## Show HN: Muscle-Mem, a behavior cache for AI agents
-
-- https://github.com/pig-dot-dev/muscle-mem
-- https://news.ycombinator.com/item?id=43988381
 
 ## AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms
 
