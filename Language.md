@@ -1,3 +1,8 @@
+## How to Write Compelling Release Announcements
+
+- https://refactoringenglish.com/chapters/release-announcements/
+- https://news.ycombinator.com/item?id=44377666
+
 ## Can AI speak the language Japan tried to kill?
 
 - https://www.bbc.com/future/article/20250625-can-ai-speak-the-language-japan-tried-to-kill
