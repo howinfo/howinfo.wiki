@@ -2,6 +2,11 @@
 
 [Browser](Browser)
 
+## How Cloudflare blocked a monumental 7.3 Tbps DDoS attack
+
+- https://blog.cloudflare.com/defending-the-internet-how-cloudflare-blocked-a-monumental-7-3-tbps-ddos/
+- https://news.ycombinator.com/item?id=44330585
+
 ## We shipped FinalizationRegistry in Workers: why you should never use it
 
 - https://blog.cloudflare.com/we-shipped-finalizationregistry-in-workers-why-you-should-never-use-it/
