@@ -235,6 +235,9 @@
 
 ## SQLite
 
+- Retrieval Augmented Generation Based on SQLite
+  - https://github.com/ggozad/haiku.rag
+  - https://news.ycombinator.com/item?id=44364216
 - Show HN: gRPSQLite – A SQLite VFS for remote databases via gRPC
   - https://github.com/danthegoodman1/gRPSQLite
   - https://news.ycombinator.com/item?id=44282620
