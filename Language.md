@@ -1,3 +1,8 @@
+## Can AI speak the language Japan tried to kill?
+
+- https://www.bbc.com/future/article/20250625-can-ai-speak-the-language-japan-tried-to-kill
+- https://news.ycombinator.com/item?id=44387074
+
 ## Tokenization for language modeling: BPE vs. Unigram Language Modeling (2020)
 
 - https://ndingwall.github.io/blog/tokenization
