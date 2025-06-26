@@ -9,6 +9,10 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx)
 
+## Show HN: AI Phone Interviewer – get a call in 30 seconds
+
+- https://news.ycombinator.com/item?id=44383524
+
 ## Gemma 3n preview: Mobile-first AI
 
 - https://developers.googleblog.com/en/introducing-gemma-3n/
