@@ -1,3 +1,8 @@
+## Getting ready to issue IP address certificates
+
+- https://community.letsencrypt.org/t/getting-ready-to-issue-ip-address-certificates/238777
+- https://news.ycombinator.com/item?id=44379034
+
 ## In defense of self-signed certificates (2013)
 
 - https://michael.orlitzky.com/articles/in_defense_of_self-signed_certificates.xhtml
