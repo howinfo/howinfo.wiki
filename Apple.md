@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Snow - Classic Macintosh emulator
+
+- https://snowemu.com
+- https://news.ycombinator.com/item?id=44385562
+
 ## Fix "pulsing" sensation when charging MacBook
 
 - https://old.reddit.com/r/apple/comments/1lgaw7m/psa_if_when_charging_your_macbook_you_get_a/
