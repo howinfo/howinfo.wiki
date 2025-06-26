@@ -13,6 +13,11 @@
   - https://terminusdb.org
   - https://github.com/terminusdb/terminusdb
 
+## RaptorCast: Designing a Messaging Layer
+
+- https://www.category.xyz/blogs/raptorcast-designing-a-messaging-layer
+- https://news.ycombinator.com/item?id=44353098
+
 ## Cleanup
 
 - Ask HN: How are you cleaning and transforming data before imports/uploads?
