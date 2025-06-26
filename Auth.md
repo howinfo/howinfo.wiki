@@ -1,5 +1,10 @@
 [CloudFlare](CloudFlare)
 
+## Breaking WebAuthn, FIDO2, and Forging Passkeys
+
+- https://www.nullpt.rs/forging-passkeys
+- https://news.ycombinator.com/item?id=44329658
+
 ## Identity Assertion Authorization Grant
 
 - https://www.ietf.org/archive/id/draft-parecki-oauth-identity-assertion-authz-grant-03.html
