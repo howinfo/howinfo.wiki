@@ -3,6 +3,11 @@
 - https://ostif.org/ruby-on-rails-audit-complete/
 - https://news.ycombinator.com/item?id=44255232
 
+## A Deep Dive into Solid Queue for Ruby on Rails
+
+- https://blog.appsignal.com/2025/06/18/a-deep-dive-into-solid-queue-for-ruby-on-rails.html
+- https://news.ycombinator.com/item?id=44326382
+
 ## Reworking Memory Management in CRuby
 
 - https://blog.peterzhu.ca/assets/ismm_2025.pdf
