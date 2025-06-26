@@ -1,3 +1,8 @@
+## Bridging Cinematic Principles and Generative AI for Automated Film Generation
+
+- https://arxiv.org/abs/2506.18899
+- https://news.ycombinator.com/item?id=44369587
+
 ## Experience Making a 1-minute AI movie with my 7-year old daughter
 
 - https://drsandor.net/ai/minecraft/
