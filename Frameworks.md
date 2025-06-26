@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Iroh: A library to establish direct connection between peers
+
+- https://github.com/n0-computer/iroh
+- https://news.ycombinator.com/item?id=44379173
+
 ## Multithreading in JavaScript with Web Workers
 
 - https://www.honeybadger.io/blog/javascript-web-workers-multithreading/
