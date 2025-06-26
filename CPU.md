@@ -73,6 +73,9 @@
 
 ## GPU
 
+- Basic Facts about GPUs
+  - https://damek.github.io/random/basic-facts-about-gpus/
+  - https://news.ycombinator.com/item?id=44365320
 - Particle Life simulation in browser using WebGPU
   - https://lisyarus.github.io/blog/posts/particle-life-simulation-in-browser-using-webgpu.html
   - https://news.ycombinator.com/item?id=44096808
