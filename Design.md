@@ -1,5 +1,10 @@
 [Sht](Sht)
 
+## Show HN: Onlook – Open-source, visual-first Cursor for designers
+
+- https://github.com/onlook-dev/onlook
+- https://news.ycombinator.com/item?id=44127653
+
 ## The Decline Of Usability
 
 - https://www.youtube.com/watch?v=8nGjb_GbCwM
