@@ -423,6 +423,11 @@
 - https://addons.mozilla.org/en-US/firefox/addon/privacy-please/
 - https://chromewebstore.google.com/detail/privacy-please/pelceacokglomngpmedefbnlmmmpnlea
 
+## Tor
+
+- For 9 Years Tor Ignored Princeton's Proof: BGP Attacks Can Unmask Millions of Users
+  - https://www.youtube.com/watch?v=XDsLDhKG8Cs
+
 ## Wi-Fi
 
 - Surveilling the Masses with Wi-Fi Positioning Systems
