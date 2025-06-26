@@ -83,6 +83,18 @@
   - https://www.nytimes.com/2025/05/25/business/amazon-ai-coders.html
   - https://news.ycombinator.com/item?id=44087150
 
+## School
+
+- Why we still can't stop plagiarism in undergraduate computer science (2018)
+  - https://kevinchen.co/blog/cant-stop-plagiarism-in-computer-science/
+  - https://news.ycombinator.com/item?id=44146599
+- AI cheating surge pushes schools into chaos
+  - https://www.axios.com/2025/05/26/ai-chatgpt-cheating-college-teachers
+  - https://news.ycombinator.com/item?id=44097090
+- Trying to teach in the age of the AI homework machine
+  - https://www.solarshades.club/p/dispatch-from-the-trenches-of-the
+  - https://news.ycombinator.com/item?id=44100677
+
 ## ChatGPT
 
 - ChatGPT Lost a Chess Game to an Atari 2600
@@ -137,18 +149,6 @@
 - Claude Code does our releases now
   - https://www.aluxian.com/claude-code-does-our-releases-now/
   - https://news.ycombinator.com/item?id=44093675
-
-## School
-
-- Why we still can't stop plagiarism in undergraduate computer science (2018)
-  - https://kevinchen.co/blog/cant-stop-plagiarism-in-computer-science/
-  - https://news.ycombinator.com/item?id=44146599
-- AI cheating surge pushes schools into chaos
-  - https://www.axios.com/2025/05/26/ai-chatgpt-cheating-college-teachers
-  - https://news.ycombinator.com/item?id=44097090
-- Trying to teach in the age of the AI homework machine
-  - https://www.solarshades.club/p/dispatch-from-the-trenches-of-the
-  - https://news.ycombinator.com/item?id=44100677
 
 ## Ask HN: Building LLM apps? How are you handling user context?
 
