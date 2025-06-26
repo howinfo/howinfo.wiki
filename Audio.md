@@ -1,5 +1,11 @@
 [Archive](Archive)
 
+## Show HN: Scream to Unlock – Blocks social media until you scream “I'm a loser”
+
+- https://github.com/Pankajtanwarbanna/scream-to-unlock
+- https://chromewebstore.google.com/detail/scream-to-unlock-yell-to/pmmikajpbkehhpomkmelipgiafampkah?authuser=0&hl=en
+- https://news.ycombinator.com/item?id=44375761
+
 ## DeepSpeech Is Discontinued (2020)
 
 - https://github.com/mozilla/DeepSpeech
