@@ -1,3 +1,8 @@
+## Ocarina of Time Randomizer
+
+- https://ootrandomizer.com
+- https://news.ycombinator.com/item?id=44334419
+
 ## Assembly Theory of Time
 
 - https://faculty.ucr.edu/~legneref/Assembly%20Theory.htm
