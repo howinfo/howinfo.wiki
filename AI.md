@@ -58,6 +58,9 @@
 
 ## Memory
 
+- IBM's Dmitry Krotov wants to crack the 'physics' of memory
+  - https://research.ibm.com/blog/dmitry-krotov-ai-physics
+  - https://news.ycombinator.com/item?id=44382367
 - Show HN: Muscle-Mem, a behavior cache for AI agents
   - https://github.com/pig-dot-dev/muscle-mem
   - https://news.ycombinator.com/item?id=43988381
