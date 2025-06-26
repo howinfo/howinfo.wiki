@@ -1,3 +1,8 @@
+## I ported pigz from Unix to Windows
+
+- https://blog.kowalczyk.info/article/4/how-i-ported-pigz-from-unix-to-windows.html
+- https://news.ycombinator.com/item?id=44327204
+
 ## National Archives at College Park, MD, will become a restricted federal facility
 
 - https://www.archives.gov/college-park
