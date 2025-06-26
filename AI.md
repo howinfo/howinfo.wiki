@@ -1,3 +1,8 @@
+## The NO FAKES act has changed, and it's worse
+
+- https://www.eff.org/deeplinks/2025/06/no-fakes-act-has-changed-and-its-so-much-worse
+- https://news.ycombinator.com/item?id=44363106
+
 ## Local AI FOSS web interface
 
 - OpenWebUI
