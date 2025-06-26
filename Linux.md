@@ -1,3 +1,8 @@
+## Writing a basic Linux device driver when you know nothing about Linux drivers
+
+- https://crescentro.se/posts/writing-drivers/
+- https://news.ycombinator.com/item?id=44345681
+
 ## How Does Linux Work? | Greg Kroah-Hartman
 
 - https://www.youtube.com/watch?v=-1-OjxPJZcs
