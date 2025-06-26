@@ -1,7 +1,9 @@
-## Meta Beats Authors’ Copyright Suit Over AI Training on Books
+## Training on copyrighted books is fair use!
 
-- https://news.bloomberglaw.com/legal-ops-and-tech/meta-beats-copyright-suit-from-authors-over-ai-training-on-books
-- https://lunduke.locals.com/post/7056506/https-news-bloomberglaw-com-legal-ops-and-tech-meta-beats-copyright-suit-from-authors-over-ai-trai
+- Meta Beats Authors’ Copyright Suit Over AI Training on Books
+  - https://news.bloomberglaw.com/legal-ops-and-tech/meta-beats-copyright-suit-from-authors-over-ai-training-on-books
+  - https://lunduke.locals.com/post/7056506/https-news-bloomberglaw-com-legal-ops-and-tech-meta-beats-copyright-suit-from-authors-over-ai-trai
+- https://lunduke.locals.com/post/7054131/training-on-copyrighted-books-is-fair-use-this-wills-surely-go-to-the-supreme-court-its-the-r
 
 ## Anthropic wins fair use victory for AI – but still in trouble for stealing books
 
