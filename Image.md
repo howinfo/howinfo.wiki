@@ -1,5 +1,12 @@
 [Archive](Archive)
 
+## Immich: Open Source self-hosted Photo and Video app, like Google Photos or iOS/macOS Photos
+
+- https://immich.app
+- https://github.com/immich-app/immich
+- https://news.ycombinator.com/item?id=44352476
+- Other alternative: Nextcloud
+
 ## A new PNG spec
 
 - https://www.programmax.net/articles/png-is-back/
