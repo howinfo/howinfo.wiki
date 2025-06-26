@@ -1,3 +1,8 @@
+## Experience Making a 1-minute AI movie with my 7-year old daughter
+
+- https://drsandor.net/ai/minecraft/
+- https://news.ycombinator.com/item?id=44375696
+
 ## Show HN: AI Baby Monitor – local Video-LLM that beeps when safety rules break
 
 - https://github.com/zeenolife/ai-baby-monitor
