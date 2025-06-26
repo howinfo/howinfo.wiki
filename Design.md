@@ -1,5 +1,10 @@
 [Sht](Sht)
 
+## Transparent Ambition
+
+- https://take.surf/2025/06/19/transparent-ambition
+- https://news.ycombinator.com/item?id=44341515
+
 ## Bill Atkinson: Polaroids Showing the Evolution of the Lisa GUI
 
 - https://www.youtube.com/watch?v=Qg0mHFcB510
