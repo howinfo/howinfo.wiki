@@ -1,3 +1,8 @@
+## Is mathematics mostly chaos or mostly order?
+
+- https://www.quantamagazine.org/is-mathematics-mostly-chaos-or-mostly-order-20250620/
+- https://news.ycombinator.com/item?id=44328575
+
 ## Gaussian integration is cool
 
 - https://rohangautam.github.io/blog/chebyshev_gauss/
