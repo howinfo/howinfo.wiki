@@ -9,6 +9,9 @@
 - The Darwin Gödel Machine: AI that improves itself by rewriting its own code
   - https://sakana.ai/dgm/
   - https://news.ycombinator.com/item?id=44135369
+- GenAI Is Our Polyester
+  - https://culture.ghost.io/genai-is-our-polyester/
+  - https://news.ycombinator.com/item?id=44165346
 
 ## Cons
 
@@ -35,17 +38,26 @@
 - How can AI researchers save energy? By going backward
   - https://www.quantamagazine.org/how-can-ai-researchers-save-energy-by-going-backward-20250530/
   - https://news.ycombinator.com/item?id=44155391
+- LLMs Are Cheap
+  - https://www.snellman.net/blog/archive/2025-06-02-llms-are-cheap/
+  - https://news.ycombinator.com/item?id=44162160
+- Surprisingly fast AI-generated kernels we didn't mean to publish yet
+  - https://crfm.stanford.edu/2025/05/28/fast-kernels.html
+  - https://news.ycombinator.com/item?id=44139454
 
 ## Jobs
 
-- Human coders are still better than LLMs
-  - https://antirez.com/news/153
-  - https://news.ycombinator.com/item?id=44127739
 - AI on verge of eight-hour job shift without burnout or break
   - https://www.cnbc.com/2025/06/03/ai-jobs-work-anthropic-human-replacement.html
   - https://news.ycombinator.com/item?id=44170655
 - Ask HN: Dear Product Managers – How do you use LLM's in your day to day work?
   - https://news.ycombinator.com/item?id=44246342
+- Human coders are still better than LLMs
+  - https://antirez.com/news/153
+  - https://news.ycombinator.com/item?id=44127739
+- The ‘white-collar bloodbath’ is all part of the AI hype machine
+  - https://www.cnn.com/2025/05/30/business/anthropic-amodei-ai-jobs-nightcap
+  - https://news.ycombinator.com/item?id=44136117
 
 ## ChatGPT
 
@@ -59,40 +71,25 @@
   - https://www.datarobot.com/blog/pareto-optimized-ai-workflows-syftr/
   - https://news.ycombinator.com/item?id=44116130
 
-## GenAI Is Our Polyester
-
-- https://culture.ghost.io/genai-is-our-polyester/
-- https://news.ycombinator.com/item?id=44165346
-
-## LLMs Are Cheap
-
-- https://www.snellman.net/blog/archive/2025-06-02-llms-are-cheap/
-- https://news.ycombinator.com/item?id=44162160
-
-## Lessons From Cursor's System Prompt
-
-- https://byteatatime.dev/posts/cursor-prompt-analysis/
-- https://news.ycombinator.com/item?id=44154962
-
 ## Running Qwen3:30B MoE on an RTX 3070 laptop with Ollama
 
 - https://blog.kekepower.com/blog/2025/jun/02/optimizing_qwen3_large_language_models_on_a_consumer_rtx_3070_laptop.html
 - https://news.ycombinator.com/item?id=44162878
 
-## A Complete Guide to Meta Prompting
+## Prompting
 
-- https://www.prompthub.us/blog/a-complete-guide-to-meta-prompting
-- https://news.ycombinator.com/item?id=44142991
+- Lessons From Cursor's System Prompt
+  - https://byteatatime.dev/posts/cursor-prompt-analysis/
+  - https://news.ycombinator.com/item?id=44154962
+- A Complete Guide to Meta Prompting
+  - https://www.prompthub.us/blog/a-complete-guide-to-meta-prompting
+  - https://news.ycombinator.com/item?id=44142991
 
-## Surprisingly fast AI-generated kernels we didn't mean to publish yet
+## Testing
 
-- https://crfm.stanford.edu/2025/05/28/fast-kernels.html
-- https://news.ycombinator.com/item?id=44139454
-
-## The ‘white-collar bloodbath’ is all part of the AI hype machine
-
-- https://www.cnn.com/2025/05/30/business/anthropic-amodei-ai-jobs-nightcap
-- https://news.ycombinator.com/item?id=44136117
+- AI testing: IDEs vs. testing platforms
+  - https://www.octomind.dev/blog/cursor-vs-octomind
+  - https://news.ycombinator.com/item?id=44158871
 
 ## The Trackers and SDKs in ChatGPT, Claude, Grok and Perplexity
 
@@ -103,11 +100,6 @@
 
 - https://ai.google.dev/edge
 - https://news.ycombinator.com/item?id=44149019
-
-## AI testing: IDEs vs. testing platforms
-
-- https://www.octomind.dev/blog/cursor-vs-octomind
-- https://news.ycombinator.com/item?id=44158871
 
 ## When Fine-Tuning Makes Sense: A Developer's Guide
 
