@@ -1,3 +1,7 @@
+## Linux Is Perfect Unless You're Blind
+
+- https://www.youtube.com/watch?v=KvxdkmPka20
+
 ## Omni SenseVoice: High-Speed Speech Recognition with Words Timestamps
 
 - https://github.com/lifeiteng/OmniSenseVoice
