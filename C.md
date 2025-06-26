@@ -1,3 +1,8 @@
+## Reflecting JSON into C++ Objects
+
+- https://brevzin.github.io/c++/2025/06/26/json-reflection/
+- https://news.ycombinator.com/item?id=44387007
+
 ## Binfmtc – binfmt_misc C scripting interface
 
 - https://www.netfort.gr.jp/~dancer/software/binfmtc.html.en
