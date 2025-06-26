@@ -7,9 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
-- LLM code generation may lead to an erosion of trust
-  - https://jaysthoughts.com/aithoughts1
-  - https://news.ycombinator.com/item?id=44384610
+- MCP in LM Studio
+  - https://lmstudio.ai/blog/lmstudio-v0.3.17
+  - https://news.ycombinator.com/item?id=44379792
 - GitHub MCP exploited: Accessing private repositories via MCP
   - https://invariantlabs.ai/blog/mcp-github-vulnerability
   - https://news.ycombinator.com/item?id=44097390
