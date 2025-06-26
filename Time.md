@@ -1,3 +1,8 @@
+## Assembly Theory of Time
+
+- https://faculty.ucr.edu/~legneref/Assembly%20Theory.htm
+- https://news.ycombinator.com/item?id=44373950
+
 ## How to Think About Time in Programming
 
 - https://shanrauf.com/archive/how-to-think-about-time-in-programming
