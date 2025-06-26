@@ -1,3 +1,8 @@
+## Games That Weren't: Preserving Cancelled and Unreleased Video Game History
+
+- https://www.gamesthatwerent.com
+- https://news.ycombinator.com/item?id=44383779
+
 ## Training on copyrighted books is fair use!
 
 - Meta Beats Authors’ Copyright Suit Over AI Training on Books
