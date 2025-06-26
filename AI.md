@@ -160,10 +160,14 @@
 - https://developers.googleblog.com/en/introducing-gemma-3n/
 - https://news.ycombinator.com/item?id=44044199
 
-## Claude Code does our releases now
+## Claude
 
-- https://www.aluxian.com/claude-code-does-our-releases-now/
-- https://news.ycombinator.com/item?id=44093675
+- Build and Host AI-Powered Apps with Claude – No Deployment Needed
+  - https://www.anthropic.com/news/claude-powered-artifacts
+  - https://news.ycombinator.com/item?id=44379673
+- Claude Code does our releases now
+  - https://www.aluxian.com/claude-code-does-our-releases-now/
+  - https://news.ycombinator.com/item?id=44093675
 
 ## School
 
