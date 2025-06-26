@@ -1,3 +1,8 @@
+## Anthropic wins fair use victory for AI – but still in trouble for stealing books
+
+- https://simonwillison.net/2025/Jun/24/anthropic-training/
+- https://news.ycombinator.com/item?id=44381639
+
 ## Transparent peer review to be extended to all of Nature's research papers
 
 - https://www.nature.com/articles/d41586-025-01880-9
