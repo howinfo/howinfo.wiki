@@ -1,3 +1,8 @@
+## Restmail – sendmail-compatible CLI for Gmail and outlook
+
+- https://github.com/tonymet/restmail
+- https://news.ycombinator.com/item?id=44382105
+
 ## Meta ignores RFC 2920; ZuckMail can't send mail to servers running OpenSMTPD
 
 - https://marc.info/?l=openbsd-misc&m=174990790228139&w=2
