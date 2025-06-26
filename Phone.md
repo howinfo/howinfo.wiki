@@ -9,6 +9,11 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx)
 
+## Circular Microcomputers embedded and powered by repurposed smartphone components
+
+- https://citronics.eu
+- https://news.ycombinator.com/item?id=44364541
+
 ## Show HN: AI Phone Interviewer – get a call in 30 seconds
 
 - https://news.ycombinator.com/item?id=44383524
