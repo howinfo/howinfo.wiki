@@ -128,6 +128,9 @@
 
 ## File
 
+- Deep Down the Rabbit Hole: Bash, OverlayFS, and a 30-Year-Old Surprise
+  - https://sigma-star.at/blog/2025/06/deep-down-the-rabbit-hole-bash-overlayfs-and-a-30-year-old-surprise/
+  - https://news.ycombinator.com/item?id=44377274
 - Show HN: Desktop app displaying files on a 2D canvas
   - https://limandoc.com/
   - https://news.ycombinator.com/item?id=41878836
