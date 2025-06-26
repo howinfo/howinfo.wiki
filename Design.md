@@ -1,5 +1,10 @@
 [Sht](Sht)
 
+## Bill Atkinson: Polaroids Showing the Evolution of the Lisa GUI
+
+- https://www.youtube.com/watch?v=Qg0mHFcB510
+- https://news.ycombinator.com/item?id=44338182
+
 ## Beyond Text: On-Demand UI Generation for Better Conversational Experiences
 
 - https://blog.fka.dev/blog/2025-05-16-beyond-text-only-ai-on-demand-ui-generation-for-better-conversational-experiences/
