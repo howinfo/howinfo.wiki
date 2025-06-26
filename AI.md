@@ -1,3 +1,11 @@
+## Pricing wars
+
+- Gemini CLI
+  - https://github.com/google-gemini/gemini-cli
+  - https://www.youtube.com/watch?v=ftGPty-dQR8
+  - The coding agents code royale
+  - https://news.ycombinator.com/item?id=44376919
+
 ## Workhorse LLMs: Why Open Source Models Dominate Closed Source for Batch Tasks
 
 - https://sutro.sh/blog/workhorse-llms-why-open-source-models-win-for-batch-tasks
