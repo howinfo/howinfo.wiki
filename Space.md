@@ -1,3 +1,8 @@
+## NASA's acting leadership planning new agency structure
+
+- https://spacenews.com/nasas-acting-leadership-planning-new-agency-structure/
+- https://news.ycombinator.com/item?id=44388820
+
 ## Vera C. Rubin Observatory first images
 
 - https://rubinobservatory.org/news/rubin-first-look/cosmic-treasure-chest
