@@ -1,3 +1,8 @@
+## GitHub CEO: manual coding remains key despite AI boom
+
+- https://www.techinasia.com/news/github-ceo-manual-coding-remains-key-despite-ai-boom
+- https://news.ycombinator.com/item?id=44359938
+
 ## GitHub CI/CD observability with OpenTelemetry step by step guide
 
 - https://signoz.io/blog/cicd-observability-with-opentelemetry/
