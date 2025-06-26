@@ -1,5 +1,9 @@
 [Archive](Archive)
 
+## They Can Steal Your Passwords Just From Fan Noise
+
+- https://www.youtube.com/watch?v=kDMfDN7iuQY
+
 ## Researchers recreate ancient Egyptian blues
 
 - https://news.wsu.edu/press-release/2025/06/02/researchers-recreate-ancient-egyptian-blues/
