@@ -29,6 +29,9 @@
 
 ## Cons
 
+- The bitter lesson is coming for tokenization
+  - https://lucalp.dev/bitter-lesson-tokenization-and-blt/
+  - https://news.ycombinator.com/item?id=44366494
 - "I vibe coded and shipped an app in three days. It got hacked. Twice."
   - https://threadreaderapp.com/thread/1929017755136561402.html
   - https://news.ycombinator.com/item?id=44157131
