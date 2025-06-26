@@ -164,6 +164,9 @@
 
 ## Prompting
 
+- Starship: A minimal, fast, and customizable prompt for any shell
+  - https://starship.rs
+  - https://news.ycombinator.com/item?id=44364874
 - Lessons From Cursor's System Prompt
   - https://byteatatime.dev/posts/cursor-prompt-analysis/
   - https://news.ycombinator.com/item?id=44154962
