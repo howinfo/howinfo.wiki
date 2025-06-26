@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## The Unbearable Anger of Broken Audio
+
+- https://arunraghavan.net/2025/06/the-unbearable-anger-of-broken-audio/
+- https://news.ycombinator.com/item?id=44385086
+
 ## Show HN: Scream to Unlock – Blocks social media until you scream “I'm a loser”
 
 - https://github.com/Pankajtanwarbanna/scream-to-unlock
