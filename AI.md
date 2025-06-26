@@ -72,6 +72,9 @@
   - https://www.youtube.com/watch?v=ftGPty-dQR8
   - The coding agents code royale
   - https://news.ycombinator.com/item?id=44376919
+- Gemini Users: We're Going to Look at Your Texts Whether You Like It or Not
+  - https://gizmodo.com/google-to-gemini-users-were-going-to-look-at-your-texts-whether-you-like-it-or-not-2000620141
+  - https://news.ycombinator.com/item?id=44384619
 
 ## Energy
 
