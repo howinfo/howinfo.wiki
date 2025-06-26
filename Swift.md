@@ -1,5 +1,10 @@
 [Apple](Apple)
 
+## Swift Android Workgroup
+
+- https://www.swift.org/android-workgroup/
+- https://news.ycombinator.com/item?id=44382838
+
 ## RSyncUI – A SwiftUI based macOS GUI for rsync
 
 - https://github.com/rsyncOSX/RsyncUI
