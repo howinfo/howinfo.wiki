@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Show HN: VSCan - Detect Malicious VSCode Extensions
+
+- https://vscan.dev
+- https://news.ycombinator.com/item?id=44371740
+
 ## PicoEMP – A low-cost Electromagnetic Fault Injection (EMFI) tool
 
 - https://github.com/newaetech/chipshouter-picoemp
