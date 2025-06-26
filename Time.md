@@ -1,3 +1,13 @@
+## How to Think About Time in Programming
+
+- https://shanrauf.com/archive/how-to-think-about-time-in-programming
+- https://news.ycombinator.com/item?id=44370426
+
+## Managing time when time doesn't exist
+
+- https://multiverseemployeehandbook.com/blog/temporal-resources-managing-time-when-time-doesnt-exist/
+- https://news.ycombinator.com/item?id=44372528
+
 ## Precision Clock Mk IV
 
 - https://mitxela.com/projects/precision_clock_mk_iv
