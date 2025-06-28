@@ -1,5 +1,10 @@
 [Architecture](Architecture)
 
+## I deleted my second brain
+
+- https://www.joanwestenberg.com/p/i-deleted-my-second-brain
+- https://news.ycombinator.com/item?id=44402470
+
 ## Primitive Kolmogorov complexity is computable
 
 - https://lewish.io/posts/primitive-kolmogorov-complexity-is-computable
