@@ -7,7 +7,7 @@
 - [ ] Translate Ubuntu Touch remaining English to Finnish
 - [ ] Install newer Ubuntu Touch
 
-## Ubuntu Touch QA 168: Native banking app for Ubuntu Touch
+## Ubuntu Touch QA 168: Native banking app for Ubuntu Touch for residents of Netherlands
 
 Video: https://www.youtube.com/watch?v=W5X-V370YZ0
 
