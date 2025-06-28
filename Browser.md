@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## AI Browsers
+
+- https://spyglass.org/ai-browser-wars/
+- https://lunduke.locals.com/post/7059566/has-anyone-used-the-ai-powered-browsers-yet-particularly-interested-in-what-the-ai-enthusiasts-thi
+
 ## Accessibility
 
 - Don't guess my language
