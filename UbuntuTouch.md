@@ -7,6 +7,16 @@
 - [ ] Translate Ubuntu Touch remaining English to Finnish
 - [ ] Install newer Ubuntu Touch
 
+## Ubuntu Touch QA 168: Native banking app for Ubuntu Touch
+
+Video: https://www.youtube.com/watch?v=W5X-V370YZ0
+
+This video was streamed about one hour ago. At 9 min 26 sec of this video starts video demo of native professional feel banking app for Ubuntu Touch. Developing that banking app is in progress. It is possible to use banking app for converting euro to crypto money and back, etc. It is for some countries at EU area.
+
+App website: https://www.monflo.com
+
+Android app: https://play.google.com/store/apps/details?id=com.koma.monager&hl=en&pli=1
+
 ## Fairphone 4
 
 - https://github.com/howinfo/howinfo/wiki/Fairphone4
