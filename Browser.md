@@ -2,10 +2,19 @@
 
 [SmallWeb](SmallWeb)
 
-## AI Browsers
+## AI
 
 - https://spyglass.org/ai-browser-wars/
 - https://lunduke.locals.com/post/7059566/has-anyone-used-the-ai-powered-browsers-yet-particularly-interested-in-what-the-ai-enthusiasts-thi
+- Show HN: StopX – AI-powered content blocker with 99.7%
+  - https://stopx.today
+  - https://news.ycombinator.com/item?id=44245011
+- Show HN: Page Magic: Use AI to customize any web page
+  - https://github.com/khaledh/pagemagic
+  - https://news.ycombinator.com/item?id=44164893
+- Show HN: Surf – open-source Web Access for LLMs
+  - https://github.com/44za12/surf
+  - https://news.ycombinator.com/item?id=43472297
 
 ## Accessibility
 
@@ -236,18 +245,6 @@
   - https://forum.palemoon.org/viewtopic.php?t=32127
   - https://news.ycombinator.com/item?id=43376064
   - [CloudFlare](CloudFlare)
-
-## AI
-
-- Show HN: StopX – AI-powered content blocker with 99.7%
-  - https://stopx.today
-  - https://news.ycombinator.com/item?id=44245011
-- Show HN: Page Magic: Use AI to customize any web page
-  - https://github.com/khaledh/pagemagic
-  - https://news.ycombinator.com/item?id=44164893
-- Show HN: Surf – open-source Web Access for LLMs
-  - https://github.com/44za12/surf
-  - https://news.ycombinator.com/item?id=43472297
 
 ## Agent
 
