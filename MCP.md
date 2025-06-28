@@ -7,6 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- MCP: An (Accidentally) Universal Plugin System
+  - https://worksonmymachine.substack.com/p/mcp-an-accidentally-universal-plugin
+  - https://news.ycombinator.com/item?id=44404905
 - Advanced Python Function Debugging with MCP Integration
   - https://github.com/kordless/gnosis-mystic
   - https://news.ycombinator.com/item?id=44349379
