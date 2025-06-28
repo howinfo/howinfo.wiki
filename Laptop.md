@@ -1,3 +1,7 @@
+## Laptops
+
+- [FrameworkLaptop](FrameworkLaptop)
+
 ## Microsoft reveals new Surface Pro laptops with up to 22 hours of battery life
 
 - https://www.laptopmag.com/laptops/windows-laptops/microsoft-surface-laptop-surface-pro-laptops-arrow-lake
