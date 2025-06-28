@@ -3,6 +3,8 @@
 ## Wayland Accessibility Is Better Than You Think
 
 - https://www.youtube.com/watch?v=3EPSoRH_haE
+- https://fireborn.mataroa.blog/blog/i-want-to-love-linux-it-doesnt-love-me-back-post-4-wayland-is-growing-up-and-now-we-dont-have-a-choice/
+- https://lunduke.locals.com/post/7063835/wayland-accessibility-wayland-accessibility-is-better-than-you-think-https-fireborn-mata
 
 ## Linux Is Perfect Unless You're Blind
 
