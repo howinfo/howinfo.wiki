@@ -1,6 +1,8 @@
 ## Laptops
 
 - [FrameworkLaptop](FrameworkLaptop)
+- [Linux Laptop](Linux-Laptop)
+- [NovaCustomLaptop](NovaCustomLaptop)
 
 ## Microsoft reveals new Surface Pro laptops with up to 22 hours of battery life
 
