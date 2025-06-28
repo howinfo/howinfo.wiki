@@ -11,13 +11,11 @@
 
 Video: https://www.youtube.com/watch?v=W5X-V370YZ0
 
-This video was streamed about one hour ago. At 9 min 26 sec of this video starts video demo of native professional feel banking app for Ubuntu Touch. Developing that banking app is in progress. It is possible to use banking app for converting euro to crypto money and back, etc. It is for some countries at EU area.
+This video was streamed about one hour ago. At 9 min 26 sec of this video starts video demo of native professional feel banking app for Ubuntu Touch. Developing that banking app is in progress. It is possible to use banking app for converting euro to crypto money and back, etc. It is currently only for Personal Accounts (not possible to select Business Account) for residents of Netherlands. So they can not yet serve me, resident of Finland, registration process stopped to country selection for me.
 
 App website: https://www.monflo.com
 
 Android app: https://play.google.com/store/apps/details?id=com.koma.monager&hl=en&pli=1
-
-This video was streamed about one hour ago. At 9 min 26 sec of this video starts video demo of native professional feel banking app for Ubuntu Touch. Developing that banking app is in progress. It is possible to use banking app for converting euro to crypto money and back, etc. It is currently only for Personal Accounts (not possible to select Business Account) for residents of Netherlands. So they can not yet serve me, resident of Finland, registration process stopped to country selection for me.
 
 ## Fairphone 4
 
