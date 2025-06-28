@@ -131,6 +131,40 @@
     - https://github.com/gosub-io/gosub-engine
     - https://news.ycombinator.com/item?id=41835040
 - Safari
+  - Safari 26 Beta, now supports:
+    - https://webkit.org/blog/16993/news-from-wwdc25-web-technology-coming-this-fall-in-safari-26-beta/
+    - WebGPU. Transformers.js local AI model can be used with WebGPU.
+    - SVG
+    - Every website as PWA Web App on iOS and iPadOS
+    - HDR Images
+    - WebKit in SwiftUI
+    - WebView
+    - WebPage is a brand new Observable class that can be used to load, control, and communicate with web content
+    - model element on visionOS
+    - Animation and playback
+    - Rotation and interaction
+    - Immersive video and audio on visionOS
+    - CSS
+      - Anchor Positioning
+      - Scroll-driven Animations
+      - Pretty text
+      - Contrast Color
+      - Progress function
+      - `margin-trim: block inline`
+      - `overflow-block`, `overflow-inline`, `overflow-x`, `overflow-y`
+      - self-alignment properties `align-self` and `justify-self` in absolute positioning
+    - W3C Digital Credentials API
+      - https://w3c-fedid.github.io/digital-credentials/
+      - In jurisdictions that have issued such credentials, this API allows a website to securely request identity documents (e.g., a driver’s license) from Apple Wallet or other iOS applications that have registered themselves as an Identity Document Provider.
+      - The Digital Credential API is useful for situations where a high-trust credential is needed to access a service online (e.g., renting an automobile). It provides a much safer and user friendly alternative to, for example, a user having to take a photograph of their driver’s license.
+    - Web API
+      - Trusted Types API guarantees that input can be sanitized using a developer-specified function before being passed to vulnerable APIs
+      -  URL Pattern Standard, which provides an efficient and performant way for web developers to match URLs using regular expressions through the `URLPattern` object.
+      - WebAuthn Signal API, which allows websites to report credential updates (like username changes or revocations) to credential providers, ensuring a more accurate and consistent user experience with passkeys
+      - File System WritableStream API, enabling direct writing to files within the user’s file system. This API provides an efficient and streamlined way to save data, allowing developers to build applications with enhanced file handling capabilities, such as direct downloads and in-place file editing.
+      - `alg` parameter when importing or exporting Edward’s-curve based JSON Web Keys in WebCrypto
+      - `scrollMargin` in `IntersectionObserver` for more precise intersection detection. This allows you to define margins around the root element, similar to `rootMargin`, providing finer control over when intersection events are triggered.
+    - ... a lot more
   - uBlock Origin Lite Beta for Safari iOS
     - https://testflight.apple.com/join/JjTcThrV
     - https://news.ycombinator.com/item?id=44335664
