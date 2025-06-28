@@ -1,3 +1,9 @@
+[X11](X11)
+
+## Wayland Accessibility Is Better Than You Think
+
+- https://www.youtube.com/watch?v=3EPSoRH_haE
+
 ## Linux Is Perfect Unless You're Blind
 
 - https://www.youtube.com/watch?v=KvxdkmPka20
