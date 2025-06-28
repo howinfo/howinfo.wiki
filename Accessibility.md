@@ -9,6 +9,7 @@
 ## Linux Is Perfect Unless You're Blind
 
 - https://www.youtube.com/watch?v=KvxdkmPka20
+- https://fireborn.mataroa.blog/blog/i-want-to-love-linux-it-doesnt-love-me-back-post-1-built-for-control-but-not-for-people/
 
 ## Omni SenseVoice: High-Speed Speech Recognition with Words Timestamps
 
