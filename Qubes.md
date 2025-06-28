@@ -1,3 +1,7 @@
+## Qubes Certified hardware
+
+- https://www.qubes-os.org/doc/certified-hardware/
+
 ## Keyboard layout
 
 Sometimes Qubes loses current keyboard layout, so that Scandinavian characters, like Finnish äÄöÖ, are not in use.
