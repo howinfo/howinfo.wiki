@@ -1,5 +1,13 @@
 [Phone](Phone)
 
+## Fairphone 6: USB is only USB 2.0, so no Lorimi Desktop
+
+- At 50 min 50 sec of Ubuntu Touch Q&A 168 video:
+  - https://www.youtube.com/watch?v=W5X-V370YZ0
+  - Nobody has tried Ubuntu Touch at Fairphone 6 yet
+  - Phone has 6 screws for battery
+  - USB is only USB 2.0, so no Lorimi Desktop
+
 ## Fairphone 6
 
 - https://shop.fairphone.com/the-fairphone-gen-6
