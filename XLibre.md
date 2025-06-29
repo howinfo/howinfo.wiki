@@ -17,7 +17,10 @@
 
 # Are we XLibre yet?
 
-From https://gist.github.com/probonopd/301319568a554abe7426c02eb5e19b5a
+From:
+- https://gist.github.com/probonopd/301319568a554abe7426c02eb5e19b5a
+- https://x.com/LundukeJournal/status/1938951169520316889
+- https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons
 
 X11 is a vital piece of technology at the core of professional Unix-like workstations since decades. It has a proven track record of supporting enterprise-grade applications with long-term protocol stability and platform compatibility. It has matured over decades. 
 [XLibre](https://github.com/X11Libre/xserver) is an actively developed fork of the X.Org X11 server, initiated by the most active X.Org developer and supported by the open source community.
