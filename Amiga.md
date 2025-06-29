@@ -17,6 +17,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Retro Collective: Can I Write an Amiga Game? Trying Blitz Basic in 2025
+
+- https://www.youtube.com/watch?v=DES1oyCOSYs
+- Related, other Blitz Basic 2 game: https://github.com/xet7/notegame
+
 ## Agar GUI library
 
 - https://libagar.org
