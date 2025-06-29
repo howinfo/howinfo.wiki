@@ -1,0 +1,66 @@
+[X11]
+
+## XLibre
+
+- https://github.com/metux
+- https://linuxiac.com/xlibre-xserver-project-plans-revival-of-x11/
+- https://www.youtube.com/watch?v=rwTo6wvX768
+- Are we XLibre yet? https://gist.github.com/probonopd/301319568a554abe7426c02eb5e19b5a
+- https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons
+- https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
+- https://lunduke.locals.com/post/7032757/fedora-silences-support-for-xorg-fork-but-other-distros-voice-support
+- https://lunduke.locals.com/post/7051142/gnome-attacks-lunduke-xlibre-dev-in-anti-jewish-libelous-defamatory-way
+- https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
+- https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
+
+# Are we XLibre yet?
+
+X11 is a vital piece of technology at the core of professional Unix-like workstations since decades. It has a proven track record of supporting enterprise-grade applications with long-term protocol stability and platform compatibility. It has matured over decades. 
+[XLibre](https://github.com/X11Libre/xserver) is an actively developed fork of the X.Org X11 server, initiated by the most active X.Org developer and supported by the open source community.
+
+An incompatible alternative, Wayland, is being aggessively pushed by IBM = Red Hat = Gnome = Fedora = freedesktop.org. However, it is not ready to succeed X11 as it its governance model leads to never-ending discussions and prevents even the most essential functionality from existing. [Think twice before abandoning Xorg. Wayland breaks everything!](https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277)
+
+It is time that the open source community reclaims what was ours to begin with.
+This page lists distributions supporting XLibre so that you can make an informed choice. 
+
+**Please comment below in case something should be added/changed.**
+
+## Yes
+
+| Distribution | XLibre Support | Links |
+|-|-|-|
+|Arch Linux (AUR)|:white_check_mark: Available|https://aur.archlinux.org/packages/xlibre-server-common|
+|Artix Linux|:white_check_mark: Supportive|https://artixlinux.org/download.php#testing|
+|Devuan|:white_check_mark: Supportive|https://x.com/DevuanOrg/status/1935307141511794726|
+|Gentoo|:white_check_mark: Available|https://github.com/X11Libre/ports-gentoo|
+|OpenMandriva|:white_check_mark: Supportive|https://github.com/OpenMandrivaAssociation/xlibre/tree/master|
+|Vipnix Linux|:white_check_mark: Supportive|https://github.com/vipnix/livecd|
+|...|:white_check_mark: Supportive|...|
+
+## No
+
+| Distribution | XLibre Support | Links |
+|-|-|-|
+|Alpine Linux|:exclamation: Hostile|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092|
+|Fedora|:exclamation: Hostile|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330)|
+|Kubunu|:exclamation: Removed X11|https://www.theregister.com/2025/06/24/mixed_news_for_x11/|
+|Ubuntu|:exclamation: Removed X11 (had no choice since Gnome removed X11)|https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538|
+|...|:exclamation: Hostile|...|
+
+## Unclear
+
+| Distribution | XLibre Support | Links |
+|-|-|-|
+|Debian|:question: Unclear|...|
+|FreeBSD|:question: Unclear|https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/ Porting in progress: https://github.com/b-aaz/xlibre-ports|
+|Linux Mint|:question: Unclear|https://forums.linuxmint.com/viewtopic.php?t=448452 ("Let us wait and see how things will evolve")|
+|OpenBSD|:question: Unclear|They have their own fork called [Xenocara](https://en.wikipedia.org/wiki/Xenocara)|
+|openSUSE|:question: Unclear|https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990 https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11|
+|Void Linux|:question: Unclear|https://github.com/void-linux/void-packages/issues/55923|
+|...|:question: Unclear|...|
+
+## References
+
+* https://linuxiac.com/the-curious-case-of-xlibre-xserver/
+* [XLibre: The Middle Finger to IBM That Could Save Linux](https://www.youtube.com/watch?v=rwTo6wvX768)
+* https://github.com/orgs/X11Libre/discussions
