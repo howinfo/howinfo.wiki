@@ -18,7 +18,8 @@
 # Are we XLibre yet?
 
 From:
-- https://gist.github.com/probonopd/301319568a554abe7426c02eb5e19b5a
+- 2025-05-29 https://gist.github.com/probonopd/301319568a554abe7426c02eb5e19b5a
+  - Copied below, fixed some typos, like Kubunu => Kubuntu
 - https://x.com/LundukeJournal/status/1938951169520316889
 - https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons
 
@@ -50,7 +51,7 @@ This page lists distributions supporting XLibre so that you can make an informed
 |-|-|-|
 |Alpine Linux|:exclamation: Hostile|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092|
 |Fedora|:exclamation: Hostile|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330)|
-|Kubunu|:exclamation: Removed X11|https://www.theregister.com/2025/06/24/mixed_news_for_x11/|
+|Kubuntu|:exclamation: Removed X11|https://www.theregister.com/2025/06/24/mixed_news_for_x11/|
 |Ubuntu|:exclamation: Removed X11 (had no choice since Gnome removed X11)|https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538|
 |...|:exclamation: Hostile|...|
 
@@ -62,7 +63,7 @@ This page lists distributions supporting XLibre so that you can make an informed
 |FreeBSD|:question: Unclear|https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/ Porting in progress: https://github.com/b-aaz/xlibre-ports|
 |Linux Mint|:question: Unclear|https://forums.linuxmint.com/viewtopic.php?t=448452 ("Let us wait and see how things will evolve")|
 |OpenBSD|:question: Unclear|They have their own fork called [Xenocara](https://en.wikipedia.org/wiki/Xenocara)|
-|openSUSE|:question: Unclear|https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990 https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11|
+|OpenSUSE|:question: Unclear|https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990 https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11|
 |Void Linux|:question: Unclear|https://github.com/void-linux/void-packages/issues/55923|
 |...|:question: Unclear|...|
 
