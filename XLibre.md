@@ -6,6 +6,7 @@
 
 - Newest Blender has HDR support for Wayland. Not for X11. Links at YouTube video description.
   - https://www.youtube.com/watch?v=rwARreqTCF0
+  - https://lunduke.locals.com/post/7066792/blender-wayland-hdr-newest-blender-has-hdr-support-for-wayland-not-for-x11-links-at-youtube
 - Wayback Is An Experimental X11 Compatibility Layer For X11 Desktops Using Wayland
   - https://www.phoronix.com/news/Wayback-X11-Wayland
   - https://lunduke.locals.com/post/7066799/https-www-phoronix-com-news-wayback-x11-wayland-ariadne-conill-announced-the-wayback-project-this
