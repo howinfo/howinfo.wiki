@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Error handling in Rust
+
+- https://felix-knorr.net/posts/2025-06-29-rust-error-handling.html
+- https://news.ycombinator.com/item?id=44416157
+
 ## Subsecond: A runtime hotpatching engine for Rust hot-reloading
 
 - https://docs.rs/subsecond/0.7.0-alpha.1/subsecond/
