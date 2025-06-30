@@ -16,6 +16,7 @@ git clone https://github.com/howinfo/howinfo.github.io.git
 
 ## Most important pages
 
+- [AI](AI)
 - [Accessibility](Accessibility)
 - [Amiga](Amiga)
 - [Awesome](Awesome)
