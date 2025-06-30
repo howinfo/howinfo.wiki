@@ -189,6 +189,9 @@
 
 ## Cancer
 
+- Nearly 20% of cancer drugs defective in 4 African nations
+  - https://www.dw.com/en/nearly-20-of-cancer-drugs-defective-in-4-african-nations/a-73062221
+  - https://news.ycombinator.com/item?id=44417549
 - Pancreatic Cancer Vaccines Eradicate Disease in Preclinical Studies
   - https://bioengineer.org/pancreatic-cancer-vaccines-eradicate-disease-in-preclinical-studies/
   - https://news.ycombinator.com/item?id=44246489
