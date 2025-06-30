@@ -23,6 +23,10 @@
 
 ## Anthropic
 
+- Anthropic destroyed millions of print books to build its AI models
+  - https://arstechnica.com/ai/2025/06/anthropic-destroyed-millions-of-print-books-to-build-its-ai-models/
+  - https://news.ycombinator.com/item?id=44381838
+  - https://lunduke.locals.com/post/7066198/i-have-been-mostly-skeptical-of-ai-companies-and-their-false-products-but-now-i-actually-hate-one
 - A federal judge sides with Anthropic in lawsuit over training AI on books
   - https://techcrunch.com/2025/06/24/a-federal-judge-sides-with-anthropic-in-lawsuit-over-training-ai-on-books-without-authors-permission/
   - https://news.ycombinator.com/item?id=44367850
