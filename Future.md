@@ -96,7 +96,7 @@ Old laptops and desktops
     - For example, I did buy Amiga Forever for Android, but it could not read Amiga ROM files from file locations there were, Android prevented it
     - [Android](Android)
   - Android and iOS often stops long running apps
-    - Using long running apps works fine at [Fairphone4](Fairphone4) smartphone that runs Ubuntu Touch or postmarketOS
+    - Using long running apps works fine at [Fairphone4](Fairphone4) smartphone that runs [UbuntuTouch](UbuntuTouch) or postmarketOS. There are more Linux [Phone](Phone)s coming.
   - Many governments at [EU](EU) are changing from Windows/O365 to Linux/LibreOffice
 
 ## Cross-Platform OS for many CPU
