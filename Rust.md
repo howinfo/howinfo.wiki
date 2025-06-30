@@ -5,12 +5,17 @@
 ## Egui
 
 - But Rust Egui does not work at Amiga?
+- HN reader
+  - Show HN: A desktop HN reader client in Rust/egui
+    - https://github.com/rektdeckard/y-reader
+    - https://news.ycombinator.com/item?id=30041511
+  - Show HN: A native Hacker News reader with integrated todo/done tracking
+    - https://github.com/haojiang99/hacker_news_reader
+    - https://github.com/haojiang99/hacker_news_reader/blob/main/screenshot.png
+    - https://news.ycombinator.com/item?id=44033009
 - I Switched from Flutter and Rust to Rust and Egui
   - https://news.ycombinator.com/item?id=44361288
   - https://jdiaz97.github.io/greenblog/posts/flutter_to_egui/
-- Show HN: A desktop HN reader client in Rust/egui
-  - https://github.com/rektdeckard/y-reader
-  - https://news.ycombinator.com/item?id=30041511
 - Show HN: Dattorro reverb VST plugin written in Rust with egui and glicol_synth
   - https://github.com/chaosprint/dattorro-vst-rs
   - https://github.com/DGriffin91/egui_baseview_test_vst2
@@ -25,7 +30,36 @@
 - A NixOS flake for Rust, egui, and OpenGL
   - https://scvalex.net/posts/63/
   - https://news.ycombinator.com/item?id=31539641
-
+- Building a Tiling Window Manager GUI in Pure Rust with Egui and Eframe
+  - https://www.youtube.com/watch?v=zZKjBMt4kZ4
+  - https://news.ycombinator.com/item?id=40159085
+- Show HN: Truncate, a word-based strategy game, built with Rust and Egui
+  - https://truncate.town
+  - https://news.ycombinator.com/item?id=39882873
+- Show HN: PlasCAD: Open-source plasmid editor, built with Rust and Egui
+  - https://github.com/David-OConnor/plascad
+  - https://news.ycombinator.com/item?id=41435409
+- Show HN: Billion Cell Spreadsheets with Incremental Computation
+  - https://xls.feldera.io
+  - https://github.com/feldera/feldera
+  - There is a more detailed explanation in this video https://www.youtube.com/watch?v=ROa4duVqoOs if you're interested what's going on under the hood -- or if you prefer reading about it we have an article series that goes over all the parts of the demo
+    - 1. Feldera SQL (gets compiled to Rust) https://docs.feldera.com/use_cases/real_time_apps/part1
+    - 2. API server (Rust/Axum hosted on fly.io) https://docs.feldera.com/use_cases/real_time_apps/part2
+    - 3. egui web Client (Rust compiled to WebAssembly) https://docs.feldera.com/use_cases/real_time_apps/part3
+  - https://news.ycombinator.com/item?id=42750917
+- Show HN: Tritium – The Legal IDE in Rust
+  - https://tritium.legal
+  - https://tritium.legal/preview
+  - https://tritium.legal/download
+  - https://news.ycombinator.com/item?id=44256765
+- Show HN: DotPlus – offline QR and barcode generator in Rust
+  - https://github.com/nigdanil/dotplus
+  - https://news.ycombinator.com/item?id=44368479
+- Show HN: KelpsGet – Modern download manager built in Rust
+  - https://github.com/davimf721/KelpsGet
+  - https://news.ycombinator.com/item?id=44069405
+- Above links and maybe more from here: https://hn.algolia.com/?q=rust+egui
+  
 ## Error handling in Rust
 
 - https://felix-knorr.net/posts/2025-06-29-rust-error-handling.html
