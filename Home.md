@@ -40,6 +40,7 @@ Software
 - [Security](Security)
 - [SelfHosting](SelfHosting)
 - [Qemu](Qemu)
+- [XLibre](XLibre)
 
 Hardware
 
