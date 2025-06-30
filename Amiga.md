@@ -17,6 +17,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Amiga News with Amiga Bill
+
+- 2025-05-29 Commodore Revived with New CEO, Krogharr Released, AmiKit In A Box, Rogurcraft on Steam & More
+  - https://www.youtube.com/watch?v=FFSyw7Uvm_k
+
 ## Retro Collective: Can I Write an Amiga Game? Trying Blitz Basic in 2025
 
 - https://www.youtube.com/watch?v=DES1oyCOSYs
