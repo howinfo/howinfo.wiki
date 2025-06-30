@@ -97,6 +97,7 @@ Old laptops and desktops
     - [Android](Android)
   - Android and iOS often stops long running apps
     - Using long running apps works fine at [Fairphone4](Fairphone4) smartphone that runs Ubuntu Touch or postmarketOS
+  - Many governments at [EU](EU) are changing from Windows/O365 to Linux/LibreOffice
 
 ## Cross-Platform OS for many CPU
 
