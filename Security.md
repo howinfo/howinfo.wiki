@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Many ransomware strains will abort if they detect a Russian keyboard installed (2021)
+
+- https://krebsonsecurity.com/2021/05/try-this-one-weird-trick-russian-hackers-hate/
+- https://news.ycombinator.com/item?id=44415233
+
 ## Show HN: VSCan - Detect Malicious VSCode Extensions
 
 - https://vscan.dev
