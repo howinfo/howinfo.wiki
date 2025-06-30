@@ -32,6 +32,7 @@ Software
 - [AI](AI)
 - [ASCII](ASCII)
 - [Awesome](Awesome)
+- [Coding](Coding)
 - [Backdoor](Backdoor)
 - [Design](Design) UI Design
 - [Forever](Forever) Weeks In Progress
