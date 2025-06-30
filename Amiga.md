@@ -21,6 +21,9 @@
 
 - 2025-05-29 Commodore Revived with New CEO, Krogharr Released, AmiKit In A Box, Rogurcraft on Steam & More
   - https://www.youtube.com/watch?v=FFSyw7Uvm_k
+  - Commodore acquired for a 'low seven figure' price – CEO from retro community
+    - https://www.tomshardware.com/video-games/retro-gaming/commodore-acquired-for-a-low-seven-figure-price-new-acting-ceo-comes-from-the-retro-community
+    - https://news.ycombinator.com/item?id=44417417
 
 ## Retro Collective: Can I Write an Amiga Game? Trying Blitz Basic in 2025
 
