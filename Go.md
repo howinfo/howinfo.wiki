@@ -1,5 +1,10 @@
 Also see: [Email](Email)
 
+## 4-10x faster in-process pub/sub for Go
+
+- https://github.com/kelindar/event
+- https://news.ycombinator.com/item?id=44413809
+
 ## Unexpected security footguns in Go's parsers
 
 - https://blog.trailofbits.com/2025/06/17/unexpected-security-footguns-in-gos-parsers/
