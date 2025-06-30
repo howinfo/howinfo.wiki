@@ -16,10 +16,13 @@ git clone https://github.com/howinfo/howinfo.github.io.git
 
 ## Most important pages
 
+- [Accessibility](Accessibility)
 - [Amiga](Amiga)
 - [Awesome](Awesome)
 - [Backdoor](Backdoor)
+- [Design](Design)
 - [Health](Healt)
+- [Linux](Linux)
 - [Repair](Repair)
 - [Security](Security)
 - [Frameworks](Frameworks)
