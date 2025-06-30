@@ -32,10 +32,10 @@ Software
 - [AI](AI)
 - [Awesome](Awesome)
 - [Backdoor](Backdoor)
-- [Design](Design)
-- [Forever](Forever)
-- [Frameworks](Frameworks)
-- [OS](OS)
+- [Design](Design) UI Design
+- [Forever](Forever) Weeks In Progress
+- [Frameworks](Frameworks) Web Frameworks
+- [OS](OS) Operating Systems
 - [Security](Security)
 - [Qemu](Qemu)
 
@@ -45,4 +45,4 @@ Hardware
 - [SBC](SBC) Single Board computers like Raspberry Pi
 - [Phone](Phone)
 - [Laptop](Laptop)
-- [Repair](Repair)
+- [Repair](Repair) Right to Repair
