@@ -102,6 +102,11 @@ Old laptops and desktops
   - [Apple](Apple) is discontining macOS for Intel Mac
   - [Android](Android) devices only get updates for about 2 years. Better to use repairable phone like [Fairphone4](Fairphone4) with Ubuntu Touch. There is possible to change parts and battery.
   - [Apple](Apple) and some [Android](Android) devices age glued, no possible to change battery. For me, iPad battery swelled, showing internals of iPad, I had to send iPad to recycling.
+  - Propietary OS users often have a lot of FUD against FOSS OS users, because they are too lazy to try to install Linux. For example:
+    - It is much easier to use Linux, because Linux Mint already includes most software by default
+    - Linux Mint has MintUpdate, where it's possible to enable installing automatic updates. No propietary software has that feature. It is much easier for old people. Old people have rarely  learned how to do those hundreds of clicks to install all updates to propietary OS.
+    - When installing Linux Mint, there is option to enable autologin. It requires many more steps, or is not at all possible, at propietary OS.
+    - It is very easy get locked out of propietary OS, so after that propietary device can not be used at all.
 
 ## Cross-Platform OS for many CPU
 
