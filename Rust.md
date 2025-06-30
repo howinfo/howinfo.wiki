@@ -2,6 +2,30 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Egui
+
+- But Rust Egui does not work at Amiga?
+- I Switched from Flutter and Rust to Rust and Egui
+  - https://news.ycombinator.com/item?id=44361288
+  - https://jdiaz97.github.io/greenblog/posts/flutter_to_egui/
+- Show HN: A desktop HN reader client in Rust/egui
+  - https://github.com/rektdeckard/y-reader
+  - https://news.ycombinator.com/item?id=30041511
+- Show HN: Dattorro reverb VST plugin written in Rust with egui and glicol_synth
+  - https://github.com/chaosprint/dattorro-vst-rs
+  - https://github.com/DGriffin91/egui_baseview_test_vst2
+  - https://github.com/chaosprint/glicol
+  - https://news.ycombinator.com/item?id=31017633
+- Egui = Rust and OpenGL/WebGL = fast cross-platform GUI
+  - https://www.egui.rs
+  - https://news.ycombinator.com/item?id=39292682
+- Show HN: A simple worklog tool on rust egui
+  - https://github.com/RetricSu/small-worklog
+  - https://news.ycombinator.com/item?id=40194980
+- A NixOS flake for Rust, egui, and OpenGL
+  - https://scvalex.net/posts/63/
+  - https://news.ycombinator.com/item?id=31539641
+
 ## Error handling in Rust
 
 - https://felix-knorr.net/posts/2025-06-29-rust-error-handling.html
