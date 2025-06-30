@@ -1,50 +1,63 @@
 [Repair](Repair)
 
+## Do not believe humans that behave like a robot
+
+- Do not believe robot humans, that can not think themselves or speak clearly
+- Real humans admit when they do not know, and know better the real limits of their knowledge.
+- Robot humans think they are right.
+- Robot humans copy paste questions to AI, and copy paste AI reply to me.
+  - **AI is not an authority**, it is combination of all false info from Internet.
+  - AI has no ability to decide.
+  - AI has caused my young friend to cook food to fail cooking properly.
+  - For legal, it needs human legal expert, tha knows the real law, and not some AI imagined hallucinated law cases.
+- Robot humans send PR (pull request) code that is AI generated, has false info, and does not have any fix, they do not understand code.
+  - Please read the actual code many times, and try to understand what it does, use AI to explain code, and only do minimal change to do actual fix, and test it works, before you send PR.
+- Robot humans can get to job interview, but can not pass job interview, because they can not speak clear English, where it is spoken slowly and clearly enough so that it is easy to understand, using non-technical words.
+- Same for other languages you know, learn to speak clearly and slowly enough, using non-technical words of that language.
+- This is because when talking with someone, I can not slow down your talk, like I can slow down listening recorded YouTube video
+  - Too fast talking people
+    - https://www.youtube.com/@gamefromscratch
+    - https://www.youtube.com/@rossmanngroup
+  - Clearly speaking people, talking slowly enough, easy to understand
+    - DHH https://en.wikipedia.org/wiki/David_Heinemeier_Hansson
+    - https://www.youtube.com/watch?v=mTa2d3OLXhg
+- Use only family friendly words.
+- Do not use any bad words that are NSFW (not safe for work).
+- I can not do talking for you, you need to first to learn to talk clearly and slowly enough.
+
 ## We accidentally solved robotics by watching 1M hours of YouTube
 
-- https://ksagar.bearblog.dev/vjepa/)
+- https://ksagar.bearblog.dev/vjepa/
+- Hhow we accidentally solved robotics by watching 1 million hours of YouTube
+- _29 Jun, 2025_
 
-how we accidentally solved robotics by watching 1 million hours of YouTube
-==========================================================================
+#### The existential crisis we all share
 
-_29 Jun, 2025_
+_Imagine_ this: you've just spent $640 billion training the chonkiest language model known to humanity (lol) and decide to call it "Behemoth". it can annoy you on whatsapp, try to solve calculus, and argue with you about anything with a sophistication of a philosophy PhD.
 
-* * *
+But ask it to grab a coffee mug from your kitchen counter? ngmi
 
-the existential crisis we all share
------------------------------------
+Turns out scaling LLMs forever still leaves robots as clueless. internet-scale language misses the fundamental physics of _stuff actually moving around in 3D space_. and no amount of "think step by step" or COT prompting helps to teach your chatterbox where the trash is in the kitchen
 
-_imagine_ this: you've just spent $640 billion training the chonkiest language model known to humanity (lol) and decide to call it "Behemoth". it can annoy you on whatsapp, try to solve calculus, and argue with you about anything with a sophistication of a philosophy PhD.
+Nut if i told you that the solution was hiding in plain sight? what if the secret sauce wasn't more tokens, but more... _videos_?
 
-but ask it to grab a coffee mug from your kitchen counter? ngmi
+#### The "why didn't we think of this sooner" moment
 
-turns out scaling LLMs forever still leaves robots as clueless. internet-scale language misses the fundamental physics of _stuff actually moving around in 3D space_. and no amount of "think step by step" or COT prompting helps to teach your chatterbox where the trash is in the kitchen
+Here's the thing everyone forgot while we were busy making ai agents book flight tickets: **robots need to understand physics, not language**.
 
-but if i told you that the solution was hiding in plain sight? what if the secret sauce wasn't more tokens, but more... _videos_?
+So enter V-JEPA 2, which basically said "hey, what if we fed a neural network 1 million hours of youtube and taught it to predict what happens next?" except instead of predicting the next word, it predicts the next _moment in reality_.
 
-* * *
+This is "deploy a robot in a completely new lab and watch it successfully pick up objects it's never seen before" level of real.
 
-the "why didn't we think of this sooner" moment
------------------------------------------------
+#### The beauty under the hood
 
-here's the thing everyone forgot while we were busy making ai agents book flight tickets: **robots need to understand physics, not language**.
+The core insight: **predict in representation space, not pixels**
 
-so enter V-JEPA 2, which basically said "hey, what if we fed a neural network 1 million hours of youtube and taught it to predict what happens next?" except instead of predicting the next word, it predicts the next _moment in reality_.
+Remember when everyone was obsessed with making AI generate pretty pictures? well, V-JEPA 2 said "screw _noise_" and decided to predict in _latent space_ instead (i know this word is thrown around alot but bear with me)
 
-this is "deploy a robot in a completely new lab and watch it successfully pick up objects it's never seen before" level of real.
+Why? because trying to predict every pixel is like trying to predict every blade of grass in a field when what you really care about is whether the ball is going in the goal.
 
-* * *
-
-the beauty under the hood
--------------------------
-
-### the core insight: **predict in representation space, not pixels**
-
-remember when everyone was obsessed with making AI generate pretty pictures? well, V-JEPA 2 said "screw _noise_" and decided to predict in _latent space_ instead (i know this word is thrown around alot but bear with me)
-
-why? because trying to predict every pixel is like trying to predict every blade of grass in a field when what you really care about is whether the ball is going in the goal.
-
-the magic happens in three parts:
+The magic happens in three parts:
 
 1.  **the encoder**: a ViT-g with 1 billion parameters that looks at video and goes "ah yes, i understand the essence of this physical situation"
     
@@ -52,45 +65,40 @@ the magic happens in three parts:
     
 3.  **3D-RoPE**: because regular position embeddings are for 2D peasants
     
+#### The masking strategy
 
-### the masking strategy
+Instead of showing the model everything, V-JEPA 2 randomly masks out chunks of video (called "tubelets" - yes, that's the technical term). the model then has to predict what's happening in those missing pieces.
 
-instead of showing the model everything, V-JEPA 2 randomly masks out chunks of video (called "tubelets" - yes, that's the technical term). the model then has to predict what's happening in those missing pieces.
-
-* * *
-
-### data scaling: from "some videos" to "all the videos"
+#### Data scaling: from "some videos" to "all the videos"
 
 *   **before**: 2 million videos (cute)
 *   **after**: 22 million videos + 1 million images (now we're talking)
 
 they basically hoovered up everything: something-something v2, kinetics, howto100m, and a billion youtube videos
 
-### model scaling: bigger is better (sometimes)
+### Model scaling: bigger is better (sometimes)
 
 they scaled from 300M to 1B parameters because apparently size does matter. the ViT-g encoder is basically the endgame of vision transformers.
 
-### progressive resolution training: the "boiling frog" approach
+### Progressive resolution training: the "boiling frog" approach
 
-here's the clever bit: instead of immediately training on massive high-res videos (which would require selling a kidney to afford the compute), they started small and gradually cranked up the resolution during training.
+Here's the clever bit: instead of immediately training on massive high-res videos (which would require selling a kidney to afford the compute), they started small and gradually cranked up the resolution during training.
 
 (curriculum learning bros keep on winning)
 
 16 frames at 256² → 64 frames at 384²
--------------------------------------
 
-V-JEPA 2-AC: my favourite bit
------------------------------
+#### V-JEPA 2-AC: my favourite bit
 
-having a world model that understands physics is cool, but robots need to understand _actionable_ physics. like "if i move my arm this way, what happens to the world?" and the dynamics behind this action
+Having a world model that understands physics is cool, but robots need to understand _actionable_ physics. like "if i move my arm this way, what happens to the world?" and the dynamics behind this action.
 
-so they took the pretrained V-JEPA 2, froze it solid, and attached a 300M parameter transformer that learns to predict what happens when you actually _do_ stuff. (a model that can just do stuff, hell yeah)
+So they took the pretrained V-JEPA 2, froze it solid, and attached a 300M parameter transformer that learns to predict what happens when you actually _do_ stuff. (a model that can just do stuff, hell yeah)
 
-the training data? _just_ 62 hours of robot videos. not "successful robot videos" or "carefully curated robot videos." just raw footage of a franka arm doing franka arm things, successes and failures included. really interesting bit, alot of future work to do expirements with good data curation and win/lose ratio.
+The training data? _Just_ 62 hours of robot videos. not "successful robot videos" or "carefully curated robot videos." just raw footage of a franka arm doing franka arm things, successes and failures included. really interesting bit, alot of future work to do expirements with good data curation and win/lose ratio.
 
-### the magic of energy minimization
+### The magic of energy minimization
 
-when it's time to actually control a robot, V-JEPA 2-AC plays a game of "hot and cold":
+When it's time to actually control a robot, V-JEPA 2-AC plays a game of "hot and cold":
 
 1.  look at current state
 2.  look at goal state
@@ -99,13 +107,11 @@ when it's time to actually control a robot, V-JEPA 2-AC plays a game of "hot and
 5.  execute first action
 6.  repeat until done (or until something breaks)
 
-model predictive control on world model is one of the coolest things this paper has done
-
-* * *
+Model predictive control on world model is one of the coolest things this paper has done
 
 ### zero-shot generalization (aka the money shot)
 
-they took this model, trained entirely on one dataset, and deployed it on franka arms in completely different labs. different lighting, different objects, different everything.
+They took this model, trained entirely on one dataset, and deployed it on franka arms in completely different labs. different lighting, different objects, different everything.
 
 **success rates:**
 
@@ -118,8 +124,6 @@ compare this to baseline approaches that basically failed at everything except t
 ### the speed demon
 
 planning with V-JEPA 2-AC: **16 seconds per action** planning with diffusion models: **4 minutes per action**
-
-* * *
 
 ### for robotics folks: the obvious stuff
 
@@ -137,10 +141,7 @@ this is a video encoder that was pretrained _without any language supervision_ b
 
 the conventional wisdom of "you need language supervision to understand the world" just took a uppercut to the jaw.
 
-* * *
-
-limitations (aka the "not everything is sunshine and rainbows" section)
------------------------------------------------------------------------
+#### limitations (aka the "not everything is sunshine and rainbows" section)
 
 ### camera pose sensitivity
 
@@ -158,17 +159,12 @@ right now, you need to show the robot pictures of what you want it to do. want i
 
 future work: teaching it to understand "make me a sandwich" without needing a powerpoint presentation. i am working on this right now if you are interested to help, hmu
 
-* * *
 
-wild speculations about the future
-----------------------------------
+#### wild speculations about the future
 
-we might be looking at a future where world models rival pure-text models for real-world grounding. imagine a robot that understands physics as well as chatgpt understands language.
+We might be looking at a future where world models rival pure-text models for real-world grounding. imagine a robot that understands physics as well as chatgpt understands language.
 
-* * *
-
-tl;dr by claude
----------------
+#### tl;dr by claude
 
 property          v-jepa 2    diffusion    bc-policies
 ------------------------------------------------------
@@ -180,9 +176,9 @@ can make coffee    probably    uhh         kinda
 
 * * *
 
-ps - here is a cool visualization [twitter link](https://x.com/i/status/1936366600288166050) of PCA done over VJEPA
+Ps - here is a cool visualization [twitter link](https://x.com/i/status/1936366600288166050) of PCA done over VJEPA
 
-_if you are more interested make sure to check out the [paper](https://arxiv.org/abs/2506.09985), the [code](https://github.com/facebookresearch/vjepa2), or just watch your roomba bump into the same chair leg for the 47th time and contemplate how far we've come._
+_If you are more interested make sure to check out the [paper](https://arxiv.org/abs/2506.09985), the [code](https://github.com/facebookresearch/vjepa2), or just watch your roomba bump into the same chair leg for the 47th time and contemplate how far we've come._
 
 ## Ask HN: What cool skill or project interests you, but feels out of reach?
 
