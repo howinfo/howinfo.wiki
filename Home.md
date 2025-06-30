@@ -18,10 +18,10 @@ git clone https://github.com/howinfo/howinfo.github.io.git
 
 - [AI](AI)
 - [Accessibility](Accessibility)
-- [Amiga](Amiga)
 - [Awesome](Awesome)
 - [Backdoor](Backdoor)
 - [Design](Design)
+- [Forever](Forever)
 - [Qemu](Qemu)
 - [Health](Health)
 - [Linux](Linux)
