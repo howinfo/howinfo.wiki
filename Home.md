@@ -44,6 +44,7 @@ Software
 Hardware
 
 - [CPU](CPU) and GPU
+- [ARMvsRISCV](ARMvsRISCV)
 - [SBC](SBC) Single Board computers like Raspberry Pi
 - [Phone](Phone)
 - [Laptop](Laptop)
