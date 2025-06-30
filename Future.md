@@ -1,8 +1,4 @@
-## Future is already here
-
-Future of Design In Progress here https://github.com/wekan/wami/blob/main/docs/Design/Design.md
-
-[Design](Design)
+# Future is already here
 
 ## Hardware
 
@@ -17,14 +13,14 @@ Future of Design In Progress here https://github.com/wekan/wami/blob/main/docs/D
     - https://news.ycombinator.com/item?id=43046995
 - Right to [Repair](Repair), with replaceable parts and FOSS OS
 - Laptops with replaceable parts
-  - [FrameworkLaptop](FrameworkLaptop)
+  - [Laptop](Laptop)
 - SmartPhones with replaceable parts
-  - [Fairphone4](Fairphone4) Currently biggest amount of distros
-  - [Fairphone5](Fairphone5) Some Ubuntu Touch version already works
-  - [Brax3Phone](Brax3Phone)
+  - [Phone](Phone)
 
 ## Software
 
+- Future of Design In Progress here https://github.com/wekan/wami/blob/main/docs/Design/Design.md
+- [Design](Design)
 - Software also working offline, saving changes. When online, sync changes.
 - Web software working at all browsers: AmigaOS [IBrowse](https://www.ibrowse-dev.net), [Netsurf](https://www.netsurf-browser.org), Elinks, IE, Netscape etc. HTML4/CSS like http://aminet.net . Moving cards with checkbox select and move button. Javascript support optional where available, for drag drop etc. Examples. GIF images or text, so that it's visible at all browsers. Accessible HTML.
 - Offline AI, like from ollama.com , like explained about DeepSeek at Dave's Garage https://www.youtube.com/watch?v=r3TpcHebtxM
@@ -58,9 +54,49 @@ Future of Design In Progress here https://github.com/wekan/wami/blob/main/docs/D
 
 ## Automatic Updates, keeping systems secure
 
+Normie users
+
+- Linux Mint
+  - Automatic updates to .deb and FlatPak packages. Sometime I also was able to install Snap packages to Linux Mint. In that case, Linux Mint is the most worry free automatically updating OS.
+
+Developers
+
+- Newest Kubuntu or Ubuntu, has newest programming languages
 - When I release new Snap package, it is very soon updated automatically wordwide, keeping servers wordwide secure. It’s also possible to install Snap packages to [WSL](WSL).
-- Linux Mint has the benefit, that it can automatically update .deb and FlatPak packages. Sometime I also was able to install Snap packages to Linux Mint. In that case, Linux Mint is the most worry free automatically updating OS.
-- Other propietary OS (Windows, Mac, Android, iOS) requires [hundreds of clicks (steps In Finnish)](https://muistilappu.net/paivitukset-ja-tietoturva-lappari-ja-alykannykka.html) to update everything. Manually updating is so old fashioned, it’s not secure. Wishing for possibility to enable automatic updates for every OS.
+
+Old laptops and desktops
+
+- Linux Mint
+  - PC and Intel Mac hardware where it's not possible to install newest Win11 or macOS
+  - Change HDD to SSD to get 10x speed increase
+- Debian
+  - Chromebooks where is no newest ChromeOS possible to install https://github.com/xet7/chromebook
+  - Debian fits to internal 10 GB disk too, can run newest webbrowsers
+- Propietary OS is old fashioned, slow, corrupts files, loses ability to boot and print
+  - Propietary OS (Windows, macOS, Android, iOS) requires [hundreds of clicks (steps In Finnish)](https://muistilappu.net/paivitukset-ja-tietoturva-lappari-ja-alykannykka.html) to update everything.
+  - Manually updating is so old fashioned, it’s not secure. Wishing for possibility to enable automatic updates for every OS.
+  - Propietary OS is slow
+    - iOS 26 Beta very slow with new Liquid Design. When typing 4 number pin code to OP Mobiili banking app, it takes 50 seconds for numbers to appear at screen.
+    - Win11 many gigabytes of updates
+    - macOS spinning beachball. Linux Mint and Ubuntu Asahi much faster at same hardware.
+    - Windows games run much faster at Linux
+  - Propietary OS corrupts files
+    - Upgrading macOS did corrupted local MySQL database files at Intel Mac
+    - macOS corrupted BetterBird email files at Apple Silicon Mac M1 Air
+  - Often after updates propietary OS does not boot
+    - Happened many times when updating macOS at Apple Silicon Mac M1 Air
+  - Propietary OS has telemetry spyware universal backdoor
+    - Not possible to disable telemetry
+  - Propietary OS prevents running software
+    - Many clicks to make software run
+  - Propietary OS often loses ability to use printer to print to paper
+    - Happened many times at Intel Mac running macOS
+    - Happened many times to Windows computers at hospital at Finland
+  - Android prevents writing to some directories
+    - For example, I did buy Amiga Forever for Android, but it could not read Amiga ROM files from file locations there were, Android prevented it
+    - [Android](Android)
+  - Android and iOS often stops long running apps
+    - Using long running apps works fine at [Fairphone4](Fairphone4) smartphone that runs Ubuntu Touch or postmarketOS
 
 ## Cross-Platform OS for many CPU
 
