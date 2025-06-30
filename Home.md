@@ -13,3 +13,10 @@ git clone https://github.com/howinfo/howinfo.wiki.git
 ```
 git clone https://github.com/howinfo/howinfo.github.io.git
 ```
+
+## Most important pages, where are more links
+
+- [Backdoor](Backdoor)
+- [Phone](Phone)
+- [SundaySounds](SundaySounds)
+
