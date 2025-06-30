@@ -14,21 +14,33 @@ git clone https://github.com/howinfo/howinfo.wiki.git
 git clone https://github.com/howinfo/howinfo.github.io.git
 ```
 
-## Most important topics
+## Topics
+
+General
+
+- [Climate](Climate)
+- [Health](Health)
+
+Music
+
+- [SundaySounds](SundaySounds)
+
+Software
 
 - [3D](3D)
-- [AI](AI)
 - [Accessibility](Accessibility)
+- [AI](AI)
 - [Awesome](Awesome)
 - [Backdoor](Backdoor)
 - [Design](Design)
 - [Forever](Forever)
-- [OS](OS)
-- [Qemu](Qemu)
-- [Health](Health)
-- [Repair](Repair)
-- [Security](Security)
 - [Frameworks](Frameworks)
+- [OS](OS)
+- [Security](Security)
+- [Qemu](Qemu)
+
+Hardware
+
 - [Phone](Phone)
 - [Laptop](Laptop)
-- [SundaySounds](SundaySounds)
+- [Repair](Repair)
