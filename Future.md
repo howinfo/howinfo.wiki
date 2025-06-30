@@ -2,6 +2,8 @@
 
 Future of Design In Progress here https://github.com/wekan/wami/blob/main/docs/Design/Design.md
 
+[Design](Design)
+
 ## Hardware
 
 - Not unrepairable devices, that produce E-waste https://www.youtube.com/watch?v=JgDZF5Aiums
