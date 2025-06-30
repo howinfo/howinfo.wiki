@@ -72,13 +72,13 @@ Old laptops and desktops
 - Debian
   - Chromebooks where is no newest ChromeOS possible to install https://github.com/xet7/chromebook
   - Debian fits to internal 10 GB disk too, can run newest webbrowsers
-- Propietary OS is old fashioned, slow, corrupts files, loses ability to boot and print
+- Propietary OS is old fashioned, soon becomes outdated not receiving updates anymore, is slow, corrupts files, loses ability to boot and print
   - Propietary OS (Windows, macOS, Android, iOS) requires [hundreds of clicks (steps In Finnish)](https://muistilappu.net/paivitukset-ja-tietoturva-lappari-ja-alykannykka.html) to update everything. For old people, Linux is much easier and faster to use, because of automatic updates, it is too hard to do those hundreds of click to make updates at propietary OS. This is my own experience when teaching using computers to old people.,
   - Manually updating is so old fashioned, it’s not secure. Wishing for possibility to enable automatic updates for every OS.
   - Propietary OS is slow
     - iOS 26 Beta very slow with new Liquid Design. When typing 4 number pin code to OP Mobiili banking app, it takes 50 seconds for numbers to appear at screen.
-    - Win11 many gigabytes of updates
     - macOS spinning beachball. Linux Mint and Ubuntu Asahi much faster at same hardware.
+    - Win11 has many gigabytes of updates, too slow to install Win11 at local nerd club during 3 hours of club meeting time. Installing Linux Mint usually takes 30 minutes.
     - Windows games run much faster at Linux
   - Propietary OS corrupts files
     - Upgrading macOS did corrupted local MySQL database files at Intel Mac at work where I did IT support
