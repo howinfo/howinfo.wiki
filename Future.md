@@ -84,7 +84,7 @@ Old laptops and desktops
     - Upgrading macOS did corrupted local MySQL database files at Intel Mac at work where I did IT support
     - macOS corrupted my BetterBird email files at Apple Silicon Mac M1 Air
   - Often after updates propietary OS does not boot
-    - Happened many times to me when updating macOS at Apple Silicon Mac M1 Air
+    - Happened many times to me when updating macOS at Apple Silicon Mac M1 Air and updating Windows at PC laptop
   - Propietary OS has telemetry spyware universal backdoor
     - Not possible to disable telemetry
   - Propietary OS prevents running software
