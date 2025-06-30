@@ -73,7 +73,7 @@ Old laptops and desktops
   - Chromebooks where is no newest ChromeOS possible to install https://github.com/xet7/chromebook
   - Debian fits to internal 10 GB disk too, can run newest webbrowsers
 - Propietary OS is old fashioned, slow, corrupts files, loses ability to boot and print
-  - Propietary OS (Windows, macOS, Android, iOS) requires [hundreds of clicks (steps In Finnish)](https://muistilappu.net/paivitukset-ja-tietoturva-lappari-ja-alykannykka.html) to update everything.
+  - Propietary OS (Windows, macOS, Android, iOS) requires [hundreds of clicks (steps In Finnish)](https://muistilappu.net/paivitukset-ja-tietoturva-lappari-ja-alykannykka.html) to update everything. For old people, Linux is much easier and faster to use, because of automatic updates, it is too hard to do those hundreds of click to make updates at propietary OS. This is my own experience when teaching using computers to old people.,
   - Manually updating is so old fashioned, it’s not secure. Wishing for possibility to enable automatic updates for every OS.
   - Propietary OS is slow
     - iOS 26 Beta very slow with new Liquid Design. When typing 4 number pin code to OP Mobiili banking app, it takes 50 seconds for numbers to appear at screen.
@@ -81,16 +81,16 @@ Old laptops and desktops
     - macOS spinning beachball. Linux Mint and Ubuntu Asahi much faster at same hardware.
     - Windows games run much faster at Linux
   - Propietary OS corrupts files
-    - Upgrading macOS did corrupted local MySQL database files at Intel Mac
-    - macOS corrupted BetterBird email files at Apple Silicon Mac M1 Air
+    - Upgrading macOS did corrupted local MySQL database files at Intel Mac at work where I did IT support
+    - macOS corrupted my BetterBird email files at Apple Silicon Mac M1 Air
   - Often after updates propietary OS does not boot
-    - Happened many times when updating macOS at Apple Silicon Mac M1 Air
+    - Happened many times to me when updating macOS at Apple Silicon Mac M1 Air
   - Propietary OS has telemetry spyware universal backdoor
     - Not possible to disable telemetry
   - Propietary OS prevents running software
-    - Many clicks to allow software run. Some software not possible to run at all.
+    - Many clicks to allow software to run. Some software not possible to run at all. Happened to me many times.
   - Propietary OS often loses ability to use printer to print to paper
-    - Happened many times at Intel Mac running macOS
+    - Happened many times to my relative at Intel Mac running macOS
     - Happened many times to Windows computers at hospital at Finland
   - Android prevents writing to some directories
     - For example, I did buy Amiga Forever for Android, but it could not read Amiga ROM files from file locations there were, Android prevented it
