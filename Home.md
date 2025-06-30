@@ -41,6 +41,8 @@ Software
 
 Hardware
 
+- [CPU](CPU) and GPU
+- [SBC](SBC) Single Board computers like Raspberry Pi
 - [Phone](Phone)
 - [Laptop](Laptop)
 - [Repair](Repair)
