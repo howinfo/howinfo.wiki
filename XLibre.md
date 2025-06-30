@@ -2,7 +2,12 @@
 
 [Accessibility](Accessibility)
 
-## XLibre
+# Wayland
+
+- Newest Blender has HDR support for Wayland. Not for X11. Links at YouTube video description.
+  - https://www.youtube.com/watch?v=rwARreqTCF0
+
+# XLibre
 
 - https://github.com/metux
 - https://linuxiac.com/xlibre-xserver-project-plans-revival-of-x11/
