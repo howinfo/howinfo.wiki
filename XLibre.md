@@ -7,6 +7,7 @@
 - https://github.com/metux
 - https://linuxiac.com/xlibre-xserver-project-plans-revival-of-x11/
 - https://www.youtube.com/watch?v=rwTo6wvX768
+- KDE X11 Support Has A Very Long Life Left https://www.youtube.com/watch?v=g11x9V2L4zU
 - Are we XLibre yet? https://gist.github.com/probonopd/301319568a554abe7426c02eb5e19b5a
 - https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons
 - https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
