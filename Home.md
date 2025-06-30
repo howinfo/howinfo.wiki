@@ -30,6 +30,7 @@ Software
 - [3D](3D)
 - [Accessibility](Accessibility)
 - [AI](AI)
+- [ASCII](ASCII)
 - [Awesome](Awesome)
 - [Backdoor](Backdoor)
 - [Design](Design) UI Design
