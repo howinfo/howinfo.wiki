@@ -1,6 +1,6 @@
 ## Future is already here
 
-For some of us, partially. Going towards future described below.
+Future of Design In Progress here https://github.com/wekan/wami/blob/main/docs/Design/Design.md
 
 ## Hardware
 
