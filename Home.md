@@ -14,9 +14,14 @@ git clone https://github.com/howinfo/howinfo.wiki.git
 git clone https://github.com/howinfo/howinfo.github.io.git
 ```
 
-## Most important pages, where are more links
+## Most important pages, where are links to other wiki pages
 
+- [Amiga](Amiga)
+- [Awesome](Awesome)
 - [Backdoor](Backdoor)
+- [Security](Security)
+- [Frameworks](Frameworks)
 - [Phone](Phone)
+- [Laptop](Laptop)
 - [SundaySounds](SundaySounds)
 
