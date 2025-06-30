@@ -107,6 +107,10 @@ Old laptops and desktops
     - Linux Mint has MintUpdate, where it's possible to enable installing automatic updates. No propietary software has that feature. It is much easier for old people. Old people have rarely  learned how to do those hundreds of clicks to install all updates to propietary OS.
     - When installing Linux Mint, there is option to enable autologin. It requires many more steps, or is not at all possible, at propietary OS.
     - It is very easy get locked out of propietary OS, so after that propietary device can not be used at all.
+    - Do not believe humans, that can not think themselves or speak clearly, those are robot people.
+      - They copy paste questions to AI, and copy paste AI reply to me. **AI is not an authority**, it is combination of all false info from Internet. AI has no ability to decide. AI has caused my young friend to cook food to fail cooking properly. For legal, it needs human legal expert, tha knows the real law, and not some imagined law cases.
+      - They send PR (pull request, sending code) code that is AI generated, has false info, and does not have any fix, they do not understand code. Please read the actual code many times, and try to understand what it does, use AI to explain code, and only do minimal change to do actual fix, and test it works, before you send PR.
+      - They can get to job interview, but can not pass job interview, because they can not speak clear English, where it is spoken slowly and clearly enough so that it is easy to understand, using non-technical words. Same for other languages you know, learn to speak clearly and slowly enough, using non-technical words. This is because when talking with someone, I can not slow down your talk, like I can slow down listening recorded YouTube video. Use only family friendly words. Do not use any bad words that are NSFW (not safe for work). I can not do talking for you, you need to learn to talk yourself.
 
 ## Cross-Platform OS for many CPU
 
