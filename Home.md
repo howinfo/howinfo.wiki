@@ -38,6 +38,7 @@ Software
 - [Frameworks](Frameworks) Web Frameworks
 - [OS](OS) Operating Systems
 - [Security](Security)
+- [SelfHosting](SelfHosting)
 - [Qemu](Qemu)
 
 Hardware
