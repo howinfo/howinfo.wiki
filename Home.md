@@ -14,7 +14,7 @@ git clone https://github.com/howinfo/howinfo.wiki.git
 git clone https://github.com/howinfo/howinfo.github.io.git
 ```
 
-## Topics
+## Most important topics
 
 - [3D](3D)
 - [AI](AI)
