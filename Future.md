@@ -88,7 +88,7 @@ Old laptops and desktops
   - Propietary OS has telemetry spyware universal backdoor
     - Not possible to disable telemetry
   - Propietary OS prevents running software
-    - Many clicks to make software run
+    - Many clicks to allow software run. Some software not possible to run at all.
   - Propietary OS often loses ability to use printer to print to paper
     - Happened many times at Intel Mac running macOS
     - Happened many times to Windows computers at hospital at Finland
