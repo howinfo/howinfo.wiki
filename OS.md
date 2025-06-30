@@ -6,10 +6,19 @@
 
 - [BIOS](BIOS)
 
+## Amiga
+
+- [Amiga](Amiga)
+- [Forever](Forever)
+
 ## Apple
 
 - [Apple](Apple)
 - [iOS](iOS)
+
+## BSD
+
+- [BSD](BSD)
 
 ## Windows
 
