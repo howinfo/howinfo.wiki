@@ -98,6 +98,10 @@ Old laptops and desktops
   - Android and iOS often stops long running apps
     - Using long running apps works fine at [Fairphone4](Fairphone4) smartphone that runs [UbuntuTouch](UbuntuTouch) or postmarketOS. There are more Linux [Phone](Phone)s coming.
   - Many governments at [EU](EU) are changing from Windows/O365 to Linux/LibreOffice
+  - [Win11](Win11) is deleting old drivers, making hardware to not work anymore
+  - [Apple](Apple) is discontining macOS for Intel Mac
+  - [Android](Android) devices only get updates for about 2 years. Better to use repairable phone like [Fairphone4](Fairphone4) with Ubuntu Touch. There is possible to change parts and battery.
+  - [Apple](Apple) and some [Android](Android) devices age glued, no possible to change battery. For me, iPad battery swelled, showing internals of iPad, I had to send iPad to recycling.
 
 ## Cross-Platform OS for many CPU
 
