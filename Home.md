@@ -27,19 +27,19 @@ Music
 
 Software
 
+- [Future](Future) of Design development In Progress
+- [Forever](Forever) Weeks In Progress
+- [ASCII](ASCII)
+- [SelfHosting](SelfHosting)
 - [3D](3D)
 - [Accessibility](Accessibility)
 - [AI](AI)
-- [ASCII](ASCII)
 - [Awesome](Awesome)
 - [Coding](Coding)
 - [Backdoor](Backdoor)
-- [Design](Design) UI Design
-- [Forever](Forever) Weeks In Progress
 - [Frameworks](Frameworks) Web Frameworks
 - [OS](OS) Operating Systems
 - [Security](Security)
-- [SelfHosting](SelfHosting)
 - [Qemu](Qemu)
 - [XLibre](XLibre)
 
