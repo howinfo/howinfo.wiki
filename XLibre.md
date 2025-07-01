@@ -51,12 +51,7 @@ X11 is a vital piece of technology at the core of professional Unix-like worksta
 
 An incompatible alternative, Wayland, is being aggessively pushed by IBM = Red Hat = Gnome = Fedora = freedesktop.org. However, it is not ready to succeed X11 as it its governance model leads to never-ending discussions and prevents even the most essential functionality from existing. [Think twice before abandoning Xorg. Wayland breaks everything!](https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277)
 
-It is time that the open source community reclaims what was ours to begin with.
-This page lists distributions supporting XLibre so that you can make an informed choice. 
-
-**Please comment below in case something should be added/changed.**
-
-This page lists distributions supporting XLibre so that you can make an informed choice. 
+This page lists distributions supporting XLibre.
 
 ## Yes
 
