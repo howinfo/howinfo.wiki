@@ -72,8 +72,7 @@ This page lists distributions supporting XLibre so that you can make an informed
 
 | Distribution | XLibre Support | More |
 |-|-|-|
-|Alpine Linux|:exclamation: Not supportive | [PR 86092 closed](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) but developing another X11 server [Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland](https://github.com/kaniini/wayback) - [YouTube Wayback](https://www.youtube.com/watch?v=Hg3j1GapNyw) - [Lunduke Locals Alpine](https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons
-)|
+|Alpine Linux|:exclamation: Not supportive | [PR 86092 closed](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) but developing another X11 server [Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland](https://github.com/kaniini/wayback) - [YouTube Wayback](https://www.youtube.com/watch?v=Hg3j1GapNyw) - [Lunduke Locals Alpine](https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons)|
 |Chimera Linux|:exclamation: Not supportive | [Discussion](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF) - [Lunduke Locals](https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay) |
 |Fedora|:exclamation: Not supportive | [Discussion 156330](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330) - [X11 removal issue](https://pagure.io/fesco/issue/3408) - [Lunduke Locals](https://lunduke.locals.com/post/7032757/fedora-silences-support-for-xorg-fork-but-other-distros-voice-support)
 |Kubuntu|:exclamation: Removed X11 | [TheRegister](https://www.theregister.com/2025/06/24/mixed_news_for_x11/)|
