@@ -34,6 +34,10 @@
 - https://lunduke.locals.com/post/7051142/gnome-attacks-lunduke-xlibre-dev-in-anti-jewish-libelous-defamatory-way
 - https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
 - https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
+- https://linuxiac.com/the-curious-case-of-xlibre-xserver/
+- [XLibre: The Middle Finger to IBM That Could Save Linux](https://www.youtube.com/watch?v=rwTo6wvX768)
+- [Dedoimedo: Long live Xorg, I mean Xlibre!](https://www.dedoimedo.com/computers/xlibre.html)
+- https://github.com/orgs/X11Libre/discussions
 
 # Are we XLibre yet?
 
@@ -92,10 +96,3 @@ This page lists distributions supporting XLibre so that you can make an informed
 |OpenBSD|:question: Unclear | They have their own fork called [Xenocara](https://en.wikipedia.org/wiki/Xenocara)|
 |openSUSE|:question: Unclear | [Forum 185990](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) - [Forum 182102: Asked about official stance](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11) |
 |...|:question: Unclear|...|
-
-## References
-
-* https://linuxiac.com/the-curious-case-of-xlibre-xserver/
-* [XLibre: The Middle Finger to IBM That Could Save Linux](https://www.youtube.com/watch?v=rwTo6wvX768)
-* [Dedoimedo: Long live Xorg, I mean Xlibre!](https://www.dedoimedo.com/computers/xlibre.html)
-* https://github.com/orgs/X11Libre/discussions
