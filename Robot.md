@@ -1,18 +1,18 @@
 [Repair](Repair)
 
-## Do not believe humans that behave like a robot
+## Do not believe robot people
 
-- Do not believe robot humans, that can not think themselves or speak clearly
-- Real humans admit when they do not know, and know better the real limits of their knowledge.
-- Robot humans think they are right.
-- Robot humans copy paste questions to AI, and copy paste AI reply to me.
+- Do not believe robot people, that can not think themselves or speak clearly
+- Human people admit when they do not know, and know better the real limits of their knowledge.
+- Robot people think they are right.
+- Robot people copy paste questions to AI, and copy paste AI reply to me.
   - **AI is not an authority**, it is combination of all false info from Internet.
   - AI has no ability to decide.
   - AI has caused my young friend to cook food to fail cooking properly.
-  - For legal, it needs human legal expert, tha knows the real law, and not some AI imagined hallucinated law cases.
-- Robot humans send PR (pull request) code that is AI generated, has false info, and does not have any fix, they do not understand code.
+  - For legal, it needs human people legal expert, tha knows the real law, and not some AI imagined hallucinated law cases.
+- Robot people send PR (pull request) code that is AI generated, has false info, and does not have any fix, they do not understand code.
   - Please read the actual code many times, and try to understand what it does, use AI to explain code, and only do minimal change to do actual fix, and test it works, before you send PR.
-- Robot humans can get to job interview, but can not pass job interview, because they can not speak clear English, where it is spoken slowly and clearly enough so that it is easy to understand, using non-technical words.
+- Robot people can get to job interview, but can not pass job interview, because they can not speak clear English, where it is spoken slowly and clearly enough so that it is easy to understand, using non-technical words.
 - Same for other languages you know, learn to speak clearly and slowly enough, using non-technical words of that language.
 - This is because when talking with someone, I can not slow down your talk, like I can slow down listening recorded YouTube video
   - Too fast talking people
