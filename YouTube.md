@@ -1,6 +1,6 @@
-## YouTube yt-dlp not working 2025-06-22
+## Unhinged Rant About YouTube Getting Worse
 
-- https://github.com/yt-dlp/yt-dlp/issues/12482
+- https://www.youtube.com/watch?v=cmmf2x2muyA
 
 ## YouTube's new anti-adblock measures
 
