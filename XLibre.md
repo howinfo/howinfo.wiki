@@ -4,6 +4,11 @@
 
 # Wayland
 
+- Wayland Has A Problem With Primary Monitors
+  - https://www.youtube.com/watch?v=pLzxP4WFe5U
+  - https://gitlab.freedesktop.org/wayland/wayland-protocols/-/issues/179
+- Red Hat Says: Wayland is Perfect, It's Your Software That's Broken
+  - https://lunduke.locals.com/upost/7069683/red-hat-says-wayland-is-perfect-its-your-software-thats-broken
 - Newest Blender has HDR support for Wayland. Not for X11. Links at YouTube video description.
   - https://www.youtube.com/watch?v=rwARreqTCF0
   - https://lunduke.locals.com/post/7066792/blender-wayland-hdr-newest-blender-has-hdr-support-for-wayland-not-for-x11-links-at-youtube
