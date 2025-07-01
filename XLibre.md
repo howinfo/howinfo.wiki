@@ -69,9 +69,10 @@ This page lists distributions supporting XLibre so that you can make an informed
 
 ## No
 
-| Distribution | XLibre Support | Links |
-|-|-|-|
+| Distribution | XLibre Support | Links | Quote |
+|-|-|-|-|
 |Alpine Linux|:exclamation: Hostile|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092|
+|Chimera Linux|:exclamation: Hostile|https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay| "Any effort to put XLibre in Chimera will be rejected"
 |Fedora|:exclamation: Hostile|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330)|
 |Kubuntu|:exclamation: Removed X11|https://www.theregister.com/2025/06/24/mixed_news_for_x11/|
 |Ubuntu|:exclamation: Removed X11 (had no choice since Gnome removed X11)|https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538|
