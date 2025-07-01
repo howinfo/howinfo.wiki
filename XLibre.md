@@ -5,6 +5,7 @@
 # Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland
 
 - Wayback Is An Experimental X11 Compatibility Layer For X11 Desktops Using Wayland
+  - https://www.youtube.com/watch?v=Hg3j1GapNyw
   - https://github.com/kaniini/wayback
   - https://www.phoronix.com/news/Wayback-X11-Wayland
   - https://lunduke.locals.com/post/7066799/https-www-phoronix-com-news-wayback-x11-wayland-ariadne-conill-announced-the-wayback-project-this
@@ -71,7 +72,7 @@ This page lists distributions supporting XLibre so that you can make an informed
 
 | Distribution | XLibre Support | More |
 |-|-|-|
-|Alpine Linux|:exclamation: Not supportive | [PR 86092 closed](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) but developing another X11 server [Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland](https://github.com/kaniini/wayback) - [Lunduke Locals](https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons
+|Alpine Linux|:exclamation: Not supportive | [PR 86092 closed](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) but developing another X11 server [Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland](https://github.com/kaniini/wayback) - [YouTube Wayback](https://www.youtube.com/watch?v=Hg3j1GapNyw) - [Lunduke Locals Alpine](https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons
 )|
 |Chimera Linux|:exclamation: Not supportive | [Discussion](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF) - [Lunduke Locals](https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay) |
 |Fedora|:exclamation: Not supportive | [Discussion 156330](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330) - [X11 removal issue](https://pagure.io/fesco/issue/3408) - [Lunduke Locals](https://lunduke.locals.com/post/7032757/fedora-silences-support-for-xorg-fork-but-other-distros-voice-support)
