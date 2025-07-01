@@ -60,26 +60,26 @@ This page lists distributions supporting XLibre so that you can make an informed
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Arch Linux (AUR)|:white_check_mark: [Available](https://aur.archlinux.org/packages/xlibre-server-common)||
-|Artix Linux|:white_check_mark: [Supportive](https://artixlinux.org/download.php#testing)| Including Live ISOs |
-|Devuan|:white_check_mark: [Supportive](https://x.com/DevuanOrg/status/1935307141511794726)||
-|Gentoo|:white_check_mark: [Available](https://github.com/X11Libre/ports-gentoo)||
-|macOS|:white_check_mark: [Builds (XQuartz)](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc)||
-|OpenMandriva|:white_check_mark: [Supportive](https://github.com/OpenMandrivaAssociation/xlibre/tree/master)||
-|Vipnix Linux|:white_check_mark: Supportive | [LiveCD repo](https://github.com/vipnix/livecd) - [Download](https://vipnix.com.br/site/livecd-vipnix/)|
+|Arch Linux (AUR)|:white_check_mark: Available | [Repo](https://aur.archlinux.org/packages/xlibre-server-common)|
+|Artix Linux|:white_check_mark: Supportive | [Download testing ISO](https://artixlinux.org/download.php#testing) |
+|Devuan|:white_check_mark: Supportive | [X Tweet](https://x.com/DevuanOrg/status/1935307141511794726)||
+|Gentoo|:white_check_mark: Available | [Repo](https://github.com/X11Libre/ports-gentoo)||
+|macOS|:white_check_mark: Builds (XQuartz) | [Commit](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc)|
+|OpenMandriva|:white_check_mark: Supportive | [Repo](https://github.com/OpenMandrivaAssociation/xlibre/tree/master)||
+|Vipnix Linux|:white_check_mark: Supportive | [Repo](https://github.com/vipnix/livecd) - [Download](https://vipnix.com.br/site/livecd-vipnix/)|
 |...|:white_check_mark: Supportive|...|
 
 ## No
 
 | Distribution | XLibre Support | More |
 |-|-|-|
-|Alpine Linux|:exclamation: [Not supportive](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) | but developing another X11 server [Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland](https://github.com/kaniini/wayback)|
-|Chimera Linux|:exclamation: [Not supportive](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF) | [Lunduke]( https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay) |
-|Fedora|:exclamation: [Not supportive](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330) | [X11 removal](https://pagure.io/fesco/issue/3408)
-|Kubuntu|:exclamation: [Removed X11](https://www.theregister.com/2025/06/24/mixed_news_for_x11/)|
-|MidnightBSD|:exclamation: [Not supportive](https://x.com/midnightbsd/status/1939122911303909876)| "not gonna do it"
-|Ubuntu|:exclamation: [Removed X11](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538)| Had no choice since Gnome removed X11
-|Void Linux|:exclamation: [Not supportive](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667)||
+|Alpine Linux|:exclamation: Not supportive | [PR closed](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) but developing another X11 server [Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland](https://github.com/kaniini/wayback)|
+|Chimera Linux|:exclamation: Not supportive | [Discussion](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF) - [Lunduke](https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay) |
+|Fedora|:exclamation: Not supportive | [Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330) - [X11 removal issue](https://pagure.io/fesco/issue/3408)
+|Kubuntu|:exclamation: Removed X11 | [TheRegister](https://www.theregister.com/2025/06/24/mixed_news_for_x11/)|
+|MidnightBSD|:exclamation: Not supportive | [X Tweet](https://x.com/midnightbsd/status/1939122911303909876) - "not gonna do it"|
+|Ubuntu|:exclamation: Removed X11 | [Discourse](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) - Had no choice since Gnome removed X11 |
+|Void Linux|:exclamation: Not supportive | [Issue comment](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667)|
 |...|:exclamation: Not supportive|...|
 
 ## Unclear
@@ -87,12 +87,12 @@ This page lists distributions supporting XLibre so that you can make an informed
 | Distribution | XLibre Support | Links |
 |-|-|-|
 |Debian|:question: Unclear|...|
-|FreeBSD|:question: [Unclear](https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/) | [Porting in progress](https://github.com/b-aaz/xlibre-ports)|
-|helloSystem|:question: [Unclear](https://github.com/helloSystem/iso/issues/575) |
-|Linux Mint|:question: [Unclear](https://forums.linuxmint.com/viewtopic.php?t=448452) |"Let us wait and see how things will evolve" |
-|MX Linux|:question: [Unclear](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169) | "Topic Locked - out of control" |
-|OpenBSD|:question: Unclear|They have their own fork called [Xenocara](https://en.wikipedia.org/wiki/Xenocara)|
-|openSUSE|:question: [Unclear](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) | [Asked about official stance](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11)|
+|FreeBSD|:question: Unclear | [FreeBSD Forums](https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/) - [Porting in progress](https://github.com/b-aaz/xlibre-ports)|
+|helloSystem|:question: Unclear | [Issue 575](https://github.com/helloSystem/iso/issues/575) |
+|Linux Mint|:question: Unclear | [Forum 448452](https://forums.linuxmint.com/viewtopic.php?t=448452) |"Let us wait and see how things will evolve" |
+|MX Linux|:question: Unclear | [Forum 823169](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169) | "Topic Locked - out of control" |
+|OpenBSD|:question: Unclear | They have their own fork called [Xenocara](https://en.wikipedia.org/wiki/Xenocara)|
+|openSUSE|:question: Unclear | [Forum](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) - [Forum: Asked about official stance](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11) |
 |...|:question: Unclear|...|
 
 ## References
