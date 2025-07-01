@@ -29,7 +29,7 @@
   - https://www.youtube.com/watch?v=g11x9V2L4zU
   - https://pointieststick.com/2025/06/21/about-plasmas-x11-session/
   - https://blogs.gnome.org/alatiera/2025/06/23/x11-session-removal-faq/
-- Are we XLibre yet? https://gist.github.com/probonopd/301319568a554abe7426c02eb5e19b5a
+- https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay
 - https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons
 - https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
 - https://lunduke.locals.com/post/7032757/fedora-silences-support-for-xorg-fork-but-other-distros-voice-support
