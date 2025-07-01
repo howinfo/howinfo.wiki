@@ -51,9 +51,9 @@ X11 is a vital piece of technology at the core of professional Unix-like worksta
 
 An incompatible alternative, Wayland, is being aggessively pushed by IBM = Red Hat = Gnome = Fedora = freedesktop.org. However, it is not ready to succeed X11 as it its governance model leads to never-ending discussions and prevents even the most essential functionality from existing. [Think twice before abandoning Xorg. Wayland breaks everything!](https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277)
 
-This page lists distributions supporting XLibre.
+## Distros supporting XLibre
 
-## Yes
+### Yes
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
@@ -66,7 +66,7 @@ This page lists distributions supporting XLibre.
 |Vipnix Linux|:white_check_mark: Supportive | [Repo](https://github.com/vipnix/livecd) - [Download](https://vipnix.com.br/site/livecd-vipnix/)|
 |...|:white_check_mark: Supportive|...|
 
-## No
+### No
 
 | Distribution | XLibre Support | More |
 |-|-|-|
@@ -79,7 +79,7 @@ This page lists distributions supporting XLibre.
 |Void Linux|:exclamation: Not supportive | [Issue 55923 comment](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667)|
 |...|:exclamation: Not supportive|...|
 
-## Unclear
+### Unclear
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
