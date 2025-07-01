@@ -3,8 +3,8 @@
 ## Do not believe robot people
 
 - Do not believe robot people, that can not think themselves or speak clearly
-- Human people admit when they do not know, and know better the real limits of their knowledge.
-- Robot people think they are right.
+- Robot people think AI is always right.
+- Human people admit they can be wrong, say when they do not know, and admit there is limits to their knowledge.
 - Robot people copy paste questions to AI, and copy paste AI reply to me.
   - **AI is not an authority**, it is combination of all false info from Internet.
   - AI has no ability to decide.
