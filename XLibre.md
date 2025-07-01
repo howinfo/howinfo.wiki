@@ -57,25 +57,25 @@ This page lists distributions supporting XLibre so that you can make an informed
 
 ## Yes
 
-| Distribution | XLibre Support | Links |
+| Distribution | XLibre Support | Quote |
 |-|-|-|
-|Arch Linux (AUR)|:white_check_mark: Available|https://aur.archlinux.org/packages/xlibre-server-common|
-|Artix Linux|:white_check_mark: Supportive|https://artixlinux.org/download.php#testing|
-|Devuan|:white_check_mark: Supportive|https://x.com/DevuanOrg/status/1935307141511794726|
-|Gentoo|:white_check_mark: Available|https://github.com/X11Libre/ports-gentoo|
-|OpenMandriva|:white_check_mark: Supportive|https://github.com/OpenMandrivaAssociation/xlibre/tree/master|
-|Vipnix Linux|:white_check_mark: Supportive|https://github.com/vipnix/livecd|
+|[Arch Linux (AUR)](https://aur.archlinux.org/packages/xlibre-server-common)|:white_check_mark: Available||
+|[Artix Linux](https://artixlinux.org/download.php#testing)|:white_check_mark: Supportive||
+|[Devuan](https://x.com/DevuanOrg/status/1935307141511794726)|:white_check_mark: Supportive||
+|[Gentoo](https://github.com/X11Libre/ports-gentoo)|:white_check_mark: Available||
+|[OpenMandriva](https://github.com/OpenMandrivaAssociation/xlibre/tree/master)|:white_check_mark: Supportive||
+|[Vipnix Linux](https://github.com/vipnix/livecd)|:white_check_mark: Supportive||
 |...|:white_check_mark: Supportive|...|
 
 ## No
 
-| Distribution | XLibre Support | Links | Quote |
+| Distribution | XLibre Support | Quote |
 |-|-|-|-|
-|Alpine Linux|:exclamation: Hostile|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092|
-|Chimera Linux|:exclamation: Hostile|https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay| "Any effort to put XLibre in Chimera will be rejected"
-|Fedora|:exclamation: Hostile|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330)|
-|Kubuntu|:exclamation: Removed X11|https://www.theregister.com/2025/06/24/mixed_news_for_x11/|
-|Ubuntu|:exclamation: Removed X11 (had no choice since Gnome removed X11)|https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538|
+|[Alpine Linux](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092)|:exclamation: Hostile||
+|[Chimera Linux](https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay)|:exclamation: Hostile| "Any effort to put XLibre in Chimera will be rejected"
+|[Fedora](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330)|:exclamation: Hostile||
+|[Kubuntu](https://www.theregister.com/2025/06/24/mixed_news_for_x11/)|:exclamation: Removed X11||
+|[Ubuntu](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538)|:exclamation: Removed X11 (had no choice since Gnome removed X11)||
 |...|:exclamation: Hostile|...|
 
 ## Unclear
@@ -83,7 +83,7 @@ This page lists distributions supporting XLibre so that you can make an informed
 | Distribution | XLibre Support | Links |
 |-|-|-|
 |Debian|:question: Unclear|...|
-|FreeBSD|:question: Unclear|https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/ Porting in progress: https://github.com/b-aaz/xlibre-ports|
+|[FreeBSD](https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/)|:question: Unclear| Porting in progress: https://github.com/b-aaz/xlibre-ports|
 |Linux Mint|:question: Unclear|https://forums.linuxmint.com/viewtopic.php?t=448452 ("Let us wait and see how things will evolve")|
 |OpenBSD|:question: Unclear|They have their own fork called [Xenocara](https://en.wikipedia.org/wiki/Xenocara)|
 |OpenSUSE|:question: Unclear|https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990 https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11|
