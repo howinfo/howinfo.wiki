@@ -1,3 +1,8 @@
+## Microsoft Admitted Windows 11 Is Losing
+
+- https://www.youtube.com/watch?v=4OeZWfeCCw4
+- https://blogs.windows.com/windowsexperience/2025/06/24/stay-secure-with-windows-11-copilot-pcs-and-windows-365-before-support-ends-for-windows-10/
+
 ## Games run faster on SteamOS than Windows 11, Ars testing finds
 
 - https://arstechnica.com/gaming/2025/06/games-run-faster-on-steamos-than-windows-11-ars-testing-finds/
