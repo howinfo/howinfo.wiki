@@ -1,3 +1,8 @@
+## Next month, saved passwords will no longer be in Microsoft’s Authenticator app
+
+- https://www.cnet.com/tech/microsoft-will-delete-your-passwords-in-one-month-do-this-asap/
+- https://news.ycombinator.com/item?id=44426985
+
 ## EchoLeak – 0-Click AI Vulnerability Enabling Data Exfiltration from 365 Copilot
 
 - https://www.aim.security/lp/aim-labs-echoleak-blogpost
