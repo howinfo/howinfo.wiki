@@ -3,7 +3,64 @@
 ## Websites hosting major US climate reports taken down
 
 - https://apnews.com/article/climate-change-national-assessment-nasa-white-house-057cec699caef90832d8b10f21a6ffe8
+- https://howinfo.github.io/climate/2023-5th-national-climate-assessment.pdf
+- https://howinfo.github.io/climate/2014-national-climate-assessment.pdf
 - https://news.ycombinator.com/item?id=44448868
+
+By  [SETH BORENSTEIN](https://apnews.com/author/seth-borenstein)
+
+Updated 10:57 PM UTC+3, July 2, 2025
+
+WASHINGTON (AP) — Websites that displayed legally mandated U.S. national climate assessments seem to have disappeared, making it harder for state and local governments and the public to learn what to expect in their backyards from a warming world.
+
+Scientists said the [peer-reviewed authoritative reports](https://apnews.com/article/climate-change-future-warming-disasters-america-a419265bb733adcb7c62b4111028aa0c) save money and lives. Websites for the national assessments and the U.S. Global Change Research Program were down Monday and Tuesday with no links, notes or referrals elsewhere. The White House, which was responsible for the assessments, said the information will be housed within NASA to comply with the law, but gave no further details.
+
+Searches for the assessments on NASA websites did not turn them up. NASA did not respond to requests for information. The National Oceanic and Atmospheric Administration, which coordinated the information in the assessments, did not respond to repeated inquiries.
+
+The Rockport Power Plant operates near a group of mobile homes April 11, 2025, in Rockport, Ind. (AP Photo/Joshua A. Bickel, File)
+
+“It’s critical for decision makers across the country to know what the science in the National Climate Assessment is. That is the most reliable and well-reviewed source of information about climate that exists for the United States,” said University of Arizona climate scientist Kathy Jacobs, who coordinated the 2014 version of the report.
+
+“It’s a sad day for the United States if it is true that the National Climate Assessment is no longer available,” Jacobs said. “This is evidence of serious tampering with the facts and with people’s access to information, and it actually may increase the risk of people being harmed by climate-related impacts.”
+
+Harvard climate scientist John Holdren, who was President Obama’s science advisor and whose office directed the assessments, said after the 2014 edition he visited governors, mayors and other local officials who told him how useful the 841-page report was. It helped them decide whether to raise roads, build seawalls and even move hospital generators from basements to roofs, he said.
+
+“This is a government resource paid for by the taxpayer to provide the information that really is the primary source of information for any city, state or federal agency who’s trying to prepare for the impacts of a changing climate,” said Texas Tech climate scientist Katharine Hayhoe, who has been a volunteer author for several editions of the report.
+
+Copies of past reports are still squirreled away in [NOAA’s library](https://repository.library.noaa.gov/). NASA’s [open science data repository](https://www.nasa.gov/osdr/) includes dead links to the assessment site.
+
+The most recent report, issued in 2023, included an interactive atlas that zoomed down to the county level. It found that climate change is affecting people’s security, health and livelihoods in every corner of the country in different ways, with minority and Native American communities often [disproportionately at risk](https://apnews.com/article/heat-wave-low-income-race-death-air-conditioning-f897e336d6d99ee2a53024f42ad7b8b5).
+
+The [1990 Global Change Research Act](https://www.congress.gov/bill/101st-congress/senate-bill/169) requires a national climate assessment every four years and directs the president to establish an interagency United States Global Change Research Program. In the spring, the Trump administration told the volunteer authors of the next climate assessment that their services weren’t needed and ended the contract with the private firm that helps coordinate the website and report.
+
+Additionally, NOAA’s main climate.gov website was recently forwarded to a different NOAA website. Social media and blogs at NOAA and NASA about climate impacts for the general public were cut or eliminated.
+
+“It’s part of a horrifying big picture,” Holdren said. “It’s just an appalling whole demolition of science infrastructure.”
+
+The national assessments are more useful than international climate reports put out by the United Nations every seven or so years because they are more localized and more detailed, Hayhoe and Jacobs said.
+
+The national reports are not only peer reviewed by other scientists, but examined for accuracy by the National Academy of Sciences, federal agencies, the staff and the public.
+
+Hiding the reports would be censoring science, Jacobs said.
+
+And it’s dangerous for the country, Hayhoe said, comparing it to steering a car on a curving road by only looking through the rearview mirror: “And now, more than ever, we need to be looking ahead to do everything it takes to make it around that curve safely. It’s like our windshield’s being painted over.”
+
+This story was first published on July 1, 2025. It was updated on July 2, 2025 to make clear that the entire websites went dark, not just that the reports were removed from the sites.
+
+Associated Press writer Will Weissert contributed to this report.
+
+The Associated Press’ climate and environmental coverage receives financial support from multiple private foundations. AP is solely responsible for all content. Find AP’s [standards](https://www.ap.org/about/standards-for-working-with-outside-groups/) for working with philanthropies, a list of supporters and funded coverage areas at [AP.org](https://www.ap.org/discover/Supporting-AP).
+
+[SETH BORENSTEIN](https://apnews.com/author/seth-borenstein)
+SETH BORENSTEIN
+Borenstein is an Associated Press science writer, covering climate change, disasters, physics and other science topics. He is based in Washington, D.C.
+[twitter](https://twitter.com/borenbears) 
+[mailto](mailto:sborenstein@ap.org)
+
+The Associated Press is an independent global news organization dedicated to factual reporting. Founded in 1846, AP today remains the most trusted source of fast, accurate, unbiased news in all formats and the essential provider of the technology and services vital to the news business. More than half the world’s population sees AP journalism every day.
+
+The Associated Press
+[ap.org ](https://www.ap.org/)
 
 ## Weaponized AI chatbot floods Canadian city councils with climate misinformation
 
