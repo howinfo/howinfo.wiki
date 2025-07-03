@@ -3,7 +3,7 @@
 ## Software Is Changing (Again)
 
 - https://www.youtube.com/watch?v=vDWaKVmqznQ
-- At 48min, comment from ThePrime, something like this: "I just can't trust AI generated code. If I want to code something real, I feel I need to hand code it myself. I just feel confused when there is too much AI generated code and I don't understand everything."
+- At 48min, comment from ThePrimeagen, something like this: "I just can't trust AI generated code. If I want to code something real, I feel I need to hand code it myself. I just feel confused when there is too much AI generated code and I don't understand everything."
 
 ## I deleted my second brain
 
