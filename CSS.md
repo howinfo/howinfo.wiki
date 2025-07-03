@@ -1,3 +1,10 @@
+[Design](Design)
+
+## Show HN: CSS generator for a high-def glass effect
+
+- https://glass3d.dev
+- https://news.ycombinator.com/item?id=44445238
+
 ## CSS like retro operating systems
 
 - https://github.com/nielssp/classic-stylesheets
