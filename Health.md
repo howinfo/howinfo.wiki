@@ -254,10 +254,14 @@
   - https://www.newyorker.com/books/book-currents/jennifer-doudna-on-the-brave-new-world-being-ushered-in-by-gene-editing
   - https://news.ycombinator.com/item?id=41890943
 
-## Guys Hacked AirPods to Give Their Grandmas Hearing Aids
+## Hearing
 
-- https://www.wired.com/story/apple-airpods-hearing-aid-hack/
-- https://news.ycombinator.com/item?id=42138476
+- Gene therapy restored hearing in deaf patients
+  - https://news.ki.se/gene-therapy-restored-hearing-in-deaf-patients
+  - https://news.ycombinator.com/item?id=44444626
+- Guys Hacked AirPods to Give Their Grandmas Hearing Aids
+  - https://www.wired.com/story/apple-airpods-hearing-aid-hack/
+  - https://news.ycombinator.com/item?id=42138476
 
 ## Heart
 
