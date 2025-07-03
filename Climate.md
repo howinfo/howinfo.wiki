@@ -3,8 +3,8 @@
 ## Websites hosting major US climate reports taken down
 
 - https://apnews.com/article/climate-change-national-assessment-nasa-white-house-057cec699caef90832d8b10f21a6ffe8
-- https://howinfo.github.io/climate/2023-5th-national-climate-assessment.pdf
-- https://howinfo.github.io/climate/2014-national-climate-assessment.pdf
+- https://github.com/howinfo/howinfo/releases/download/0.1/2023-5th-national-climate-assessment.pdf
+- https://github.com/howinfo/howinfo/releases/download/0.1/2014-national-climate-assessment.pdf
 - https://news.ycombinator.com/item?id=44448868
 
 By  [SETH BORENSTEIN](https://apnews.com/author/seth-borenstein)
