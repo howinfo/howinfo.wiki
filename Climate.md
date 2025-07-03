@@ -1,5 +1,10 @@
 [Weather](Weather)
 
+## Websites hosting major US climate reports taken down
+
+- https://apnews.com/article/climate-change-national-assessment-nasa-white-house-057cec699caef90832d8b10f21a6ffe8
+- https://news.ycombinator.com/item?id=44448868
+
 ## Weaponized AI chatbot floods Canadian city councils with climate misinformation
 
 - https://www.desmog.com/2025/05/28/a-weaponized-ai-chatbot-is-flooding-canadian-city-councils-with-climate-misinformation/
