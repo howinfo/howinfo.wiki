@@ -1,5 +1,10 @@
 [Architecture](Architecture)
 
+## Software Is Changing (Again)
+
+- https://www.youtube.com/watch?v=vDWaKVmqznQ
+- At 48min, comment from ThePrime, something like this: "I just can't trust AI generated code. If I want to code something real, I feel I need to hand code it myself."
+
 ## I deleted my second brain
 
 - https://www.joanwestenberg.com/p/i-deleted-my-second-brain
