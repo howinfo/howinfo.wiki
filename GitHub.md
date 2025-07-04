@@ -1,3 +1,8 @@
+## I scanned all of GitHub's "oops commits" for leaked secrets
+
+- https://trufflesecurity.com/blog/guest-post-how-i-scanned-all-of-github-s-oops-commits-for-leaked-secrets
+- https://news.ycombinator.com/item?id=44452317
+
 ## GitHub CEO: manual coding remains key despite AI boom
 
 - https://www.techinasia.com/news/github-ceo-manual-coding-remains-key-despite-ai-boom
