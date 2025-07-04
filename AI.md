@@ -81,6 +81,9 @@
 
 ## Pricing wars
 
+- Spending Too Much Money on a Coding Agent
+  - https://allenpike.com/2025/coding-agents
+  - https://news.ycombinator.com/item?id=44433218
 - The End of Moore's Law for AI? Gemini Flash Offers a Warning
   - https://sutro.sh/blog/the-end-of-moore-s-law-for-ai-gemini-flash-offers-a-warning
   - https://news.ycombinator.com/item?id=44457371
