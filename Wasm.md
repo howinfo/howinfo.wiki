@@ -2,6 +2,11 @@
 
 [Elixir](Elixir)
 
+## WebAssembly Troubles part 4: Microwasm (2019)
+
+- http://troubles.md/microwasm/
+- https://news.ycombinator.com/item?id=44411445
+
 ## Why I Use WebAssembly
 
 - https://nasso.dev/blog/why-i-use-wasm
