@@ -241,6 +241,13 @@
 
 ## SQLite
 
+- The first alpha of Turso: The next evolution of SQLite
+  - https://turso.tech/blog/turso-the-next-evolution-of-sqlite
+  - https://news.ycombinator.com/item?id=44443342
+  - https://news.ycombinator.com/item?id=44433997
+- Pbf2sqlite: Reading OpenStreetMap into a SQLite Database
+  - https://github.com/osmzoso/pbf2sqlite
+  - https://news.ycombinator.com/item?id=44432058
 - Retrieval Augmented Generation Based on SQLite
   - https://github.com/ggozad/haiku.rag
   - https://news.ycombinator.com/item?id=44364216
