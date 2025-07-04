@@ -1,3 +1,9 @@
+[MangoPi](MangoPi)
+
+[LicheePi4A](LicheePi4A)
+
+[LicheeConsole4A](LicheeConsole4A)
+
 ## Ubuntu 25.10 will not work at older RISC-V devices
 
 - Ubuntu 25.10 Raises RISC-V Profile Requirements
