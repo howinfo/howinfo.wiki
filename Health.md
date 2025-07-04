@@ -10,6 +10,11 @@
   - https://www.wired.com/story/apple-airpods-hearing-aid-hack/
   - https://news.ycombinator.com/item?id=42138476
 
+## Vitamin C Boosts Epidermal Growth via DNA Demethylation
+
+- https://www.jidonline.org/article/S0022-202X(25)00416-6/fulltext
+- https://news.ycombinator.com/item?id=44448462
+
 ## Mysterious life form found on ship that docked in Cleveland
 
 - https://www.cleveland.com/news/2025/07/mysterious-life-form-found-on-ship-that-docked-in-cleveland.html
