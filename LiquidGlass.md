@@ -1,3 +1,13 @@
+## Show HN: CSS generator for a high-def glass effect like LiquidGlass
+
+- https://glass3d.dev
+- https://news.ycombinator.com/item?id=44445238
+
+## More assorted notes on Liquid Glass
+
+- https://morrick.me/archives/10068
+- https://news.ycombinator.com/item?id=44441279
+
 ## Transparent Ambition
 
 - https://take.surf/2025/06/19/transparent-ambition
