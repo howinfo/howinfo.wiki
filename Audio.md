@@ -1,5 +1,12 @@
 [Archive](Archive)
 
+[Health](Healt)
+
+## A proof-of-concept neural brain implant providing speech
+
+- https://arstechnica.com/science/2025/06/a-neural-brain-implant-provides-near-instantaneous-speech/
+- https://news.ycombinator.com/item?id=44412488
+
 ## Serenading Cells with Audible Sound Alters Gene Activity
 
 - https://www.scientificamerican.com/article/cells-can-hear-sounds-and-respond-genetically/
