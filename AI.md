@@ -203,11 +203,6 @@
   - https://www.octomind.dev/blog/cursor-vs-octomind
   - https://news.ycombinator.com/item?id=44158871
 
-## The Trackers and SDKs in ChatGPT, Claude, Grok and Perplexity
-
-- https://jamesoclaire.com/2025/05/31/the-trackers-and-sdks-in-chatgpt-claude-grok-and-perplexity/
-- https://news.ycombinator.com/item?id=44142839
-
 ## Context
 
 - Importance of context management in AI NPCs
@@ -218,6 +213,21 @@
 
 ## Claude
 
+- AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms
+  - https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
+  - https://news.ycombinator.com/item?id=43985489
+- I verified DeepMind's AlphaEvolve matrix multiplication breakthrough with Claude
+  - https://github.com/PhialsBasement/AlphaEvolve-MatrixMul-Verification
+  - https://news.ycombinator.com/item?id=44014661
+- Show HN: Onit – Source-available ChatGPT Desktop with local mode, Claude, Gemini
+  - https://github.com/synth-inc/onit
+  - https://news.ycombinator.com/item?id=42817438
+- The Trackers and SDKs in ChatGPT, Claude, Grok and Perplexity
+  - https://jamesoclaire.com/2025/05/31/the-trackers-and-sdks-in-chatgpt-claude-grok-and-perplexity/
+  - https://news.ycombinator.com/item?id=44142839
+- The Claude Code Divide: Those Who Know vs. Those Who Don't
+  - https://old.reddit.com/r/ClaudeAI/comments/1lquetd/the_claude_code_divide_those_who_know_vs_those/
+  - https://news.ycombinator.com/item?id=44458019
 - Build and Host AI-Powered Apps with Claude – No Deployment Needed
   - https://www.anthropic.com/news/claude-powered-artifacts
   - https://news.ycombinator.com/item?id=44379673
@@ -243,16 +253,6 @@
 
 - https://cacm.acm.org/news/the-collapse-of-gpt/
 - https://news.ycombinator.com/item?id=44010705
-
-## AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms
-
-- https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
-- https://news.ycombinator.com/item?id=43985489
-
-## I verified DeepMind's AlphaEvolve matrix multiplication breakthrough with Claude
-
-- https://github.com/PhialsBasement/AlphaEvolve-MatrixMul-Verification
-- https://news.ycombinator.com/item?id=44014661
 
 ## Windsurf SWE-1: Our First Frontier Models
 
@@ -443,11 +443,6 @@ Q: It never will be.
 
 - https://github.com/13point5/gemini-cursor
 - https://news.ycombinator.com/item?id=43012570
-
-## Show HN: Onit – Source-available ChatGPT Desktop with local mode, Claude, Gemini
-
-- https://github.com/synth-inc/onit
-- https://news.ycombinator.com/item?id=42817438
 
 ## AI Agents
 
