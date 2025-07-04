@@ -35,6 +35,9 @@
 
 ## Cons
 
+- I'm dialing back my LLM usage
+  - https://zed.dev/blog/dialing-back-my-llm-usage-with-alberto-fortin
+  - https://news.ycombinator.com/item?id=44443109
 - The NO FAKES act has changed, and it's worse
   - https://www.eff.org/deeplinks/2025/06/no-fakes-act-has-changed-and-its-so-much-worse
   - https://news.ycombinator.com/item?id=44363106
