@@ -1,3 +1,8 @@
+## Physicists start to pin down how stars forge heavy atoms
+
+- https://www.quantamagazine.org/physicists-start-to-pin-down-how-stars-forge-heavy-atoms-20250702/
+- https://news.ycombinator.com/item?id=44448954
+
 ## NASA's acting leadership planning new agency structure
 
 - https://spacenews.com/nasas-acting-leadership-planning-new-agency-structure/
