@@ -35,6 +35,9 @@
 
 ## Cons
 
+- Man says ChatGPT sparked a 'spiritual awakening'. Wife says threatens marriage
+  - https://www.cnn.com/2025/07/02/tech/chatgpt-ai-spirituality
+  - https://news.ycombinator.com/item?id=44452584
 - I'm dialing back my LLM usage
   - https://zed.dev/blog/dialing-back-my-llm-usage-with-alberto-fortin
   - https://news.ycombinator.com/item?id=44443109
