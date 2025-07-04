@@ -1,6 +1,6 @@
 [Database](Database)
 
-[AI]
+[AI](AI)
 
 [MCP](MCP)
 
