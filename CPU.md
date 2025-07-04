@@ -58,6 +58,10 @@
 
 ## AMD
 
+- AMD’s next-gen GPUs may have some PlayStation tech inside
+  - Sony's Mark Cerny Has Worked on "Big Chunks of RDNA 5" with AMD
+    - https://overclock3d.net/news/gpu-displays/sonys-mark-cerny-has-worked-on-big-chunks-of-rdna-5-with-amd/
+    - https://news.ycombinator.com/item?id=44445458
 - Intel versus AMD is currently an emotional decision for me
   - https://utcc.utoronto.ca/~cks/space/blog/tech/IntelVsAMDNowEmotional
   - https://news.ycombinator.com/item?id=44113127
