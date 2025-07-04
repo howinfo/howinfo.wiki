@@ -25,6 +25,11 @@
     - https://www.tomshardware.com/video-games/retro-gaming/commodore-acquired-for-a-low-seven-figure-price-new-acting-ceo-comes-from-the-retro-community
     - https://news.ycombinator.com/item?id=44417417
 
+## Doom Didn't Kill the Amiga (2024)
+
+- https://www.datagubbe.se/afb/
+- https://news.ycombinator.com/item?id=44455218
+
 ## Retro Collective: Can I Write an Amiga Game? Trying Blitz Basic in 2025
 
 - https://www.youtube.com/watch?v=DES1oyCOSYs
