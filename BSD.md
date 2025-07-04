@@ -22,6 +22,12 @@
 
 - https://github.com/DiscoverBSD/awesome-bsd
 
+## FreeBSD
+
+- Poudriere Inside FreeBSD VNET Jail
+  - https://vermaden.wordpress.com/2025/07/03/poudriere-inside-freebsd-vnet-jail/
+  - https://news.ycombinator.com/item?id=44450746
+
 ## A critical look at NetBSD’s installer
 
 - https://eerielinux.wordpress.com/2025/05/31/installing-bsd-in-2025-part-3-a-critical-look-at-netbsds-installer/
