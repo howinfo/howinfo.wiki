@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Chatbot Flow Editor – Visual tool for designing conversation flows
+
+- https://github.com/enumura1/chatbot-flow-editor
+- https://news.ycombinator.com/item?id=44411252
+
 ## Taming agentic engineering – Prompts are code, .json/.md files are state
 
 - https://mariozechner.at/posts/2025-06-02-prompts-are-code/
