@@ -26,6 +26,9 @@ As comparison, RasPi4 at image. At MangoPi from left to right:
 
 4) USB-C power suppy from my RasPi4.
 
+- https://mangopi.org
+- At MangoPi I use Armbian: https://www.armbian.com/mangopi-mq-pro/
+
 Armbian_22.08.0-trunk_Nezha_jammy_current_5.19.0_xfce_desktop.img from https://mangopi.cc/d1 works much better, XFCE menus are usable.
 
 info on the SOC -> https://linux-sunxi.org/D1
