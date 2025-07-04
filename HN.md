@@ -1,3 +1,8 @@
+## HN Slop: AI startup ideas generated from Hacker News
+
+- https://www.josh.ing/hn-slop
+- https://news.ycombinator.com/item?id=44434938
+
 ## Ask HN: What intelligent forums exist outside of HN?
 
 - https://news.ycombinator.com/item?id=43011037
