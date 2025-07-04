@@ -1,6 +1,8 @@
 [Design](Design)
 
-## Show HN: CSS generator for a high-def glass effect
+[LiquidGlass](LiquidGlass)
+
+## Show HN: CSS generator for a high-def glass effect like LiquidGlass
 
 - https://glass3d.dev
 - https://news.ycombinator.com/item?id=44445238
