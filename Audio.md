@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Kyutai 1.6B Streaming TTS
+
+- https://huggingface.co/kyutai/tts-1.6b-en_fr
+- https://news.ycombinator.com/item?id=44458858
+
 ## The Unbearable Anger of Broken Audio
 
 - https://arunraghavan.net/2025/06/the-unbearable-anger-of-broken-audio/
