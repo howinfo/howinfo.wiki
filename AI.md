@@ -143,6 +143,9 @@
 
 ## Jobs
 
+- CEOs Start Saying the Quiet Part Out Loud: AI Will Wipe Out Jobs
+  - https://www.wsj.com/tech/ai/ai-white-collar-job-loss-b9856259
+  - https://news.ycombinator.com/item?id=44451455
 - Show HN: Comparator - I built a free, open-source app to compare job offers
   - https://comparator-one.vercel.app
   - https://news.ycombinator.com/item?id=44361475
