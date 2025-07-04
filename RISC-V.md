@@ -1,3 +1,9 @@
+## Ubuntu 25.10 will not work at older RISC-V devices
+
+- Ubuntu 25.10 Raises RISC-V Profile Requirements
+  - https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
+  - https://news.ycombinator.com/item?id=44431828
+
 ## Open-Source RISC-V: Energy Efficiency of Superscalar, Out-of-Order Execution
 
 - https://arxiv.org/abs/2505.24363
