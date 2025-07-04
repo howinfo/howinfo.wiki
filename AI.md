@@ -81,6 +81,9 @@
 
 ## Pricing wars
 
+- The End of Moore's Law for AI? Gemini Flash Offers a Warning
+  - https://sutro.sh/blog/the-end-of-moore-s-law-for-ai-gemini-flash-offers-a-warning
+  - https://news.ycombinator.com/item?id=44457371
 - Gemini CLI
   - https://github.com/google-gemini/gemini-cli
   - https://www.youtube.com/watch?v=ftGPty-dQR8
