@@ -1,3 +1,8 @@
+## That XOR Trick (2020)
+
+- https://florian.github.io/xor-trick/
+- https://news.ycombinator.com/item?id=44425880
+
 ## Is mathematics mostly chaos or mostly order?
 
 - https://www.quantamagazine.org/is-mathematics-mostly-chaos-or-mostly-order-20250620/
