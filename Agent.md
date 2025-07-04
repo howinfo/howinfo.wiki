@@ -1,3 +1,8 @@
+## What to build instead of AI agents
+
+- https://decodingml.substack.com/p/stop-building-ai-agents
+- https://news.ycombinator.com/item?id=44450160
+
 ## Robin: A multi-agent system for automating scientific discovery
 
 - https://arxiv.org/abs/2505.13400
