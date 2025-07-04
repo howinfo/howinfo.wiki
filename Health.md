@@ -13,6 +13,11 @@
   - https://www.wired.com/story/apple-airpods-hearing-aid-hack/
   - https://news.ycombinator.com/item?id=42138476
 
+## Nightmares Linked to Faster Ageing and Premature Mortality
+
+- https://www.emjreviews.com/neurology/news/ean-2025-nightmares-linked-to-faster-ageing-and-premature-mortality/
+- https://news.ycombinator.com/item?id=44449958
+
 ## Vitamin C Boosts Epidermal Growth via DNA Demethylation
 
 - https://www.jidonline.org/article/S0022-202X(25)00416-6/fulltext
