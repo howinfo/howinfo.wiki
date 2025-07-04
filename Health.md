@@ -1,3 +1,20 @@
+## Hearing
+
+- Gene therapy restored hearing in deaf patients
+  - https://news.ki.se/gene-therapy-restored-hearing-in-deaf-patients
+  - https://news.ycombinator.com/item?id=44444626
+- Exploiting the IKKO Activebuds “AI powered” earbuds (2024)
+  - https://blog.mgdproductions.com/ikko-activebuds/
+  - https://news.ycombinator.com/item?id=44443919
+- Guys Hacked AirPods to Give Their Grandmas Hearing Aids
+  - https://www.wired.com/story/apple-airpods-hearing-aid-hack/
+  - https://news.ycombinator.com/item?id=42138476
+
+## Mysterious life form found on ship that docked in Cleveland
+
+- https://www.cleveland.com/news/2025/07/mysterious-life-form-found-on-ship-that-docked-in-cleveland.html
+- https://news.ycombinator.com/item?id=44457446
+
 ## E-cigarette
 
 - Elevated toxic element emissions from popular disposable e-cigarettes
@@ -253,18 +270,6 @@
 - Jennifer Doudna on the Brave New World Being Ushered in by Gene Editing
   - https://www.newyorker.com/books/book-currents/jennifer-doudna-on-the-brave-new-world-being-ushered-in-by-gene-editing
   - https://news.ycombinator.com/item?id=41890943
-
-## Hearing
-
-- Gene therapy restored hearing in deaf patients
-  - https://news.ki.se/gene-therapy-restored-hearing-in-deaf-patients
-  - https://news.ycombinator.com/item?id=44444626
-- Exploiting the IKKO Activebuds “AI powered” earbuds (2024)
-  - https://blog.mgdproductions.com/ikko-activebuds/
-  - https://news.ycombinator.com/item?id=44443919
-- Guys Hacked AirPods to Give Their Grandmas Hearing Aids
-  - https://www.wired.com/story/apple-airpods-hearing-aid-hack/
-  - https://news.ycombinator.com/item?id=42138476
 
 ## Heart
 
