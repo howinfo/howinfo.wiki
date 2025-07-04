@@ -431,6 +431,11 @@
 - https://addons.mozilla.org/en-US/firefox/addon/privacy-please/
 - https://chromewebstore.google.com/detail/privacy-please/pelceacokglomngpmedefbnlmmmpnlea
 
+## Fakespot shuts down today after 9 years of detecting fake product reviews
+
+- https://blog.truestar.pro/fakespot-shuts-down/
+- https://news.ycombinator.com/item?id=44437712
+
 ## Tor
 
 - For 9 Years Tor Ignored Princeton's Proof: BGP Attacks Can Unmask Millions of Users
