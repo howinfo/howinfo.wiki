@@ -23,8 +23,3 @@
 
 - https://ubuntu.com/download/risc-v
 - https://wiki.ubuntu.com/RISC-V
-
-## MangoPi
-
-- https://mangopi.org
-- At MangoPi I use Armbian: https://www.armbian.com/mangopi-mq-pro/
