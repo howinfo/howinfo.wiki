@@ -2,6 +2,11 @@
 
 [Weather](Weather)
 
+## Nano-engineered thermoelectrics enable scalable, compressor-free cooling
+
+- https://www.jhuapl.edu/news/news-releases/250521-apl-thermoelectrics-enable-compressor-free-cooling
+- https://news.ycombinator.com/item?id=44424087
+
 ## Websites hosting major US climate reports taken down
 
 - https://apnews.com/article/climate-change-national-assessment-nasa-white-house-057cec699caef90832d8b10f21a6ffe8
