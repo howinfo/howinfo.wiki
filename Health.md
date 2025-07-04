@@ -259,6 +259,9 @@
 - Gene therapy restored hearing in deaf patients
   - https://news.ki.se/gene-therapy-restored-hearing-in-deaf-patients
   - https://news.ycombinator.com/item?id=44444626
+- Exploiting the IKKO Activebuds “AI powered” earbuds (2024)
+  - https://blog.mgdproductions.com/ikko-activebuds/
+  - https://news.ycombinator.com/item?id=44443919
 - Guys Hacked AirPods to Give Their Grandmas Hearing Aids
   - https://www.wired.com/story/apple-airpods-hearing-aid-hack/
   - https://news.ycombinator.com/item?id=42138476
