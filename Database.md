@@ -192,6 +192,9 @@
 
 - FerretDB
   - https://github.com/wekan/ferretdb
+- Coming to PostgreSQL – on-disk database encryption
+  - https://www.theregister.com/2025/07/02/postgresql_ondisk_database_encryption/
+  - https://news.ycombinator.com/item?id=44457679
 - Show HN: PLJS – JavaScript for Postgres
   - https://github.com/plv8/pljs
   - https://github.com/plv8/pljs/blob/main/docs/BENCHMARKS.md
