@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Serenading Cells with Audible Sound Alters Gene Activity
+
+- https://www.scientificamerican.com/article/cells-can-hear-sounds-and-respond-genetically/
+- https://news.ycombinator.com/item?id=44421788
+
 ## Kyutai 1.6B Streaming TTS
 
 - https://huggingface.co/kyutai/tts-1.6b-en_fr
