@@ -1,3 +1,8 @@
+## Yurei – Open source social media researcher powered by Exa AI API and YouTube v3
+
+- https://github.com/KasPeR0990/yurei-app
+- https://news.ycombinator.com/item?id=44458986
+
 ## Unhinged Rant About YouTube Getting Worse
 
 - https://www.youtube.com/watch?v=cmmf2x2muyA
