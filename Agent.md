@@ -1,3 +1,8 @@
+## Taming agentic engineering – Prompts are code, .json/.md files are state
+
+- https://mariozechner.at/posts/2025-06-02-prompts-are-code/
+- https://news.ycombinator.com/item?id=44456347
+
 ## What to build instead of AI agents
 
 - https://decodingml.substack.com/p/stop-building-ai-agents
