@@ -1,4 +1,11 @@
-Also see: [Email](Email)
+[Email](Email)
+
+[Cache](Cache)
+
+## The Evolution of Caching Libraries in Go
+
+- https://maypok86.github.io/otter/blog/cache-evolution/
+- https://news.ycombinator.com/item?id=44414630
 
 ## 4-10x faster in-process pub/sub for Go
 
