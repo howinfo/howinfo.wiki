@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## The world of Voronoi diagrams (2021)
+
+- https://fbellelli.com/posts/2021-07-08-the-fascinating-world-of-voronoi-diagrams/
+- https://news.ycombinator.com/item?id=44451785
+
 ## FossFLOW: Make beautiful isometric infrastructure diagrams
 
 - https://github.com/stan-smith/FossFLOW
