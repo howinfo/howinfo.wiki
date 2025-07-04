@@ -6,7 +6,7 @@
 
 <img src="https://howinfo.github.io/MangoPi/mangopi.jpg" width="100%" alt="MangoPi" />
 
-MangoPi MQ-Pro (D1-H). Pink color. Size like Raspberry Zero. CPU is RISC-V (1 core only). 1 GB RAM. Using 32 GB microSD card, running Ubuntu 22.04.1 RISC-V for Allwinner Nezha preinstalled server image from https://cdimage.ubuntu.com/releases//22.04.1/release/ . Other info at https://mangopi.cc/d1 . Yes it's a little slow, but point is, it's my first computer that has RISC-V CPU, these have not been available before.
+MangoPi MQ-Pro (D1-H). Pink color. Size like Raspberry Zero. CPU is RISC-V (1 core only). 1 GB RAM. Using 32 GB microSD card, running Ubuntu 22.04.1 RISC-V for Allwinner Nezha preinstalled server image from https://cdimage.ubuntu.com/releases/24.04.1/release/ . Other info at https://mangopi.cc/d1 . Yes it's a little slow, but point is, it's my first computer that has RISC-V CPU, these have not been available before.
 
 Here is some other review about MangoPi:
 
