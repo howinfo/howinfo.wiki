@@ -4,6 +4,7 @@
 - [FreeDOS](FreeDOS)
 - [Ubuntu](#Ubuntu)
 - [Fedora](#Fedora)
+- [FreeBSD](#FreeBSD)
 - [NetBSD](#NetBSD)
 - [OpenBSD](#OpenBSD)
 - [Pacman](#Pacman)
