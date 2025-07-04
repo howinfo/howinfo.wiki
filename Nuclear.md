@@ -1,3 +1,8 @@
+## Feasibility study of a mission to Sedna – Nuclear propulsion and solar sailing
+
+- https://arxiv.org/abs/2506.17732
+- https://news.ycombinator.com/item?id=44434062
+
 ## Plutonium Mountain: The 17-year mission to guard remains of Soviet nuclear tests
 
 - https://www.belfercenter.org/publication/plutonium-mountain-inside-17-year-mission-secure-legacy-soviet-nuclear-testing
