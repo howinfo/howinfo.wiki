@@ -34,6 +34,9 @@
 
 ## Cons
 
+- AI note takers are flooding Zoom calls as workers opt to skip meetings
+  - https://www.washingtonpost.com/technology/2025/07/02/ai-note-takers-meetings-bots/
+  - https://news.ycombinator.com/item?id=44446916
 - Writing Code Was Never the Bottleneck
   - https://ordep.dev/posts/writing-code-was-never-the-bottleneck
   - https://news.ycombinator.com/item?id=44429789
