@@ -13,6 +13,9 @@
 
 - https://en.wikipedia.org/wiki/ASCII
 - https://www.goto80.com/ascii
+- ASCIIMoon: The moon's phase live in ASCII art
+  - https://asciimoon.com
+  - https://news.ycombinator.com/item?id=44432571
 
 ## ANSCII
 
