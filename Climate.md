@@ -2,6 +2,11 @@
 
 [Weather](Weather)
 
+## Effectiveness of trees in reducing temperature, outdoor heat exposure in Vegas
+
+- https://iopscience.iop.org/article/10.1088/2752-5295/ade17d
+- https://news.ycombinator.com/item?id=44437948
+
 ## Nano-engineered thermoelectrics enable scalable, compressor-free cooling
 
 - https://www.jhuapl.edu/news/news-releases/250521-apl-thermoelectrics-enable-compressor-free-cooling
