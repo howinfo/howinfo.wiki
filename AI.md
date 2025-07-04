@@ -1,13 +1,14 @@
-## The NO FAKES act has changed, and it's worse
-
-- https://www.eff.org/deeplinks/2025/06/no-fakes-act-has-changed-and-its-so-much-worse
-- https://news.ycombinator.com/item?id=44363106
-
 ## Local AI FOSS web interface
 
 - OpenWebUI
   - https://docs.openwebui.com
   - Mentioned at https://news.ycombinator.com/item?id=44106059
+
+## Huawei
+
+- Huawei releases an open weight model trained on Huawei Ascend GPUs
+  - https://arxiv.org/abs/2505.21411
+  - https://news.ycombinator.com/item?id=44441089
 
 ## Pros
 
@@ -34,6 +35,9 @@
 
 ## Cons
 
+- The NO FAKES act has changed, and it's worse
+  - https://www.eff.org/deeplinks/2025/06/no-fakes-act-has-changed-and-its-so-much-worse
+  - https://news.ycombinator.com/item?id=44363106
 - AI note takers are flooding Zoom calls as workers opt to skip meetings
   - https://www.washingtonpost.com/technology/2025/07/02/ai-note-takers-meetings-bots/
   - https://news.ycombinator.com/item?id=44446916
