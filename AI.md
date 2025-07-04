@@ -34,6 +34,9 @@
 
 ## Cons
 
+- Writing Code Was Never the Bottleneck
+  - https://ordep.dev/posts/writing-code-was-never-the-bottleneck
+  - https://news.ycombinator.com/item?id=44429789
 - The bitter lesson is coming for tokenization
   - https://lucalp.dev/bitter-lesson-tokenization-and-blt/
   - https://news.ycombinator.com/item?id=44366494
