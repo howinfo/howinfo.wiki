@@ -1,3 +1,9 @@
+[Database](Database)
+
+[AI]
+
+[MCP](MCP)
+
 ## Taming agentic engineering – Prompts are code, .json/.md files are state
 
 - https://mariozechner.at/posts/2025-06-02-prompts-are-code/
