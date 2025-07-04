@@ -4,7 +4,7 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
-## Ubuntu 25.10 Won't Run on Older RISC-V Hardware
+## Ubuntu 25.10 Won't Run on Most RISC-V Hardware
 
 - Ubuntu 25.10 Raises RISC-V Profile Requirements
   - https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
