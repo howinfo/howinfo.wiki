@@ -1,6 +1,6 @@
 [Archive](Archive)
 
-[Health](Healt)
+[Health](Health)
 
 ## A proof-of-concept neural brain implant providing speech
 
