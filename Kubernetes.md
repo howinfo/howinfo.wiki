@@ -1,3 +1,8 @@
+## Kubernetes is a symptom, not a solution
+
+- https://andreafortuna.org/2025/06/20/unpopular-opinion-kubernetes-is-a-symptom-not-a-solution
+- https://news.ycombinator.com/item?id=44460288
+
 ## Show HN: Canine – A Heroku alternative built on Kubernetes
 
 - https://github.com/czhu12/canine
