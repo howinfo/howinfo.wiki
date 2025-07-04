@@ -205,6 +205,14 @@
 - https://jamesoclaire.com/2025/05/31/the-trackers-and-sdks-in-chatgpt-claude-grok-and-perplexity/
 - https://news.ycombinator.com/item?id=44142839
 
+## Context
+
+- Importance of context management in AI NPCs
+  - https://walterfreedom.com/post.html?id=ai-context-management
+  - https://news.ycombinator.com/item?id=44429192
+- Ask HN: Building LLM apps? How are you handling user context?
+  - https://news.ycombinator.com/item?id=44097699
+
 ## Claude
 
 - Build and Host AI-Powered Apps with Claude – No Deployment Needed
@@ -213,15 +221,9 @@
 - Claude Code does our releases now
   - https://www.aluxian.com/claude-code-does-our-releases-now/
   - https://news.ycombinator.com/item?id=44093675
-
-## Ask HN: Building LLM apps? How are you handling user context?
-
-- https://news.ycombinator.com/item?id=44097699
-
-## How Does Claude 4 Think? – Sholto Douglas and Trenton Bricken
-
-- https://www.dwarkesh.com/p/sholto-trenton-2
-- https://news.ycombinator.com/item?id=44070324
+- How Does Claude 4 Think? – Sholto Douglas and Trenton Bricken
+  - https://www.dwarkesh.com/p/sholto-trenton-2
+  - https://news.ycombinator.com/item?id=44070324
 
 ## Show HN: Open-Source AlphaEvolve Clone Using GPT-4.1 and Genetic Programming
 
