@@ -7,6 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Tools: Code Is All You Need
+  - https://lucumr.pocoo.org/2025/7/3/tools/
+  - https://news.ycombinator.com/item?id=44453688
 - MCP: An (Accidentally) Universal Plugin System
   - https://worksonmymachine.substack.com/p/mcp-an-accidentally-universal-plugin
   - https://news.ycombinator.com/item?id=44404905
