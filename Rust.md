@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Show HN: Mochia, a virtual pet browser game, built with Rust, SolidJS, Postgres
+
+- https://mochia.net
+- https://news.ycombinator.com/item?id=44457069
+
 ## Egui
 
 - But Rust Egui does not work at Amiga?
