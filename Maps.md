@@ -1,3 +1,8 @@
+## CoMaps: New OSM based navigation app
+
+- https://www.comaps.app/news/2025-07-03/Announcing-Navigate-with-Privacy-Discover-more-of-your-journey/
+- https://news.ycombinator.com/item?id=44453888
+
 ## Snake on a Globe
 
 - https://engaging-data.com/snake-globe/
