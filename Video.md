@@ -1,8 +1,12 @@
 ## 10 AI Video Trends Taking Over the Internet
 
 - https://www.youtube.com/watch?v=P1ikZ8Dic20
-- OpenAI Veo 3h: https://openart.ai/video?ai_model=veo3
-- Midjourney VI Video: https://x.com/midjourney
+- OpenAI Veo 3h
+  - https://openart.ai/video?ai_model=veo3
+  - How To Use The Latest AI Video Features On OpenArt AI
+    - https://www.youtube.com/watch?v=_MJ0s_A6BI8&t=114s
+- Midjourney VI Video
+  - https://x.com/midjourney
 
 ## Bridging Cinematic Principles and Generative AI for Automated Film Generation
 
