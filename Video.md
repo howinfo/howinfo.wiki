@@ -6,7 +6,7 @@
   - How To Use The Latest AI Video Features On OpenArt AI
     - https://www.youtube.com/watch?v=_MJ0s_A6BI8&t=114s
   - https://www.youtube.com/@onlocklearning
-  - https://www.thearchiveinbetween.com
+  - https://www.tiktok.com/@thearchiveinbetween
 - Midjourney VI Video
   - https://x.com/midjourney
 
