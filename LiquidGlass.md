@@ -3,6 +3,11 @@
 - https://glass3d.dev
 - https://news.ycombinator.com/item?id=44445238
 
+## macOS Icon History
+
+- https://basicappleguy.com/basicappleblog/macos-icon-history
+- https://news.ycombinator.com/item?id=44473400
+
 ## More assorted notes on Liquid Glass
 
 - https://morrick.me/archives/10068
