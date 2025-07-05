@@ -1,6 +1,5 @@
 - https://mangopi.org
-- https://github.com/boosterl/awesome-mango-pi-mq-pro
-- At MangoPi I use Armbian: https://www.armbian.com/mangopi-mq-pro/
+- Distros: https://github.com/boosterl/awesome-mango-pi-mq-pro
 
 ## MangoPi 1 GB RAM RISC-V left pink, RasPi4 4 GB RAM arm64 top right, OrangePi 16 GB RAM arm64 bottom right
 
