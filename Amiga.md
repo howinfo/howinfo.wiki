@@ -17,6 +17,15 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Emulation Updates – Amiga Forever & WinUAE!
+
+- https://www.youtube.com/watch?v=By_UCyUu9kQ
+- Tried with Parallels Mac, complained about DirectX
+- Amiga Forever 11
+- Does WinUAE changes affect A500mini and AGS ?
+- https://forum.lunduke.com/t/amiga-c64-forever-11-released-lifetime-option-available-until-the-end-of-july/1974
+- https://forum.lunduke.com/t/amigaweek-forever-in-progress/156/16
+
 ## Amiga News with Amiga Bill
 
 - 2025-05-29 Commodore Revived with New CEO, Krogharr Released, AmiKit In A Box, Rogurcraft on Steam & More
