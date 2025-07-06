@@ -4,7 +4,7 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
-## ExplainingCompuers July 2025 Channel Update: Linux, Desktop PCs & AI
+## ExplainingComputers July 2025 Channel Update: Linux, Desktop PCs & AI
 
 - https://www.youtube.com/watch?v=Tmb0XYTHtU8
 
