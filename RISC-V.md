@@ -4,6 +4,12 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## ExplainingCompuers July 2025 Channel Update: Linux, Desktop PCs & AI
+
+- https://www.youtube.com/watch?v=Tmb0XYTHtU8
+
+Q: What are newest maintained distros for ARM, RISC-V and other SBCs, now that Ubuntu 25.10 will not run at most SBCs? How to install and run local AI for all CPUs? What local AI accelerating hardware there is at these devices, how to use it? What can be done with local AI ? I have AI running only with Ollama and at my M1 Air DiffusionBee.
+
 ## Ubuntu 25.10 Won't Run on Most RISC-V Hardware
 
 - Ubuntu 25.10 Raises RISC-V Profile Requirements
