@@ -22,7 +22,7 @@
 - https://www.youtube.com/watch?v=By_UCyUu9kQ
 - Tried with Parallels Mac, complained about DirectX
 - Amiga Forever 11
-- Does WinUAE changes affect A500mini and AGS ?
+- Does WinUAE changes affect AmiBerry, A500mini and AGS ?
 - https://forum.lunduke.com/t/amiga-c64-forever-11-released-lifetime-option-available-until-the-end-of-july/1974
 - https://forum.lunduke.com/t/amigaweek-forever-in-progress/156/16
 
