@@ -26,6 +26,13 @@
 - https://forum.lunduke.com/t/amiga-c64-forever-11-released-lifetime-option-available-until-the-end-of-july/1974
 - https://forum.lunduke.com/t/amigaweek-forever-in-progress/156/16
 
+## Let's Talk About: Amiberry + AmigaOS 3.2.3!
+
+- https://www.youtube.com/watch?v=wf9DP2wJL5Y
+- https://amiberry.com
+- https://github.com/BlitterStudio/amiberry
+- https://www.hyperion-entertainment.com
+
 ## Amiga News with Amiga Bill
 
 - 2025-05-29 Commodore Revived with New CEO, Krogharr Released, AmiKit In A Box, Rogurcraft on Steam & More
