@@ -1,2 +1,3 @@
 - https://www.youtube.com/watch?v=V4TImyara0Y
+- https://nxos.org with [AppImage](AppImage) package manager
 - https://www.appimagehub.com
