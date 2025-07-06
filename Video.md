@@ -8,6 +8,7 @@
   - https://www.youtube.com/@onlocklearning
   - https://www.tiktok.com/@thearchiveinbetween
   - AI Bible video https://www.youtube.com/watch?v=IqYXxOLqcAA
+  - https://notthebee.com/article/google-just-dropped-its-veo3-ai-video-generator-and-the-creations-are-insane/
 - Midjourney VI Video
   - https://x.com/midjourney
 
