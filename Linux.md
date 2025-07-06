@@ -1,3 +1,7 @@
+## 10 Unique Linux Distros You Need To Know About
+
+- https://www.youtube.com/watch?v=V4TImyara0Y
+
 ## Writing a basic Linux device driver when you know nothing about Linux drivers
 
 - https://crescentro.se/posts/writing-drivers/
