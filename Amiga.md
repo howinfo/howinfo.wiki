@@ -26,7 +26,7 @@
 - https://www.amigaforever.com/kb/15-121
 - Amiga Forever 11
 - Does WinUAE changes affect AmiBerry, A500mini and AGS ?
-- https://lunduke.locals.com/post/7084630/amiga-amiga-forever-and-c64-forever-11-released-https-www-amigaforever-com-news-events-af-11
+- https://lunduke.locals.com/post/7084630/amiga-amiga-forever-and-c64-forever-11-released-https-www-amigaforever-com-news-events-af-11 has July 2025 coupon code
 - https://forum.lunduke.com/t/amiga-c64-forever-11-released-lifetime-option-available-until-the-end-of-july/1974
 - https://forum.lunduke.com/t/amigaweek-forever-in-progress/156/16
 
