@@ -1,5 +1,10 @@
 [X11](X11)
 
+## Accessibility Distros
+
+- https://slint.fr
+- https://www.youtube.com/watch?v=V4TImyara0Y
+
 ## Wayland Accessibility Is Better Than You Think
 
 - https://www.youtube.com/watch?v=3EPSoRH_haE
