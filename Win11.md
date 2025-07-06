@@ -1,3 +1,8 @@
+## Microsoft confirms Windows 11 did not lose 400 million monthly active PCs
+
+- https://www.windowslatest.com/2025/07/01/microsoft-confirms-windows-11-did-not-lose-400-million-monthly-active-pcs/
+- https://lunduke.locals.com/post/7083737/some-reporters-are-claiming-microsoft-has-lost-400-million-users-due-to-macos-and-or-linux-sorry
+
 ## Microsoft Admitted Windows 11 Is Losing
 
 - https://www.youtube.com/watch?v=4OeZWfeCCw4
