@@ -19,8 +19,11 @@
 
 ## Emulation Updates – Amiga Forever & WinUAE!
 
-- https://www.youtube.com/watch?v=By_UCyUu9kQ
-- Tried with Parallels Mac, complained about DirectX
+- Review by Hold and Modify
+  - https://www.youtube.com/watch?v=By_UCyUu9kQ
+  - He tried with Parallels Mac, there were error about DirectX
+- https://www.amigaforever.com/news-events/af-11/
+- https://www.amigaforever.com/kb/15-121
 - Amiga Forever 11
 - Does WinUAE changes affect AmiBerry, A500mini and AGS ?
 - https://forum.lunduke.com/t/amiga-c64-forever-11-released-lifetime-option-available-until-the-end-of-july/1974
