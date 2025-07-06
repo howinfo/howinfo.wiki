@@ -1,6 +1,10 @@
 ## 10 Unique Linux Distros You Need To Know About
 
 - https://www.youtube.com/watch?v=V4TImyara0Y
+- https://sta.li
+- https://nxos.org with [AppImage](AppImage) package manager
+- [Accessibility](Accessibility)
+
 
 ## Writing a basic Linux device driver when you know nothing about Linux drivers
 
