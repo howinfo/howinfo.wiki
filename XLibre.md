@@ -54,21 +54,23 @@
   - https://pointieststick.com/2025/06/21/about-plasmas-x11-session/
   - https://blogs.gnome.org/alatiera/2025/06/23/x11-session-removal-faq/
 - First release of XLibre
-  - https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
-  - SavvyNik https://www.youtube.com/watch?v=soqtivVhjG4
-  - TOTAL OS TODAY. Xlibre 25 Good Linux News Or Just So What? https://www.youtube.com/watch?v=xQSpZHeIIZg
+  - Video
+    - Lunduke https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
+    - SavvyNik https://www.youtube.com/watch?v=soqtivVhjG4
+    - TOTAL OS TODAY. Xlibre 25 Good Linux News Or Just So What? https://www.youtube.com/watch?v=xQSpZHeIIZg
 - Gnome
-  - https://lunduke.locals.com/post/7051142/gnome-attacks-lunduke-xlibre-dev-in-anti-jewish-libelous-defamatory-way
-  - https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
+  - Video
+    - Lunduke https://lunduke.locals.com/post/7051142/gnome-attacks-lunduke-xlibre-dev-in-anti-jewish-libelous-defamatory-way
+    - Lunduke https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
 - Big Tech
-  - https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
+  - Video
+    - Lunduke https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
 
 # Are we XLibre yet?
 
 From:
 - https://github.com/X11Libre/xserver/wiki/Are-We-XLibre-Yet%3F
 - https://x.com/LundukeJournal/status/1938951169520316889
-- https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons
 
 X11 is a vital piece of technology at the core of professional Unix-like workstations since decades. It has a proven track record of supporting enterprise-grade applications with long-term protocol stability and platform compatibility. It has matured over decades. 
 [XLibre](https://github.com/X11Libre/xserver) is an actively developed fork of the X.Org X11 server, initiated by the most active X.Org developer and supported by the open source community.
