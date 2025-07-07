@@ -37,10 +37,14 @@
   - Brodie Robertson https://www.youtube.com/watch?v=g11x9V2L4zU
   - https://pointieststick.com/2025/06/21/about-plasmas-x11-session/
   - https://blogs.gnome.org/alatiera/2025/06/23/x11-session-removal-faq/
-- https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
-- https://lunduke.locals.com/post/7051142/gnome-attacks-lunduke-xlibre-dev-in-anti-jewish-libelous-defamatory-way
-- https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
-- https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
+- First release of XLibre
+  - https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
+  - SavvyNik https://www.youtube.com/watch?v=soqtivVhjG4
+- Gnome
+  - https://lunduke.locals.com/post/7051142/gnome-attacks-lunduke-xlibre-dev-in-anti-jewish-libelous-defamatory-way
+  - https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
+- Big Tech
+  - https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
 - https://linuxiac.com/the-curious-case-of-xlibre-xserver/
 - Dedoimedo: Long live Xorg, I mean Xlibre! https://www.dedoimedo.com/computers/xlibre.html
 - https://github.com/orgs/X11Libre/discussions
