@@ -27,15 +27,21 @@
 # XLibre
 
 - https://github.com/metux
-- https://linuxiac.com/xlibre-xserver-project-plans-revival-of-x11/
 - Compiling XLibre
   - Felipe Contreras https://www.youtube.com/watch?v=xRzfHzZ6WDU
-- Sam Bent https://www.youtube.com/watch?v=rwTo6wvX768
-- Modern Tech Breakdown https://www.youtube.com/watch?v=Iv9NjmXbgeQ
-- GaryH Tech https://www.youtube.com/watch?v=sAjtQMVjqpw
-- YouTux Channel https://www.youtube.com/watch?v=m4Ihy8iS5Ak
-- jdanks https://www.youtube.com/watch?v=LqLAiNZby6w
-- topclean (France, French language). actus du libre: X11/Xlibre/Wayland https://www.youtube.com/watch?v=UHsbD0lYuKY
+- Video About XLibre
+  - Sam Bent https://www.youtube.com/watch?v=rwTo6wvX768
+  - Brodie Robertson https://www.youtube.com/watch?v=iCU4W5Ab33c
+  - Modern Tech Breakdown https://www.youtube.com/watch?v=Iv9NjmXbgeQ
+  - GaryH Tech https://www.youtube.com/watch?v=sAjtQMVjqpw
+  - YouTux Channel https://www.youtube.com/watch?v=m4Ihy8iS5Ak
+  - jdanks https://www.youtube.com/watch?v=LqLAiNZby6w
+  - topclean (France, French language). actus du libre: X11/Xlibre/Wayland https://www.youtube.com/watch?v=UHsbD0lYuKY
+- Article about XLibre
+  - https://linuxiac.com/the-curious-case-of-xlibre-xserver/
+  - Dedoimedo: Long live Xorg, I mean Xlibre! https://www.dedoimedo.com/computers/xlibre.html
+  - https://github.com/orgs/X11Libre/discussions
+  - https://linuxiac.com/xlibre-xserver-project-plans-revival-of-x11/
 - KDE X11 Support Has A Very Long Life Left
   - Brodie Robertson https://www.youtube.com/watch?v=g11x9V2L4zU
   - https://pointieststick.com/2025/06/21/about-plasmas-x11-session/
@@ -49,9 +55,6 @@
   - https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
 - Big Tech
   - https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
-- https://linuxiac.com/the-curious-case-of-xlibre-xserver/
-- Dedoimedo: Long live Xorg, I mean Xlibre! https://www.dedoimedo.com/computers/xlibre.html
-- https://github.com/orgs/X11Libre/discussions
 
 # Are we XLibre yet?
 
