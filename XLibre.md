@@ -30,6 +30,7 @@
 - https://linuxiac.com/xlibre-xserver-project-plans-revival-of-x11/
 - Sam Bent https://www.youtube.com/watch?v=rwTo6wvX768
 - Modern Tech Breakdown https://www.youtube.com/watch?v=Iv9NjmXbgeQ
+- GaryH Tech https://www.youtube.com/watch?v=sAjtQMVjqpw
 - KDE X11 Support Has A Very Long Life Left
   - Brodie Robertson https://www.youtube.com/watch?v=g11x9V2L4zU
   - https://pointieststick.com/2025/06/21/about-plasmas-x11-session/
