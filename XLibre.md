@@ -27,7 +27,7 @@
 - Newest Blender has HDR support for Wayland. Not for X11. Links at YouTube video description.
   - Video
     - Untitled Linux Show https://www.youtube.com/watch?v=rwARreqTCF0
-  - Article
+  - Comments
     - https://lunduke.locals.com/post/7066792/blender-wayland-hdr-newest-blender-has-hdr-support-for-wayland-not-for-x11-links-at-youtube
 - YouTux Channel. In a World of Wayland... Be Xorg https://www.youtube.com/watch?v=JyoLieNoc_w
 
