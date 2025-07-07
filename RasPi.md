@@ -1,3 +1,63 @@
+## Bash to the Future - New Raspberry Pi Hardware, New Rust Drivers, and Dumping Microsoft
+
+- https://www.youtube.com/watch?v=9W_bE0a3TmE
+
+ULS – 07-5-2025
+
+News
+
+Sudo Take Control
+
+- https://cybernews.com/security/critical-linux-sudo-flaw-discovered/
+- https://thehackernews.com/2025/07/critical-sudo-vulnerabilities-let-local.html 
+
+French City Dumps M$
+
+- https://news.itsfoss.com/french-city-replaces-microsoft/
+
+Fedora on Radical Move to Another
+
+- https://news.itsfoss.com/fedora-32-bit-support-stays/
+- https://news.itsfoss.com/fedora-uefi-mbr-support-drop/
+
+PipeWire workshop 2025: Updates on video transport, Rust efforts, TSN networking, and Bluetooth support
+
+- https://www.collabora.com/news-and-blog/blog/2025/07/03/pipewire-workshop-2025-updates-video-transport-rust-bluetooth/
+
+RP2350-PiZero Pairs RP2350 Microcontroller with Raspberry Pi Zero Form Factor
+
+- https://linuxgizmos.com/rp2350-pizero-pairs-rp2350-microcontroller-with-raspberry-pi-zero-form-factor/
+
+Wayback: A Wayland replacement for the whole X11 server - The Register
+
+https://ofourdan.blogspot.com
+
+Writing Linux USB drivers with Rust
+
+- https://crescentro.se/posts/writing-drivers/
+- Via https://hackaday.com/2025/06/26/rust-drives-a-linux-usb-device/
+
+Raspberry Pi
+
+- https://www.raspberrypi.com/news/raspberry-pi-radio-module-2-available-now-at-4/
+
+New Software
+
+- https://www.phoronix.com/news/GNU-Bash-5.3
+- https://www.phoronix.com/news/Perl-5.42-Released
+
+Tips
+
+- Proxmox mini-series: Pulse https://github.com/rcourtman/Pulse 
+- grep revisited - Context Line Control: `pw-cli info all 2>&1 | grep -FC “15” ‘pipewire’`
+- Contact https://github.com/pdxlocations/contact
+
+Ending Notes:
+
+Ken - 9 Great Linux Apps to Try on Your Chromebook
+
+- https://www.howtogeek.com/heres-the-best-linux-apps-to-use-on-chromeos/
+
 ## Why is my Raspberry Pi 4 too slow as a server?
 
 - https://ergaster.org/posts/2025/06/24-why-restore-raspi-slow/
