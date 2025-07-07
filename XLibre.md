@@ -35,6 +35,7 @@
 - GaryH Tech https://www.youtube.com/watch?v=sAjtQMVjqpw
 - YouTux Channel https://www.youtube.com/watch?v=m4Ihy8iS5Ak
 - jdanks https://www.youtube.com/watch?v=LqLAiNZby6w
+- topclean (France, French language). actus du libre: X11/Xlibre/Wayland https://www.youtube.com/watch?v=UHsbD0lYuKY
 - KDE X11 Support Has A Very Long Life Left
   - Brodie Robertson https://www.youtube.com/watch?v=g11x9V2L4zU
   - https://pointieststick.com/2025/06/21/about-plasmas-x11-session/
