@@ -28,6 +28,8 @@
 
 - https://github.com/metux
 - https://linuxiac.com/xlibre-xserver-project-plans-revival-of-x11/
+- Compiling XLibre
+  - Felipe Contreras https://www.youtube.com/watch?v=xRzfHzZ6WDU
 - Sam Bent https://www.youtube.com/watch?v=rwTo6wvX768
 - Modern Tech Breakdown https://www.youtube.com/watch?v=Iv9NjmXbgeQ
 - GaryH Tech https://www.youtube.com/watch?v=sAjtQMVjqpw
