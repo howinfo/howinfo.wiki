@@ -5,7 +5,9 @@
 # Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland
 
 - Wayback Is An Experimental X11 Compatibility Layer For X11 Desktops Using Wayland
-  - https://www.youtube.com/watch?v=Hg3j1GapNyw
+  - Brodie Robertson https://www.youtube.com/watch?v=Hg3j1GapNyw
+  - Michael Tunnell https://www.youtube.com/watch?v=h-qXWfz_yew
+  - The Linux Experiment https://www.youtube.com/watch?v=jSNgS9siL44
   - https://github.com/kaniini/wayback
   - https://www.phoronix.com/news/Wayback-X11-Wayland
   - https://lunduke.locals.com/post/7066799/https-www-phoronix-com-news-wayback-x11-wayland-ariadne-conill-announced-the-wayback-project-this
@@ -13,21 +15,22 @@
 # Wayland
 
 - Wayland Has A Problem With Primary Monitors
-  - https://www.youtube.com/watch?v=pLzxP4WFe5U
+  - Brodie Robertson https://www.youtube.com/watch?v=pLzxP4WFe5U
   - https://gitlab.freedesktop.org/wayland/wayland-protocols/-/issues/179
 - Red Hat Says: Wayland is Perfect, It's Your Software That's Broken
   - https://lunduke.locals.com/upost/7069683/red-hat-says-wayland-is-perfect-its-your-software-thats-broken
 - Newest Blender has HDR support for Wayland. Not for X11. Links at YouTube video description.
-  - https://www.youtube.com/watch?v=rwARreqTCF0
+  - Untitled Linux Show https://www.youtube.com/watch?v=rwARreqTCF0
   - https://lunduke.locals.com/post/7066792/blender-wayland-hdr-newest-blender-has-hdr-support-for-wayland-not-for-x11-links-at-youtube
 
 # XLibre
 
 - https://github.com/metux
 - https://linuxiac.com/xlibre-xserver-project-plans-revival-of-x11/
-- https://www.youtube.com/watch?v=rwTo6wvX768
+- Sam Bent https://www.youtube.com/watch?v=rwTo6wvX768
+- Modern Tech Breakdown https://www.youtube.com/watch?v=Iv9NjmXbgeQ
 - KDE X11 Support Has A Very Long Life Left
-  - https://www.youtube.com/watch?v=g11x9V2L4zU
+  - Brodie Robertson https://www.youtube.com/watch?v=g11x9V2L4zU
   - https://pointieststick.com/2025/06/21/about-plasmas-x11-session/
   - https://blogs.gnome.org/alatiera/2025/06/23/x11-session-removal-faq/
 - https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
@@ -35,8 +38,7 @@
 - https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
 - https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
 - https://linuxiac.com/the-curious-case-of-xlibre-xserver/
-- [XLibre: The Middle Finger to IBM That Could Save Linux](https://www.youtube.com/watch?v=rwTo6wvX768)
-- [Dedoimedo: Long live Xorg, I mean Xlibre!](https://www.dedoimedo.com/computers/xlibre.html)
+- Dedoimedo: Long live Xorg, I mean Xlibre! https://www.dedoimedo.com/computers/xlibre.html
 - https://github.com/orgs/X11Libre/discussions
 
 # Are we XLibre yet?
