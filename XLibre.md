@@ -4,24 +4,31 @@
 
 # Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland
 
-- Wayback Is An Experimental X11 Compatibility Layer For X11 Desktops Using Wayland
+- Repo
+  - https://github.com/kaniini/wayback
+- Video
+  - Lunduke https://lunduke.locals.com/post/7066799/https-www-phoronix-com-news-wayback-x11-wayland-ariadne-conill-announced-the-wayback-project-this
   - Brodie Robertson https://www.youtube.com/watch?v=Hg3j1GapNyw
   - Michael Tunnell https://www.youtube.com/watch?v=h-qXWfz_yew
   - The Linux Experiment https://www.youtube.com/watch?v=jSNgS9siL44
-  - https://github.com/kaniini/wayback
+- Article
   - https://www.phoronix.com/news/Wayback-X11-Wayland
-  - https://lunduke.locals.com/post/7066799/https-www-phoronix-com-news-wayback-x11-wayland-ariadne-conill-announced-the-wayback-project-this
 
 # Wayland
 
 - Wayland Has A Problem With Primary Monitors
-  - Brodie Robertson https://www.youtube.com/watch?v=pLzxP4WFe5U
-  - https://gitlab.freedesktop.org/wayland/wayland-protocols/-/issues/179
+  - Video
+    - Brodie Robertson https://www.youtube.com/watch?v=pLzxP4WFe5U
+  - Issue
+    - https://gitlab.freedesktop.org/wayland/wayland-protocols/-/issues/179
 - Red Hat Says: Wayland is Perfect, It's Your Software That's Broken
-  - https://lunduke.locals.com/upost/7069683/red-hat-says-wayland-is-perfect-its-your-software-thats-broken
+  - Video
+    - Lunduke https://lunduke.locals.com/upost/7069683/red-hat-says-wayland-is-perfect-its-your-software-thats-broken
 - Newest Blender has HDR support for Wayland. Not for X11. Links at YouTube video description.
-  - Untitled Linux Show https://www.youtube.com/watch?v=rwARreqTCF0
-  - https://lunduke.locals.com/post/7066792/blender-wayland-hdr-newest-blender-has-hdr-support-for-wayland-not-for-x11-links-at-youtube
+  - Video
+    - Untitled Linux Show https://www.youtube.com/watch?v=rwARreqTCF0
+  - Article
+    - https://lunduke.locals.com/post/7066792/blender-wayland-hdr-newest-blender-has-hdr-support-for-wayland-not-for-x11-links-at-youtube
 - YouTux Channel. In a World of Wayland... Be Xorg https://www.youtube.com/watch?v=JyoLieNoc_w
 
 # XLibre
