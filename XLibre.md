@@ -14,8 +14,10 @@
 
 # Wayland
 
-- Ton Does Linux and More! Ubuntu just killed X11. At Ubuntu 25.10 there is no X11. https://www.youtube.com/watch?v=mdPFkM6qLFg
-- Destination Linux. The End of X11 on Ubuntu: How GNOME 50 Forces the Future & What the Switch Means for You https://www.youtube.com/watch?v=O7DU4WAb9JU
+- Ubuntu
+  - Ton Does Linux and More! Ubuntu just killed X11. At Ubuntu 25.10 there is no X11. https://www.youtube.com/watch?v=mdPFkM6qLFg
+  - Destination Linux. The End of X11 on Ubuntu: How GNOME 50 Forces the Future & What the Switch Means for You https://www.youtube.com/watch?v=O7DU4WAb9JU
+  - SavvyNik. Linux Unfolds a Little this Week... Wayland, X11, & XLibre. https://www.youtube.com/watch?v=qBH6G9Gcsp4
 - Wayland Has A Problem With Primary Monitors
   - Brodie Robertson https://www.youtube.com/watch?v=pLzxP4WFe5U
   - https://gitlab.freedesktop.org/wayland/wayland-protocols/-/issues/179
