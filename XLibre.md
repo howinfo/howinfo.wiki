@@ -14,10 +14,6 @@
 
 # Wayland
 
-- Ubuntu
-  - Ton Does Linux and More! Ubuntu just killed X11. At Ubuntu 25.10 there is no X11. https://www.youtube.com/watch?v=mdPFkM6qLFg
-  - Destination Linux. The End of X11 on Ubuntu: How GNOME 50 Forces the Future & What the Switch Means for You https://www.youtube.com/watch?v=O7DU4WAb9JU
-  - SavvyNik. Linux Unfolds a Little this Week... Wayland, X11, & XLibre. https://www.youtube.com/watch?v=qBH6G9Gcsp4
 - Wayland Has A Problem With Primary Monitors
   - Brodie Robertson https://www.youtube.com/watch?v=pLzxP4WFe5U
   - https://gitlab.freedesktop.org/wayland/wayland-protocols/-/issues/179
@@ -26,9 +22,6 @@
 - Newest Blender has HDR support for Wayland. Not for X11. Links at YouTube video description.
   - Untitled Linux Show https://www.youtube.com/watch?v=rwARreqTCF0
   - https://lunduke.locals.com/post/7066792/blender-wayland-hdr-newest-blender-has-hdr-support-for-wayland-not-for-x11-links-at-youtube
-
-# Xorg
-
 - YouTux Channel. In a World of Wayland... Be Xorg https://www.youtube.com/watch?v=JyoLieNoc_w
 
 # XLibre
@@ -82,10 +75,10 @@ An incompatible alternative, Wayland, is being aggessively pushed by IBM = Red H
 |-|-|-|
 |Alpine Linux|:exclamation: Not supportive | [PR 86092 closed](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) but developing another X11 server [Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland](https://github.com/kaniini/wayback) - [YouTube Wayback](https://www.youtube.com/watch?v=Hg3j1GapNyw) - [Lunduke Alpine](https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons)|
 |Chimera Linux|:exclamation: Not supportive | [Discussion](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF) - [Lunduke Chimera](https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay) |
-|Fedora|:exclamation: Not supportive | [Discussion 156330](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330) - [X11 removal issue](https://pagure.io/fesco/issue/3408) - [Lunduke Fedora](https://lunduke.locals.com/post/7032757/fedora-silences-support-for-xorg-fork-but-other-distros-voice-support)
+|Fedora|:exclamation: Not supportive | [Discussion 156330](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330) - [X11 removal issue](https://pagure.io/fesco/issue/3408) - [Lunduke Fedora](https://lunduke.locals.com/post/7032757/fedora-silences-support-for-xorg-fork-but-other-distros-voice-support) - [SavvyNik](https://www.youtube.com/watch?v=iSb_F5Ii8dE) |
 |Kubuntu|:exclamation: Removed X11 | [TheRegister](https://www.theregister.com/2025/06/24/mixed_news_for_x11/)|
 |MidnightBSD|:exclamation: Not supportive | [X Tweet](https://x.com/midnightbsd/status/1939122911303909876) - "not gonna do it"|
-|Ubuntu|:exclamation: Removed X11 | [Discourse](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) - Had no choice since Gnome removed X11 |
+|Ubuntu|:exclamation: Removed X11 | [Discourse](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) - Had no choice since Gnome removed X11 - [Ton Does Linux](https://www.youtube.com/watch?v=mdPFkM6qLFg) - [Destination Linux](https://www.youtube.com/watch?v=O7DU4WAb9JU) - [SavvyNik](https://www.youtube.com/watch?v=qBH6G9Gcsp4) |
 |Void Linux|:exclamation: Not supportive | [Issue 55923 comment](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667)|
 |...|:exclamation: Not supportive|...|
 
