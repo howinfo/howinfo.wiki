@@ -40,6 +40,7 @@
 - First release of XLibre
   - https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
   - SavvyNik https://www.youtube.com/watch?v=soqtivVhjG4
+  - TOTAL OS TODAY. Xlibre 25 Good Linux News Or Just So What? https://www.youtube.com/watch?v=xQSpZHeIIZg
 - Gnome
   - https://lunduke.locals.com/post/7051142/gnome-attacks-lunduke-xlibre-dev-in-anti-jewish-libelous-defamatory-way
   - https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
