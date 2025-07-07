@@ -1,3 +1,17 @@
+## CPU-Z GUI to show CPU, RAM, etc
+
+- Windows
+  - https://www.cpuid.com/softwares/cpu-z.html
+- Linux
+  - I-Nex, made with Gambas
+    - https://github.com/i-nex/I-Nex
+    - https://gambaswiki.org/wiki/app/i-nex
+    - Gambas https://gambaswiki.org/website/en/main.html
+- Linux and FreeBSD
+  - CPU-X, made with C++
+    - https://thetumultuousunicornofdarkness.github.io/CPU-X/
+    - https://news.ycombinator.com/item?id=44490386
+
 ## AVX
 
 - Beating Google's kernelCTF PoW using AVX512
