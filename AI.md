@@ -12,6 +12,9 @@
 
 ## Pros
 
+- Adding a feature because ChatGPT incorrectly thinks it exists
+  - https://www.holovaty.com/writing/chatgpt-fake-feature/
+  - https://news.ycombinator.com/item?id=44491071
 - Diffusion Models Explained Simply
   - https://www.seangoedecke.com/diffusion-models-explained/
   - https://news.ycombinator.com/item?id=44029435
