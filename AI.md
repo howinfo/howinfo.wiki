@@ -35,6 +35,8 @@
 
 ## Cons
 
+- OpenAI Hires Psychiatrist to Diagnose ChatGPT
+  - https://lunduke.locals.com/post/7086796/openai-hires-psychiatrist-to-diagnose-chatgpt
 - Man says ChatGPT sparked a 'spiritual awakening'. Wife says threatens marriage
   - https://www.cnn.com/2025/07/02/tech/chatgpt-ai-spirituality
   - https://news.ycombinator.com/item?id=44452584
