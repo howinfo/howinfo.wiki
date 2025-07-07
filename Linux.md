@@ -3,6 +3,7 @@
 - https://www.youtube.com/watch?v=V4TImyara0Y
 - https://sta.li
 - https://nxos.org with [AppImage](AppImage) package manager
+- https://q4os.org that has Windows installer
 - [Accessibility](Accessibility)
 
 
