@@ -1,3 +1,7 @@
+## Daves Garage: I Tried Every AI So You Don’t Have To — Here are the Best of 2025
+
+- https://www.youtube.com/watch?v=-AJoByRGkgU
+
 ## Local AI FOSS web interface
 
 - OpenWebUI
