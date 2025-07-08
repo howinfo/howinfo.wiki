@@ -2,7 +2,7 @@
 
 ## Sakana AI’s TreeQuest: Deploy multi-model teams that outperform individual LLMs by 30%
 
-- https://github.com/SakanaAI/treequest
+- https://github.com/SakanaAI/treequest - mirror: [treequest.zip](https://howinfo.github.io/venturebeat/treequest.zip) (1 MB, 1021K)
 - https://venturebeat.com/ai/sakana-ais-treequest-deploy-multi-model-teams-that-outperform-individual-llms-by-30/
 - https://lunduke.locals.com/post/7087882/https-venturebeat-com-ai-sakana-ais-treequest-deploy-multi-model-teams-that-outperform-individual
 
