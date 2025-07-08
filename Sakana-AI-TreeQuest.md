@@ -1,3 +1,5 @@
+[AI](AI)
+
 ## Sakana AI’s TreeQuest: Deploy multi-model teams that outperform individual LLMs by 30%
 
 - https://venturebeat.com/ai/sakana-ais-treequest-deploy-multi-model-teams-that-outperform-individual-llms-by-30/
