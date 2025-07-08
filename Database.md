@@ -252,6 +252,9 @@
 
 ## SQLite
 
+- Show HN: AnuDB– Backed on RocksDB, 279x Faster Than SQLite in Parallel Workloads
+  - https://github.com/hash-anu/AnuDB
+  - https://news.ycombinator.com/item?id=43903414
 - The first alpha of Turso: The next evolution of SQLite
   - https://turso.tech/blog/turso-the-next-evolution-of-sqlite
   - https://news.ycombinator.com/item?id=44443342
