@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## I extracted the safety filters from Apple Intelligence models
+
+- https://github.com/BlueFalconHD/apple_generative_model_safety_decrypted
+- https://news.ycombinator.com/item?id=44483485
+
 ## Applite – A macOS native GUI for homebrew
 
 - https://aerolite.dev/applite
