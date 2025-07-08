@@ -1,5 +1,9 @@
 ## Daves Garage: I Tried Every Paid AI So You Don’t Have To — Here are the Best of 2025
 
+- "Every" is Claude, ChatGPT, Grok and Gemini
+  - Claude is best for code
+  - Grok is best for news
+  - Everyone of them is good for some purpose
 - https://www.youtube.com/watch?v=-AJoByRGkgU
 
 ## Local AI FOSS web interface
