@@ -3,6 +3,11 @@
 - https://thephp.foundation/blog/2025/04/10/php-core-security-audit-results/
 - https://news.ycombinator.com/item?id=43645315
 
+## Exploring Coroutines in PHP
+
+- https://doeken.org/blog/coroutines-in-php
+- https://news.ycombinator.com/item?id=44471388
+
 ## Show HN: I reinvented PHP in TypeScript (demo) 
 
 - https://github.com/vseplet/morph
