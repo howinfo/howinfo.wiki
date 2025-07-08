@@ -43,9 +43,6 @@
 - Man says ChatGPT sparked a 'spiritual awakening'. Wife says threatens marriage
   - https://www.cnn.com/2025/07/02/tech/chatgpt-ai-spirituality
   - https://news.ycombinator.com/item?id=44452584
-- I'm dialing back my LLM usage
-  - https://zed.dev/blog/dialing-back-my-llm-usage-with-alberto-fortin
-  - https://news.ycombinator.com/item?id=44443109
 - The NO FAKES act has changed, and it's worse
   - https://www.eff.org/deeplinks/2025/06/no-fakes-act-has-changed-and-its-so-much-worse
   - https://news.ycombinator.com/item?id=44363106
@@ -78,12 +75,21 @@
   - https://news.ycombinator.com/item?id=44161256
 - Ask HN: Anyone struggling to get value out of coding LLMs?
   - https://news.ycombinator.com/item?id=44095189
-- Why I stopped using AI code editors
-  - https://lucianonooijen.com/blog/why-i-stopped-using-ai-code-editors/
-  - https://news.ycombinator.com/item?id=43565438
 - Opinion: How to pull your family members out of the information rabbit hole
   - https://www.statepress.com/article/2025/05/opinion-misinformation-rabbit-hole-saving
   - https://news.ycombinator.com/item?id=44033933
+
+## Stopped using AI
+
+- I am uninstalling AI coding assistants from my personal computer
+  - https://sam.sutch.net/posts/uninstailling-ai-coding-from-personal-computer
+  - https://news.ycombinator.com/item?id=44493503
+- I'm dialing back my LLM usage
+  - https://zed.dev/blog/dialing-back-my-llm-usage-with-alberto-fortin
+  - https://news.ycombinator.com/item?id=44443109
+- Why I stopped using AI code editors
+  - https://lucianonooijen.com/blog/why-i-stopped-using-ai-code-editors/
+  - https://news.ycombinator.com/item?id=43565438
 
 ## Memory
 
