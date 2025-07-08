@@ -25,6 +25,9 @@
 
 ## Anthropic
 
+- Anthropic cut up millions of used books, and downloaded 7M pirated ones – judge
+  - https://www.businessinsider.com/anthropic-cut-pirated-millions-used-books-train-claude-copyright-2025-6
+  - https://news.ycombinator.com/item?id=44488331
 - Anthropic destroyed millions of print books to build its AI models
   - https://arstechnica.com/ai/2025/06/anthropic-destroyed-millions-of-print-books-to-build-its-ai-models/
   - https://news.ycombinator.com/item?id=44381838
