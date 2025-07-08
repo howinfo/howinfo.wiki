@@ -71,6 +71,7 @@
 From:
 - https://github.com/X11Libre/xserver/wiki/Are-We-XLibre-Yet%3F
 - https://x.com/LundukeJournal/status/1938951169520316889
+- https://lunduke.locals.com/post/7088750/xlibre-github-wiki-page-defaced-by-convicted-rapist-anti-semite
 
 X11 is a vital piece of technology at the core of professional Unix-like workstations since decades. It has a proven track record of supporting enterprise-grade applications with long-term protocol stability and platform compatibility. It has matured over decades. 
 [XLibre](https://github.com/X11Libre/xserver) is an actively developed fork of the X.Org X11 server, initiated by the most active X.Org developer and supported by the open source community.
@@ -124,7 +125,7 @@ There has been some discussion whether to create packages for XLibre but there i
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Debian|:question: Unclear|Despite uncited edits by users not verified as representatives of the Debian project there has been no official statement on the matter. [Discussion on Debian forums](https://forums.debian.net/viewtopic.php?t=162963) indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14|
+|Debian|:question: Unclear|Despite uncited edits by users not verified as representatives of the Debian project there has been no official statement on the matter. [Discussion on Debian forums](https://forums.debian.net/viewtopic.php?t=162963) indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 - [SwitchedToLinux: Debian Alienates Devs Then Asks for Help](https://rumble.com/v6vupcl-debian-alienates-devs-then-asks-for-help.html)|
 |FreeBSD|:question: Unclear | [FreeBSD Forums](https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/) - [Porting in progress](https://github.com/b-aaz/xlibre-ports)|
 |helloSystem|:question: Unclear | [Issue 575](https://github.com/helloSystem/iso/issues/575)|
 |Linux Mint|:question: Unclear | [Forum 448452](https://forums.linuxmint.com/viewtopic.php?t=448452): "Let us wait and see how things will evolve"|
@@ -134,3 +135,8 @@ There has been some discussion whether to create packages for XLibre but there i
 |NixOS|:question: Unclear|Some discussions are available [here](https://github.com/nixos/nixpkgs/issues/419940), but it is not clear if the use of XLibre is possible within NixOS, and if it compatible, it would be preferable to have a guide for it.|
 |Slackware|:question: Unclear|[Linuxquestions.org post](https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522)|
 |...|:question: Unclear|...|
+
+## Desktop environments
+
+This section lists X11 support, it does not have to be specifically for XLibre but for the X11 protocol in general.
+
