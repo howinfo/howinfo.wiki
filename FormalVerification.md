@@ -1,3 +1,8 @@
+## My first verified imperative program
+
+- https://markushimmel.de/blog/my-first-verified-imperative-program/
+- https://news.ycombinator.com/item?id=44492986
+
 ## Lightweight Diagramming for Lightweight Formal Methods
 
 - https://blog.brownplt.org/2025/06/09/copeanddrag.html
