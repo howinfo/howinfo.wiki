@@ -1,3 +1,8 @@
+## Sakana AI
+
+- Sakana AI’s TreeQuest: Deploy multi-model teams that outperform individual LLMs by 30%
+  - [Sakana AI's TreeQuest](Sakana-AI-TreeQuest)
+
 ## Daves Garage: I Tried Every Paid AI So You Don’t Have To — Here are the Best of 2025
 
 - "Every" is Claude, ChatGPT, Grok and Gemini
