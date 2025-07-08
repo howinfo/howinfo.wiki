@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## A Marco Rubio impostor is using AI voice to call high-level officials
+
+- https://www.washingtonpost.com/national-security/2025/07/08/marco-rubio-ai-imposter-signal/
+- https://news.ycombinator.com/item?id=44499108
+
 ## A proof-of-concept neural brain implant providing speech
 
 - https://arstechnica.com/science/2025/06/a-neural-brain-implant-provides-near-instantaneous-speech/
