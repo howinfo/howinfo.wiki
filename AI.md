@@ -42,6 +42,9 @@
 
 ## Cons
 
+- LLMs should not replace therapists
+  - https://arxiv.org/abs/2504.18412
+  - https://news.ycombinator.com/item?id=44484207
 - OpenAI Hires Psychiatrist to Diagnose ChatGPT
   - https://lunduke.locals.com/post/7086796/openai-hires-psychiatrist-to-diagnose-chatgpt
 - Man says ChatGPT sparked a 'spiritual awakening'. Wife says threatens marriage
