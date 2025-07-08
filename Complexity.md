@@ -1,5 +1,9 @@
 [Architecture](Architecture)
 
+## React feels insane
+
+- https://www.youtube.com/watch?v=DLa2FQQzCr4
+
 ## Software Is Changing (Again)
 
 - https://www.youtube.com/watch?v=vDWaKVmqznQ
