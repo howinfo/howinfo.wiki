@@ -77,35 +77,50 @@ X11 is a vital piece of technology at the core of professional Unix-like worksta
 
 An incompatible alternative, Wayland, is being aggessively pushed by IBM = Red Hat = Gnome = Fedora = freedesktop.org. However, it is not ready to succeed X11 as it its governance model leads to never-ending discussions and prevents even the most essential functionality from existing. [Think twice before abandoning Xorg. Wayland breaks everything!](https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277)
 
-## Distros supporting XLibre
+## Distributions
 
-### Yes
+### First-party support
+
+The maintainers of the distribution created packages for XLibre themselves and maintain them.
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Arch Linux (AUR)|:white_check_mark: Available | [Repo](https://aur.archlinux.org/packages/xlibre-server-common)|
-|Artix Linux|:white_check_mark: Supportive | [Download testing ISO](https://artixlinux.org/download.php#testing) |
-|Devuan|:white_check_mark: Supportive | [X Tweet](https://x.com/DevuanOrg/status/1935307141511794726)||
-|Gentoo|:white_check_mark: Available | [Repo](https://github.com/X11Libre/ports-gentoo)||
-|macOS|:white_check_mark: Builds (XQuartz) | [Commit](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc)|
-|OpenMandriva|:white_check_mark: Supportive | [Repo](https://github.com/OpenMandrivaAssociation/xlibre/tree/master)||
+|Artix Linux|:white_check_mark: Supportive | [Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) - [Download testing ISO](https://artixlinux.org/download.php#testing)|
+|Devuan|:white_check_mark: Supportive | [X Tweet](https://x.com/DevuanOrg/status/1935307141511794726)|
+|OpenMandriva|:white_check_mark: Supportive | [Repo](https://github.com/OpenMandrivaAssociation/xlibre/tree/master)|
+|Stormux|:white_check_mark: Supportive|[Blog post](https://stormux.org/posts/2025-06-18-migration-to-xlibre/)|
 |Vipnix Linux|:white_check_mark: Supportive | [Repo](https://github.com/vipnix/livecd) - [Download](https://vipnix.com.br/site/livecd-vipnix/)|
 |...|:white_check_mark: Supportive|...|
 
-### No
+### Third-party support
+
+There is a third-party repository hosting and maintaining XLibre packages.
+
+| Distribution | XLibre Support | Links |
+|-|-|-|
+|Arch Linux (AUR)|:white_check_mark: Available | [AUR packages](https://aur.archlinux.org/packages/xlibre-server-common)|
+|Gentoo|:white_check_mark: Available | [Ports Repo](https://github.com/X11Libre/ports-gentoo)||
+|macOS|:white_check_mark: Builds (XQuartz) | [Commit](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc)|
+|...|:white_check_mark: Available|...|
+
+### No support
+
+The maintainers of the distribution expressed concerns about packaging XLibre or do not want to add it.
 
 | Distribution | XLibre Support | More |
 |-|-|-|
 |Alpine Linux|:exclamation: Not supportive | [PR 86092 closed](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) but developing another X11 server [Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland](https://github.com/kaniini/wayback) - [YouTube Wayback](https://www.youtube.com/watch?v=Hg3j1GapNyw) - [Lunduke](https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons)|
 |Chimera Linux|:exclamation: Not supportive | [Discussion](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF) - [Lunduke](https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay) |
 |Fedora|:exclamation: Not supportive | [Discussion 156330](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330) - [X11 removal issue](https://pagure.io/fesco/issue/3408) - [Lunduke](https://lunduke.locals.com/post/7032757/fedora-silences-support-for-xorg-fork-but-other-distros-voice-support) - [SavvyNik](https://www.youtube.com/watch?v=iSb_F5Ii8dE) |
-|Kubuntu|:exclamation: Removed X11 | [TheRegister](https://www.theregister.com/2025/06/24/mixed_news_for_x11/)|
+|Kubuntu|:exclamation: Removed X11 default session for new installs| [TheRegister](https://www.theregister.com/2025/06/24/mixed_news_for_x11/)|
 |MidnightBSD|:exclamation: Not supportive | [X Tweet](https://x.com/midnightbsd/status/1939122911303909876) - "not gonna do it"|
-|Ubuntu|:exclamation: Removed X11 | [Discourse](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) - Had no choice since Gnome removed X11 - [Ton Does Linux](https://www.youtube.com/watch?v=mdPFkM6qLFg) - [Destination Linux](https://www.youtube.com/watch?v=O7DU4WAb9JU) - [SavvyNik](https://www.youtube.com/watch?v=qBH6G9Gcsp4) |
+|Ubuntu|:exclamation: Removed X11 (Had no choice since Gnome removed X11) | [Discourse](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) - [Ton Does Linux](https://www.youtube.com/watch?v=mdPFkM6qLFg) - [Destination Linux](https://www.youtube.com/watch?v=O7DU4WAb9JU) - [SavvyNik](https://www.youtube.com/watch?v=qBH6G9Gcsp4) |
 |Void Linux|:exclamation: Not supportive | [Issue 55923 comment](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667)|
 |...|:exclamation: Not supportive|...|
 
 ### Unclear
+
+There has been some discussion whether to create packages for XLibre but there is no decision yet.
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
