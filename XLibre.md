@@ -124,11 +124,13 @@ There has been some discussion whether to create packages for XLibre but there i
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Debian|:question: Unclear|...|
+|Debian|:question: Unclear|Despite uncited edits by users not verified as representatives of the Debian project there has been no official statement on the matter. [Discussion on Debian forums](https://forums.debian.net/viewtopic.php?t=162963) indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14|
 |FreeBSD|:question: Unclear | [FreeBSD Forums](https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/) - [Porting in progress](https://github.com/b-aaz/xlibre-ports)|
-|helloSystem|:question: Unclear | [Issue 575](https://github.com/helloSystem/iso/issues/575) |
-|Linux Mint|:question: Unclear | [Forum 448452](https://forums.linuxmint.com/viewtopic.php?t=448452) |"Let us wait and see how things will evolve" |
-|MX Linux|:question: Unclear | [Forum 823169](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169) | "Topic Locked - out of control" |
-|OpenBSD|:question: Unclear | They have their own fork called [Xenocara](https://en.wikipedia.org/wiki/Xenocara)|
-|openSUSE|:question: Unclear | [Forum 185990](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) - [Forum 182102: Asked about official stance](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11) |
+|helloSystem|:question: Unclear | [Issue 575](https://github.com/helloSystem/iso/issues/575)|
+|Linux Mint|:question: Unclear | [Forum 448452](https://forums.linuxmint.com/viewtopic.php?t=448452): "Let us wait and see how things will evolve"|
+|MX Linux|:question: Unclear | [Forum 823169](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169): "Topic Locked - out of control"|
+|OpenBSD|:question: Unclear | They have their own infrastructure called [Xenocara](https://en.wikipedia.org/wiki/Xenocara) that tracks X.Org. https://www.xenocara.org|
+|openSUSE|:question: Unclear | [Forum 185990](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) - [Forum 182102: Asked about official stance](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11)|
+|NixOS|:question: Unclear|Some discussions are available [here](https://github.com/nixos/nixpkgs/issues/419940), but it is not clear if the use of XLibre is possible within NixOS, and if it compatible, it would be preferable to have a guide for it.|
+|Slackware|:question: Unclear|[Linuxquestions.org post](https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522)|
 |...|:question: Unclear|...|
