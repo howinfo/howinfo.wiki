@@ -1,3 +1,8 @@
+## Backlog.md – Markdown‑native Task Manager and Kanban visualizer for any Git repo
+
+- https://github.com/MrLesk/Backlog.md
+- https://news.ycombinator.com/item?id=44483530
+
 ## Why Understanding Software Cycle Time Is Messy, Not Magic
 
 - https://arxiv.org/abs/2503.05040
