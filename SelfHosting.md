@@ -1,3 +1,8 @@
+## Bitchat – A decentralized messaging app that works over Bluetooth mesh networks
+
+- https://github.com/jackjackbits/bitchat
+- https://news.ycombinator.com/item?id=44485342
+
 ## Bot or human? Creating an invisible Turing test for the internet
 
 - https://research.roundtable.ai/proof-of-human/
