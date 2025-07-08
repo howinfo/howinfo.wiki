@@ -6,9 +6,9 @@
 - https://venturebeat.com/ai/sakana-ais-treequest-deploy-multi-model-teams-that-outperform-individual-llms-by-30/
 - https://lunduke.locals.com/post/7087882/https-venturebeat-com-ai-sakana-ais-treequest-deploy-multi-model-teams-that-outperform-individual
 
-<img src="https://howinfo.github.io/venturebeat/Image-credit-VentureBeat-with-ChatGPT-Jul-3-2025-09_58_19-PM.webp" width="100%" alt="Image credit VentureBeat with ChatGPT" />
+<img src="https://howinfo.github.io/venturebeat/Image-credit-VentureBeat-with-ChatGPT-Jul-3-2025-09_58_19-PM.webp" width="100%" alt="Image credit VentureBeat with ChatGPT 2025-07-03 09:58:19 PM" />
 
-> Image credit VentureBeat with ChatGPT
+> Image credit VentureBeat with ChatGPT 2025-07-03 09:58:19 PM
 
 Japanese AI lab [Sakana AI](https://sakana.ai/) has introduced a new technique that allows multiple large language models (LLMs) to cooperate on a single task, effectively creating a “dream team” of AI agents. The method, called [Multi-LLM AB-MCTS](https://arxiv.org/abs/2503.04412), enables models to perform trial-and-error and combine their unique strengths to solve problems that are too complex for any individual model.
 
