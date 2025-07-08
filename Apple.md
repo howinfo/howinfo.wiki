@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Apple just released a weirdly interesting coding language model
+
+- https://9to5mac.com/2025/07/04/apple-just-released-a-weirdly-interesting-coding-language-model/
+- https://news.ycombinator.com/item?id=44472062
+
 ## I extracted the safety filters from Apple Intelligence models
 
 - https://github.com/BlueFalconHD/apple_generative_model_safety_decrypted
