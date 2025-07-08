@@ -4,6 +4,12 @@
 
 [CSS](CSS)
 
+## Oscilloscope
+
+- Is it possible to play doom on an oscilloscope using only lissajous figures?
+  - https://forums.sufficientvelocity.com/threads/is-it-possible-to-play-doom-on-an-analog-oscilloscope-using-only-lissajous-figures.126232/
+  - https://news.ycombinator.com/item?id=44498022
+
 ## CSS Doom
 
 - https://dev.to/grahamthedev/doomrendered-using-a-single-div-and-css-1fal
