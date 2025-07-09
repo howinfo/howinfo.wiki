@@ -9,6 +9,10 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx)
 
+## Related phone discussion
+
+- https://lunduke.locals.com/post/7091922/thinking-about-my-next-phone-currently-still-chewing-on-an-old-apple-core-so-i-have-an-o
+
 ## Resurrecting flip phone typing as a Linux driver
 
 - https://github.com/FoxMoss/libt9
