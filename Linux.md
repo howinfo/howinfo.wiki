@@ -1,3 +1,7 @@
+## Linux Kernel newbies
+
+- https://kernelnewbies.org
+
 ## 10 Unique Linux Distros You Need To Know About
 
 - https://www.youtube.com/watch?v=V4TImyara0Y
