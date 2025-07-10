@@ -61,6 +61,9 @@
 
 ## Cons
 
+- Why LLMs Can't Write Q/Kdb+: Writing Code Right-to-Left
+  - https://medium.com/@gabiteodoru/why-llms-cant-write-q-kdb-writing-code-right-to-left-ea6df68af443
+  - https://news.ycombinator.com/item?id=44498766
 - LLMs show cultural theory was right about the death of the author
   - https://www.programmablemutter.com/p/cultural-theory-was-right-about-the
   - https://news.ycombinator.com/item?id=44523189
