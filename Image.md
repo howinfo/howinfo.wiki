@@ -8,6 +8,11 @@
 
 [Video](Video)
 
+## HyAB k-means for color quantization
+
+- https://30fps.net/pages/hyab-kmeans/
+- https://news.ycombinator.com/item?id=44514946
+
 ## Show HN: I built a playground to showcase what Flux Kontext is good at
 
 - https://fluxkontextlab.com
