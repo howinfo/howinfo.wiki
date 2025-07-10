@@ -1,3 +1,8 @@
+## Bootstrapping a side project into a profitable seven-figure business
+
+- https://projectionlab.com/blog/we-reached-1m-arr-with-zero-funding
+- https://news.ycombinator.com/item?id=44495428
+
 ## NLNet: 62 new projects contribute to digital commons
 
 - https://nlnet.nl/news/2025/20250624-announcement-grants-CommonsFund.html
