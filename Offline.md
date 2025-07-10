@@ -1,3 +1,8 @@
+## Show HN: OffChess – Offline chess puzzles app
+
+- https://offchess.com
+- https://news.ycombinator.com/item?id=44498296
+
 ## The Offline Club
 
 - https://www.theoffline-club.com
