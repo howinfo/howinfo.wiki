@@ -1,3 +1,8 @@
+## Measuring the Impact of AI on Experienced Open-Source Developer Productivity
+
+- https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+- https://news.ycombinator.com/item?id=44522772
+
 ## I feel open source has turned into two worlds
 
 - https://utcc.utoronto.ca/~cks/space/blog/tech/OpenSourceTwoWorlds
