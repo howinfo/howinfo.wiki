@@ -6,6 +6,11 @@
 
 [Sht](Sht)
 
+## When Figma starts designing us
+
+- https://designsystems.international/ideas/when-figma-starts-designing-us/
+- https://news.ycombinator.com/item?id=44479502
+
 ## Bill Atkinson: Polaroids Showing the Evolution of the Lisa GUI
 
 - https://www.youtube.com/watch?v=Qg0mHFcB510
