@@ -1,3 +1,8 @@
+## Show HN: FlopperZiro – A DIY open-source Flipper Zero clone
+
+- https://github.com/lraton/FlopperZiro
+- https://news.ycombinator.com/item?id=44512763
+
 ## Radio Astronomy Software Defined Radio (Rasdr)
 
 - https://radio-astronomy.org/rasdr
