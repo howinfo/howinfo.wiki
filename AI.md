@@ -1,3 +1,5 @@
+[Grok](Grok)
+
 ## Sakana AI
 
 - Sakana AI’s TreeQuest: Deploy multi-model teams that outperform individual LLMs by 30%
