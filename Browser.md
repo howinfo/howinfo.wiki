@@ -2,6 +2,12 @@
 
 [SmallWeb](SmallWeb)
 
+## News
+
+- Kite News
+  - https://kite.kagi.com
+  - https://news.ycombinator.com/item?id=44518473
+
 ## AI
 
 - Perplexity launches Comet, an AI-powered web browser
