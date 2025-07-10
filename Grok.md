@@ -11,7 +11,7 @@
   - They are running out of hard questions to ask, trying to keep AI model growing in IQ
   - Expecting solutions to practical problems during this and next year
     - Currently being integrated to more systems
-  - SuperGrok access available
+  - SuperGrok Heavy 300 euro/month access available, or T3 
   - Hoping this Grok 4 AI will be good behaving, and not evil
 
 ## Theo: Grok 4 just dropped, it’s the best model right now (yes really)
