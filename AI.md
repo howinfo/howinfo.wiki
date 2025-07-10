@@ -58,6 +58,9 @@
 
 ## Cons
 
+- LLMs show cultural theory was right about the death of the author
+  - https://www.programmablemutter.com/p/cultural-theory-was-right-about-the
+  - https://news.ycombinator.com/item?id=44523189
 - LLMs should not replace therapists
   - https://arxiv.org/abs/2504.18412
   - https://news.ycombinator.com/item?id=44484207
