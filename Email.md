@@ -1,3 +1,8 @@
+## Microsoft Is Working to Fix Persisting Outlook Outage
+
+- https://www.thurrott.com/cloud/323203/microsoft-is-working-to-fix-persisting-outlook-outage
+- https://news.ycombinator.com/item?id=44523426
+
 ## Thunderbird 140 “Eclipse”
 
 - https://blog.thunderbird.net/2025/07/welcome-to-thunderbird-140-eclipse/
