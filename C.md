@@ -1,3 +1,8 @@
+## Libpostal: C library for parsing/normalizing street addresses around the world
+
+- https://github.com/openvenues/libpostal
+- https://news.ycombinator.com/item?id=44505610
+
 ## Writing Bounds-Safe Code in C with Arrays
 
 - https://uecker.codeberg.page/2025-07-09.html
