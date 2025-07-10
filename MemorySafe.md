@@ -1,3 +1,8 @@
+## Evaluating the Effectiveness of Memory Safety Sanitizers
+
+- https://www.computer.org/csdl/proceedings-article/sp/2025/223600a088/21TfesaEHTy
+- https://news.ycombinator.com/item?id=44491545
+
 ## C89
 
 - C89 can compile to 30+ CPU/OS
