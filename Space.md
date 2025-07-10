@@ -1,3 +1,8 @@
+## I'm Building LLM for Satellite Data EarthGPT.app
+
+- https://www.earthgpt.app
+- https://news.ycombinator.com/item?id=44488742
+
 ## Physicists start to pin down how stars forge heavy atoms
 
 - https://www.quantamagazine.org/physicists-start-to-pin-down-how-stars-forge-heavy-atoms-20250702/
