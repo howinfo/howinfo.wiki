@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## The Architecture Behind Lovable and Bolt
+
+- https://www.beam.cloud/blog/agentic-apps
+- https://news.ycombinator.com/item?id=44511770
+
 ## Biomni: A General-Purpose Biomedical AI Agent
 
 - https://github.com/snap-stanford/Biomni
