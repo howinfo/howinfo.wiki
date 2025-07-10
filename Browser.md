@@ -4,6 +4,9 @@
 
 ## AI
 
+- Perplexity launches Comet, an AI-powered web browser
+  - https://techcrunch.com/2025/07/09/perplexity-launches-comet-an-ai-powered-web-browser/
+  - https://news.ycombinator.com/item?id=44510913
 - https://spyglass.org/ai-browser-wars/
 - https://lunduke.locals.com/post/7059566/has-anyone-used-the-ai-powered-browsers-yet-particularly-interested-in-what-the-ai-enthusiasts-thi
 - Show HN: StopX – AI-powered content blocker with 99.7%
