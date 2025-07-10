@@ -1,5 +1,10 @@
 [Climate](Climate)
 
+## Author of William the Conqueror's 'Medieval Big Data' Project Revealed
+
+- https://www.ox.ac.uk/news/2025-07-02-author-william-conqueror-s-medieval-big-data-project-revealed
+- https://news.ycombinator.com/item?id=44487316
+
 ## I ported pigz from Unix to Windows
 
 - https://blog.kowalczyk.info/article/4/how-i-ported-pigz-from-unix-to-windows.html
