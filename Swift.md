@@ -1,5 +1,12 @@
 [Apple](Apple)
 
+[Haskell](Haskell)
+
+## Automatically Packaging a Haskell Library as a Swift Binary XCFramework
+
+- https://alt-romes.github.io/posts/2025-07-05-packaging-a-haskell-library-as-a-swift-binary-xcframework.html
+- https://news.ycombinator.com/item?id=44492345
+
 ## Swift Android Workgroup
 
 - https://www.swift.org/android-workgroup/
