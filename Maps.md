@@ -1,3 +1,10 @@
+[Space](Space)
+
+## epanet-js is a new web application that combines modern web maps with the industry-standard [EPANET](https://www.epa.gov/water-research/epanet) hydraulic simulation algorithm
+
+- https://epanetjs.com
+- https://news.ycombinator.com/item?id=44464628
+
 ## CoMaps: New OSM based navigation app
 
 - https://www.comaps.app/news/2025-07-03/Announcing-Navigate-with-Privacy-Discover-more-of-your-journey/
