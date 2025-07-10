@@ -1,3 +1,8 @@
+## Analyzing database trends through 1.8M Hacker News headlines
+
+- https://camelai.com/blog/hn-database-hype/
+- https://news.ycombinator.com/item?id=44496537
+
 ## HN Slop: AI startup ideas generated from Hacker News
 
 - https://www.josh.ing/hn-slop
