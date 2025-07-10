@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## iPod Linux (2017)
+
+- http://www.ipodlinux.org
+- https://news.ycombinator.com/item?id=44505816
+
 ## Show HN: Petrichor – a free, open-source, offline music player for macOS
 
 - https://github.com/kushalpandya/Petrichor
