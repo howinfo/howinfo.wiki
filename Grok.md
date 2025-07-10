@@ -13,3 +13,7 @@
     - Currently being integrated to more systems
   - SuperGrok access available
   - Hoping this Grok 4 AI will be good behaving, and not evil
+
+## Theo: Grok 4 just dropped, it’s the best model right now (yes really)
+
+- https://www.youtube.com/watch?v=Q8hzZVe2sSU
