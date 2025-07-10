@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Tree Borrows
+
+- https://plf.inf.ethz.ch/research/pldi25-tree-borrows.html
+- https://news.ycombinator.com/item?id=44510600
+
 ## Show HN: Mochia, a virtual pet browser game, built with Rust, SolidJS, Postgres
 
 - https://mochia.net
