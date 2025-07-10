@@ -1,9 +1,8 @@
 [Grok](Grok)
 
-## Show HN: I built a playground to showcase what Flux Kontext is good at
+[Image](Image)
 
-- https://fluxkontextlab.com
-- https://news.ycombinator.com/item?id=44516288
+[Audio](Audio)
 
 ## Sakana AI
 
