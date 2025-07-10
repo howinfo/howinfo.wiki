@@ -2,6 +2,11 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+## Optimizing a Math Expression Parser in Rust
+
+- https://rpallas.xyz/math-parser/
+- https://news.ycombinator.com/item?id=44519034
+
 ## Tree Borrows
 
 - https://plf.inf.ethz.ch/research/pldi25-tree-borrows.html
