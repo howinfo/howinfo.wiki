@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Memory-Level Parallelism: Apple M2 vs. Apple M4
+
+- https://lemire.me/blog/2025/07/09/memory-level-parallelism-apple-m2-vs-apple-m4/
+- https://news.ycombinator.com/item?id=44514877
+
 ## iPod Linux (2017)
 
 - http://www.ipodlinux.org
