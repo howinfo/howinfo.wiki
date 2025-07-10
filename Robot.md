@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Mini robots detect and fix water pipe leaks without digging
+
+- https://www.foxnews.com/tech/mini-robots-detect-fix-water-pipe-leaks-without-digging
+- https://news.ycombinator.com/item?id=44494923
+
 ## Do not believe robot people
 
 - Do not believe robot people, that can not think themselves or speak clearly
