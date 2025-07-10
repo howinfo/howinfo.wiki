@@ -1,3 +1,10 @@
+[SVG](SVG)
+
+## SVGs that feel like GIFs
+
+- https://koaning.io/posts/svg-gifs/
+- https://news.ycombinator.com/item?id=44498133
+
 ## ChatGPT uses special characters at text output
 
 - This causes AI generated text to be auto flagged and removed at SubReddit like r/SEO.
