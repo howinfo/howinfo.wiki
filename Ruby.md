@@ -13,6 +13,11 @@
 - https://ostif.org/ruby-on-rails-audit-complete/
 - https://news.ycombinator.com/item?id=44255232
 
+## Ruby 3.4 frozen string literals: What Rails developers need to know
+
+- https://www.prateekcodes.dev/ruby-34-frozen-string-literals-rails-upgrade-guide/
+- https://news.ycombinator.com/item?id=44479302
+
 ## Async Ruby Is the Future of AI Apps (and It's Already Here)
 
 - https://paolino.me/async-ruby-is-the-future/
