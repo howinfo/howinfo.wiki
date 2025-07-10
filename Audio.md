@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Xenharmlib: A music theory library that supports non-western harmonic systems
+
+- https://xenharmlib.readthedocs.io/en/latest/
+- https://news.ycombinator.com/item?id=44504676
+
 ## A Marco Rubio impostor is using AI voice to call high-level officials
 
 - https://www.washingtonpost.com/national-security/2025/07/08/marco-rubio-ai-imposter-signal/
