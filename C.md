@@ -1,3 +1,8 @@
+## Writing Bounds-Safe Code in C with Arrays
+
+- https://uecker.codeberg.page/2025-07-09.html
+- https://news.ycombinator.com/item?id=44523069
+
 ## Show HN: CXXStateTree – A modern C++ library for hierarchical state machines
 
 - https://github.com/ZigRazor/CXXStateTree
