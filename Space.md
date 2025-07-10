@@ -1,3 +1,8 @@
+## Astronomers Have Traced Our New Interstellar Comet's Origin, and It's a First
+
+- https://www.sciencealert.com/astronomers-have-traced-our-new-interstellar-comets-origin-and-its-a-first
+- https://news.ycombinator.com/item?id=44523006
+
 ## I'm Building LLM for Satellite Data EarthGPT.app
 
 - https://www.earthgpt.app
