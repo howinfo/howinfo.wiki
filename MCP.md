@@ -7,6 +7,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- MCP-B: A Protocol for AI Browser Automation
+  - https://mcp-b.ai
+  - https://news.ycombinator.com/item?id=44515403
 - Show HN: asyncmcp – Run MCP over async transport via AWS SNS+SQS
   - https://github.com/bh-rat/asyncmcp
   - https://news.ycombinator.com/item?id=44523094
