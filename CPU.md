@@ -1,3 +1,8 @@
+## Understand CPU Branch Instructions Better
+
+- https://chrisfeilbach.com/2025/07/05/understand-cpu-branch-instructions-better/
+- https://news.ycombinator.com/item?id=44481627
+
 ## CPU-Z GUI to show CPU, RAM, etc
 
 - Windows
