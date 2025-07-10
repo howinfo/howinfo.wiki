@@ -219,9 +219,6 @@
 - Pgwatch: PostgreSQL Monitoring Solution
   - https://github.com/cybertec-postgresql/pgwatch
   - https://news.ycombinator.com/item?id=43973948
-- Migrating from Postgres to CockroachDB
-  - https://engineering.squarespace.com/blog/2025/leveraging-change-data-capture-for-database-migrations-at-scale
-  - https://news.ycombinator.com/item?id=44000604
 - Migrating to Postgres
   - https://engineering.usemotion.com/migrating-to-postgres-3c93dff9c65d
   - https://news.ycombinator.com/item?id=43989497
@@ -249,6 +246,15 @@
 - What I wish someone told me about Postgres
   - https://challahscript.com/what_i_wish_someone_told_me_about_postgres
   - https://news.ycombinator.com/item?id=42111896
+
+## CockroachDB
+
+- Multi-Region Row Level Security in CockroachDB
+  - https://www.cockroachlabs.com/blog/fine-grained-access-control-row-level-security/
+  - https://news.ycombinator.com/item?id=44515087
+- Migrating from Postgres to CockroachDB
+  - https://engineering.squarespace.com/blog/2025/leveraging-change-data-capture-for-database-migrations-at-scale
+  - https://news.ycombinator.com/item?id=44000604
 
 ## SQLite
 
