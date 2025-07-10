@@ -18,6 +18,11 @@
 - https://www.cam.ac.uk/research/news/large-scale-dna-study-maps-37000-years-of-human-disease-history
 - https://news.ycombinator.com/item?id=44518381
 
+## Lab-grown sperm and eggs just a few years away, scientists say
+
+- https://www.theguardian.com/science/2025/jul/05/lab-grown-sperm-and-eggs-scientists-reproduction
+- https://news.ycombinator.com/item?id=44524117
+
 ## Nightmares Linked to Faster Ageing and Premature Mortality
 
 - https://www.emjreviews.com/neurology/news/ean-2025-nightmares-linked-to-faster-ageing-and-premature-mortality/
