@@ -7,6 +7,12 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Show HN: asyncmcp – Run MCP over async transport via AWS SNS+SQS
+  - https://github.com/bh-rat/asyncmcp
+  - https://news.ycombinator.com/item?id=44523094
+- Show HN: MCP server for searching and downloading documents from Anna's Archive
+  - https://github.com/iosifache/annas-mcp
+  - https://news.ycombinator.com/item?id=44514753
 - Tools: Code Is All You Need
   - https://lucumr.pocoo.org/2025/7/3/tools/
   - https://news.ycombinator.com/item?id=44453688
