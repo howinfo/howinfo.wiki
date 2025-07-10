@@ -124,6 +124,12 @@
   - https://www.tomshardware.com/pc-components/cpus/former-intel-cpu-details-how-internal-x86-64-efforts-were-suppressed-prior-to-amd64s-success
   - https://news.ycombinator.com/item?id=41890779
 
+## MIPS
+
+- GlobalFoundries to Acquire MIPS
+  - https://mips.com/press-releases/gf-mips/
+  - https://news.ycombinator.com/item?id=44501821
+
 ## OpenPower
 
 - Power ISA Version 3.1
