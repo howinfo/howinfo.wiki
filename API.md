@@ -1,3 +1,8 @@
+## Most RESTful APIs aren't really RESTful
+
+- https://florian-kraemer.net//software-architecture/2025/07/07/Most-RESTful-APIs-are-not-really-RESTful.html
+- https://news.ycombinator.com/item?id=44507076
+
 ## Show HN: Yaak – An open source, Git-friendly desktop API client
 
 - https://yaak.app
