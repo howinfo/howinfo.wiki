@@ -1,4 +1,17 @@
+[3D]
+
+[AI]
+
+[Audio]
+
 [Archive](Archive)
+
+[Video]
+
+## Show HN: I built a playground to showcase what Flux Kontext is good at
+
+- https://fluxkontextlab.com
+- https://news.ycombinator.com/item?id=44516288
 
 ## The world of Voronoi diagrams (2021)
 
