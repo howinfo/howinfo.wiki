@@ -17,6 +17,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Bernardo and AmigaOS 4 demos on his AmigaOne A1222+, part 2 - PaCommEx 2025
+
+- https://www.youtube.com/watch?v=YqPtgxJP6OU
+
 ## Emulation Updates – Amiga Forever & WinUAE!
 
 - Review by Hold and Modify
