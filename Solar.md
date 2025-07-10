@@ -1,3 +1,8 @@
+## Solar power has begun to transform the world’s energy system
+
+- https://www.newyorker.com/news/annals-of-a-warming-planet/46-billion-years-on-the-sun-is-having-a-moment
+- https://news.ycombinator.com/item?id=44509254
+
 ## How the little-known 'dark roof' lobby may be making US cities hotter
 
 - https://www.theguardian.com/environment/2025/jun/01/dark-roof-lobby
