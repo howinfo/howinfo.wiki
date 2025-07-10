@@ -12,6 +12,11 @@
 - Midjourney VI Video
   - https://x.com/midjourney
 
+## Why are there no good dinosaur films?
+
+- https://briannazigler.substack.com/p/why-are-there-no-good-dinosaur-films
+- https://news.ycombinator.com/item?id=44467379
+
 ## Bridging Cinematic Principles and Generative AI for Automated Film Generation
 
 - https://arxiv.org/abs/2506.18899
