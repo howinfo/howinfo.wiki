@@ -1,5 +1,13 @@
 ## Grok 4 Launch video
 
 - https://twitter.com/xai/status/1943158495588815072
-- Elon Musk
 - https://news.ycombinator.com/item?id=44517055
+- Elon Musk
+  - AI is at IQ level of very many top students at very many areas of expertise, higher than any human
+  - AI is answering with top scores to very hard questions that has not been asked before
+    - Or there is info was there some problem at the question itself
+  - They are running out of hard questions to ask, trying to keep AI model growing in IQ
+  - Expecting solutions to practical problems during this and next year
+    - Currently being integrated to more systems
+  - SuperGrok access available
+  - Hoping this Grok 4 AI will be good behaving, and not evil
