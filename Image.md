@@ -6,6 +6,10 @@
 
 [Archive](Archive)
 
+[SVG](SVG)
+
+[PDF](PDF)
+
 [Video](Video)
 
 ## RapidRAW: A non-destructive and GPU-accelerated RAW image editor
