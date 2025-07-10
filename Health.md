@@ -13,6 +13,11 @@
   - https://www.wired.com/story/apple-airpods-hearing-aid-hack/
   - https://news.ycombinator.com/item?id=42138476
 
+## Large-scale DNA study maps 37,000 years of human disease history
+
+- https://www.cam.ac.uk/research/news/large-scale-dna-study-maps-37000-years-of-human-disease-history
+- https://news.ycombinator.com/item?id=44518381
+
 ## Nightmares Linked to Faster Ageing and Premature Mortality
 
 - https://www.emjreviews.com/neurology/news/ean-2025-nightmares-linked-to-faster-ageing-and-premature-mortality/
