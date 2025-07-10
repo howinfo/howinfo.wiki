@@ -1,3 +1,8 @@
+## US Court nullifies FTC requirement for click-to-cancel
+
+- https://arstechnica.com/tech-policy/2025/07/us-court-cancels-ftc-rule-that-would-have-made-canceling-subscriptions-easier/
+- https://news.ycombinator.com/item?id=44504699
+
 ## The Boring Company Achieves "Holy Grail" Zero-People-in-Tunnel Continuous Mining
 
 - https://gearmusk.com/2025/05/14/the-boring-company-zpit/
