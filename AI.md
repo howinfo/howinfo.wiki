@@ -1,5 +1,10 @@
 [Grok](Grok)
 
+## Show HN: I built a playground to showcase what Flux Kontext is good at
+
+- https://fluxkontextlab.com
+- https://news.ycombinator.com/item?id=44516288
+
 ## Sakana AI
 
 - Sakana AI’s TreeQuest: Deploy multi-model teams that outperform individual LLMs by 30%
