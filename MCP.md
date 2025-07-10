@@ -10,6 +10,9 @@
 - MCP-B: A Protocol for AI Browser Automation
   - https://mcp-b.ai
   - https://news.ycombinator.com/item?id=44515403
+- Using MPC for Anonymous and Private DNA Analysis
+  - https://vishakh.blog/2025/07/08/using-mpc-for-anonymous-and-private-dna-analysis/
+  - https://news.ycombinator.com/item?id=44508866
 - Show HN: asyncmcp – Run MCP over async transport via AWS SNS+SQS
   - https://github.com/bh-rat/asyncmcp
   - https://news.ycombinator.com/item?id=44523094
