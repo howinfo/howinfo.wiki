@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## At last, a use case for AI agents with sky-high ROI: Stealing crypto
+
+- https://www.theregister.com/2025/07/10/ai_agents_automatically_steal_cryptocurrency/
+- https://news.ycombinator.com/item?id=44519651
+
 ## The Architecture Behind Lovable and Bolt
 
 - https://www.beam.cloud/blog/agentic-apps
