@@ -1,3 +1,8 @@
+## Running a static website in AWS for $0.55
+
+- https://www.cottongeeks.com/articles/2025-07-10-running-a-static-website-in-aws-for-55-cents
+- https://news.ycombinator.com/item?id=44523072
+
 ## Ubicloud: Open-Source Alternative to AWS
 
 - https://github.com/ubicloud/ubicloud
