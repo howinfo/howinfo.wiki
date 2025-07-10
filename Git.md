@@ -1,3 +1,8 @@
+## Breaking Git with a carriage return and cloning RCE
+
+- https://dgl.cx/2025/07/git-clone-submodule-cve-2025-48384
+- https://news.ycombinator.com/item?id=44502330
+
 ## Show HN: Git-Add–Interactive with Enhancements
 
 - https://github.com/cwarden/git-add-interactive
