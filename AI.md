@@ -1,8 +1,12 @@
+[3D](3D)
+
 [Grok](Grok)
 
 [Image](Image)
 
 [Audio](Audio)
+
+[Video](Video)
 
 ## Sakana AI
 
