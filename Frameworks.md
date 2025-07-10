@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Koala: A benchmark suite for performance-oriented shell-optimization research
+
+- https://github.com/kbensh/koala
+- https://news.ycombinator.com/item?id=44494997
+
 ## Ecma International approves ECMAScript 2025: What's new?
 
 - https://2ality.com/2025/06/ecmascript-2025.html
