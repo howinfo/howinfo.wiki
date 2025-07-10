@@ -1,5 +1,10 @@
 [Space](Space)
 
+## New Horizons images enable first test of interstellar navigation
+
+- https://www.newscientist.com/article/2486823-new-horizons-images-enable-first-test-of-interstellar-navigation/
+- https://news.ycombinator.com/item?id=44484557
+
 ## epanet-js is a new web application that combines modern web maps with the industry-standard [EPANET](https://www.epa.gov/water-research/epanet) hydraulic simulation algorithm
 
 - https://epanetjs.com
