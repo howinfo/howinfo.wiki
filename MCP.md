@@ -10,6 +10,9 @@
 - MCP-B: A Protocol for AI Browser Automation
   - https://mcp-b.ai
   - https://news.ycombinator.com/item?id=44515403
+- Supabase MCP can leak your entire SQL database
+  - https://www.generalanalysis.com/blog/supabase-mcp-blog
+  - https://news.ycombinator.com/item?id=44502318
 - Using MPC for Anonymous and Private DNA Analysis
   - https://vishakh.blog/2025/07/08/using-mpc-for-anonymous-and-private-dna-analysis/
   - https://news.ycombinator.com/item?id=44508866
