@@ -446,3 +446,9 @@
 - Surveilling the Masses with Wi-Fi Positioning Systems
   - https://www.youtube.com/watch?v=hlbjUvkoyBA
   - https://news.ycombinator.com/item?id=43274320
+
+## McDonalds
+
+- Would You Like an IDOR With That? Leaking 64m McDonald's Job Applications
+  - https://ian.sh/mcdonalds
+  - https://news.ycombinator.com/item?id=44513940
