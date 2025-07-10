@@ -1,3 +1,8 @@
+## Configuring Split Horizon DNS with Pi-Hole and Tailscale
+
+- https://www.bentasker.co.uk/posts/blog/general/configuring-pihole-to-serve-different-records-to-different-clients.html
+- https://news.ycombinator.com/item?id=44512470
+
 ## Bash to the Future - New Raspberry Pi Hardware, New Rust Drivers, and Dumping Microsoft
 
 - https://www.youtube.com/watch?v=9W_bE0a3TmE
