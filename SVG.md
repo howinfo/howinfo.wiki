@@ -1,4 +1,11 @@
+[ASCII](ASCII)
+
 [Doom](Doom)
+
+## SVGs that feel like GIFs
+
+- https://koaning.io/posts/svg-gifs/
+- https://news.ycombinator.com/item?id=44498133
 
 ## Glaxnimate – Fast and simple vector graphics editor
 
