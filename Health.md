@@ -1,3 +1,8 @@
+## The Miyawaki Method of micro-forestry
+
+- https://www.futureecologies.net/listen/fe-6-5-the-method
+- https://news.ycombinator.com/item?id=44470942
+
 ## Hearing
 
 - Gene therapy restored hearing in deaf patients
