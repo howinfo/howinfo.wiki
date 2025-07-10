@@ -324,6 +324,9 @@
 
 ## Meta
 
+- German court rules Meta tracking technology violates European privacy laws
+  - https://therecord.media/german-court-meta-tracking-tech
+  - https://news.ycombinator.com/item?id=44517424
 - [SmartGlasses](SmartGlasses)
 - Meta and Yandex are de-anonymizing Android users' web browsing identifiers
   - https://arstechnica.com/security/2025/06/headline-to-come/
