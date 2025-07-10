@@ -1,8 +1,3 @@
-## Ruby 3.4 frozen string literals: What Rails developers need to know
-
-- https://www.prateekcodes.dev/ruby-34-frozen-string-literals-rails-upgrade-guide/
-- https://news.ycombinator.com/item?id=44479302
-
 ## Physicists start to pin down how stars forge heavy atoms
 
 - https://www.quantamagazine.org/physicists-start-to-pin-down-how-stars-forge-heavy-atoms-20250702/
