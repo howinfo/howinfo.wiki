@@ -8,6 +8,11 @@
 
 [Video](Video)
 
+## RapidRAW: A non-destructive and GPU-accelerated RAW image editor
+
+- https://github.com/CyberTimon/RapidRAW
+- https://news.ycombinator.com/item?id=44505876
+
 ## HyAB k-means for color quantization
 
 - https://30fps.net/pages/hyab-kmeans/
