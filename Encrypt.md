@@ -1,3 +1,8 @@
+## White Noise – secure and private messenger
+
+- https://www.whitenoise.chat
+- https://news.ycombinator.com/item?id=44515023
+
 ## CryptPad
 
 - https://cryptpad.fr
