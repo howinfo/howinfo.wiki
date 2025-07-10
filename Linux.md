@@ -10,7 +10,6 @@
 - https://q4os.org that has Windows installer
 - [Accessibility](Accessibility)
 
-
 ## Writing a basic Linux device driver when you know nothing about Linux drivers
 
 - https://crescentro.se/posts/writing-drivers/
@@ -19,6 +18,7 @@
 ## Interviews with Linux kernel developer Greg Kroah-Hartman
 
 - The Pragmatic Engineer: How Linux is built with Greg Kroah-Hartman
+  - "Linux is most used kernel at Earth and Mars"
   - https://www.youtube.com/watch?v=7agB1vOl-wg
   - https://lunduke.locals.com/post/7092391/linux-the-pragmatic-engineer-how-linux-is-built-with-greg-kroah-hartman-this-video-release
 - How Does Linux Work? | Greg Kroah-Hartman
