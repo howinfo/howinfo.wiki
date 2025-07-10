@@ -13,6 +13,16 @@
 - https://ostif.org/ruby-on-rails-audit-complete/
 - https://news.ycombinator.com/item?id=44255232
 
+## Async Ruby Is the Future of AI Apps (and It's Already Here)
+
+- https://paolino.me/async-ruby-is-the-future/
+- https://news.ycombinator.com/item?id=44516555
+
+## Show HN: BreakerMachines – Modern Circuit Breaker for Rails with Async Support
+
+- https://github.com/seuros/breaker_machines
+- https://news.ycombinator.com/item?id=44479485
+
 ## A Deep Dive into Solid Queue for Ruby on Rails
 
 - https://blog.appsignal.com/2025/06/18/a-deep-dive-into-solid-queue-for-ruby-on-rails.html
