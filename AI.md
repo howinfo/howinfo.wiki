@@ -8,6 +8,11 @@
 
 [Video](Video)
 
+## Smollm3: Smol, multilingual, long-context reasoner LLM
+
+- https://huggingface.co/blog/smollm3
+- https://news.ycombinator.com/item?id=44501413
+
 ## Sakana AI
 
 - Sakana AI’s TreeQuest: Deploy multi-model teams that outperform individual LLMs by 30%
