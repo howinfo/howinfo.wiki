@@ -12,6 +12,11 @@
 - Midjourney VI Video
   - https://x.com/midjourney
 
+## Galiliean-invariant cosmological hydrodynamical simulations on a moving mesh
+
+- https://wwwmpa.mpa-garching.mpg.de/~volker/arepo/
+- https://news.ycombinator.com/item?id=44490848
+
 ## Why are there no good dinosaur films?
 
 - https://briannazigler.substack.com/p/why-are-there-no-good-dinosaur-films
