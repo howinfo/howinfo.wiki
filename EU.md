@@ -1,3 +1,8 @@
+## EU rules ask tech giants to publicly track how, when AI models go off the rails
+
+- https://arstechnica.com/tech-policy/2025/07/everything-tech-giants-will-hate-about-the-eus-new-ai-rules/
+- https://news.ycombinator.com/item?id=44523777
+
 ## Countries Dumping Microsoft
 
 - Denmark, France, Germany
