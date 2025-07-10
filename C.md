@@ -1,3 +1,8 @@
+## Show HN: CXXStateTree – A modern C++ library for hierarchical state machines
+
+- https://github.com/ZigRazor/CXXStateTree
+- https://news.ycombinator.com/item?id=44487221
+
 ## Developing a Retro-Roguelike Game for Multiple Platforms in C
 
 - https://retrogamecoders.com/roguelike-multiplatform/
