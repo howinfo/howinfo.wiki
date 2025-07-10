@@ -1,3 +1,8 @@
+## Helm local code execution via a malicious chart
+
+- https://github.com/helm/helm/security/advisories/GHSA-557j-xg8c-q2mm
+- https://news.ycombinator.com/item?id=44506696
+
 ## Kubernetes is a symptom, not a solution
 
 - https://andreafortuna.org/2025/06/20/unpopular-opinion-kubernetes-is-a-symptom-not-a-solution
