@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Show HN: Petrichor – a free, open-source, offline music player for macOS
+
+- https://github.com/kushalpandya/Petrichor
+- https://news.ycombinator.com/item?id=44515266
+
 ## Apple just released a weirdly interesting coding language model
 
 - https://9to5mac.com/2025/07/04/apple-just-released-a-weirdly-interesting-coding-language-model/
