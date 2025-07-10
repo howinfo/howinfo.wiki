@@ -1,3 +1,8 @@
+## Thunderbird 140 “Eclipse”
+
+- https://blog.thunderbird.net/2025/07/welcome-to-thunderbird-140-eclipse/
+- https://news.ycombinator.com/item?id=44492682
+
 ## Restmail – sendmail-compatible CLI for Gmail and outlook
 
 - https://github.com/tonymet/restmail
