@@ -1,12 +1,12 @@
-[3D]
+[3D](3D)
 
-[AI]
+[AI](AI)
 
-[Audio]
+[Audio](Audio)
 
 [Archive](Archive)
 
-[Video]
+[Video](Video)
 
 ## Show HN: I built a playground to showcase what Flux Kontext is good at
 
