@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Biomni: A General-Purpose Biomedical AI Agent
+
+- https://github.com/snap-stanford/Biomni
+- https://news.ycombinator.com/item?id=44513843
+
 ## Chatbot Flow Editor – Visual tool for designing conversation flows
 
 - https://github.com/enumura1/chatbot-flow-editor
