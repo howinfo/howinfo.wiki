@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Astro is a return to the fundamentals of the web
+
+- https://websmith.studio/blog/astro-is-a-developers-dream/
+- https://news.ycombinator.com/item?id=44507854
+
 ## Koala: A benchmark suite for performance-oriented shell-optimization research
 
 - https://github.com/kbensh/koala
