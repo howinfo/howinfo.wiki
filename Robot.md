@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Army tests robotic coyotes to defend fighter jets from wildlife
+
+- https://www.armytimes.com/news/your-army/2025/07/07/army-tests-robotic-coyotes-to-defend-fighter-jets/
+- https://news.ycombinator.com/item?id=44516118
+
 ## Mini robots detect and fix water pipe leaks without digging
 
 - https://www.foxnews.com/tech/mini-robots-detect-fix-water-pipe-leaks-without-digging
