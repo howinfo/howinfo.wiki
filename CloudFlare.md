@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Show HN: Pangolin – Open source alternative to Cloudflare Tunnels
+
+- https://github.com/fosrl/pangolin
+- https://news.ycombinator.com/item?id=44526015
+
 ## Cloudflare Sandboxes
 
 - https://developers.cloudflare.com/changelog/2025-06-24-announcing-sandboxes/
