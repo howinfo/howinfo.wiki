@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Apple vs the Law
+
+- https://formularsumo.co.uk/blog/2025/apple-vs-the-law/
+- https://news.ycombinator.com/item?id=44529061
+
 ## Upgrading an M4 Pro Mac mini's storage for half the price
 
 - https://www.jeffgeerling.com/blog/2025/upgrading-m4-pro-mac-minis-storage-half-price
