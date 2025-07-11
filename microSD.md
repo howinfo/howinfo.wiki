@@ -1,8 +1,12 @@
+## The Capacity, Performance, and Reliability of MicroSD Cards
+
+- https://www.bahjeez.com/the-great-microsd-card-survey/
+- https://news.ycombinator.com/item?id=44477870
+
 ## SanDisk introduces the first 8TB SD and 4TB microSD cards
 
-https://liliputing.com/sandisk-introduces-the-first-8tb-sd-and-4tb-microsd-cards/
-
-https://news.ycombinator.com/item?id=41213281
+- https://liliputing.com/sandisk-introduces-the-first-8tb-sd-and-4tb-microsd-cards/
+- https://news.ycombinator.com/item?id=41213281
 
 ## How reliable are MicroSD cards?
 
