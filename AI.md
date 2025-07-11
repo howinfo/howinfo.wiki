@@ -66,6 +66,8 @@
 
 ## Cons
 
+- TWIM92: AI causes 19% slowdown. AI makes more mistakes than humans, needs humans to fix, goes to hidden cost.
+  - https://www.youtube.com/watch?v=OB1KSHyDfZI
 - Why LLMs Can't Write Q/Kdb+: Writing Code Right-to-Left
   - https://medium.com/@gabiteodoru/why-llms-cant-write-q-kdb-writing-code-right-to-left-ea6df68af443
   - https://news.ycombinator.com/item?id=44498766
