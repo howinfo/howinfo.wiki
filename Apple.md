@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Repaste Your MacBook
+
+- https://christianselig.com/2025/07/repaste-macbook/
+- https://news.ycombinator.com/item?id=44531569
+
 ## Memory-Level Parallelism: Apple M2 vs. Apple M4
 
 - https://lemire.me/blog/2025/07/09/memory-level-parallelism-apple-m2-vs-apple-m4/
