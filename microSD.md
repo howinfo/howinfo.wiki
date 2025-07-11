@@ -1,4 +1,4 @@
-## The Capacity, Performance, and Reliability of MicroSD Cards
+## The Capacity, Performance, and Reliability of microSD Cards
 
 - https://www.bahjeez.com/the-great-microsd-card-survey/
 - https://news.ycombinator.com/item?id=44477870
@@ -8,7 +8,7 @@
 - https://liliputing.com/sandisk-introduces-the-first-8tb-sd-and-4tb-microsd-cards/
 - https://news.ycombinator.com/item?id=41213281
 
-## How reliable are MicroSD cards?
+## How reliable are microSD cards?
 
 - https://old.reddit.com/r/raspberry_pi/comments/1l0v25s/how_reliable_are_microsd_cards_well_as_it_turns/
 - https://news.ycombinator.com/item?id=44156142
