@@ -4,6 +4,27 @@
 
 [MCP](MCP)
 
+## Kimi K2
+
+- https://twitter.com/Kimi_Moonshot/status/1943687594560332025
+- https://news.ycombinator.com/item?id=44533403
+- Kimi.ai https://x.com/Kimi_Moonshot
+- @Kimi_Moonshot https://x.com/Kimi_Moonshot
+- 🚀 Hello, Kimi K2!  Open-Source Agentic Model!
+- 🔹 1T total / 32B active MoE model
+- 🔹 SOTA on SWE Bench Verified, Tau2 & AceBench among open models
+- 🔹Strong in coding and agentic tasks
+- 🐤 Multimodal & thought-mode not supported for now
+- With Kimi K2, advanced agentic intelligence is more open and accessible than ever. We can't wait to see what you build!
+- 🔌 API is here: https://platform.moonshot.ai
+  - $0.15 / million input tokens (cache hit) 
+  - $0.60 / million input tokens (cache miss) 
+  - $2.50 / million output tokens
+- 🔗 Tech blog: https://moonshotai.github.io/Kimi-K2/
+- 🔗 Weights & code: https://huggingface.co/moonshotai
+- 🔗 Github: https://github.com/MoonshotAI/Kimi-K2
+- Try it now at http://Kimi.ai or via API!
+
 ## AI agent benchmarks are broken
 
 - https://ddkang.substack.com/p/ai-agent-benchmarks-are-broken
