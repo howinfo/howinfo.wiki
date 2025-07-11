@@ -11,6 +11,9 @@
 - Dolt
   - https://www.dolthub.com
   - https://github.com/dolthub/dolt
+  - Choosing a Database Schema for Polymorphic Data (2024)
+    - https://www.dolthub.com/blog/2024-06-25-polymorphic-associations/
+    - https://news.ycombinator.com/item?id=44505165
 - Gel
   - https://www.geldata.com
   - https://github.com/geldata/gel
