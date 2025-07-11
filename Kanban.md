@@ -1,3 +1,8 @@
+## Show HN: Vibe Kanban – Kanban board to manage your AI coding agents
+
+- https://github.com/BloopAI/vibe-kanban
+- https://news.ycombinator.com/item?id=44533004
+
 ## Backlog.md – Markdown‑native Task Manager and Kanban visualizer for any Git repo
 
 - https://github.com/MrLesk/Backlog.md
