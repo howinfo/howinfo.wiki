@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Upgrading an M4 Pro Mac mini's storage for half the price
+
+- https://www.jeffgeerling.com/blog/2025/upgrading-m4-pro-mac-minis-storage-half-price
+- https://news.ycombinator.com/item?id=44532306
+
 ## Repaste Your MacBook
 
 - https://christianselig.com/2025/07/repaste-macbook/
