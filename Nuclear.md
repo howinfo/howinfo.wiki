@@ -1,3 +1,8 @@
+## Nuclear Waste Reprocessing Gains Momentum in the U.S.
+
+- https://spectrum.ieee.org/nuclear-waste-reprocessing-transmutation
+- https://news.ycombinator.com/item?id=44511282
+
 ## Feasibility study of a mission to Sedna – Nuclear propulsion and solar sailing
 
 - https://arxiv.org/abs/2506.17732
