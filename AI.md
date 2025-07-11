@@ -66,6 +66,9 @@
 
 ## Cons
 
+- AI coding tools can reduce productivity
+  - https://secondthoughts.ai/p/ai-coding-slowdown
+  - https://news.ycombinator.com/item?id=44526912
 - TWIM92: AI causes 19% slowdown. AI makes more mistakes than humans, needs humans to fix, goes to hidden cost.
   - https://www.youtube.com/watch?v=OB1KSHyDfZI
 - Why LLMs Can't Write Q/Kdb+: Writing Code Right-to-Left
