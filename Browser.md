@@ -195,6 +195,9 @@
     - https://github.com/skift-org/vaev
     - https://news.ycombinator.com/item?id=44023144
 - Brave
+  - What Manifest V3 Means for Brave Shields and the Use of Extensions in Brave
+    - https://brave.com/blog/brave-shields-manifest-v3/
+    - https://news.ycombinator.com/item?id=44543660
   - Brave optional link popularity research
     - https://support.brave.com/hc/en-us/articles/4409406835469-What-is-the-Web-Discovery-Project
     - https://lunduke.locals.com/post/6240853/brave-wants-to-collect-data-about-which-links-are-chosen-during-a-search-using-their-search-engine
