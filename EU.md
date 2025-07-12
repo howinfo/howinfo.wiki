@@ -1,7 +1,10 @@
-## EU rules ask tech giants to publicly track how, when AI models go off the rails
+## European Alternatives
 
-- https://arstechnica.com/tech-policy/2025/07/everything-tech-giants-will-hate-about-the-eus-new-ai-rules/
-- https://news.ycombinator.com/item?id=44523777
+- https://www.goeuropean.org
+  - https://www.youtube.com/watch?v=tRhg9qKux88
+- The European Cloud/Computing Situation
+  - https://berthub.eu/articles/posts/the-european-situation/
+  - https://news.ycombinator.com/item?id=44531865
 
 ## Countries Dumping Microsoft
 
@@ -12,6 +15,11 @@
   - Lyon
     - https://digitrendz.blog/newswire/business/19813/lyon-drops-microsoft-office-to-boost-digital-sovereignty/
     - https://news.ycombinator.com/item?id=44375121
+
+## EU rules ask tech giants to publicly track how, when AI models go off the rails
+
+- https://arstechnica.com/tech-policy/2025/07/everything-tech-giants-will-hate-about-the-eus-new-ai-rules/
+- https://news.ycombinator.com/item?id=44523777
 
 ## Fujitsu
 
@@ -38,11 +46,6 @@
 
 - https://code.europa.eu/info/about/-/blob/master/README.md
 - https://news.ycombinator.com/item?id=44222932
-
-## European Alternatives
-
-- https://www.goeuropean.org
-- https://www.youtube.com/watch?v=tRhg9qKux88
 
 ## Microsoft's ICC blockade: digital dependence comes at a cost
 
