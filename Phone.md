@@ -9,6 +9,11 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 
+## Show HN: Cactus – Ollama for Smartphones
+
+- https://github.com/cactus-compute/cactus
+- https://news.ycombinator.com/item?id=44524544
+
 ## Related phone discussion
 
 - https://lunduke.locals.com/post/7091922/thinking-about-my-next-phone-currently-still-chewing-on-an-old-apple-core-so-i-have-an-o
