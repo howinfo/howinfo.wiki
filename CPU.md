@@ -77,6 +77,9 @@
 
 ## AMD
 
+- AMD's Magny Cours and HyperTransport Interconnect
+  - https://chipsandcheese.com/p/amds-magny-cours-and-hypertransport
+  - https://news.ycombinator.com/item?id=44538422
 - AMD’s next-gen GPUs may have some PlayStation tech inside
   - Sony's Mark Cerny Has Worked on "Big Chunks of RDNA 5" with AMD
     - https://overclock3d.net/news/gpu-displays/sonys-mark-cerny-has-worked-on-big-chunks-of-rdna-5-with-amd/
