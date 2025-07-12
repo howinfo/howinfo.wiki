@@ -1,3 +1,8 @@
+## Increasing the Fidelity of Qubit Operations
+
+- https://www.nature.com/articles/s41467-025-61126-0
+- https://news.ycombinator.com/item?id=44510038
+
 ## Quantum Computation Lecture Notes (2022)
 
 - https://math.mit.edu/~shor/435-LN/
