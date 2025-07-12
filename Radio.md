@@ -1,3 +1,8 @@
+## Measuring power network frequency using junk you have in your closet
+
+- https://halcy.de/blog/2025/02/09/measuring-power-network-frequency-using-junk-you-have-in-your-closet/
+- https://news.ycombinator.com/item?id=44537373
+
 ## Show HN: FlopperZiro – A DIY open-source Flipper Zero clone
 
 - https://github.com/lraton/FlopperZiro
