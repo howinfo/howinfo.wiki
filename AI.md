@@ -8,6 +8,11 @@
 
 [Video](Video)
 
+## LLM Inference Handbook
+
+- https://bentoml.com/llm/
+- https://news.ycombinator.com/item?id=44527947
+
 ## ETH Zurich and EPFL to release a LLM developed on public infrastructure
 
 - https://ethz.ch/en/news-and-events/eth-news/news/2025/07/a-language-model-built-for-the-public-good.html
