@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Show HN: RULER – Easily apply RL to any agent
+
+- https://openpipe.ai/blog/ruler
+- https://news.ycombinator.com/item?id=44535078
+
 ## Kimi K2
 
 - https://twitter.com/Kimi_Moonshot/status/1943687594560332025
