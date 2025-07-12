@@ -2,6 +2,13 @@
 
 [LiquidGlass](LiquidGlass)
 
+[SVG](SVG)
+
+## Monorail – Turn CSS animations into interactive SVG graphs
+
+- https://muffinman.io/monorail/
+- https://news.ycombinator.com/item?id=44504250
+
 ## Show HN: CSS generator for a high-def glass effect like LiquidGlass
 
 - https://glass3d.dev
