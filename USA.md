@@ -1,7 +1,11 @@
-## US Court nullifies FTC requirement for click-to-cancel
+## Click to Cancel
 
-- https://arstechnica.com/tech-policy/2025/07/us-court-cancels-ftc-rule-that-would-have-made-canceling-subscriptions-easier/
-- https://news.ycombinator.com/item?id=44504699
+- Pa. House passes 'click-to-cancel' subscription bills
+  - https://www.pennlive.com/news/2025/07/pa-house-passes-click-to-cancel-subscription-bills-as-court-throws-out-federal-rule.html
+  - https://news.ycombinator.com/item?id=44533982
+- US Court nullifies FTC requirement for click-to-cancel
+  - https://arstechnica.com/tech-policy/2025/07/us-court-cancels-ftc-rule-that-would-have-made-canceling-subscriptions-easier/
+  - https://news.ycombinator.com/item?id=44504699
 
 ## The Boring Company Achieves "Holy Grail" Zero-People-in-Tunnel Continuous Mining
 
