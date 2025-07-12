@@ -8,6 +8,11 @@
 
 [Video](Video)
 
+## ETH Zurich and EPFL to release a LLM developed on public infrastructure
+
+- https://ethz.ch/en/news-and-events/eth-news/news/2025/07/a-language-model-built-for-the-public-good.html
+- https://news.ycombinator.com/item?id=44535637
+
 ## Smollm3: Smol, multilingual, long-context reasoner LLM
 
 - https://huggingface.co/blog/smollm3
