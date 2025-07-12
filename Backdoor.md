@@ -324,6 +324,9 @@
 
 ## Meta
 
+- Meta Superintelligence – Leadership Compute, Talent, and Data
+  - https://semianalysis.com/2025/07/11/meta-superintelligence-leadership-compute-talent-and-data/
+  - https://news.ycombinator.com/item?id=44543011
 - German court rules Meta tracking technology violates European privacy laws
   - https://therecord.media/german-court-meta-tracking-tech
   - https://news.ycombinator.com/item?id=44517424
