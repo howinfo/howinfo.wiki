@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## Leveraging Elixir's hot code loading capabilities to modularize a monolithic app
+
+- https://lucassifoni.info/blog/leveraging-hot-code-loading-for-fun-and-profit/
+- https://news.ycombinator.com/item?id=44497808
+
 ## Phoenix.new – Remote AI Runtime for Phoenix
 
 - https://fly.io/blog/phoenix-new-the-remote-ai-runtime/
