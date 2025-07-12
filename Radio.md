@@ -1,3 +1,8 @@
+## Doorbell-interceptor: Using a RTL-SDR dongle to receive signals on 433Mhz
+
+- https://github.com/tdbullock/doorbell-interceptor
+- https://news.ycombinator.com/item?id=44542470
+
 ## Measuring power network frequency using junk you have in your closet
 
 - https://halcy.de/blog/2025/02/09/measuring-power-network-frequency-using-junk-you-have-in-your-closet/
