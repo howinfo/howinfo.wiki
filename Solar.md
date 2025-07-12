@@ -1,3 +1,8 @@
+## In a First, Solar Was Europe's Biggest Source of Power Last Month
+
+- https://e360.yale.edu/digest/solar-biggest-power-source-europe-june-2025
+- https://news.ycombinator.com/item?id=44533843
+
 ## Solar power has begun to transform the world’s energy system
 
 - https://www.newyorker.com/news/annals-of-a-warming-planet/46-billion-years-on-the-sun-is-having-a-moment
