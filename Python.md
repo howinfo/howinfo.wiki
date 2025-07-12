@@ -1,3 +1,5 @@
+[Rust](Rust)
+
 ## uv: Python package manager, made with Rust
 
 - uv: An extremely fast Python package and project manager, written in Rust
@@ -9,6 +11,11 @@
 - Switching Pip to Uv in a Dockerized Flask / Django App
   - https://nickjanetakis.com/blog/switching-pip-to-uv-in-a-dockerized-flask-or-django-app
   - https://news.ycombinator.com/item?id=44364406
+
+## Watchfiles: Simple, modern and fast file watching for Python, written in Rust
+
+- https://github.com/samuelcolvin/watchfiles
+- https://news.ycombinator.com/item?id=44505445
 
 ## PyTorch Reshaping with None
 
