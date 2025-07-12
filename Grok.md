@@ -22,3 +22,8 @@
 
 - https://simonwillison.net/2025/Jul/12/grok-4-heavy/
 - https://news.ycombinator.com/item?id=44543590
+
+## Grok: Searching X for `From:Elonmusk (Israel or Palestine or Hamas or Gaza)`
+
+- https://simonwillison.net/2025/Jul/11/grok-musk/
+- https://news.ycombinator.com/item?id=44527190
