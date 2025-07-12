@@ -1,3 +1,8 @@
+## OpenFront: Realtime Risk-like multiplayer game in the browser
+
+- https://openfront.io
+- https://news.ycombinator.com/item?id=44528943
+
 ## Mapping LLMs over excel saved my passion for game dev
 
 - https://danieltan.weblog.lol/2025/06/map-llms-excel-saved-my-passion-for-game-dev
