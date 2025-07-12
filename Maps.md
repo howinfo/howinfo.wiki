@@ -1,5 +1,10 @@
 [Space](Space)
 
+## GeoArrow and GeoParquet, and the Future of Geospatial Data Analysis
+
+- https://cloudnativegeo.org/blog/2024/12/interview-with-kyle-barron-on-geoarrow-and-geoparquet-and-the-future-of-geospatial-data-analysis/
+- https://news.ycombinator.com/item?id=44538669
+
 ## Show HN: I rewrote an outdated React Native map clustering library
 
 - https://github.com/suwi-lanji/rn-maps-clustering
