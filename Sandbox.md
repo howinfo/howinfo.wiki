@@ -1,7 +1,8 @@
 ## Incus, community version of LXD, maintained by creators of LXD, alternative to Canonical LXD
 
 - https://linuxcontainers.org/incus/
-– Next-generation system container, application container, and VM manager
+- https://github.com/lxc/incus
+- Next-generation system container, application container, and VM manager
 - https://news.ycombinator.com/item?id=44539338
 
 ## Wolfi: The first Linux (un)distro designed for securing the software supply chain
