@@ -10,6 +10,9 @@
 - MCP-B: A Protocol for AI Browser Automation
   - https://mcp-b.ai
   - https://news.ycombinator.com/item?id=44515403
+- Show HN: Microsoft official MCP for documentation and more
+  - https://github.com/MicrosoftDocs/mcp
+  - https://news.ycombinator.com/item?id=44540265
 - Supabase MCP can leak your entire SQL database
   - https://www.generalanalysis.com/blog/supabase-mcp-blog
   - https://news.ycombinator.com/item?id=44502318
