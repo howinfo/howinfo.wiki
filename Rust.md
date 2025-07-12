@@ -2,6 +2,13 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+[Python](Python)
+
+## Watchfiles: Simple, modern and fast file watching for Python, written in Rust
+
+- https://github.com/samuelcolvin/watchfiles
+- https://news.ycombinator.com/item?id=44505445
+
 ## Optimizing a Math Expression Parser in Rust
 
 - https://rpallas.xyz/math-parser/
