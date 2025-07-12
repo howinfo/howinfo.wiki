@@ -76,6 +76,9 @@
 
 ## Cons
 
+- Recovering from AI addiction
+  - https://internetaddictsanonymous.org/internet-and-technology-addiction/signs-of-an-addiction-to-ai/
+  - https://news.ycombinator.com/item?id=44530922
 - AI coding tools can reduce productivity
   - https://secondthoughts.ai/p/ai-coding-slowdown
   - https://news.ycombinator.com/item?id=44526912
