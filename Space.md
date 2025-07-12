@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## U.S. abandons hunt for signal of cosmic inflation
+
+- https://www.science.org/content/article/u-s-abandons-hunt-signal-cosmic-inflation
+- https://news.ycombinator.com/item?id=44534104
+
 ## Astronomers Have Traced Our New Interstellar Comet's Origin, and It's a First
 
 - https://www.sciencealert.com/astronomers-have-traced-our-new-interstellar-comets-origin-and-its-a-first
