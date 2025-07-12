@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## The Biggest-Ever Digital Camera Is This Cosmologist's Magnum Opus
+
+- https://www.quantamagazine.org/the-biggest-ever-digital-camera-is-this-cosmologists-magnum-opus-20250711/
+- https://news.ycombinator.com/item?id=44537525
+
 ## U.S. abandons hunt for signal of cosmic inflation
 
 - https://www.science.org/content/article/u-s-abandons-hunt-signal-cosmic-inflation
