@@ -17,3 +17,8 @@
 ## Theo: Grok 4 just dropped, it’s the best model right now (yes really)
 
 - https://www.youtube.com/watch?v=Q8hzZVe2sSU
+
+## Grok 4 Heavy Protects it's System prompt
+
+- https://simonwillison.net/2025/Jul/12/grok-4-heavy/
+- https://news.ycombinator.com/item?id=44543590
