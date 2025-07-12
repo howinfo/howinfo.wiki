@@ -452,6 +452,9 @@
 
 ## McDonalds
 
+- `123456` password exposed chats for 64M McDonald's job applicants
+  - https://www.bleepingcomputer.com/news/security/123456-password-exposed-chats-for-64-million-mcdonalds-job-applicants/
+  - https://news.ycombinator.com/item?id=44537093
 - Would You Like an IDOR With That? Leaking 64m McDonald's Job Applications
   - https://ian.sh/mcdonalds
   - https://news.ycombinator.com/item?id=44513940
