@@ -183,6 +183,9 @@
 
 ## SQL
 
+- Taking over 60k spyware user accounts with SQL injection
+  - https://ericdaigle.ca/posts/taking-over-60k-spyware-user-accounts/
+  - https://news.ycombinator.com/item?id=44455707
 - Google Research: Graph foundation models for relational data
   - https://research.google/blog/graph-foundation-models-for-relational-data/
   - https://news.ycombinator.com/item?id=44530551
