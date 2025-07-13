@@ -2,6 +2,8 @@
 
 [Agent](Agent)
 
+[MPC](MPC)
+
 ## MCP
 
 - Directory of MCP Servers
