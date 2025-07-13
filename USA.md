@@ -7,6 +7,11 @@
   - https://arstechnica.com/tech-policy/2025/07/us-court-cancels-ftc-rule-that-would-have-made-canceling-subscriptions-easier/
   - https://news.ycombinator.com/item?id=44504699
 
+## FEMA Didn’t Answer Thousands of Calls From Flood Survivors
+
+- https://www.nytimes.com/2025/07/11/climate/fema-missed-calls-texas-floods.html
+- https://news.ycombinator.com/item?id=44538923
+
 ## Before Tragedy, Texas Repeatedly Rejected Pleas for Flood Alarm Funding
 
 - https://www.nytimes.com/2025/07/10/us/politics/texas-flood-alarm-system.html
