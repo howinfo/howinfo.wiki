@@ -1,3 +1,8 @@
+## Google nerfs Pixel 6a batteries following fire hazard
+
+- https://arstechnica.com/gadgets/2025/07/a-mess-of-its-own-making-google-nerfs-second-pixel-phone-battery-this-year/
+- https://news.ycombinator.com/item?id=44535604
+
 ## AOSP isn't dead, but Google just landed a blow to custom ROM developers
 
 - https://www.androidauthority.com/google-not-killing-aosp-3566882/
