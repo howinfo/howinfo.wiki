@@ -8,6 +8,11 @@
 
 [Video](Video)
 
+## DiffuCoder: Understanding and Improving Masked Diffusion Models for Code Gen
+
+- https://arxiv.org/abs/2506.20639
+- https://news.ycombinator.com/item?id=44499642
+
 ## What is Realtalk’s relationship to AI? (2024)
 
 - https://dynamicland.org/2024/FAQ/#What_is_Realtalks_relationship_to_AI
