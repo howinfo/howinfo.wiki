@@ -60,6 +60,8 @@
 
 ## Pros
 
+- Ask HN: Where are the AI-driven profits or promotions?
+  - https://news.ycombinator.com/item?id=44547505
 - Adding a feature because ChatGPT incorrectly thinks it exists
   - https://www.holovaty.com/writing/chatgpt-fake-feature/
   - https://news.ycombinator.com/item?id=44491071
