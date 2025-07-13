@@ -1,3 +1,8 @@
+## Show HN: BinaryRPC – Lightweight WebSocket-based RPC framework in modern C++
+
+- https://github.com/efecan0/binaryrpc-framework
+- https://news.ycombinator.com/item?id=44543156
+
 ## A Mental Model for C++ Coroutine
 
 - https://uvdn7.github.io/cpp-coro/
