@@ -10,31 +10,6 @@
 - https://www.foxnews.com/tech/mini-robots-detect-fix-water-pipe-leaks-without-digging
 - https://news.ycombinator.com/item?id=44494923
 
-## Do not believe robot people
-
-- Do not believe robot people, that can not think themselves or speak clearly
-- Robot people think AI is always right.
-- Human people admit they can be wrong, say when they do not know, and admit there is limits to their knowledge.
-- Robot people copy paste questions to AI, and copy paste AI reply to me.
-  - **AI is not an authority**, it is combination of all false info from Internet.
-  - AI has no ability to decide.
-  - AI has caused my young friend to cook food to fail cooking properly.
-  - For legal, it needs human people legal expert, tha knows the real law, and not some AI imagined hallucinated law cases.
-- Robot people send PR (pull request) code that is AI generated, has false info, and does not have any fix, they do not understand code.
-  - Please read the actual code many times, and try to understand what it does, use AI to explain code, and only do minimal change to do actual fix, and test it works, before you send PR.
-- Robot people can get to job interview, but can not pass job interview, because they can not speak clear English, where it is spoken slowly and clearly enough so that it is easy to understand, using non-technical words.
-- Same for other languages you know, learn to speak clearly and slowly enough, using non-technical words of that language.
-- This is because when talking with someone, I can not slow down your talk, like I can slow down listening recorded YouTube video
-  - Too fast talking people
-    - https://www.youtube.com/@gamefromscratch
-    - https://www.youtube.com/@rossmanngroup
-  - Clearly speaking people, talking slowly enough, easy to understand
-    - DHH https://en.wikipedia.org/wiki/David_Heinemeier_Hansson
-    - https://www.youtube.com/watch?v=mTa2d3OLXhg
-- Use only family friendly words.
-- Do not use any bad words that are NSFW (not safe for work).
-- I can not do talking for you, you need to first to learn to talk clearly and slowly enough.
-
 ## We accidentally solved robotics by watching 1M hours of YouTube
 
 - https://ksagar.bearblog.dev/vjepa/
@@ -207,6 +182,8 @@ _If you are more interested make sure to check out the [paper](https://arxiv.org
 
 - https://www.kscale.dev
 - https://news.ycombinator.com/item?id=44023680
+- Launch HN: K-Scale Labs (YC W24) – Open-Source Humanoid Robots
+  - https://news.ycombinator.com/item?id=44456904
 
 ## A kernel developer plays with Home Assistant
 
@@ -242,3 +219,28 @@ _If you are more interested make sure to check out the [paper](https://arxiv.org
 
 - https://spectrum.ieee.org/darpa-robot
 - https://news.ycombinator.com/item?id=43209358
+
+## Do not believe robot people
+
+- Do not believe robot people, that can not think themselves or speak clearly
+- Robot people think AI is always right.
+- Human people admit they can be wrong, say when they do not know, and admit there is limits to their knowledge.
+- Robot people copy paste questions to AI, and copy paste AI reply to me.
+  - **AI is not an authority**, it is combination of all false info from Internet.
+  - AI has no ability to decide.
+  - AI has caused my young friend to cook food to fail cooking properly.
+  - For legal, it needs human people legal expert, tha knows the real law, and not some AI imagined hallucinated law cases.
+- Robot people send PR (pull request) code that is AI generated, has false info, and does not have any fix, they do not understand code.
+  - Please read the actual code many times, and try to understand what it does, use AI to explain code, and only do minimal change to do actual fix, and test it works, before you send PR.
+- Robot people can get to job interview, but can not pass job interview, because they can not speak clear English, where it is spoken slowly and clearly enough so that it is easy to understand, using non-technical words.
+- Same for other languages you know, learn to speak clearly and slowly enough, using non-technical words of that language.
+- This is because when talking with someone, I can not slow down your talk, like I can slow down listening recorded YouTube video
+  - Too fast talking people
+    - https://www.youtube.com/@gamefromscratch
+    - https://www.youtube.com/@rossmanngroup
+  - Clearly speaking people, talking slowly enough, easy to understand
+    - DHH https://en.wikipedia.org/wiki/David_Heinemeier_Hansson
+    - https://www.youtube.com/watch?v=mTa2d3OLXhg
+- Use only family friendly words.
+- Do not use any bad words that are NSFW (not safe for work).
+- I can not do talking for you, you need to first to learn to talk clearly and slowly enough.
