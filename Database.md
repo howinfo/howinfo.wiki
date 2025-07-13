@@ -183,6 +183,9 @@
 
 ## SQL
 
+- Google Research: Graph foundation models for relational data
+  - https://research.google/blog/graph-foundation-models-for-relational-data/
+  - https://news.ycombinator.com/item?id=44530551
 - HeidiSQL Available Also for Linux
   - https://www.heidisql.com/forum.php?t=44068
   - https://news.ycombinator.com/item?id=44125793
