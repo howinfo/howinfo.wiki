@@ -1,5 +1,10 @@
 [Climate](Climate)
 
+## Hymn to Babylon, missing for a millennium, has been discovered
+
+- https://phys.org/news/2025-07-hymn-babylon-millennium.html
+- https://news.ycombinator.com/item?id=44461082
+
 ## Archaeologists unveil 3,500-year-old city in Peru
 
 - https://www.bbc.co.uk/news/articles/c07dmx38kyeo
