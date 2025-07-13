@@ -1,3 +1,8 @@
+## Gut microbes could protect us from toxic `forever chemicals`
+
+- https://www.cam.ac.uk/research/news/gut-microbes-could-protect-us-from-toxic-forever-chemicals
+- https://news.ycombinator.com/item?id=44529008
+
 ## The Miyawaki Method of micro-forestry
 
 - https://www.futureecologies.net/listen/fe-6-5-the-method
