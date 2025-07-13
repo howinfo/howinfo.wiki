@@ -210,6 +210,9 @@
 - Is Gemini 2.5 good at bounding boxes?
   - https://simedw.com/2025/07/10/gemini-bounding-boxes/
   - https://news.ycombinator.com/item?id=44520292
+- Batch Mode in the Gemini API: Process More for Less
+  - https://developers.googleblog.com/en/scale-your-ai-workloads-batch-mode-gemini-api/
+  - https://news.ycombinator.com/item?id=44492014
 
 ## Energy
 
