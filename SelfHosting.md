@@ -1,3 +1,8 @@
+## Stop monitoring systems; start monitoring outcomes
+
+- https://www.intercom.com/blog/stop-monitoring-systems-start-monitoring-outcomes/
+- https://news.ycombinator.com/item?id=44532489
+
 ## Bitchat – A decentralized messaging app that works over Bluetooth mesh networks
 
 - https://github.com/jackjackbits/bitchat
