@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## Faking a JPEG
+
+- https://www.ty-penguin.org.uk/~auj/blog/2025/03/25/fake-jpeg/
+- https://news.ycombinator.com/item?id=44537631
+
 ## RapidRAW: A non-destructive and GPU-accelerated RAW image editor
 
 - https://github.com/CyberTimon/RapidRAW
