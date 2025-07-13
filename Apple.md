@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Frame of preference A history of Mac settings, 1984–2004
+
+- https://aresluna.org/frame-of-preference/
+- https://news.ycombinator.com/item?id=44505171
+
 ## Infinite Mac Construction Set
 
 - https://blog.persistent.info/2025/07/infinite-mac-embedding.html
