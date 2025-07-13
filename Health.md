@@ -1,3 +1,8 @@
+## The chemical secrets that help keep honey fresh for so long
+
+- https://www.bbc.com/future/article/20250701-the-chemical-secrets-that-help-keep-honey-fresh-for-so-long
+- https://news.ycombinator.com/item?id=44463429
+
 ## Non-Concussive Head Impacts and Brain Microstructure, Chemistry and Function
 
 - https://sportsmedicine-open.springeropen.com/articles/10.1186/s40798-025-00867-0
