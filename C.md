@@ -1,3 +1,8 @@
+## POSIX C written telegram clone
+
+- https://github.com/codehubbers/hubbergram
+- https://news.ycombinator.com/item?id=44543810
+
 ## Show HN: BinaryRPC – Lightweight WebSocket-based RPC framework in modern C++
 
 - https://github.com/efecan0/binaryrpc-framework
