@@ -86,6 +86,9 @@
 
 ## Cons
 
+- An open letter from educators who refuse the call to adopt GenAI in education
+  - https://openletter.earth/an-open-letter-from-educators-who-refuse-the-call-to-adopt-genai-in-education-cb4aee75
+  - https://news.ycombinator.com/item?id=44526220
 - Humans overrely on overconfident language models, across languages
   - https://arxiv.org/abs/2507.06306
   - https://news.ycombinator.com/item?id=44536740
