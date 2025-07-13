@@ -1,3 +1,5 @@
+### Nazi
+
 I'm just thinking, how old fashioned it is for someone to admire the old nazi times.
 We are not anymore at snail age. We are now at Space AI age.
 
