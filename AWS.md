@@ -5,7 +5,7 @@
 
 ## At Amazon's biggest data center, everything is supersized for AI
 
-- https://www.nytimes.com/2025/06/24/technology/amazon-ai-data-centers.html
+- https://archive.ph/9ytmy
 - https://news.ycombinator.com/item?id=44530375
 
 ## Running a static website in AWS for $0.55
