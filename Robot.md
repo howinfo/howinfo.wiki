@@ -10,6 +10,63 @@
 - https://www.foxnews.com/tech/mini-robots-detect-fix-water-pipe-leaks-without-digging
 - https://news.ycombinator.com/item?id=44494923
 
+## Ask HN: What cool skill or project interests you, but feels out of reach?
+
+- https://news.ycombinator.com/item?id=44223879
+
+## Farmers fuming over California's ban on driverless tractors, other robots
+
+- https://www.nbcbayarea.com/news/local/autonomous-farming-agriculture-equipment-california/3878319/
+- https://news.ycombinator.com/item?id=44250170
+
+## Ask HN: How do I learn robotics in 2025?
+
+- https://news.ycombinator.com/item?id=44158353
+
+## K-Scale Labs: Open-source humanoid robots, built for developers
+
+- https://www.kscale.dev
+- https://news.ycombinator.com/item?id=44023680
+- Launch HN: K-Scale Labs (YC W24) – Open-Source Humanoid Robots
+  - https://news.ycombinator.com/item?id=44456904
+
+## A kernel developer plays with Home Assistant
+
+- Part 1: https://lwn.net/SubscriberLink/1017720/7155ecb9602e9ef2/
+- Part 2: https://lwn.net/SubscriberLink/1017945/93d12d28178b372e/
+- https://news.ycombinator.com/item?id=44011381
+
+## Dutch ingenuity: A brainless soft robot running on air
+
+- https://arstechnica.com/science/2025/05/dutch-scientists-built-a-brainless-soft-robot-that-runs-on-air/
+- https://news.ycombinator.com/item?id=43972689
+
+## Gemini Robotics
+
+- https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/
+- https://news.ycombinator.com/item?id=43344082
+
+## Morphing robot turns challenging terrain to its advantage
+
+- https://actu.epfl.ch/news/morphing-robot-turns-challenging-terrain-to-its--2/
+- https://news.ycombinator.com/item?id=43194234
+
+## RoboPianist: Dexterous Piano Playing with Deep Reinforcement Learning (2023)
+
+- https://kzakka.com/robopianist/#demo
+- https://news.ycombinator.com/item?id=43192751
+
+## Ask HN: Best way to learn robotics with a 10 year old?
+
+- https://news.ycombinator.com/item?id=41070703
+
+## DARPA project reveals one person can control dozens of robots
+
+- https://spectrum.ieee.org/darpa-robot
+- https://news.ycombinator.com/item?id=43209358
+
+---
+
 ## We accidentally solved robotics by watching 1M hours of YouTube
 
 - https://ksagar.bearblog.dev/vjepa/
@@ -165,60 +222,7 @@ Ps - here is a cool visualization [twitter link](https://x.com/i/status/19363666
 
 _If you are more interested make sure to check out the [paper](https://arxiv.org/abs/2506.09985), the [code](https://github.com/facebookresearch/vjepa2), or just watch your roomba bump into the same chair leg for the 47th time and contemplate how far we've come._
 
-## Ask HN: What cool skill or project interests you, but feels out of reach?
-
-- https://news.ycombinator.com/item?id=44223879
-
-## Farmers fuming over California's ban on driverless tractors, other robots
-
-- https://www.nbcbayarea.com/news/local/autonomous-farming-agriculture-equipment-california/3878319/
-- https://news.ycombinator.com/item?id=44250170
-
-## Ask HN: How do I learn robotics in 2025?
-
-- https://news.ycombinator.com/item?id=44158353
-
-## K-Scale Labs: Open-source humanoid robots, built for developers
-
-- https://www.kscale.dev
-- https://news.ycombinator.com/item?id=44023680
-- Launch HN: K-Scale Labs (YC W24) – Open-Source Humanoid Robots
-  - https://news.ycombinator.com/item?id=44456904
-
-## A kernel developer plays with Home Assistant
-
-- Part 1: https://lwn.net/SubscriberLink/1017720/7155ecb9602e9ef2/
-- Part 2: https://lwn.net/SubscriberLink/1017945/93d12d28178b372e/
-- https://news.ycombinator.com/item?id=44011381
-
-## Dutch ingenuity: A brainless soft robot running on air
-
-- https://arstechnica.com/science/2025/05/dutch-scientists-built-a-brainless-soft-robot-that-runs-on-air/
-- https://news.ycombinator.com/item?id=43972689
-
-## Gemini Robotics
-
-- https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/
-- https://news.ycombinator.com/item?id=43344082
-
-## Morphing robot turns challenging terrain to its advantage
-
-- https://actu.epfl.ch/news/morphing-robot-turns-challenging-terrain-to-its--2/
-- https://news.ycombinator.com/item?id=43194234
-
-## RoboPianist: Dexterous Piano Playing with Deep Reinforcement Learning (2023)
-
-- https://kzakka.com/robopianist/#demo
-- https://news.ycombinator.com/item?id=43192751
-
-## Ask HN: Best way to learn robotics with a 10 year old?
-
-- https://news.ycombinator.com/item?id=41070703
-
-## DARPA project reveals one person can control dozens of robots
-
-- https://spectrum.ieee.org/darpa-robot
-- https://news.ycombinator.com/item?id=43209358
+---
 
 ## Do not believe robot people
 
