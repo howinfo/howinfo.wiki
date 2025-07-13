@@ -1,3 +1,8 @@
+## Lasagna Battery Cell
+
+- https://amazingribs.com/more-technique-and-science/more-cooking-science/reactive-pans/
+- https://news.ycombinator.com/item?id=44524537
+
 ## Battery-electric "Infinity Train" will charge itself using gravity
 
 - https://newatlas.com/transport/fortescue-wae-infinity-train-electric/
