@@ -10,6 +10,9 @@
 
 ## AI
 
+- Show HN: Local AI Browser, Open source alternative to Perplexity Comet
+  - https://www.browseros.com
+  - https://news.ycombinator.com/item?id=44523409
 - Perplexity launches Comet, an AI-powered web browser
   - https://techcrunch.com/2025/07/09/perplexity-launches-comet-an-ai-powered-web-browser/
   - https://news.ycombinator.com/item?id=44510913
