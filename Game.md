@@ -1,3 +1,8 @@
+## Generating prototypes from game design document with Cursor, Zed and LÖVE
+
+- https://blog.luden.io/generating-prototypes-from-game-design-document-with-cursor-zed-and-l%C3%B6ve-7b8d932194d7
+- https://news.ycombinator.com/item?id=44534441
+
 ## OpenFront: Realtime Risk-like multiplayer game in the browser
 
 - https://openfront.io
