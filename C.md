@@ -1,3 +1,8 @@
+## Using AMD MI300X for High-Throughput, Low-Cost LLM Inference
+
+- https://www.herdora.com/blog/the-overlooked-gpu
+- https://news.ycombinator.com/item?id=44544923
+
 ## POSIX C written telegram clone
 
 - https://github.com/codehubbers/hubbergram
