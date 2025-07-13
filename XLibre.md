@@ -172,7 +172,7 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 
 Many don't realize or forget, but the FOSS world has ideological wings, too
 
-icon[Liam Proven](https://www.theregister.com/Author/Liam-Proven)
+Article author: [Liam Proven](https://www.theregister.com/Author/Liam-Proven)
 
 Sat 12 Jul 2025 // 11:38 UTC
 
