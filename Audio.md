@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## 2-4 wire converters / hybrids (2009)
+
+- https://sound-au.com/appnotes/an010.htm
+- https://news.ycombinator.com/item?id=44496814
+
 ## Xenharmlib: A music theory library that supports non-western harmonic systems
 
 - https://xenharmlib.readthedocs.io/en/latest/
