@@ -170,6 +170,12 @@
   - https://zuplo.com/blog/2024/10/10/unlocking-the-power-of-json-patch
   - https://news.ycombinator.com/item?id=41871850
 
+## YAML
+
+- Yamlfmt: An extensible command line tool or library to format YAML files
+  - https://github.com/google/yamlfmt
+  - https://news.ycombinator.com/item?id=44493146
+
 ## SpacetimeDB
 
 - SpacetimeDB 1.0 is here
