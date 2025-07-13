@@ -1,3 +1,8 @@
+## Final report on Alaska Airlines Flight 1282 in-flight exit door plug separation
+
+- https://www.ntsb.gov/investigations/Pages/DCA24MA063.aspx
+- https://news.ycombinator.com/item?id=44525468
+
 ## Sensirion SEN66 Environmental Air Quality Sensor
 
 - https://blog.adafruit.com/2025/05/08/eye-on-npi-sensirion-sen66-environmental-sensor-node-eyeonnpi-digikey-digikey-sensirion-adafruit/
