@@ -88,6 +88,9 @@
 
 ## Cons
 
+- `I felt pure, unconditional love`: the people who marry their AI chatbots
+  - https://www.theguardian.com/tv-and-radio/2025/jul/12/i-felt-pure-unconditional-love-the-people-who-marry-their-ai-chatbots
+  - https://news.ycombinator.com/item?id=44547288
 - `Positive review only`: Researchers hide AI prompts in papers
   - https://asia.nikkei.com/Business/Technology/Artificial-intelligence/Positive-review-only-Researchers-hide-AI-prompts-in-papers
   - https://news.ycombinator.com/item?id=44473319
