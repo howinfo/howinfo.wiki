@@ -86,6 +86,9 @@
 
 ## Cons
 
+- Humans overrely on overconfident language models, across languages
+  - https://arxiv.org/abs/2507.06306
+  - https://news.ycombinator.com/item?id=44536740
 - How to prove false statements: Practical attacks on Fiat-Shamir
   - https://www.quantamagazine.org/computer-scientists-figure-out-how-to-prove-lies-20250709/
   - https://news.ycombinator.com/item?id=44519175
