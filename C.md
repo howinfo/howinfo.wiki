@@ -1,3 +1,8 @@
+## A Mental Model for C++ Coroutine
+
+- https://uvdn7.github.io/cpp-coro/
+- https://news.ycombinator.com/item?id=44534809
+
 ## SIMD.info – Reference tool for C intrinsics of all major SIMD engines
 
 - https://simd.info
