@@ -25,6 +25,7 @@
 
 ## Grok: Searching X for `From:Elonmusk (Israel or Palestine or Hamas or Gaza)`
 
+- https://apnews.com/article/grok-4-elon-musk-xai-colossus-14d575fb490c2b679ed3111a1c83f857
 - https://simonwillison.net/2025/Jul/11/grok-musk/
 - https://news.ycombinator.com/item?id=44527190
 
