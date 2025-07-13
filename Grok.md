@@ -27,3 +27,8 @@
 
 - https://simonwillison.net/2025/Jul/11/grok-musk/
 - https://news.ycombinator.com/item?id=44527190
+
+## Grok 4
+
+- https://simonwillison.net/2025/Jul/10/grok-4/
+- https://news.ycombinator.com/item?id=44524707
