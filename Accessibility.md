@@ -5,6 +5,11 @@
 - https://slint.fr
 - https://www.youtube.com/watch?v=V4TImyara0Y
 
+## I'm more proud of these 128 kilobytes than anything I've built since
+
+- https://medium.com/@mikehall314/im-more-proud-of-these-128-kilobytes-than-anything-i-ve-built-since-53706cfbdc18
+- https://news.ycombinator.com/item?id=44536248
+
 ## Wayland Accessibility Is Better Than You Think
 
 - https://www.youtube.com/watch?v=3EPSoRH_haE
