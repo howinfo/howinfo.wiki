@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Radium Music Editor
+
+- http://users.notam02.no/~kjetism/radium/
+- https://news.ycombinator.com/item?id=44502298
+
 ## 2-4 wire converters / hybrids (2009)
 
 - https://sound-au.com/appnotes/an010.htm
