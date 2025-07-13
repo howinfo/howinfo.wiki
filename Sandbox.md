@@ -1,3 +1,8 @@
+## eBPF: Connecting with Container Runtimes
+
+- https://h0x0er.github.io/blog/2025/06/29/ebpf-connecting-with-container-runtimes/
+- https://news.ycombinator.com/item?id=44524430
+
 ## Incus, community version of LXD, maintained by creators of LXD, alternative to Canonical LXD
 
 - https://linuxcontainers.org/incus/
