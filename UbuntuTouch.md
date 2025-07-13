@@ -7,6 +7,17 @@
 - [ ] Translate Ubuntu Touch remaining English to Finnish
 - [ ] Install newer Ubuntu Touch
 
+## LXD at Ubuntu Touch
+
+- LXD works very well at Ubuntu Touch
+  - LXD Containers have networking access
+  - `sudo lxc list`
+  - Fedora, openSUSE, Nix, Noble etc LXD containers running at Ubuntu Touch
+  - Even supports system services, like webservers, etc
+  - Android drivers at LXD containers
+  - LXD supports nesting, like Docker inside of LXD, but it's highly insecure.
+- At 28 minutes of https://www.youtube.com/watch?v=QqNRhQBH2Xo
+
 ## Ubuntu Touch QA 168: Native banking app for Ubuntu Touch for residents of Netherlands
 
 Video: https://www.youtube.com/watch?v=W5X-V370YZ0
