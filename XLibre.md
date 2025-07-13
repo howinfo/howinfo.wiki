@@ -168,6 +168,7 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 ## The price of software freedom is eternal politics
 
 - From https://www.theregister.com/2025/07/12/the_price_of_software_freedom/
+- https://news.ycombinator.com/item?id=44541620
 - Note: Below is a copy of the article at TheRegister, because of many links included at the article
 - Strange words of below article are explained at [Dictionary](Dictionary)
 
