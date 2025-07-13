@@ -86,6 +86,9 @@
 
 ## Cons
 
+- `Positive review only`: Researchers hide AI prompts in papers
+  - https://asia.nikkei.com/Business/Technology/Artificial-intelligence/Positive-review-only-Researchers-hide-AI-prompts-in-papers
+  - https://news.ycombinator.com/item?id=44473319
 - An open letter from educators who refuse the call to adopt GenAI in education
   - https://openletter.earth/an-open-letter-from-educators-who-refuse-the-call-to-adopt-genai-in-education-cb4aee75
   - https://news.ycombinator.com/item?id=44526220
