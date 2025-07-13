@@ -16,6 +16,9 @@
 
 # Wayland
 
+- Wayland vs. X11 Comparisons
+  - https://www.dedoimedo.com/computers/plasma-6-4-performance-wayland-x11-power-cpu-kernel.html
+  - https://news.ycombinator.com/item?id=44537856
 - Wayland Has A Problem With Primary Monitors
   - Video
     - Brodie Robertson https://www.youtube.com/watch?v=pLzxP4WFe5U
