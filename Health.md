@@ -1,3 +1,8 @@
+## NIH suspends pathogen studies over 'gain-of-function' concerns
+
+- https://www.science.org/content/article/exclusive-nih-suspends-dozens-pathogen-studies-over-gain-function-concerns
+- https://news.ycombinator.com/item?id=44537662
+
 ## Gut microbes could protect us from toxic `forever chemicals`
 
 - https://www.cam.ac.uk/research/news/gut-microbes-could-protect-us-from-toxic-forever-chemicals
