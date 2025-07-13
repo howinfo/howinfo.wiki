@@ -1,3 +1,8 @@
+## Nerve pain drug gabapentin linked to increased dementia, cognitive impairment
+
+- https://medicalxpress.com/news/2025-07-nerve-pain-drug-gabapentin-linked.html
+- https://news.ycombinator.com/item?id=44527484
+
 ## NIH suspends pathogen studies over 'gain-of-function' concerns
 
 - https://www.science.org/content/article/exclusive-nih-suspends-dozens-pathogen-studies-over-gain-function-concerns
