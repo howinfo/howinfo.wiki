@@ -195,6 +195,9 @@
 
 - FerretDB
   - https://github.com/wekan/ferretdb
+- Postgres LISTEN/NOTIFY does not scale
+  - https://www.recall.ai/blog/postgres-listen-notify-does-not-scale
+  - https://news.ycombinator.com/item?id=44490510
 - Coming to PostgreSQL – on-disk database encryption
   - https://www.theregister.com/2025/07/02/postgresql_ondisk_database_encryption/
   - https://news.ycombinator.com/item?id=44457679
