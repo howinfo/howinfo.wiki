@@ -1,5 +1,10 @@
 [WASM](WASM)
 
+## FMD Android: secure open source alternative to Google's Find My Device
+
+- https://gitlab.com/fmd-foss/fmd-android
+- https://news.ycombinator.com/item?id=44545928
+
 ## WASM the Hard Way: Porting the Chicory Compiler to Android
 
 - https://blog.evacchi.dev/posts/2025/07/11/wasm-the-hard-way-porting-the-chicory-compiler-to-android/
