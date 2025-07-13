@@ -1,3 +1,10 @@
+[WASM](WASM)
+
+## WASM the Hard Way: Porting the Chicory Compiler to Android
+
+- https://blog.evacchi.dev/posts/2025/07/11/wasm-the-hard-way-porting-the-chicory-compiler-to-android/
+- https://news.ycombinator.com/item?id=44535970
+
 ## Google nerfs Pixel 6a batteries following fire hazard
 
 - https://arstechnica.com/gadgets/2025/07/a-mess-of-its-own-making-google-nerfs-second-pixel-phone-battery-this-year/
