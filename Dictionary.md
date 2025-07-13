@@ -10,7 +10,7 @@
 ### These are related to
 
 - Mixing of tech and politics, for no reason at all
-- Pedophiles using those words when they talk about people they do not like, like news reporter Lunduke https://lunduke.locals.com/post/7091769/is-linux-a-pedo-bar
+- Pedophiles using those words when they talk about people they do not like, like explained at https://lunduke.locals.com/post/7091769/is-linux-a-pedo-bar
 - Note: Jews are NOT Nazis. That is confusion caused by pedos trying to use some strange names against people they do not like.
 - Any kind of racism is forbidden by law of USA. That is why:
   - Trump has actively stopped funding related to racism
