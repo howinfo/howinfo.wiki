@@ -2,6 +2,11 @@
 
 [Cache](Cache)
 
+## Microsoft enables opt-out telemetry in Go 1.25
+
+- https://devblogs.microsoft.com/go/microsoft-go-telemetry/
+- https://news.ycombinator.com/item?id=44544408
+
 ## The Evolution of Caching Libraries in Go
 
 - https://maypok86.github.io/otter/blog/cache-evolution/
