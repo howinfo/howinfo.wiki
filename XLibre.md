@@ -162,3 +162,85 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 | DE | Remarks |
 |-|-|
 | :question:... ||
+
+----
+
+## The price of software freedom is eternal politics
+
+- From https://www.theregister.com/2025/07/12/the_price_of_software_freedom/
+- Note: Below is a copy of the article at TheRegister, because of many links included at the article
+
+Many don't realize or forget, but the FOSS world has ideological wings, too
+
+icon[Liam Proven](https://www.theregister.com/Author/Liam-Proven)
+
+Sat 12 Jul 2025 // 11:38 UTC
+
+Comment: The new fork of the X.org X11 server is conservative… and we don't mean just technologically conservative.
+
+As The Register has covered at some length in recent months, there is a new fork of X.org's display server. [Called Xlibre](https://www.theregister.com/2025/06/10/xlibre_new_xorg_fork/), it was started by German developer Enrico Weigelt. We had previously [covered some of his contributions to X.org](https://www.theregister.com/2024/07/25/xorg_monitor_refresh_rates/) in 2024, but even before then he was [already a controversial figure](https://www.theregister.com/2021/06/11/linus_torvalds_vaccine_smackdown/).
+
+Unsurprisingly, as Weigelt alleges that Red Hat and its developers are actively suppressing development of the X.org server, because Red Hat supposedly favors Wayland, [Fedora elected not to include Xlibre](https://www.theregister.com/2025/07/01/fedora_43_i686_32bit/). That wasn't a big surprise; we found it more surprising that someone [proposed it](https://fedoraproject.org/wiki/Changes/X11Libre) in the first place.
+
+As an indirect result, one of the main developers of the Alpine Linux project brought the release of the [Wayback display server](https://www.theregister.com/2025/07/03/wayback_wayland_display_server/) forward. We call Wayback a "display server" because it attempts to use a Wayland compositor to replace an X11 server, making it possible to run existing X11 desktops and window managers under XWayland, without any other X11 server – thus supporting traditional X11 desktop environments. In a follow-up blog post entitled "[Two weeks of wayback](https://ariadne.space/2025/07/07/two-weeks-of-wayback.html)," developer Ariadne Conill shows screenshots of it running Window Maker, a NeXT-style window manager one distro of which we [looked at in 2023](https://www.theregister.com/2023/10/25/window_maker_096_live/). (Since then, there's been a significantly updated [new version](https://wmlive.sourceforge.net/).) She also describes her motivations:
+
+> Recently, a group of neofascist reactionaries announced a fork of the X.org server which, amongst other things, [has introduced](https://github.com/X11Libre/xserver/pull/56) new security bugs into the X server they forked from X.org…
+
+This comment highlights one of the key differences between the projects.
+
+Xlibre is both a conservative, and Conservative, fork. Technologically small-c conservative, inasmuch as its proponents don't want Wayland and prefer the existing, well-established X11 tools, but also capital-C Conservative. Its GitHub README [states](https://github.com/X11Libre/xserver) that it is "explicitly free of any 'DEI' or similar discriminatory policies" and intentionally has an [empty Code of Conduct file](https://github.com/X11Libre/xserver/commit/e0dd3c9c452d43cbfb179cfc9c16ed9107c03445). Weigelt is understood to align himself with extremely right-wing politics.
+
+And yet none of this seems to have reduced interest in the project. At the time of writing, it has 3,100 stars on GitHub, 157 forks, and 78 watchers. Its Telegram channel has 713 members. The Devuan project has [posted](https://x.com/DevuanOrg/status/1935307141511794726) about its [support](https://x.com/DevuanOrg/status/1935307143646769547) on Twitter X. There's already [a package](https://aur.archlinux.org/packages/xlibre-server) in the AUR for Arch Linux, and the systemd-free Arch distro [also tweeted about Xlibre](https://x.com/ArtixLinux/status/1939811432641564906). Artix already has [testing ISO files](https://iso.artixlinux.org/testing-isos.php) with Xlibre available.
+
+[Igor Ljubuncic](https://www.thelostwordsbooks.com/about/) writes FOSS blog Dedoimedo, and last month posted "[Long live X.org, I mean Xlibre!](https://www.dedoimedo.com/computers/xlibre.html)" The Reg FOSS desk met Igor when he worked for Canonical, and he [talked to us about Snap](https://www.theregister.com/2023/11/10/snap_without_ubuntu_tools/). His views about the performance and resource utilization of Wayland versus X.org are based on [extensive testing](https://www.dedoimedo.com/computers/plasma-6-4-review.html) and [performance benchmarks](https://www.dedoimedo.com/computers/plasma-6-4-performance-wayland-x11-comparison.html) as well as [power usage figures](https://www.dedoimedo.com/computers/plasma-6-4-performance-wayland-x11-power-cpu-kernel.html), both tested [on Nvidia hardware](https://www.dedoimedo.com/computers/wayland-vs-x11-performance-nvidia-graphics.html) as well as [AMD hardware](https://www.dedoimedo.com/computers/wayland-vs-x11-performance-amd-graphics.html).
+
+The same person who posted about and criticized Weigelt's politics in a later post [described](https://circumstances.run/@mawhrin/114682302951770021) some [meticulously reasoned Wayland criticism](https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277) with the phrase "wayland-is-a-conspiracy nuts," which strikes us as extreme and unfair.
+
+But strong reactions in this space go with the territory. These are big ideas, which inspire strong feelings. This vulture has found this out from personal experience. Merely suggesting the use of FOSS in business can face harsh opposition. This writer once had a section written into his employment contract at a pure-Microsoft vendor, explicitly forbidding him from ever mentioning free software to any of the company's clients.
+
+Bill Gates [got his 1974 wish](https://www.theregister.com/1999/10/18/gates_knocks_stuffing_out/): "A computer on every desk and in every home, running Microsoft software." That means there are thousands of people who've built entire multi-decade careers around their knowledge of Microsoft products – and no other software. When someone comes along and tells them that they can rip out an entire organization's expensive software and replace it with free stuff that they don't know at all, it is only human nature to be resistant to this notion, and even flatly disbelieve it. As author and activist Upton Sinclair wrote: "It is difficult to get a man to understand something, when his salary depends upon his not understanding it."
+
+Where people encounter money and influence, you will find politics. FOSS itself is inherently political. One big problem is that the catch-all term "FOSS" tries to bring two quite different communities with mutually opposing views together under one banner. FOSS stands for Free and Open Source Software, but Free Software and Open Source are not the same things. They are opposites, different sides of the same coin.
+
+[Free Software](https://www.fsf.org/about/what-is-free-software) is an expressly left-wing sort of proposition that was formalized in the 1980s. It uses the ambiguous word "free" as in "freedom." It is all about personal liberty, about giving people the right to take someone else's creations, change them however they see fit, and do whatever they want with them, including re-sharing them.
+
+In contrast, [Open Source](https://opensource.com/resources/what-open-source) came along over a decade later and is a very much a right-wing capitalist sort of idea – that anyone, including companies, can make better software by developing it in the open. A significant inspiration was the [1997 essay "The Cathedral and the Bazaar"](http://www.catb.org/~esr/writings/cathedral-bazaar/) by writer, hacker, and activist [Eric S Raymond](http://www.catb.org/~esr/who-is-ESR.html), and for an idea of his views, note that his [personal page](http://www.catb.org/~esr/personal.html) advocates for the Libertarian Party, and also his [position on firearms control](http://www.catb.org/~esr/personal.html).
+
+The Open Source movement is relatively corporate, and seeks to persuade businesses that developing in the open makes for better software, which, indirectly, makes them more money. The Free Software movement is about ensuring users' rights, including access to the source code, and founder Richard Stallman explicitly says that "[Open Source Misses the Point of Free Software](https://www.gnu.org/philosophy/open-source-misses-the-point.html)."
+
+The term "FOSS" tries to cover both "FS" and "OS", but mingling the two very different terms together risks its advocates forgetting that this handy catch-all acronym masks a profound and important difference of opinion.
+
+### Which leaves us where?
+
+In the middle of 2025, we have [Xlibre](https://github.com/X11Libre/xserver), a fork of the X.org X11 server, which was [forked from XFree86 in 2004](https://www.theregister.com/2004/04/15/x11_fork/). (It's long dormant but [XFree86 still exists](https://www.xfree86.org/).) Xlibre's project lead is someone who is explicitly alt-right.
+
+On the one hand, this is freaking out the left-wing types, many of whom seem to have forgotten that there is a right-wing side to FOSS. There is shock and horror. One blog post went so far as to say that [the Xlibre case brings out the worst in the open source community](https://en.ubunlog.com/The-XLibre-case-brings-out-the-worst-in-the-open-source-community./).
+
+On the other hand, though, the right-wing FOSS folks are flocking to it. As we said above, the project has lots of followers. GitHub lists 512 contributors to the code. Xlibre is starting to win distro support, just as other distros explicitly disavow it.
+
+> More context
+>
+> - [Anubis guards gates against hordes of LLM bot crawlers](https://www.theregister.com/2025/07/09/anubis_fighting_the_llm_hordes/)
+> - [Firefox is fine. The people running it are not](https://www.theregister.com/2025/07/08/firefox_isnt_dead/)
+> - [Wikidata: Attempting to bridge FOSS ideals and direct democracy](https://www.theregister.com/2025/07/04/wikidata_foss_democracy/)
+> - [Fedora 43 won't drop 32-bit app support – or adopt Xlibre](https://www.theregister.com/2025/07/01/fedora_43_i686_32bit/)
+
+To legitimize something, the next best thing to supporting it is to oppose it. Now Xlibre has an opponent. The [Wayback project](https://github.com/wayback-x11/wayback) was only [announced](https://social.treehouse.systems/@ariadne/114763322251054485) a couple of weeks ago. When we wrote about it a few days later, developer Ariadne Conill told us that "the timeline got moved up a bit – I was originally aiming for next year for this – as a result of their announcement." On Monday, she published a blog post about [two weeks of Wayback](https://ariadne.space/2025/07/07/two-weeks-of-wayback.html). But it too is winning supporters and endorsement. Since the blog post, Wayback has changed its Git hosting – it's now an [official Freedesktop project](https://gitlab.freedesktop.org/wayback/wayback). It has even got a shiny [new logo](https://gitlab.freedesktop.org/wayback/wayback/-/issues/40) to match the [X.org Foundation](https://x.org/wiki/XorgFoundation/) logo.
+
+Despite this new and as yet unproven opponent, Wayland is thriving. A month ago, we [reported that both Fedora and Ubuntu would drop the GNOME X11 session](https://www.theregister.com/2025/06/12/ubuntu_2510_to_drop_x11/).
+
+We have often seen claims to the effect that "the people who wrote Wayland were the same people that developed X.org." That's not really true. X.org start out as a fork of XFree86. XFree86 is older than Linux itself. It [started out](https://groups.google.com/g/comp.unix.bsd/c/vQZnxPoIYEA/m/G0B0hyz0iYgJ) as a fork of [Thomas Roell's X386](https://groups.google.com/g/comp.archives/c/drDcBNHhN_I/m/UFV2aQZyX2gJ), which was sold commercially. In turn, X386 started out as a fork of MIT's [X11R4](https://www.x.org/wiki/X11R4/), released in 1989, where it came out of MIT's [Project Athena](https://ist.mit.edu/athena), a distributed computing effort the university started in 1983.
+
+No single company owns or controls X11 – and nobody ever did. It's an open standard. After MIT, lots of other companies developed and sold X11 servers. In the above article about disappearing GNOME X11 support, we listed over 20 different X11 servers that either exist today or were actively sold in the past. Wikipedia lists [about a dozen more](https://en.wikipedia.org/wiki/List_of_display_servers#X11). It just so happened that, like Unix itself, once a good-enough Free Software implementation was available, everyone else pretty much stopped trying.
+
+The good folks at Freedesktop.org didn't write X.org, they inherited it. Today, the main sponsor of most Linux development, and especially the sponsors of the maintenance of a huge amount of existing code, is the giant of the Linux world, Red Hat, which has been a wholly owned subsidiary of IBM since [Big Blue bought it in 2018](https://www.theregister.com/2018/10/28/ibm_redhat_acquisition/). This is the same company whose [former employee](https://www.theregister.com/2022/07/07/lennart_poettering_red_hat_microsoft/) wrote systemd, everyone's favorite init system.
+
+As The Register wrote [over a decade ago](https://www.theregister.com/2014/04/07/ibm_s_360_50_anniversary/), IBM was "first incorporated back in 1911 as the Computing Tabulating Recording Company."
+
+There are several rich ironies in the current situation around X11 and Wayland. X11 is now the staid, boring, old tech. A year ago, we [celebrated its 40th anniversary](https://www.theregister.com/2024/06/21/x_window_system_is_40/). As that article pointed out, the nascent X Window System inherited a lot of the design and code of its forerunner, the [W Window System](https://en.wikipedia.org/wiki/W_Window_System). It was named because X follows W in the alphabet.
+
+Now Wayland is the hip new alternative. The new Wayback logo replaces the X.org logo with W, just as 42 years earlier, X replaced W. And this more modern choice, the one that the diverse and inclusive left-wing faction in the debate favors, doesn't support this grumpy old hack's [favorite desktop](https://unityd.org/). Nor does it support vast majority of the 21 different desktops we listed while [bemoaning Linux desktop diversity](https://www.theregister.com/2022/05/17/linux_desktop_feature/) in 2022. It's all about freedom of choice, as long as you choose GNOME, KDE, Cosmic, or a tiling window manager.
+
+(Which is why we were delighted to learn about Wayback, and we really want to see it succeed.)
+
+Wayland, this brave, less legacy-encumbered choice of a new generation, is mainly sponsored by the biggest, oldest, richest, most establishment company of any and every organization in software. ®
