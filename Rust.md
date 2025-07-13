@@ -4,6 +4,11 @@
 
 [Python](Python)
 
+## Show HN: An educational Local Qwen3 LLM Inference project written in Rust
+
+- https://github.com/reinterpretcat/qwen3-rs
+- https://news.ycombinator.com/item?id=44544088
+
 ## Watchfiles: Simple, modern and fast file watching for Python, written in Rust
 
 - https://github.com/samuelcolvin/watchfiles
