@@ -1,3 +1,8 @@
+## First malaria treatment for babies approved for use
+
+- https://www.bbc.com/news/articles/c89e872jdjxo
+- https://news.ycombinator.com/item?id=44500815
+
 ## The chemical secrets that help keep honey fresh for so long
 
 - https://www.bbc.com/future/article/20250701-the-chemical-secrets-that-help-keep-honey-fresh-for-so-long
