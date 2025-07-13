@@ -1,3 +1,8 @@
+## FOKS: Federated Open Key Service
+
+- https://foks.pub
+- https://news.ycombinator.com/item?id=44520419
+
 ## White Noise – secure and private messenger
 
 - https://www.whitenoise.chat
