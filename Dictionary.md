@@ -35,7 +35,7 @@
 - Note: Jews are NOT Nazis. That is confusion caused by pedos trying to use some strange names against people pedos do not like.
 
 It is very old fashioned for someone to mention nazi, or admire the old nazi times.
-We are not anymore at nazi snail age. We are now at age of https://en.wikipedia.org/wiki/Dignity and modern tech.
+We are not anymore at nazi snail age. We are now at age of https://en.wikipedia.org/wiki/Dignity and fast tech.
 
 "Comparing computer speed from that old time, using the simplest of benchmarks:
 
