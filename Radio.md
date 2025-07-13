@@ -1,3 +1,12 @@
+[Power](Power)
+
+[Solar](Solar)
+
+## Reverse Engineering the Firmware Loader for an X-Rite Spectrophotometer
+
+- https://adam.zeloof.xyz/2025/07/10/x-rite-pantone-spectrophotometer-unlock/
+- https://news.ycombinator.com/item?id=44527014
+
 ## Doorbell-interceptor: Using a RTL-SDR dongle to receive signals on 433Mhz
 
 - https://github.com/tdbullock/doorbell-interceptor
