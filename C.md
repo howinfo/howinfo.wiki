@@ -1,3 +1,8 @@
+## SIMD.info – Reference tool for C intrinsics of all major SIMD engines
+
+- https://simd.info
+- https://news.ycombinator.com/item?id=44496229
+
 ## Libpostal: C library for parsing/normalizing street addresses around the world
 
 - https://github.com/openvenues/libpostal
