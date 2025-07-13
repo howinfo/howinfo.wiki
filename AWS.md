@@ -1,3 +1,8 @@
+## AWS Free Tier Changes on July 15, 2025
+
+- https://freetier.co/articles/aws-free-tier-changes-july-15-2025
+- https://news.ycombinator.com/item?id=44537768
+
 ## Running a static website in AWS for $0.55
 
 - https://www.cottongeeks.com/articles/2025-07-10-running-a-static-website-in-aws-for-55-cents
