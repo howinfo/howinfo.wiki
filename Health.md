@@ -1,3 +1,8 @@
+## Non-Concussive Head Impacts and Brain Microstructure, Chemistry and Function
+
+- https://sportsmedicine-open.springeropen.com/articles/10.1186/s40798-025-00867-0
+- https://news.ycombinator.com/item?id=44527830
+
 ## Nerve pain drug gabapentin linked to increased dementia, cognitive impairment
 
 - https://medicalxpress.com/news/2025-07-nerve-pain-drug-gabapentin-linked.html
