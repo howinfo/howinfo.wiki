@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## Graphical Linear Algebra
+
+- https://graphicallinearalgebra.net
+- https://news.ycombinator.com/item?id=44522505
+
 ## Faking a JPEG
 
 - https://www.ty-penguin.org.uk/~auj/blog/2025/03/25/fake-jpeg/
