@@ -1,3 +1,8 @@
+## New Windows 11 build adds self-healing `quick machine recovery` feature
+
+- https://arstechnica.com/gadgets/2025/07/new-windows-11-build-adds-self-healing-quick-machine-recovery-feature/
+- https://news.ycombinator.com/item?id=44547433
+
 ## Microsoft confirms Windows 11 did not lose 400 million monthly active PCs
 
 - https://www.windowslatest.com/2025/07/01/microsoft-confirms-windows-11-did-not-lose-400-million-monthly-active-pcs/
