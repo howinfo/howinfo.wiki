@@ -1,3 +1,8 @@
+## Local-first software (2019)
+
+- https://www.inkandswitch.com/essay/local-first/
+- https://news.ycombinator.com/item?id=44473135
+
 ## Build your own Siri locally and on-device
 
 - https://thehyperplane.substack.com/p/build-your-own-siri-locally-on-device
