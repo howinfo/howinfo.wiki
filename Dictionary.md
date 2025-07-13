@@ -1,5 +1,7 @@
 ## What are the strange words at tech articles
 
+- For example, TheRegister article at bottom of page [XLibre](XLibre)
+
 ### At tech articles, sometimes there are words like
 
 - DEI, related to racism against white people
