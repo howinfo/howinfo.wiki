@@ -176,7 +176,7 @@ Article author: [Liam Proven](https://www.theregister.com/Author/Liam-Proven)
 
 Sat 12 Jul 2025 // 11:38 UTC
 
-Comment: The new fork of the X.org X11 server is conservative… and we don't mean just technologically conservative.
+> Comment: The new fork of the X.org X11 server is conservative… and we don't mean just technologically conservative.
 
 As The Register has covered at some length in recent months, there is a new fork of X.org's display server. [Called Xlibre](https://www.theregister.com/2025/06/10/xlibre_new_xorg_fork/), it was started by German developer Enrico Weigelt. We had previously [covered some of his contributions to X.org](https://www.theregister.com/2024/07/25/xorg_monitor_refresh_rates/) in 2024, but even before then he was [already a controversial figure](https://www.theregister.com/2021/06/11/linus_torvalds_vaccine_smackdown/).
 
