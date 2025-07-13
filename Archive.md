@@ -1,5 +1,10 @@
 [Climate](Climate)
 
+## Archaeologists unveil 3,500-year-old city in Peru
+
+- https://www.bbc.co.uk/news/articles/c07dmx38kyeo
+- https://news.ycombinator.com/item?id=44487451
+
 ## Author of William the Conqueror's 'Medieval Big Data' Project Revealed
 
 - https://www.ox.ac.uk/news/2025-07-02-author-william-conqueror-s-medieval-big-data-project-revealed
