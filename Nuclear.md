@@ -1,3 +1,8 @@
+## Nuclear Explosion for Carbon Sequestration
+
+- https://arxiv.org/abs/2501.06623
+- https://news.ycombinator.com/item?id=44547538
+
 ## Nuclear Waste Reprocessing Gains Momentum in the U.S.
 
 - https://spectrum.ieee.org/nuclear-waste-reprocessing-transmutation
