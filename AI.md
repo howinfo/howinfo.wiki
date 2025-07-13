@@ -532,6 +532,11 @@ Q: It never will be.
 
 - https://www.youtube.com/watch?v=iEda8_Mvvo4
 
+## Mercury: Ultra-fast language models based on diffusion
+
+- https://arxiv.org/abs/2506.17298
+- https://news.ycombinator.com/item?id=44489690
+
 ## Mercury Coder: frontier diffusion LLM generating 1000+ tok/sec on commodity GPUs
 
 - 2025-02-27: Not currently Open Source
