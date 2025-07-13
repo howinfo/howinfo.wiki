@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Infinite Mac Construction Set
+
+- https://blog.persistent.info/2025/07/infinite-mac-embedding.html
+- https://news.ycombinator.com/item?id=44506012
+
 ## Apple vs the Law
 
 - https://formularsumo.co.uk/blog/2025/apple-vs-the-law/
