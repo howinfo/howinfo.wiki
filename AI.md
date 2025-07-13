@@ -8,6 +8,11 @@
 
 [Video](Video)
 
+## What is Realtalk’s relationship to AI? (2024)
+
+- https://dynamicland.org/2024/FAQ/#What_is_Realtalks_relationship_to_AI
+- https://news.ycombinator.com/item?id=44522076
+
 ## LLM Inference Handbook
 
 - https://bentoml.com/llm/
