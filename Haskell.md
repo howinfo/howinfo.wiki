@@ -1,5 +1,10 @@
 [Swift](Swift)
 
+## `high level` languages are easier to optimize
+
+- https://jyn.dev/high-level-languages-are-easier-to-optimize/
+- https://news.ycombinator.com/item?id=44542604
+
 ## Automatically Packaging a Haskell Library as a Swift Binary XCFramework
 
 - https://alt-romes.github.io/posts/2025-07-05-packaging-a-haskell-library-as-a-swift-binary-xcframework.html
