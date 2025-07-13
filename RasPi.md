@@ -1,3 +1,8 @@
+## Show HN: Interactive pinout for the Raspberry Pi Pico 2
+
+- https://pico2.pinout.xyz
+- https://news.ycombinator.com/item?id=44491709
+
 ## Configuring Split Horizon DNS with Pi-Hole and Tailscale
 
 - https://www.bentasker.co.uk/posts/blog/general/configuring-pihole-to-serve-different-records-to-different-clients.html
