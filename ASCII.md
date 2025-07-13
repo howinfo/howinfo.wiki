@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Show HN: I wrote a "web OS" based on the Apple Lisa's UI, with 1-bit graphics
+
+- https://alpha.lisagui.com
+- https://news.ycombinator.com/item?id=44482965
+
 ## SVGs that feel like GIFs
 
 - https://koaning.io/posts/svg-gifs/
