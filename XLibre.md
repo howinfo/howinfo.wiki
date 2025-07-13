@@ -169,6 +169,7 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 
 - From https://www.theregister.com/2025/07/12/the_price_of_software_freedom/
 - Note: Below is a copy of the article at TheRegister, because of many links included at the article
+- Strange words of below article are explained at [Dictionary](Dictionary)
 
 Many don't realize or forget, but the FOSS world has ideological wings, too
 
