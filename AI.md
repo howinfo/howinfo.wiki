@@ -81,6 +81,9 @@
 
 ## Cons
 
+- Bad Actors Are Grooming LLMs to Produce Falsehoods
+  - https://americansunlight.substack.com/cp/168074209
+  - https://news.ycombinator.com/item?id=44540052
 - Recovering from AI addiction
   - https://internetaddictsanonymous.org/internet-and-technology-addiction/signs-of-an-addiction-to-ai/
   - https://news.ycombinator.com/item?id=44530922
