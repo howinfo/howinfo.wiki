@@ -1,3 +1,8 @@
+## Europe on a Roll: Plans Open Source Alternative to Confluence and Jira
+
+- https://news.itsfoss.com/europe-open-source-alternative-confluence/
+- https://news.ycombinator.com/item?id=44543411
+
 ## Show HN: Vibe Kanban – Kanban board to manage your AI coding agents
 
 - https://github.com/BloopAI/vibe-kanban
