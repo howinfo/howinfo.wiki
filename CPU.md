@@ -77,6 +77,9 @@
 
 ## AMD
 
+- AMD identifies Transient Scheduler Attacks affecting data-centre, consumer CPUs
+  - https://www.amd.com/en/resources/product-security/bulletin/amd-sb-7029.html
+  - https://news.ycombinator.com/item?id=44533783
 - AMD's Magny Cours and HyperTransport Interconnect
   - https://chipsandcheese.com/p/amds-magny-cours-and-hypertransport
   - https://news.ycombinator.com/item?id=44538422
