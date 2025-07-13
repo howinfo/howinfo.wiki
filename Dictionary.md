@@ -14,7 +14,7 @@
 - Note: Jews are NOT Nazis. That is confusion caused by pedos trying to use some strange names against people they do not like.
 - Any kind of racism is forbidden by law of USA. That is why:
   - Trump has actively stopped funding related to racism
-  - There are many legal cases in progress against those that have racism. Lunduke news reporter has detailed info about those news cases.
+  - There are many legal cases in progress against those companies that have racism. Lunduke news reporter has detailed info about those news cases.
 
 ### Who is Lunduke
 
