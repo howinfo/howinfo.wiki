@@ -33,3 +33,8 @@
 
 - https://simonwillison.net/2025/Jul/10/grok-4/
 - https://news.ycombinator.com/item?id=44524707
+
+## xAI issues apology for Grok's antisemitic posts
+
+- https://www.nbcnews.com/news/us-news/ai-chatbot-grok-issues-apology-antisemitic-posts-rcna218471
+- https://news.ycombinator.com/item?id=44545978
