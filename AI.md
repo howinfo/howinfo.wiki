@@ -81,6 +81,9 @@
 
 ## Cons
 
+- How to prove false statements: Practical attacks on Fiat-Shamir
+  - https://www.quantamagazine.org/computer-scientists-figure-out-how-to-prove-lies-20250709/
+  - https://news.ycombinator.com/item?id=44519175
 - Bad Actors Are Grooming LLMs to Produce Falsehoods
   - https://americansunlight.substack.com/cp/168074209
   - https://news.ycombinator.com/item?id=44540052
