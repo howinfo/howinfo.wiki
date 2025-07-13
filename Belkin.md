@@ -1,3 +1,5 @@
+[Repair](Repair)
+
 ## Belkin shows tech firms getting too comfortable with bricking customers' stuff
 
 - https://arstechnica.com/gadgets/2025/07/belkin-shows-tech-firms-getting-too-comfortable-with-bricking-customers-stuff/
