@@ -11,6 +11,9 @@
 - Dolt
   - https://www.dolthub.com
   - https://github.com/dolthub/dolt
+  - Regarding Prollyferation: Followup to `People Keep Inventing Prolly Trees`
+    - https://www.dolthub.com/blog/2025-07-03-regarding-prollyferation/
+    - https://news.ycombinator.com/item?id=44494813
   - Choosing a Database Schema for Polymorphic Data (2024)
     - https://www.dolthub.com/blog/2024-06-25-polymorphic-associations/
     - https://news.ycombinator.com/item?id=44505165
