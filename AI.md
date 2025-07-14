@@ -8,6 +8,13 @@
 
 [Video](Video)
 
+## Silicon Valley Insider EXPOSES Cult-Like AI Companies | Aaron Bastani Meets Karen Hao
+
+- https://www.youtube.com/watch?v=8enXRDlWguU
+- Coal plants, fossil fuel, etc used for datacenters
+- Datacenters use drinking water to clean and cool
+- Not enough drinking water
+
 ## DiffuCoder: Understanding and Improving Masked Diffusion Models for Code Gen
 
 - https://arxiv.org/abs/2506.20639
