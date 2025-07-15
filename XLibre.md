@@ -105,8 +105,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 |-|-|-|
 |Arch Based & Arch (XLibre)|:white_check_mark:&nbsp;Pkgbuilds<br>:white_check_mark:&nbsp;Binaries|[Repo](https://github.com/X11Libre/pkgbuilds-arch-based)|
 |Arch Linux (AUR)|:white_check_mark: Available | [AUR packages](https://aur.archlinux.org/packages/xlibre-server-common)|
-
-|FreeBSD|:white_check_mark:&nbsp;Ports :white_check_mark:&nbsp;Packages|[Repo](https://github.com/b-aaz/xlibre-ports) - [Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/)|
+|FreeBSD|:white_check_mark:&nbsp;Ports<br>:white_check_mark:&nbsp;Packages|[Repo](https://github.com/b-aaz/xlibre-ports) - [Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/)|
 |Gentoo|:white_check_mark: Overlays | [Ports Repo](https://github.com/X11Libre/ports-gentoo)||
 |macOS|:white_check_mark: Builds (XQuartz) | [Commit](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc)|
 |...|:white_check_mark: Available|...|
