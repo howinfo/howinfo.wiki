@@ -38,3 +38,8 @@
 
 - https://www.nbcnews.com/news/us-news/ai-chatbot-grok-issues-apology-antisemitic-posts-rcna218471
 - https://news.ycombinator.com/item?id=44545978
+
+## Grok is making AI companions, including a goth anime girl
+
+- https://techcrunch.com/2025/07/14/elon-musks-grok-is-making-ai-companions-including-a-goth-anime-girl/
+- https://news.ycombinator.com/item?id=44566355
