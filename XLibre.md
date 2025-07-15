@@ -89,7 +89,7 @@ The maintainers of the distribution created packages for XLibre themselves and m
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Artix Linux|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs |[Download](https://wiki.artixlinux.org/Site/XlibreOnArtix)|
+|Artix Linux|:white_check_mark:&nbsp;Pkgbuilds<br>:white_check_mark:&nbsp;Binaries<br>:white_check_mark:&nbsp;ISOs |[Download](https://wiki.artixlinux.org/Site/XlibreOnArtix)|
 |Devuan|:white_check_mark: Supportive|[X Tweet](https://x.com/DevuanOrg/status/1935307141511794726)|
 |Illumarine|:white_check_mark: Supportive|[Blog](https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html)|
 |OpenMandriva|:white_check_mark: Supportive | [Repo](https://github.com/OpenMandrivaAssociation/xlibre/tree/master)|
@@ -103,7 +103,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Arch Based & Arch (XLibre)|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries|[Repo](https://github.com/X11Libre/pkgbuilds-arch-based)|
+|Arch Based & Arch (XLibre)|:white_check_mark:>Pkgbuilds<br>:white_check_mark:&nbsp;Binaries|[Repo](https://github.com/X11Libre/pkgbuilds-arch-based)|
 |Arch Linux (AUR)|:white_check_mark: Available | [AUR packages](https://aur.archlinux.org/packages/xlibre-server-common)|
 
 |FreeBSD|:white_check_mark:&nbsp;Ports :white_check_mark:&nbsp;Packages|[Repo](https://github.com/b-aaz/xlibre-ports) - [Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/)|
