@@ -103,6 +103,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
+|Arch Based & Arch (XLibre)|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries|[Repo](https://github.com/X11Libre/pkgbuilds-arch-based)|
 |Arch Linux (AUR)|:white_check_mark: Available | [AUR packages](https://aur.archlinux.org/packages/xlibre-server-common)|
 |Gentoo|:white_check_mark: Available | [Ports Repo](https://github.com/X11Libre/ports-gentoo)||
 |macOS|:white_check_mark: Builds (XQuartz) | [Commit](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc)|
