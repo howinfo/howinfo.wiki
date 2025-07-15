@@ -89,7 +89,7 @@ The maintainers of the distribution created packages for XLibre themselves and m
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Artix Linux|:white_check_mark: Supportive | [Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) - [Download testing ISO](https://artixlinux.org/download.php#testing)|
+|Artix Linux|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs | [Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix)|
 |Devuan|:white_check_mark: Supportive | [X Tweet](https://x.com/DevuanOrg/status/1935307141511794726)|
 |OpenMandriva|:white_check_mark: Supportive | [Repo](https://github.com/OpenMandrivaAssociation/xlibre/tree/master)|
 |Stormux|:white_check_mark: Supportive|[Blog post](https://stormux.org/posts/2025-06-18-migration-to-xlibre/)|
