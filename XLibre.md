@@ -117,10 +117,12 @@ The maintainers of the distribution expressed concerns about packaging XLibre or
 | Distribution | XLibre Support | More |
 |-|-|-|
 |Alpine Linux|:exclamation: Not supportive | [PR 86092 closed](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) but developing another X11 server [Wayback: X11 Compatibility Layer For X11 Desktops Using Wayland](https://github.com/kaniini/wayback) - [YouTube Wayback](https://www.youtube.com/watch?v=Hg3j1GapNyw) - [Lunduke](https://lunduke.locals.com/post/7065389/alpine-linux-says-no-xlibre-for-political-reasons)|
+|Bazzite|:exclamation: Removed X11|"X11 has been removed, it will not be coming back and no support will be provided if it is somehow re-added." at [Reddit](https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/)|
 |Chimera Linux|:exclamation: Not supportive | [Discussion](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF) - [Lunduke](https://lunduke.locals.com/upost/7070814/chimera-linux-is-here-to-further-woke-agenda-by-turning-free-software-gay) |
 |Fedora|:exclamation: Not supportive | [Discussion 156330](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330) - [X11 removal issue](https://pagure.io/fesco/issue/3408) - [Lunduke](https://lunduke.locals.com/post/7032757/fedora-silences-support-for-xorg-fork-but-other-distros-voice-support) - [SavvyNik](https://www.youtube.com/watch?v=iSb_F5Ii8dE) |
 |Kubuntu|:exclamation: Removed X11 default session for new installs| [TheRegister](https://www.theregister.com/2025/06/24/mixed_news_for_x11/)|
-|MidnightBSD|:exclamation: Not supportive | [X Tweet](https://x.com/midnightbsd/status/1939122911303909876) - "not gonna do it"|
+|MidnightBSD|:exclamation: "not gonna do it" | [X Tweet](https://x.com/midnightbsd/status/1939122911303909876)|
+|NixOS|:exclamation: Not supportive|Some discussions are available [here](https://github.com/nixos/nixpkgs/issues/419940) and the conversation has been locked. The maintainers there have little to no support for it.|
 |Ubuntu|:exclamation: Removed X11 (Had no choice since Gnome removed X11) | [Discourse](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) - [Ton Does Linux](https://www.youtube.com/watch?v=mdPFkM6qLFg) - [Destination Linux](https://www.youtube.com/watch?v=O7DU4WAb9JU) - [SavvyNik](https://www.youtube.com/watch?v=qBH6G9Gcsp4) |
 |Void Linux|:exclamation: Not supportive | [Issue 55923 comment](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667)|
 |...|:exclamation: Not supportive|...|
@@ -132,7 +134,6 @@ There has been some discussion whether to create packages for XLibre but there i
 | Distribution | XLibre Support | Links |
 |-|-|-|
 |Debian|:question: Unclear|Despite uncited edits by users not verified as representatives of the Debian project there has been no official statement on the matter. [Discussion on Debian forums](https://forums.debian.net/viewtopic.php?t=162963) indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 - [SwitchedToLinux: Debian Alienates Devs Then Asks for Help](https://rumble.com/v6vupcl-debian-alienates-devs-then-asks-for-help.html)|
-|FreeBSD|:question: Unclear | [FreeBSD Forums](https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/) - [Porting in progress](https://github.com/b-aaz/xlibre-ports)|
 |helloSystem|:question: Unclear | [Issue 575](https://github.com/helloSystem/iso/issues/575)|
 |Linux Mint|:question: Unclear | [Forum 448452](https://forums.linuxmint.com/viewtopic.php?t=448452): "Let us wait and see how things will evolve"|
 |MX Linux|:question: Unclear | [Forum 823169](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169): "Topic Locked - out of control"|
@@ -142,31 +143,86 @@ There has been some discussion whether to create packages for XLibre but there i
 |Slackware|:question: Unclear|[Linuxquestions.org post](https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522)|
 |...|:question: Unclear|...|
 
+## Display Managers
+
+This section will cover display managers.   Long time ago X11 DE use to make their own display managers but this has mostly ceased so making quite a short list.
+
+### Current support for X11
+| DM | DE | Works on Xlibre | Remarks |
+|-|-|-|-|
+| xdm | ...| :question: but should | https://gitlab.freedesktop.org/xorg/app/xdm of course there is a problem here the only has 1 current developer being the lead developer of x.org xserver so fixes for xlibre are not likely to happen. |
+| TDM | TDE |  :question: but should | Most distributions do not have TDE as install option so don't have TDM |
+| dtlogin | CDE | :question: but should | Most distributions have not been shipping CDE yes this is even less than TDE |
+| ... | ... | :question: but should | ... |
+
+### Current support for X11 but roadmap to disappear.
+
+| DM | DE | Works on Xlibre | Remarks |
+|-|-|-|-|
+| LightDM | ... | :question: but should for now | Was developed by Cannonical/Ubuntu but since the switch to gdm in 2022 development has ceased |
+| ... | ... | :question: but should for now | ... |
+
+### No future support for X11
+| DM | DE | Works on Xlibre | Remarks |
+|-|-|-|-|
+| GDM | GNOME | :exclamation: Not supportive | GNOME 50 will remove X11 support entirely: https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/ |
+| SDDM | KDE |  :exclamation: Not supportive | KDE Plasma 7 will be Wayland only: https://pointieststick.com/2025/06/21/about-plasmas-x11-session/ also it planed for Plasma 7 for SDDM to be replaced with new Plasma Display Manager.  The development version of Plasma Display manager has no X11 session support |
+| ... | ... | :exclamation: Not supportive | ... |
+
+If you look at distribution stats.  sddm is the most dominate,  gdm and lightdm are about the same amount used and the others are rounding errors.
+https://pkgstats.archlinux.de/packages?query=sddm 
+Please note that even on arch.
+
+Xlibre in for a hard road if cannot match wayback https://gitlab.freedesktop.org/wayback/wayback ability to start as Wayland session so be able to use Wayland Display Managers.   Other wise the barrier to users and distributions to take onboard Xlibre will be very high due to having to change their display manager from distribution default to use a Xlibre session going forwards.
+
+The important question is how are users going to be able to login in to use a X11 session using Xlibre?   Next question how hard is this?
+
+Lot of ways this is more important question that what X11 desktop environments will support Xlibre.
+
 ## Desktop environments
 
-This section lists X11 support, it does not have to be specifically for XLibre but for the X11 protocol in general.
+This section lists desktop environments and their support for X11.
 
-### Support
+### Current support for X11
+
+| DE | Works on Xlibre | Remarks |
+|-|-|-|
+| Budgie | :question: but should | |
+| Cinnamon | :question: but should | |
+| Enlightenment | :question: but should | |
+| GNOME | :question: but should | |
+| KDE | :white_check_mark: works | KDE lists XLibre as [Packages to avoid installing](https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing) |
+| LXQt | :question: but should | |
+| MATE | :white_check_mark: works | |
+| Moksha | :question: but should | |
+| TDE | :question: but should | |
+| XFCE | :question: but should | |
+
+### Future support for X11
 
 | DE | Remarks |
 |-|-|
-| :white_check_mark: **Cinnamon** | Cinnamon is X11 by default, with Cinnamon on wayland at an alpha stage and [still a work in progress](https://forums.linuxmint.com/viewtopic.php?t=411761) |
-| :white_check_mark: **KDE** | KDE Plasma 6 [will keep supporting X11 for the foreseeable future](https://mail.kde.org/pipermail/plasma-devel/2025-March/123654.html) |
+| :white_check_mark:&nbsp;**Cinnamon** | Cinnamon is X11 by default, with Cinnamon on wayland at an alpha stage and still a work in progress: https://forums.linuxmint.com/viewtopic.php?t=411761 |
+| :white_check_mark:&nbsp;**Enlightenment** | Enlightenment is a Window Manager, Compositor and Minimal Desktop for Linux (the primary platform), BSD and any other compatible UNIX system : https://www.enlightenment.org/ |
+| :white_check_mark: **MATE** | Similar to Cinnamon, MATE is X11 by default and has a WIP wayland session: https://github.com/mate-desktop/mate-wayland-session. |
+| :white_check_mark: **LXQt** | LXQt is is X11 by default and has a WIP wayland session. Sources: [1](https://lxqt-project.org/blog/2024/04/15/wayland_faq/) [2](https://lxqt-project.org/release/2024/11/05/release-lxqt-2-1-0/) |
+| :white_check_mark: **Moksha** | Moksha is a fork of Enlightenment release E17, and focuses on stability and low resource usage.: https://www.bodhilinux.com/w/moksha-guide/. |
+| :white_check_mark: **TDE** | The Trinity Desktop Environment (TDE) is X11 only and there are no publicly available plans to implement Wayland support |
+| :white_check_mark: **XFCE** | Similar to Cinnamon, XFCE is X11 by default and has a WIP wayland session: https://wiki.xfce.org/releng/wayland_roadmap. |
 
-### No support
+### No future support for X11
 
 | DE | Remarks |
 |-|-|
-| :exclamation: **Budgie** | [Budgie 10.10 will be Wayland only. All of the x11 code has been removed from the main branch](https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905) |
-| :exclamation: **GNOME** | [GNOME 50 will remove X11 support entirely](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/) |
+| :exclamation:&nbsp;**Budgie** | "Budgie 10.10 will be Wayland only. All of the x11 code has been removed from the main branch." https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905 |
+| :exclamation:&nbsp;**GNOME** | GNOME 50 will remove X11 support entirely: https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/ |
+| :exclamation:&nbsp;**KDE** | KDE Plasma 7 will be Wayland only: https://pointieststick.com/2025/06/21/about-plasmas-x11-session/. |
 
-### Unclear
+### Unclear support for X11
 
 | DE | Remarks |
 |-|-|
 | :question:... ||
-
-----
 
 ## The price of software freedom is eternal politics
 
