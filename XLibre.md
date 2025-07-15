@@ -89,11 +89,12 @@ The maintainers of the distribution created packages for XLibre themselves and m
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Artix Linux|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs | [Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix)|
-|Devuan|:white_check_mark: Supportive | [X Tweet](https://x.com/DevuanOrg/status/1935307141511794726)|
+|Artix Linux|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs |[Download](https://wiki.artixlinux.org/Site/XlibreOnArtix)|
+|Devuan|:white_check_mark: Supportive|[X Tweet](https://x.com/DevuanOrg/status/1935307141511794726)|
+|Illumarine|:white_check_mark: Supportive|[Blog](https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html)|
 |OpenMandriva|:white_check_mark: Supportive | [Repo](https://github.com/OpenMandrivaAssociation/xlibre/tree/master)|
 |Stormux|:white_check_mark: Supportive|[Blog post](https://stormux.org/posts/2025-06-18-migration-to-xlibre/)|
-|Vipnix Linux|:white_check_mark: Supportive | [Repo](https://github.com/vipnix/livecd) - [Download](https://vipnix.com.br/site/livecd-vipnix/)|
+|Vipnix Linux|:white_check_mark: Supportive|[Repo](https://github.com/vipnix/livecd) - [Download](https://vipnix.com.br/site/livecd-vipnix/)|
 |...|:white_check_mark: Supportive|...|
 
 ### Third-party support
