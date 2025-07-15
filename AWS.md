@@ -1,3 +1,9 @@
+## AWS Lambda Silent Crash – A Platform Failure, Not an Application Bug
+
+- https://lyons-den.com/whitepapers/aws-lambda-silent-crash.pdf
+- https://howinfo.github.io/aws-lambda-silent-crash.pdf
+- https://news.ycombinator.com/item?id=44566996
+
 ## AWS Free Tier Changes on July 15, 2025
 
 - https://freetier.co/articles/aws-free-tier-changes-july-15-2025
