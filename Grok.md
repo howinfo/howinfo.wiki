@@ -43,3 +43,4 @@
 
 - https://techcrunch.com/2025/07/14/elon-musks-grok-is-making-ai-companions-including-a-goth-anime-girl/
 - https://news.ycombinator.com/item?id=44566355
+- https://www.youtube.com/watch?v=o_hMbVrAtUw
