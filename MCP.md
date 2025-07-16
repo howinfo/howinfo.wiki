@@ -9,6 +9,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Show HN: An MCP server that gives LLMs temporal awareness and time calculation
+  - https://github.com/jlumbroso/passage-of-time-mcp
+  - https://news.ycombinator.com/item?id=44583014
 - MCP-B: A Protocol for AI Browser Automation
   - https://mcp-b.ai
   - https://news.ycombinator.com/item?id=44515403
