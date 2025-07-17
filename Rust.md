@@ -1,8 +1,17 @@
+[Apple](Apple)
+
 [CPU](CPU)
 
 [ConfidentialComputing](ConfidentialComputing)
 
 [Python](Python)
+
+[Swift](Swift)
+
+## Show HN: We made our own inference engine with Rust for Apple Silicon, faster than llama.cpp in all use cases
+
+- https://github.com/trymirai/uzu
+- https://news.ycombinator.com/item?id=44570048
 
 ## Show HN: An educational Local Qwen3 LLM Inference project written in Rust
 
