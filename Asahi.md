@@ -14,7 +14,7 @@ it shows these errors, and does not continue booting to desktop:
 power_supply macsmc-ac: driver failed to report 'voltage_now' property: -132
 power_supply macsmc-battery: driver failed to report 'charge_behaviour' property: -132
 ```
-I try to send report about this.
+I added issue about this to https://github.com/UbuntuAsahi/ubuntu-asahi/issues/177
 
 ## 2025-07-17 Asahi Fedora
 
