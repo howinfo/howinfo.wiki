@@ -6,7 +6,9 @@
 
 [Swift](Swift)
 
-## Show HN: We made our own inference engine for Apple Silicon
+[Rust](Rust)
+
+## Show HN: We made our own inference engine with Rust for Apple Silicon, faster than llama.cpp in all use cases
 
 - https://github.com/trymirai/uzu
 - https://news.ycombinator.com/item?id=44570048
