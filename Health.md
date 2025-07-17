@@ -1,3 +1,8 @@
+## Babies made using three people's DNA are born free of mitochondrial disease
+
+- https://www.bbc.com/news/articles/cn8179z199vo
+- https://news.ycombinator.com/item?id=44587116
+
 ## First malaria treatment for babies approved for use
 
 - https://www.bbc.com/news/articles/c89e872jdjxo
