@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Show HN: Reviving a 20 year old OS X App
+
+- https://andrewshaw.nl/blog/reviving-genius
+- https://news.ycombinator.com/item?id=44540724
+
 ## Apple's MLX adding CUDA support
 
 - https://github.com/ml-explore/mlx/pull/1983
