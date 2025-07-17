@@ -1,5 +1,10 @@
 [WASM](WASM)
 
+## Transition to using 16 KB page sizes for Android apps and games
+
+- https://android-developers.googleblog.com/2025/07/transition-to-16-kb-page-sizes-android-apps-games-android-studio.html
+- https://news.ycombinator.com/item?id=44529150
+
 ## Google Keeps Making Smartphones Worse
 
 - https://jacobin.com/2025/07/google-android-smartphones-open-source/
