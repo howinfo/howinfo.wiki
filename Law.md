@@ -1,3 +1,24 @@
+## Law
+
+- Penguin Random House underscores copyright protection in AI rebuff
+  - https://www.thebookseller.com/news/penguin-random-house-underscores-copyright-protection-in-ai-rebuff
+  - https://news.ycombinator.com/item?id=41885380
+- Understanding the EU AI Act's Impact and Ripple Effects in the US
+  - https://www.informationweek.com/machine-learning-ai/understanding-the-eu-ai-act-s-impact-and-ripple-effects-in-the-us
+  - https://news.ycombinator.com/item?id=41869422
+- Artist appeals copyright denial for prize-winning AI-generated work
+  - https://arstechnica.com/tech-policy/2024/10/artist-appeals-copyright-denial-for-prize-winning-ai-generated-work/
+  - https://news.ycombinator.com/item?id=41764816
+- Parents take school to court after student punished for using AI
+  - https://www.theregister.com/2024/10/16/parents_sue_student_ai/
+  - https://news.ycombinator.com/item?id=41861818
+- National Archives Pushes Google Gemini AI on Employees
+  - https://www.404media.co/ai-mazing-tech-venture-national-archives-pushes-google-gemini-ai-on-employees/
+  - https://news.ycombinator.com/item?id=41855366
+- Lawsuit: City cameras make it impossible to drive anywhere without being tracked
+  - https://arstechnica.com/tech-policy/2024/10/lawsuit-city-cameras-make-it-impossible-to-drive-anywhere-without-being-tracked/
+  - https://news.ycombinator.com/item?id=41918402
+
 ## Federal court in Colorado fines lawyers for errors caused by use of "AI"
 
 - https://archive.org/download/gov.uscourts.cod.215068/gov.uscourts.cod.215068.383.0.pdf
