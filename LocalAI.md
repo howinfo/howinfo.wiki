@@ -1,0 +1,16 @@
+- Local AI FOSS web interface
+  - OpenWebUI
+    - https://docs.openwebui.com
+    - Mentioned at https://news.ycombinator.com/item?id=44106059
+- Ask HN: What's Your Useful Local LLM Stack?
+  - https://news.ycombinator.com/item?id=44572043
+- Show HN: Onit – Source-available ChatGPT Desktop with local mode, Claude, Gemini
+  - https://github.com/synth-inc/onit
+  - https://news.ycombinator.com/item?id=42817438
+- SupGen
+  - SupGen is a generative coding AI... except it isn't an AI.
+  - There is no model, there is no pre-training. You just give it some examples, and it gives you a program. It runs locally, in a single-core CPU. Oh, and it can also prove theorems.
+  - Here's a demo, including a brief TT intro. (The synth examples start at the 6 min mark.) https://x.com/VictorTaelin/status/1881392823246729640
+- Run Llama locally with only PyTorch on CPU
+  - https://github.com/anordin95/run-llama-locally
+  - https://news.ycombinator.com/item?id=41773020
