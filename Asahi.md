@@ -1,5 +1,40 @@
 # Asahi Linux
 
+## 2025-07-17 Asahi Ubuntu
+
+Currently, after installing Asahi Ubuntu, installing all updates with apt and rebooting,
+```
+sudo apt update
+sudo apt -y dist-upgrade
+sudo snap refresh
+sudo reboot
+```
+it shows these errors, and does not continue booting to desktop:
+```
+power_supply macsmc-ac: driver failed to report 'voltage_now' property: -132
+power_supply macsmc-battery: driver failed to report 'charge_behaviour' property: -132
+```
+I try to send report about this.
+
+## 2025-07-17 Asahi Fedora
+
+```
+sudo dnf install @development-tools git git-gui p7zip nano wget curl gambas3 godot3
+sudo dnf install gimp inkscape numberstation keepassxc fpc* lazarus-ide
+sudo dnf install qemu-user qemu-system qemu-ui-gtk qemu-kvm qemu-img ktorrent kimagemapeditor
+sudo dnf install blender
+# Ladybird
+sudo dnf install gn autoconf-archive automake ccache cmake curl git liberation-sans-fonts libglvnd-devel nasm ninja-build patchelf perl-FindBin perl-IPC-Cmd perl-lib qt6-qtbase-devel qt6-qtmultimedia-devel qt6-qttools-devel qt6-qtwayland-devel tar unzip zip zlib-ng-compat-static
+./Meta/ladybird.py run
+# Gambas
+sudo dnf install -y libtool libtool-ltdl-devel gcc make autoconf gawk dumb-devel gmime-devel gmime30-devel libffi-devel mariadb-devel postgresql-devel unixODBC-devel sqlite2-devel libsqlite3x-devel libxslt-devel libv4l-devel glew-devel poppler-devel poppler-glib-devel poppler-cpp-devel qt-devel qt5-qtbase-devel qt5-qtbase-private-devel qt5-qtwebengine-devel qt5-qtx11extras-devel qt5-qtsvg-devel SDL_ttf-devel SDL_mixer-devel SDL-devel SDL2_ttf-devel SDL2_mixer-devel SDL2_image-devel SDL2-devel cairo-devel gtk2-devel gtk3-devel imlib2-devel librsvg2-devel qt-webkit-devel qt5-qtwebkit qt5-qtwebkit-devel openal-soft-devel libjpeg-turbo-devel gtkglext-devel gmp-devel libxml2-devel libXtst-devel gsl-devel pcre-devel dbus-devel libcurl-devel alure-devel gstreamermm-devel libgnome-keyring-devel bzip2-devel libzstd-devel webkit2gtk3-devel ncurses-devel qt6-qtbase-devel qt6-qtwebengine-devel qt6-qtsvg-devel mongo-c-driver-devel
+./reconf-all
+./configure -C --disable-pdf
+# Etc
+sudo dnf install netsurf dillo konqueror ktorrent w3m w3m-img elinks
+sudo dnf install vlc yt-dlp ffmpeg npm snapd docker-cli docker-compose dosbox
+```
+
 ## Progress Asahi Linux 6.15: Some drivers merged to Linux kernel!
 
 - https://asahilinux.org/2025/05/progress-report-6-15/
