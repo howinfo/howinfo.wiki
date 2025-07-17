@@ -1,3 +1,8 @@
+## A quick look at unprivileged sandboxing
+
+- https://www.uninformativ.de/blog/postings/2025-07-13/0/POSTING-en.html
+- https://news.ycombinator.com/item?id=44551203
+
 ## eBPF: Connecting with Container Runtimes
 
 - https://h0x0er.github.io/blog/2025/06/29/ebpf-connecting-with-container-runtimes/
