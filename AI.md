@@ -8,15 +8,24 @@
 
 [Video](Video)
 
-## Local AI FOSS web interface
+## Local AI
 
-- OpenWebUI
-  - https://docs.openwebui.com
-  - Mentioned at https://news.ycombinator.com/item?id=44106059
-
-## Ask HN: What's Your Useful Local LLM Stack?
-
-- https://news.ycombinator.com/item?id=44572043
+- Local AI FOSS web interface
+  - OpenWebUI
+    - https://docs.openwebui.com
+    - Mentioned at https://news.ycombinator.com/item?id=44106059
+- Ask HN: What's Your Useful Local LLM Stack?
+  - https://news.ycombinator.com/item?id=44572043
+- Show HN: Onit – Source-available ChatGPT Desktop with local mode, Claude, Gemini
+  - https://github.com/synth-inc/onit
+  - https://news.ycombinator.com/item?id=42817438
+- SupGen
+  - SupGen is a generative coding AI... except it isn't an AI.
+  - There is no model, there is no pre-training. You just give it some examples, and it gives you a program. It runs locally, in a single-core CPU. Oh, and it can also prove theorems.
+  - Here's a demo, including a brief TT intro. (The synth examples start at the 6 min mark.) https://x.com/VictorTaelin/status/1881392823246729640
+- Run Llama locally with only PyTorch on CPU
+  - https://github.com/anordin95/run-llama-locally
+  - https://news.ycombinator.com/item?id=41773020
 
 ## Silicon Valley Insider EXPOSES Cult-Like AI Companies | Aaron Bastani Meets Karen Hao
 
@@ -580,16 +589,6 @@ Q: It never will be.
 
 - https://www.bcg.com/capabilities/artificial-intelligence/ai-agents
 
-## SupGen
-
-SupGen is a generative coding AI... except it isn't an AI.
-
-There is no model, there is no pre-training. You just give it some examples, and it gives you a program. It runs locally, in a single-core CPU. Oh, and it can also prove theorems.
-
-Here's a demo, including a brief TT intro.
-(The synth examples start at the 6 min mark.)
-
-https://x.com/VictorTaelin/status/1881392823246729640
 
 ## Transformers, diffusion, and test-time compute
 
@@ -929,9 +928,6 @@ There is some SBC that has 16 GB or more RAM, like OrangePi, but I have not yet 
 - Initial CUDA Performance Lessons
   - https://probablydance.com/2024/10/07/initial-cuda-performance-lessons/
   - https://news.ycombinator.com/item?id=41808013
-- Run Llama locally with only PyTorch on CPU
-  - https://github.com/anordin95/run-llama-locally
-  - https://news.ycombinator.com/item?id=41773020
 - AI-Powered Electronic Component Sorter
   - https://github.com/Vanguard-s/Electronic-Component-Sorter
   - https://news.ycombinator.com/item?id=41787644
