@@ -1,3 +1,8 @@
+## A list of disposable email domains
+
+- https://github.com/disposable-email-domains/disposable-email-domains
+- https://news.ycombinator.com/item?id=44586332
+
 ## Microsoft Is Working to Fix Persisting Outlook Outage
 
 - https://www.thurrott.com/cloud/323203/microsoft-is-working-to-fix-persisting-outlook-outage
