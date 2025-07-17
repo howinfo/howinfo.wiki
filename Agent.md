@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Kiro: A new agentic IDE
+
+- https://kiro.dev/blog/introducing-kiro/
+- https://news.ycombinator.com/item?id=44560662
+
 ## Show HN: RULER – Easily apply RL to any agent
 
 - https://openpipe.ai/blog/ruler
