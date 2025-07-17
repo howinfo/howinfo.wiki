@@ -1,3 +1,8 @@
+## Zig Interface Revisited
+
+- https://williamw520.github.io/2025/07/13/zig-interface-revisited.html
+- https://news.ycombinator.com/item?id=44584414
+
 ## Low-Level Optimization with Zig
 
 - https://alloc.dev/2025/06/07/zig_optimization
