@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Apple's MLX adding CUDA support
+
+- https://github.com/ml-explore/mlx/pull/1983
+- https://news.ycombinator.com/item?id=44565668
+
 ## Show HN: We made our own inference engine with Rust for Apple Silicon, faster than llama.cpp in all use cases
 
 - https://github.com/trymirai/uzu
