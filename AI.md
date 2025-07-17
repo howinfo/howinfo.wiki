@@ -8,6 +8,16 @@
 
 [Video](Video)
 
+## Local AI FOSS web interface
+
+- OpenWebUI
+  - https://docs.openwebui.com
+  - Mentioned at https://news.ycombinator.com/item?id=44106059
+
+## Ask HN: What's Your Useful Local LLM Stack?
+
+- https://news.ycombinator.com/item?id=44572043
+
 ## Silicon Valley Insider EXPOSES Cult-Like AI Companies | Aaron Bastani Meets Karen Hao
 
 - https://www.youtube.com/watch?v=8enXRDlWguU
@@ -53,11 +63,6 @@
   - Everyone of them is good for some purpose
 - https://www.youtube.com/watch?v=-AJoByRGkgU
 
-## Local AI FOSS web interface
-
-- OpenWebUI
-  - https://docs.openwebui.com
-  - Mentioned at https://news.ycombinator.com/item?id=44106059
 
 ## Huawei
 
