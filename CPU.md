@@ -102,6 +102,9 @@
 
 ## GPU
 
+- GPUHammer: Rowhammer attacks on GPU memories are practical
+  - https://gpuhammer.com
+  - https://news.ycombinator.com/item?id=44577268
 - Basic Facts about GPUs
   - https://damek.github.io/random/basic-facts-about-gpus/
   - https://news.ycombinator.com/item?id=44365320
