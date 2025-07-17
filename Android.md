@@ -1,5 +1,10 @@
 [WASM](WASM)
 
+## Google Keeps Making Smartphones Worse
+
+- https://jacobin.com/2025/07/google-android-smartphones-open-source/
+- https://news.ycombinator.com/item?id=44586244
+
 ## FMD Android: secure open source alternative to Google's Find My Device
 
 - https://gitlab.com/fmd-foss/fmd-android
