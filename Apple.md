@@ -6,6 +6,11 @@
 
 [Swift](Swift)
 
+## Show HN: We made our own inference engine for Apple Silicon
+
+- https://github.com/trymirai/uzu
+- https://news.ycombinator.com/item?id=44570048
+
 ## Frame of preference A history of Mac settings, 1984–2004
 
 - https://aresluna.org/frame-of-preference/
