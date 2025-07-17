@@ -327,6 +327,9 @@
 
 ## Meta
 
+- Zuckerberg says Meta will build a data center the size of Manhattan in AI push
+  - https://www.theguardian.com/technology/2025/jul/16/zuckerberg-meta-data-center-ai-manhattan
+  - https://news.ycombinator.com/item?id=44585248
 - Meta Superintelligence – Leadership Compute, Talent, and Data
   - https://semianalysis.com/2025/07/11/meta-superintelligence-leadership-compute-talent-and-data/
   - https://news.ycombinator.com/item?id=44543011
