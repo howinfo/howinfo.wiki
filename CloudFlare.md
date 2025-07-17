@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Cloudflare starts blocking pirate sites for UK users
+
+- https://torrentfreak.com/cloudflare-starts-blocking-pirate-sites-for-uk-users-thats-a-pretty-big-deal-250715/
+- https://news.ycombinator.com/item?id=44571563
+
 ## Show HN: Pangolin – Open source alternative to Cloudflare Tunnels
 
 - https://github.com/fosrl/pangolin
