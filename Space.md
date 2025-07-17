@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Congress moves to reject bulk of White House's proposed NASA cuts
+
+- https://arstechnica.com/space/2025/07/congress-moves-to-reject-bulk-of-white-houses-proposed-nasa-cuts/
+- https://news.ycombinator.com/item?id=44578255
+
 ## The Biggest-Ever Digital Camera Is This Cosmologist's Magnum Opus
 
 - https://www.quantamagazine.org/the-biggest-ever-digital-camera-is-this-cosmologists-magnum-opus-20250711/
