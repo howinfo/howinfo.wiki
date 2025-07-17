@@ -1,3 +1,8 @@
+## Show HN: GitGuard - Painless GitHub PR Automations
+
+- https://gitguard.dev
+- https://news.ycombinator.com/item?id=44583645
+
 ## I scanned all of GitHub's "oops commits" for leaked secrets
 
 - https://trufflesecurity.com/blog/guest-post-how-i-scanned-all-of-github-s-oops-commits-for-leaked-secrets
