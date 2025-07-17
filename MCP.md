@@ -9,6 +9,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Why 1Password hasn't released an MCP server
+  - https://blog.1password.com/where-mcp-fits-and-where-it-doesnt/
+  - https://news.ycombinator.com/item?id=44588660
 - Show HN: An MCP server that gives LLMs temporal awareness and time calculation
   - https://github.com/jlumbroso/passage-of-time-mcp
   - https://news.ycombinator.com/item?id=44583014
