@@ -1,3 +1,8 @@
+## Fully homomorphic encryption and the dawn of a private internet
+
+- https://bozmen.io/fhe
+- https://news.ycombinator.com/item?id=44601023
+
 ## FOKS: Federated Open Key Service
 
 - https://foks.pub
