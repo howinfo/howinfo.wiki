@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Apple bans entire dev account, no reason given
+
+- https://twitter.com/rameerez/status/1945784476723810739
+- https://news.ycombinator.com/item?id=44601548
+
 ## Show HN: Reviving a 20 year old OS X App
 
 - https://andrewshaw.nl/blog/reviving-genius
