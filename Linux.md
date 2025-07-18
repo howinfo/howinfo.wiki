@@ -1,3 +1,8 @@
+## Linux and Secure Boot certificate expiration
+
+- https://lwn.net/SubscriberLink/1029767/08f1d17c020e8292/
+- https://news.ycombinator.com/item?id=44601045
+
 ## Linux Kernel newbies
 
 - https://kernelnewbies.org
