@@ -1,3 +1,9 @@
+## LibreOffice slams Microsoft for locking in Office users with complex file formats
+
+- https://www.neowin.net/news/libreoffice-calls-out-microsoft-for-using-complex-file-formats-to-lock-in-office-users/
+- https://blog.documentfoundation.org/blog/2025/07/18/artificially-complex-xml-schema-as-lock-in-tool/
+- https://news.ycombinator.com/item?id=44606646
+
 ## Fossify – A suite of open-source, ad-free apps
 
 - https://github.com/FossifyOrg
