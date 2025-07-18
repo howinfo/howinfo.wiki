@@ -1,3 +1,8 @@
+## Broadcom to discontinue free Bitnami Helm charts
+
+- https://github.com/bitnami/charts/issues/35164
+- https://news.ycombinator.com/item?id=44608856
+
 ## VMware perpetual license holders receive cease-and-desist letters from Broadcom
 
 - https://arstechnica.com/gadgets/2025/05/broadcom-sends-cease-and-desist-letters-to-subscription-less-vmware-users/
