@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Mr Browser – Macintosh Repository file downloader that runs directly on 68k Macs
+
+- https://www.macintoshrepository.org/44146-mr-browser
+- https://news.ycombinator.com/item?id=44611320
+
 ## Apple bans entire dev account, no reason given
 
 - https://twitter.com/rameerez/status/1945784476723810739
