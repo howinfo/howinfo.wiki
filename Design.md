@@ -6,6 +6,13 @@
 
 [Sht](Sht)
 
+[StyleGuide](StyleGuide)
+
+## XMLUI
+
+- https://blog.jonudell.net/2025/07/18/introducing-xmlui/
+- https://news.ycombinator.com/item?id=44625292
+
 ## When Figma starts designing us
 
 - https://designsystems.international/ideas/when-figma-starts-designing-us/
