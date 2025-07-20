@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Flux is a high-performance, zero-copy message transport library for Rust
+
+- https://github.com/bugthesystem/Flux
+- https://news.ycombinator.com/item?id=44616472
+
 ## Show HN: We made our own inference engine with Rust for Apple Silicon, faster than llama.cpp in all use cases
 
 - https://github.com/trymirai/uzu
