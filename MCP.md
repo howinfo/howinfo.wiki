@@ -9,6 +9,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Show HN: MCP server for Blender that builds 3D scenes via natural language
+  - https://blender-mcp-psi.vercel.app
+  - https://news.ycombinator.com/item?id=44622374
 - Why 1Password hasn't released an MCP server
   - https://blog.1password.com/where-mcp-fits-and-where-it-doesnt/
   - https://news.ycombinator.com/item?id=44588660
