@@ -6,6 +6,11 @@
   - https://berthub.eu/articles/posts/the-european-situation/
   - https://news.ycombinator.com/item?id=44531865
 
+## Not sovereign: Microsoft cannot guarantee the security of EU data
+
+- https://www.heise.de/en/news/Not-sovereign-Microsoft-cannot-guarantee-the-security-of-EU-data-10494789.html
+- https://news.ycombinator.com/item?id=44637407
+
 ## Countries Dumping Microsoft
 
 - Denmark, France, Germany
