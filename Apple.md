@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Apple set to stave off daily fines, EU to accept App Store changes, sources say
+
+- https://www.reuters.com/sustainability/boards-policy-regulation/apple-set-stave-off-daily-fines-eu-accept-app-store-changes-sources-say-2025-07-22/
+- https://news.ycombinator.com/item?id=44650296
+
 ## Mr Browser – Macintosh Repository file downloader that runs directly on 68k Macs
 
 - https://www.macintoshrepository.org/44146-mr-browser
