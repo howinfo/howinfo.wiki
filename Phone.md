@@ -9,6 +9,11 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 
+## Disconnecting phone from internet creates mood boost on par with antidepressants
+
+- https://www.npr.org/2025/02/24/nx-s1-5304417/smartphone-break-digital-detox-screen-addiction
+- https://news.ycombinator.com/item?id=44652308
+
 ## Show HN: Cactus – Ollama for Smartphones
 
 - https://github.com/cactus-compute/cactus
