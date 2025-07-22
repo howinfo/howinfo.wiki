@@ -100,6 +100,9 @@
     - https://www.techradar.com/vpn/vpn-privacy-security/secure-encryption-and-online-anonymity-are-now-at-risk-in-switzerland-heres-what-you-need-to-know
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - UK backing down on Apple encryption backdoor after pressure from US
+    - https://arstechnica.com/tech-policy/2025/07/uk-backing-down-on-apple-encryption-backdoor-after-pressure-from-us/
+    - https://news.ycombinator.com/item?id=44635745
   - British ICC chief prosecutor lost access to email and has bank accounts frozen after Trump sanctions on top court
     - https://www.lbc.co.uk/world-news/british-icc-chief-prosecutor-lost-email-bank-accounts-frozen-trump-sanctions/
     - https://news.ycombinator.com/item?id=44167069
