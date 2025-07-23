@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Anatomy of a SYN-ACK Attack
+
+- https://www.akamai.com/blog/security/anatomy-of-a-syn-ack-attack
+- https://news.ycombinator.com/item?id=44645375
+
 ## Many ransomware strains will abort if they detect a Russian keyboard installed (2021)
 
 - https://krebsonsecurity.com/2021/05/try-this-one-weird-trick-russian-hackers-hate/
