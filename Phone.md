@@ -9,6 +9,11 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 
+## Surveillance Firm Bypasses SS7 Protections to Retrieve User Location
+
+- https://www.securityweek.com/surveillance-firm-bypasses-ss7-protections-to-retrieve-user-location/
+- https://news.ycombinator.com/item?id=44658593
+
 ## Disconnecting phone from internet creates mood boost on par with antidepressants
 
 - https://www.npr.org/2025/02/24/nx-s1-5304417/smartphone-break-digital-detox-screen-addiction
