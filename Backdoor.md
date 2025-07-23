@@ -137,6 +137,9 @@
     - https://www.macrumors.com/2025/02/07/uk-government-orders-access-icloud/
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - Occasionally USPS sends me pictures of other people's mail
+    - https://the418.substack.com/p/a-bug-in-the-mail
+    - https://news.ycombinator.com/item?id=44635867
   - U.S. will review social media for foreign student visa applications
     - https://www.npr.org/2025/06/19/g-s1-73572/us-resumes-visas-foreign-students-access-social-media
     - https://news.ycombinator.com/item?id=44524749
