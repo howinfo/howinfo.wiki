@@ -94,6 +94,9 @@
 
 ## Cons
 
+- `I destroyed months of your work in seconds` says AI coding tool after deletion
+  - https://www.pcgamer.com/software/ai/i-destroyed-months-of-your-work-in-seconds-says-ai-coding-tool-after-deleting-a-devs-entire-database-during-a-code-freeze-i-panicked-instead-of-thinking/
+  - https://news.ycombinator.com/item?id=44637457
 - `I felt pure, unconditional love`: the people who marry their AI chatbots
   - https://www.theguardian.com/tv-and-radio/2025/jul/12/i-felt-pure-unconditional-love-the-people-who-marry-their-ai-chatbots
   - https://news.ycombinator.com/item?id=44547288
