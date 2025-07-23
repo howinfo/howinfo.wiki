@@ -59,6 +59,9 @@
   - Europe hates encryption
     - https://www.youtube.com/watch?v=7DKTbOZNZJ8
 - France
+  - Digital vassals? French Government exposes citizens data to US
+    - https://brusselssignal.eu/2025/07/digital-vassals-french-government-exposes-citizens-data-to-us/
+    - https://news.ycombinator.com/item?id=44624114
   - France rejects backdoor mandate
     - https://www.eff.org/deeplinks/2025/03/win-encryption-france-rejects-backdoor-mandate
     - https://news.ycombinator.com/item?id=43440513
