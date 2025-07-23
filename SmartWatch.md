@@ -1,3 +1,8 @@
+## GitWrist – Allows WearOS devices to interact with the GitHub API
+
+- https://github.com/DaytimeDev/GitWrist
+- https://news.ycombinator.com/item?id=44622360
+
 ## How to Build a Smartwatch: Picking a Chip
 
 - https://ericmigi.com/blog/how-to-build-a-smartwatch-picking-a-chip/
