@@ -110,6 +110,9 @@
   - https://www.falkon.org
   - https://news.ycombinator.com/item?id=43297590
 - Firefox
+  - Shipping WebGPU on Windows in Firefox 141
+    - https://mozillagfx.wordpress.com/2025/07/15/shipping-webgpu-on-windows-in-firefox-141/
+    - https://news.ycombinator.com/item?id=44579317
   - Zorin OS says goodbye to Firefox in latest 17.3 update
     - https://www.neowin.net/news/zorin-os-173-is-out-bringing-a-new-default-browser-bug-fixes-and-more/
     - https://news.ycombinator.com/item?id=43487877
