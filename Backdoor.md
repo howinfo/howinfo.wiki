@@ -459,9 +459,12 @@
 - For 9 Years Tor Ignored Princeton's Proof: BGP Attacks Can Unmask Millions of Users
   - https://www.youtube.com/watch?v=XDsLDhKG8Cs
 
-## Wi-Fi
+## WiFi
 
-- Surveilling the Masses with Wi-Fi Positioning Systems
+- Humans can be tracked with unique `fingerprint` based on how bodies block WiFi
+  - https://www.theregister.com/2025/07/22/whofi_wifi_identifier/
+  - https://news.ycombinator.com/item?id=44648944
+- Surveilling the Masses with WiFi Positioning Systems
   - https://www.youtube.com/watch?v=hlbjUvkoyBA
   - https://news.ycombinator.com/item?id=43274320
 
