@@ -208,6 +208,9 @@
 
 ## PostgreSQL
 
+- Discovering and recovering from PostgreSQL corruption on Matrix.org
+  - https://matrix.org/blog/2025/07/postgres-corruption-postmortem/
+  - https://lwn.net/Articles/1031148/
 - FerretDB
   - https://github.com/wekan/ferretdb
 - Postgres LISTEN/NOTIFY does not scale
