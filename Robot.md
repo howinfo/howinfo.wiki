@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## New approach allows drone swarms to autonomously navigate complex environments
+
+- https://techxplore.com/news/2025-07-approach-drone-swarms-autonomously-complex.html
+- https://news.ycombinator.com/item?id=44649994
+
 ## Army tests robotic coyotes to defend fighter jets from wildlife
 
 - https://www.armytimes.com/news/your-army/2025/07/07/army-tests-robotic-coyotes-to-defend-fighter-jets/
