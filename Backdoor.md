@@ -75,6 +75,9 @@
   - Example of data collection by the German government
     - https://privacysniffs.com/data-retention-law/germany/
 - India
+  - India: Income Tax Bill allows officials to forcibly access social media, email
+    - https://www.thehindu.com/business/Economy/parliamentary-panel-retains-income-tax-bill-provisions-allowing-tax-officials-to-forcibly-access-social-media-private-email/article69837600.ece
+    - https://news.ycombinator.com/item?id=44636896
   - India's alarm over Chinese spying rocks the surveillance industry
     - https://www.reuters.com/world/china/indias-alarm-over-chinese-spying-rocks-surveillance-industry-2025-05-28/
     - https://news.ycombinator.com/item?id=44161806
