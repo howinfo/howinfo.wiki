@@ -1,3 +1,8 @@
+## Solving a Childhood Mystery: How BASIC Games Learned to Win
+
+- https://sublevelgames.github.io/blogs/2025-07-20-basic-game-hexapawn/
+- https://news.ycombinator.com/item?id=44625846
+
 ## Awesome Basic
 
 https://github.com/JohnBlood/awesome-basic
