@@ -16,6 +16,9 @@
 
 # Wayland
 
+- We Need A Real Wayland Desktop "Standard"
+  - https://absurdlysuspicious.github.io/wayland-protocols-table/
+  - Brodie Robertson https://www.youtube.com/watch?v=hfQwudSMPP0
 - Wayland vs. X11 Comparisons
   - https://www.dedoimedo.com/computers/plasma-6-4-performance-wayland-x11-power-cpu-kernel.html
   - https://news.ycombinator.com/item?id=44537856
