@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## Distillation makes AI models smaller and cheaper
+
+- https://www.quantamagazine.org/how-distillation-makes-ai-models-smaller-and-cheaper-20250718/
+- https://news.ycombinator.com/item?id=44629805
+
 ## Silicon Valley Insider EXPOSES Cult-Like AI Companies | Aaron Bastani Meets Karen Hao
 
 - https://www.youtube.com/watch?v=8enXRDlWguU
