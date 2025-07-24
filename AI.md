@@ -94,6 +94,8 @@
 
 ## Cons
 
+- AI coding tools make developers slower but they think they're faster, study finds
+  - https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/
 - `I destroyed months of your work in seconds` says AI coding tool after deletion
   - https://www.pcgamer.com/software/ai/i-destroyed-months-of-your-work-in-seconds-says-ai-coding-tool-after-deleting-a-devs-entire-database-during-a-code-freeze-i-panicked-instead-of-thinking/
   - https://news.ycombinator.com/item?id=44637457
