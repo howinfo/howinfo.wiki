@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## US AI Action Plan
+
+- https://www.ai.gov/action-plan
+- https://news.ycombinator.com/item?id=44660323
+
 ## Distillation makes AI models smaller and cheaper
 
 - https://www.quantamagazine.org/how-distillation-makes-ai-models-smaller-and-cheaper-20250718/
