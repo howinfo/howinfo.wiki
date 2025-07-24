@@ -1,3 +1,8 @@
+## There is no memory safety without thread safety
+
+- https://www.ralfj.de/blog/2025/07/24/memory-safety.html
+- https://news.ycombinator.com/item?id=44672003
+
 ## Evaluating the Effectiveness of Memory Safety Sanitizers
 
 - https://www.computer.org/csdl/proceedings-article/sp/2025/223600a088/21TfesaEHTy
