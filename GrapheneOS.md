@@ -1,0 +1,9 @@
+## Graphene OS: a security-enhanced Android build
+
+- https://lwn.net/SubscriberLink/1030004/898017c7953c0946/
+- https://news.ycombinator.com/item?id=44676691
+
+## Cops say criminals use a Google Pixel with GrapheneOS – I say that's freedom
+
+- https://www.androidauthority.com/why-i-use-grapheneos-on-pixel-3575477/
+- https://news.ycombinator.com/item?id=44658908
