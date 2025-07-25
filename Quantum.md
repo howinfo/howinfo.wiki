@@ -1,3 +1,8 @@
+## Major quantum computing advance made obsolete by teenager (2018)
+
+- https://www.quantamagazine.org/teenager-finds-classical-alternative-to-quantum-recommendation-algorithm-20180731/
+- https://news.ycombinator.com/item?id=44672859
+
 ## Increasing the Fidelity of Qubit Operations
 
 - https://www.nature.com/articles/s41467-025-61126-0
