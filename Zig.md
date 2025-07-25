@@ -1,3 +1,8 @@
+## New Aarch64 Back End
+
+- https://ziglang.org/devlog/2025/#2025-07-23
+- https://news.ycombinator.com/item?id=44676315
+
 ## Zig Interface Revisited
 
 - https://williamw520.github.io/2025/07/13/zig-interface-revisited.html
