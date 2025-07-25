@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## CARA – High precision robot dog using rope
+
+- https://www.aaedmusa.com/projects/cara
+- https://news.ycombinator.com/item?id=44661846
+
 ## New approach allows drone swarms to autonomously navigate complex environments
 
 - https://techxplore.com/news/2025-07-approach-drone-swarms-autonomously-complex.html
