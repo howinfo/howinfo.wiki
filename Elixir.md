@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## Why Elixir? Common misconceptions
+
+- https://matthewsinclair.com/blog/0181-why-elixir
+- https://news.ycombinator.com/item?id=44659251
+
 ## Leveraging Elixir's hot code loading capabilities to modularize a monolithic app
 
 - https://lucassifoni.info/blog/leveraging-hot-code-loading-for-fun-and-profit/
