@@ -14,6 +14,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Show HN: Self-updating MCP server for official pip, uv, poetry and conda docs
+  - https://github.com/KemingHe/python-dependency-manager-companion-mcp-server
+  - https://news.ycombinator.com/item?id=44659661
 - Show HN: Nia – MCP server that gives more docs and repos to coding agents
   - https://www.trynia.ai
   - https://news.ycombinator.com/item?id=44671601
