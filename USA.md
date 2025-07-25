@@ -1,3 +1,13 @@
+## Ending crime and disorder on America's streets
+
+- https://www.whitehouse.gov/presidential-actions/2025/07/ending-crime-and-disorder-on-americas-streets/
+- https://news.ycombinator.com/item?id=44676810
+
+## US AI Action Plan
+
+- https://www.ai.gov/action-plan
+- https://news.ycombinator.com/item?id=44660323
+
 ## Click to Cancel
 
 - Pa. House passes 'click-to-cancel' subscription bills
