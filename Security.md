@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Show HN: TheProtector – Linux Bash script for the paranoid admin on a budget
+
+- https://github.com/IHATEGIVINGAUSERNAME/theProtector
+- https://news.ycombinator.com/item?id=44662497
+
 ## Anatomy of a SYN-ACK Attack
 
 - https://www.akamai.com/blog/security/anatomy-of-a-syn-ack-attack
