@@ -1,3 +1,8 @@
+## Scientists may have found a way to eliminate chromosome linked to Down syndrome
+
+- https://academic.oup.com/pnasnexus/article/4/2/pgaf022/8016019
+- https://news.ycombinator.com/item?id=44676817
+
 ## Psilocybin delays aging, extends lifespan, new Emory study suggests
 
 - https://news.emory.edu/stories/2025/07/hs_psilocybin_aging_study_10-07-2025/story.html
