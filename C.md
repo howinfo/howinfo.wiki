@@ -1,3 +1,8 @@
+## Interactive Programming in C (2014)
+
+- https://nullprogram.com/blog/2014/12/23/
+- https://news.ycombinator.com/item?id=44661607
+
 ## Using AMD MI300X for High-Throughput, Low-Cost LLM Inference
 
 - https://www.herdora.com/blog/the-overlooked-gpu
