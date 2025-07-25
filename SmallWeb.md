@@ -4,6 +4,9 @@
 
 ## Small Web
 
+- A small web July
+  - https://smallcypress.bearblog.dev/a-small-web-july/
+  - https://news.ycombinator.com/item?id=44665984
 - Developers should embrace creative coding again
   - https://www.figma.com/blog/why-developers-should-embrace-creative-coding-again/
   - https://news.ycombinator.com/item?id=42845660
