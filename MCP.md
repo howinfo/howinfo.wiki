@@ -14,6 +14,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Show HN: Nia – MCP server that gives more docs and repos to coding agents
+  - https://www.trynia.ai
+  - https://news.ycombinator.com/item?id=44671601
 - Show HN: MCP server for Blender that builds 3D scenes via natural language
   - https://blender-mcp-psi.vercel.app
   - https://news.ycombinator.com/item?id=44622374
