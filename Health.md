@@ -1,3 +1,8 @@
+## Psilocybin delays aging, extends lifespan, new Emory study suggests
+
+- https://news.emory.edu/stories/2025/07/hs_psilocybin_aging_study_10-07-2025/story.html
+- https://news.ycombinator.com/item?id=44675708
+
 ## Babies made using three people's DNA are born free of mitochondrial disease
 
 - https://www.bbc.com/news/articles/cn8179z199vo
