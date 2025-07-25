@@ -104,6 +104,9 @@
 
 ## Cons
 
+- Hacker slips malicious `wiping` command into Amazon's Q AI coding assistant
+  - https://www.zdnet.com/article/hacker-slips-malicious-wiping-command-into-amazons-q-ai-coding-assistant-and-devs-are-worried/
+  - https://news.ycombinator.com/item?id=44675557
 - AI coding tools make developers slower but they think they're faster, study finds
   - https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/
 - `I destroyed months of your work in seconds` says AI coding tool after deletion
