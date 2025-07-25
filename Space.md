@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Inter-Planetary Network Special Interest Group
+
+- https://www.ipnsig.org
+- https://news.ycombinator.com/item?id=44675553
+
 ## Congress moves to reject bulk of White House's proposed NASA cuts
 
 - https://arstechnica.com/space/2025/07/congress-moves-to-reject-bulk-of-white-houses-proposed-nasa-cuts/
