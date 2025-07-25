@@ -1,6 +1,6 @@
 ## Global hack on Microsoft Sharepoint hits U.S., state agencies, researchers say
 
-- https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/
+- https://archive.ph/Ym2jZ
 - https://news.ycombinator.com/item?id=44629710
 
 ## Next month, saved passwords will no longer be in Microsoft’s Authenticator app
