@@ -27,6 +27,11 @@
   - https://terminusdb.org
   - https://github.com/terminusdb/terminusdb
 
+## Positron – A next-generation data science IDE
+
+- https://positron.posit.co
+- https://news.ycombinator.com/item?id=44634598
+
 ## RaptorCast: Designing a Messaging Layer
 
 - https://www.category.xyz/blogs/raptorcast-designing-a-messaging-layer
