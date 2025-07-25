@@ -1,5 +1,10 @@
 [GitHub](GitHub)
 
+## Show HN: A code editor that integrates into the browser
+
+- https://tachicode.dev
+- https://news.ycombinator.com/item?id=44673499
+
 ## Astro is a return to the fundamentals of the web
 
 - https://websmith.studio/blog/astro-is-a-developers-dream/
