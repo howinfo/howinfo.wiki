@@ -1,5 +1,10 @@
 [Space](Space)
 
+## 2024: The year of the OpenStreetMap vector maps
+
+- https://blog.openstreetmap.org/2024/02/11/2024-announcing-the-year-of-the-openstreetmap-vector-maps/
+- https://news.ycombinator.com/item?id=39339182
+
 ## GeoArrow and GeoParquet, and the Future of Geospatial Data Analysis
 
 - https://cloudnativegeo.org/blog/2024/12/interview-with-kyle-barron-on-geoarrow-and-geoparquet-and-the-future-of-geospatial-data-analysis/
