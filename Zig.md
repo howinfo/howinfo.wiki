@@ -1,3 +1,8 @@
+## Resizable structs in Zig
+
+- https://tristanpemble.com/resizable-structs-in-zig/
+- https://news.ycombinator.com/item?id=44697131
+
 ## New Aarch64 Back End
 
 - https://ziglang.org/devlog/2025/#2025-07-23
