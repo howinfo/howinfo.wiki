@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Rust running on every GPU
+
+- https://rust-gpu.github.io/blog/2025/07/25/rust-on-every-gpu/
+- https://news.ycombinator.com/item?id=44692876
+
 ## Flux is a high-performance, zero-copy message transport library for Rust
 
 - https://github.com/bugthesystem/Flux
