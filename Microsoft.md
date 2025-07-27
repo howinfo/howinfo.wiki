@@ -1,3 +1,8 @@
+## How we rooted Copilot
+
+- https://research.eye.security/how-we-rooted-copilot/
+- https://news.ycombinator.com/item?id=44695098
+
 ## Global hack on Microsoft Sharepoint hits U.S., state agencies, researchers say
 
 - https://archive.ph/Ym2jZ
