@@ -1,3 +1,8 @@
+## Linux on Snapdragon X Elite: Linaro and Tuxedo Pave the Way for ARM64 Laptops
+
+- https://www.linaro.org/blog/linux-on-snapdragon-x-elite/
+- https://news.ycombinator.com/item?id=44699393
+
 ## 24+ hour battery Linux laptops
 
 We're about to see 24+ hour linux laptops start entering the market, if you're hanging on to an old laptop, you should hang in for a little longer. These will be wicked. And the tablets will be amazing.
