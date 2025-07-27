@@ -4,6 +4,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## Three high-performance RISC-V processors to watch in H2 2025
+
+- https://www.cnx-software.com/2025/07/22/three-high-performance-risc-v-processors-to-watch-in-h2-2025-ultrarisc-ur-dp1000-zizhe-a210-and-spacemit-k3/
+- https://news.ycombinator.com/item?id=44658722
+
 ## ExplainingComputers July 2025 Channel Update: Linux, Desktop PCs & AI
 
 - https://www.youtube.com/watch?v=Tmb0XYTHtU8
