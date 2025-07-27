@@ -1,3 +1,8 @@
+## Smallest particulate matter air quality sensor for ultra-compact IoT devices
+
+- https://www.bosch-sensortec.com/news/worlds-smallest-particulate-matter-sensor-bmv080.html
+- https://news.ycombinator.com/item?id=44698733
+
 ## Final report on Alaska Airlines Flight 1282 in-flight exit door plug separation
 
 - https://www.ntsb.gov/investigations/Pages/DCA24MA063.aspx
