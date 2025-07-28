@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## Enough AI Copilots We Need AI HUDs
+
+- https://www.geoffreylitt.com/2025/07/27/enough-ai-copilots-we-need-ai-huds.html
+- https://news.ycombinator.com/item?id=44705018
+
 ## Distillation makes AI models smaller and cheaper
 
 - https://www.quantamagazine.org/how-distillation-makes-ai-models-smaller-and-cheaper-20250718/
