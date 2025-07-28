@@ -400,6 +400,9 @@
 
 ## Windsurf
 
+- Windsurf employee #2: I was given a payout of only 1% what my shares where worth
+  - https://twitter.com/premqnair/status/1948420769945682413
+  - https://news.ycombinator.com/item?id=44673296
 - The Windsurf / Google Deal Keeps Getting Weirder
   - https://theahura.substack.com/p/tech-things-more-windsurf-drama
   - https://news.ycombinator.com/item?id=44701697
