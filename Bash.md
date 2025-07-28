@@ -1,3 +1,8 @@
+## Modernish – A library for writing programs for POSIX-based shells and utilities
+
+- https://github.com/modernish/modernish
+- https://news.ycombinator.com/item?id=44636534
+
 ## Getting decent error reports in Bash when you're using `set -e`
 
 - https://utcc.utoronto.ca/~cks/space/blog/programming/BashGoodSetEReports
