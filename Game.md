@@ -1,4 +1,9 @@
-## Steam, Itch.io are pulling `porn` games. Critics say it's a slippery slope
+## Programming vehicles in games
+
+- https://wassimulator.com/blog/programming/programming_vehicles_in_games.html
+- https://news.ycombinator.com/item?id=44683682
+
+## Steam, Itch.io are pulling "porn" games. Critics say it's a slippery slope
 
 - https://www.wired.com/story/steam-itchio-are-pulling-porn-games-censorship/
 - https://news.ycombinator.com/item?id=44685011
