@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## The 14 Pains of Billing for AI Agents
+
+- https://arnon.dk/the-14-pains-of-billing-ai-agents/
+- https://news.ycombinator.com/item?id=44699273
+
 ## Claude Code introduces specialized sub-agents
 
 - https://docs.anthropic.com/en/docs/claude-code/sub-agents
