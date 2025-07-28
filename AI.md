@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## Quantitative AI progress needs accurate and transparent evaluation
+
+- https://mathstodon.xyz/@tao/114910028356641733
+- https://news.ycombinator.com/item?id=44680308
+
 ## Enough AI Copilots We Need AI HUDs
 
 - https://www.geoffreylitt.com/2025/07/27/enough-ai-copilots-we-need-ai-huds.html
