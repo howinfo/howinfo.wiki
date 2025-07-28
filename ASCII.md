@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Animated Cursors
+
+- https://tattoy.sh/news/animated-cursors/
+- https://news.ycombinator.com/item?id=44686164
+
 ## 16colo.rs: ANSI/ASCII art archive
 
 - https://16colo.rs
