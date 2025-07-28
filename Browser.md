@@ -201,6 +201,9 @@
     - https://github.com/skift-org/vaev
     - https://news.ycombinator.com/item?id=44023144
 - Brave
+  - Brave blocks Microsoft Recall by default
+    - https://brave.com/privacy-updates/35-block-recall/
+    - https://news.ycombinator.com/item?id=44657291
   - What Manifest V3 Means for Brave Shields and the Use of Extensions in Brave
     - https://brave.com/blog/brave-shields-manifest-v3/
     - https://news.ycombinator.com/item?id=44543660
