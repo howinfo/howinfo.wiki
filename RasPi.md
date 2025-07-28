@@ -1,3 +1,8 @@
+## Raspberry Pi 5 Gets a MicroSD Express Hat
+
+- https://www.cnx-software.com/2025/07/28/raspberry-pi-5-gets-a-microsd-express-hat/
+- https://news.ycombinator.com/item?id=44707062
+
 ## Show HN: Interactive pinout for the Raspberry Pi Pico 2
 
 - https://pico2.pinout.xyz
