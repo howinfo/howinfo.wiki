@@ -1,6 +1,23 @@
 [Archive](Archive)
 
+[RasPi](RasPi)
+
 [Weather](Weather)
+
+## Mistral's new `environmental audit` shows how much AI is hurting the planet
+
+- https://arstechnica.com/ai/2025/07/mistrals-new-environmental-audit-shows-how-much-ai-is-hurting-the-planet/
+- https://news.ycombinator.com/item?id=44707285
+
+## The Drying Planet
+
+- https://www.propublica.org/article/water-aquifers-groundwater-rising-ocean-levels
+- https://news.ycombinator.com/item?id=44706148
+
+## CCTV footage captures video of an earthquake fault in motion
+
+- https://www.smithsonianmag.com/smart-news/cctv-footage-captures-the-first-ever-video-of-an-earthquake-fault-in-motion-shining-a-rare-light-on-seismic-dynamics-180987034/
+- https://news.ycombinator.com/item?id=44690911
 
 ## Effectiveness of trees in reducing temperature, outdoor heat exposure in Vegas
 
