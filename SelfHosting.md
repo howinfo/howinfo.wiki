@@ -1,3 +1,8 @@
+## My Self-Hosting Setup
+
+- https://codecaptured.com/blog/my-ultimate-self-hosting-setup/
+- https://news.ycombinator.com/item?id=44612151
+
 ## The future is not self-hosted
 
 - https://www.drewlyton.com/story/the-future-is-not-self-hosted/
