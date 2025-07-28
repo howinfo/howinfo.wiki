@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## We Revamped Our Docs for AI Driven Development
+
+- https://docs.freestyle.sh/blog/docs-revamp
+- https://news.ycombinator.com/item?id=44697689
+
 ## Quantitative AI progress needs accurate and transparent evaluation
 
 - https://mathstodon.xyz/@tao/114910028356641733
