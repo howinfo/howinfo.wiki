@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Asciinema: Record and share your terminal sessions
+
+- https://asciinema.org
+- https://news.ycombinator.com/item?id=44679048
+
 ## Animated Cursors
 
 - https://tattoy.sh/news/animated-cursors/
