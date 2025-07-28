@@ -9,6 +9,11 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 
+## Do not download the app, use the website
+
+- https://idiallo.com/blog/dont-download-apps
+- https://news.ycombinator.com/item?id=44689059
+
 ## Surveillance Firm Bypasses SS7 Protections to Retrieve User Location
 
 - https://www.securityweek.com/surveillance-firm-bypasses-ss7-protections-to-retrieve-user-location/
