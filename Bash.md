@@ -1,3 +1,8 @@
+## Getting decent error reports in Bash when you're using `set -e`
+
+- https://utcc.utoronto.ca/~cks/space/blog/programming/BashGoodSetEReports
+- https://news.ycombinator.com/item?id=44666984
+
 ## Moving files
 
 Could also work with other CLI shells.
