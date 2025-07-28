@@ -4,6 +4,11 @@
 
 [Elixir](Elixir)
 
+## When Is WebAssembly Going to Get DOM Support?
+
+- https://queue.acm.org/detail.cfm?id=3746174
+- https://news.ycombinator.com/item?id=44655921
+
 ## Breaking the WASM/JS communication performance barrier
 
 - https://github.com/ealmloff/sledgehammer_bindgen
