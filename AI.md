@@ -116,6 +116,9 @@
 
 [Climate](Climate)
 
+- As AI Gets Smarter, It Acts More Evil
+  - https://www.honest-broker.com/p/as-ai-gets-smarter-it-acts-more-evil
+  - https://news.ycombinator.com/item?id=44704941
 - Mistral's new `environmental audit` shows how much AI is hurting the planet
   - https://arstechnica.com/ai/2025/07/mistrals-new-environmental-audit-shows-how-much-ai-is-hurting-the-planet/
   - https://news.ycombinator.com/item?id=44707285
