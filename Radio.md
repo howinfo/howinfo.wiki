@@ -2,6 +2,11 @@
 
 [Solar](Solar)
 
+## Low cost mmWave 60GHz radar sensor for advanced sensing
+
+- https://www.infineon.com/part/BGT60TR13C
+- https://news.ycombinator.com/item?id=44665982
+
 ## Reverse Engineering the Firmware Loader for an X-Rite Spectrophotometer
 
 - https://adam.zeloof.xyz/2025/07/10/x-rite-pantone-spectrophotometer-unlock/
