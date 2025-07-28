@@ -1,3 +1,8 @@
+## Never write your own date parsing library
+
+- https://www.zachleat.com/web/adventures-in-date-parsing/
+- https://news.ycombinator.com/item?id=44685875
+
 ## Timdle – Place historical events in chronological order
 
 - https://www.timdle.com
