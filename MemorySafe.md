@@ -1,3 +1,8 @@
+## Understanding Memory Management, Part 7: Advanced Garbage Collection
+
+- https://educatedguesswork.org/posts/memory-management-7/
+- https://news.ycombinator.com/item?id=44703530
+
 ## There is no memory safety without thread safety
 
 - https://www.ralfj.de/blog/2025/07/24/memory-safety.html
