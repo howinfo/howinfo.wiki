@@ -1,3 +1,8 @@
+## Steam, Itch.io are pulling `porn` games. Critics say it's a slippery slope
+
+- https://www.wired.com/story/steam-itchio-are-pulling-porn-games-censorship/
+- https://news.ycombinator.com/item?id=44685011
+
 ## Linux Distros for Gaming: CachyOS Takes Over, According to ProtonDB
 
 - https://boilingsteam.com/distro-for-gaming-cachy-os-takes-over/
