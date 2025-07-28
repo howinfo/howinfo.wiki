@@ -485,3 +485,9 @@
 - Would You Like an IDOR With That? Leaking 64m McDonald's Job Applications
   - https://ian.sh/mcdonalds
   - https://news.ycombinator.com/item?id=44513940
+
+## Allianz Life
+
+- Allianz Life says majority of customers personal data stolen in cyberattack
+  - https://techcrunch.com/2025/07/26/allianz-life-says-majority-of-customers-personal-data-stolen-in-cyberattack/
+  - https://news.ycombinator.com/item?id=44703079
