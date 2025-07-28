@@ -342,6 +342,9 @@
 
 ## Meta
 
+- Meta Unveils Wristband for Controlling Computers with Hand Gestures
+  - https://www.nytimes.com/2025/07/23/science/meta-computer-wristband-reardon.html
+  - https://news.ycombinator.com/item?id=44662280
 - Zuckerberg says Meta will build a data center the size of Manhattan in AI push
   - https://www.theguardian.com/technology/2025/jul/16/zuckerberg-meta-data-center-ai-manhattan
   - https://news.ycombinator.com/item?id=44585248
