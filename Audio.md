@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Audiobook narrators don't have the same profiles as book authors do
+
+- https://goodereader.com/blog/audiobooks/audiobook-narrators-dont-have-the-same-profiles-as-book-authors-do
+- https://news.ycombinator.com/item?id=44706671
+
 ## Missionaries using secret audio devices to evangelise Brazil's isolated peoples
 
 - https://www.theguardian.com/global-development/2025/jul/27/missionaries-using-secret-audio-devices-to-evangelise-brazils-isolated-peoples
