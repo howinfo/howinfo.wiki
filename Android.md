@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## Running PostmarketOS on Android Termux proot without a custom ROM (2024)
+
+- https://ivonblog.com/en-us/posts/postmarketos-in-termux-proot/
+- https://news.ycombinator.com/item?id=44656624
+
 ## EU age verification app to ban any Android system not licensed by Google
 
 - https://www.reddit.com/r/degoogle/s/YxmPgFes8a
