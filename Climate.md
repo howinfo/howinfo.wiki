@@ -6,6 +6,11 @@
 
 [Weather](Weather)
 
+## Svalbard winter warming is reaching melting point
+
+- https://www.nature.com/articles/s41467-025-60926-8
+- https://news.ycombinator.com/item?id=44695855
+
 ## Google failed to warn 10M of Turkey earthquake
 
 - https://www.bbc.com/news/articles/c77v2kx304go
