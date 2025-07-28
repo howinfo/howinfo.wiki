@@ -1,3 +1,8 @@
+## Visualizing TCP
+
+- https://research.swtch.com/tcpviz
+- https://news.ycombinator.com/item?id=44697217
+
 ## Show HN: Flyde 1.0 – Like n8n, but in your codebase
 
 - https://github.com/flydelabs/flyde
