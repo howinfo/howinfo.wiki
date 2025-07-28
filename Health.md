@@ -1,3 +1,8 @@
+## Mitochondria infusions to heal damaged organs
+
+- https://knowablemagazine.org/content/article/technology/2025/mitochondrial-therapy-to-treat-damaged-organs
+- https://news.ycombinator.com/item?id=44706628
+
 ## Scientists may have found a way to eliminate chromosome linked to Down syndrome
 
 - https://academic.oup.com/pnasnexus/article/4/2/pgaf022/8016019
