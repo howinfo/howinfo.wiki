@@ -1,3 +1,8 @@
+## A low power 1U Raspberry Pi cluster server for inexpensive colocation (2021)
+
+- https://github.com/pawl/raspberry-pi-1u-server
+- https://news.ycombinator.com/item?id=44660219
+
 ## Raspberry Pi 5 Gets a MicroSD Express Hat
 
 - https://www.cnx-software.com/2025/07/28/raspberry-pi-5-gets-a-microsd-express-hat/
