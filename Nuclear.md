@@ -1,3 +1,8 @@
+## Nuclear Reactor SIM by PeteTimesSix
+
+- https://petetimessix.itch.io/nuclear-reactors
+- https://news.ycombinator.com/item?id=44639563
+
 ## Nuclear
 
 - Amazon buys stake in nuclear energy developer in push to power data centres
