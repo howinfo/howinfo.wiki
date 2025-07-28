@@ -4,6 +4,11 @@
 
 [SVG](SVG)
 
+## It's time for modern CSS to kill the SPA
+
+- https://www.jonoalderson.com/conjecture/its-time-for-modern-css-to-kill-the-spa/
+- https://news.ycombinator.com/item?id=44688489
+
 ## Best CSS clamp calculator and visualizer
 
 - https://clampcalculator.com
