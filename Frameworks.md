@@ -4,6 +4,11 @@
 
 [Phone](Phone)
 
+## What is X-Forwarded-For and when can you trust it? (2024)
+
+- https://httptoolkit.com/blog/what-is-x-forwarded-for/
+- https://news.ycombinator.com/item?id=44657527
+
 ## Do not download the app, use the website
 
 - https://idiallo.com/blog/dont-download-apps
