@@ -1,3 +1,8 @@
+## Ageing accelerates around age 50 ― some organs faster than others
+
+- https://www.nature.com/articles/d41586-025-02333-z
+- https://news.ycombinator.com/item?id=44695190
+
 ## Beetroot juice lowers blood pressure by changing oral microbiome: study
 
 - https://news.exeter.ac.uk/faculty-of-health-and-life-sciences/beetroot-juice-lowers-blood-pressure-in-older-people-by-changing-oral-microbiome/
