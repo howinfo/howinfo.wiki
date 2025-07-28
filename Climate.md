@@ -6,6 +6,11 @@
 
 [Weather](Weather)
 
+## Purple Earth hypothesis
+
+- https://en.wikipedia.org/wiki/Purple_Earth_hypothesis
+- https://news.ycombinator.com/item?id=44665644
+
 ## Mistral's new `environmental audit` shows how much AI is hurting the planet
 
 - https://arstechnica.com/ai/2025/07/mistrals-new-environmental-audit-shows-how-much-ai-is-hurting-the-planet/
