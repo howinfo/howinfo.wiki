@@ -494,3 +494,8 @@
 - Allianz Life says majority of customers personal data stolen in cyberattack
   - https://techcrunch.com/2025/07/26/allianz-life-says-majority-of-customers-personal-data-stolen-in-cyberattack/
   - https://news.ycombinator.com/item?id=44703079
+
+## Women dating safety app 'Tea' breached, users' IDs posted to 4chan
+
+- https://www.404media.co/women-dating-safety-app-tea-breached-users-ids-posted-to-4chan/
+- https://news.ycombinator.com/item?id=44684373
