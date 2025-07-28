@@ -6,6 +6,11 @@
 
 [Weather](Weather)
 
+## Google failed to warn 10M of Turkey earthquake
+
+- https://www.bbc.com/news/articles/c77v2kx304go
+- https://news.ycombinator.com/item?id=44706107
+
 ## Purple Earth hypothesis
 
 - https://en.wikipedia.org/wiki/Purple_Earth_hypothesis
