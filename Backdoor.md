@@ -106,6 +106,9 @@
     - https://www.techradar.com/vpn/vpn-privacy-security/secure-encryption-and-online-anonymity-are-now-at-risk-in-switzerland-heres-what-you-need-to-know
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - VPN use surges in UK as new online safety rules kick in
+    - https://www.ft.com/content/356674b0-9f1d-4f95-b1d5-f27570379a9b
+    - https://news.ycombinator.com/item?id=44706653
   - UK backing down on Apple encryption backdoor after pressure from US
     - https://arstechnica.com/tech-policy/2025/07/uk-backing-down-on-apple-encryption-backdoor-after-pressure-from-us/
     - https://news.ycombinator.com/item?id=44635745
