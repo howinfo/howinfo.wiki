@@ -1,3 +1,8 @@
+## Generic Containers in C: Vec
+
+- https://uecker.codeberg.page/2025-07-20.html
+- https://news.ycombinator.com/item?id=44656472
+
 ## Interactive Programming in C (2014)
 
 - https://nullprogram.com/blog/2014/12/23/
