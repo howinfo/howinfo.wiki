@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Claude Code introduces specialized sub-agents
+
+- https://docs.anthropic.com/en/docs/claude-code/sub-agents
+- https://news.ycombinator.com/item?id=44686726
+
 ## Kiro: A new agentic IDE
 
 - https://kiro.dev/blog/introducing-kiro/
