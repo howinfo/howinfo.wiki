@@ -13,6 +13,12 @@
 - https://www.jasnh.com
 - https://news.ycombinator.com/item?id=44686270
 
+## Sigsegv as control flow: How the JVM optimizes your null checks
+
+- https://jcdav.is/2015/10/06/SIGSEGV-as-control-flow/
+- https://news.ycombinator.com/item?id=44681266
+
+
 
 
 
