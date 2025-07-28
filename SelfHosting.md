@@ -1,3 +1,8 @@
+## The future is not self-hosted, but self-sovereign
+
+- https://www.robertmao.com/blog/en/the-future-is-not-self-hosted-but-self-sovereign
+- https://news.ycombinator.com/item?id=44698899
+
 ## Self-host is just waiting for its iPhone moment
 
 - https://www.robertmao.com/blog/en/self-hosting-isnt-dead-its-just-waiting-for-its-iphone-moment
