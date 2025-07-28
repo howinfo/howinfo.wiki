@@ -1,5 +1,10 @@
 [Space](Space)
 
+## A Union Pacific-Norfolk Southern combination would redraw the railroad map
+
+- https://www.trains.com/trn/news-reviews/news-wire/a-union-pacific-norfolk-southern-combination-would-redraw-the-railroad-map/
+- https://news.ycombinator.com/item?id=44688265
+
 ## Bringing a decade old bicycle navigator back to life with open source software
 
 - https://raymii.org/s/blog/Bringing_a_Decade_Old_Bicycle_Navigator_Back_to_Life_with_Open_Source_Software_and_DOOM.html
