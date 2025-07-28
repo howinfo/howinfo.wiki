@@ -1,3 +1,5 @@
+[Time](Time)
+
 ## Sketchy Calendar
 
 - https://www.inkandswitch.com/ink/notes/sketchy-calendar/
