@@ -1,3 +1,8 @@
+## Self-host is just waiting for its iPhone moment
+
+- https://www.robertmao.com/blog/en/self-hosting-isnt-dead-its-just-waiting-for-its-iphone-moment
+- https://news.ycombinator.com/item?id=44707040
+
 ## Stop monitoring systems; start monitoring outcomes
 
 - https://www.intercom.com/blog/stop-monitoring-systems-start-monitoring-outcomes/
