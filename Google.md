@@ -1,3 +1,8 @@
+## Google spoofed via DKIM replay attack: A technical breakdown
+
+- https://easydmarc.com/blog/google-spoofed-via-dkim-replay-attack-a-technical-breakdown/
+- https://news.ycombinator.com/item?id=44679854
+
 ## Google’s AI Crackdown: What It Means & How to Stay Safe
 
 - https://www.youtube.com/watch?v=Pqk0dD1PQgQ
