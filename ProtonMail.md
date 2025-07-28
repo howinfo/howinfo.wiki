@@ -1,3 +1,8 @@
+## Lumo: Privacy-first AI assistant
+
+- https://proton.me/blog/lumo-ai
+- https://news.ycombinator.com/item?id=44657556
+
 ## Wishes to Proton
 
 2024-08-23, in progress, trying to find status of these.
