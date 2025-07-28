@@ -107,6 +107,9 @@
 
 ## GPU
 
+- A GPU Calculator That Helps Calculate What GPU to Use
+  - https://calculator.inference.ai
+  - https://news.ycombinator.com/item?id=44676961
 - GPUHammer: Rowhammer attacks on GPU memories are practical
   - https://gpuhammer.com
   - https://news.ycombinator.com/item?id=44577268
