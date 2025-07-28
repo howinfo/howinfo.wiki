@@ -241,6 +241,9 @@ _If you are more interested make sure to check out the [paper](https://arxiv.org
 
 ## Do not believe robot people
 
+- No
+  - https://olu.online/no/
+  - https://news.ycombinator.com/item?id=44701579
 - Do not believe robot people, that can not think themselves or speak clearly
 - Robot people think AI is always right.
 - Human people admit they can be wrong, say when they do not know, and admit there is limits to their knowledge.
