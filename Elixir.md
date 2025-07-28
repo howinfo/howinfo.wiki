@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## First release: Popcorn – Bring Elixir to the browser
+
+- https://blog.swmansion.com/popcorn-bringing-elixir-to-the-browser-8993a58a00be
+- https://news.ycombinator.com/item?id=44697953
+
 ## Why Elixir? Common misconceptions
 
 - https://matthewsinclair.com/blog/0181-why-elixir
