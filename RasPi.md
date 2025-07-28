@@ -1,3 +1,8 @@
+## Show HN: Open-source physical rack-mounted GUI for home lab
+
+- https://www.getubo.com/post/gui-for-raspberry-pi-inside-mini-racks
+- https://news.ycombinator.com/item?id=44704742
+
 ## Cyberdeck – Pi Zero 2 W with Xbox 360 Chatpad
 
 - https://hackaday.com/2025/07/27/a-very-tidy-handheld-pi-terminal-indeed/
