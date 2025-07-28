@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Project Lyra – Exploring Interstellar Objects
+
+- https://i4is.org/what-we-do/technical/project-lyra/
+- https://news.ycombinator.com/item?id=44655741
+
 ## Inter-Planetary Network Special Interest Group
 
 - https://www.ipnsig.org
