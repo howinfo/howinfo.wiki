@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## StackSafe: Taming recursion in Rust without stack overflow
+
+- https://fast.github.io/blog/stacksafe-taming-recursion-in-rust-without-stack-overflow/
+- https://news.ycombinator.com/item?id=44669864
+
 ## Rust running on every GPU
 
 - https://rust-gpu.github.io/blog/2025/07/25/rust-on-every-gpu/
