@@ -4,6 +4,11 @@
 
 [Elixir](Elixir)
 
+## Breaking the WASM/JS communication performance barrier
+
+- https://github.com/ealmloff/sledgehammer_bindgen
+- https://news.ycombinator.com/item?id=44656516
+
 ## WASM the Hard Way: Porting the Chicory Compiler to Android
 
 - https://blog.evacchi.dev/posts/2025/07/11/wasm-the-hard-way-porting-the-chicory-compiler-to-android/
