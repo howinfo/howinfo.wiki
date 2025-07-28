@@ -4,6 +4,11 @@
 
 [Phone](Phone)
 
+## Algos and Code Performance: Your Code Works but Can It Handle Real Traffic?
+
+- https://beon.tech/blog/optimizing-algorithms-code-performance
+- https://news.ycombinator.com/item?id=44659792
+
 ## What is X-Forwarded-For and when can you trust it? (2024)
 
 - https://httptoolkit.com/blog/what-is-x-forwarded-for/
