@@ -1,3 +1,8 @@
+## Efficient Computer's Electron E1 CPU – 100x more efficient than Arm?
+
+- https://morethanmoore.substack.com/p/efficient-computers-electron-e1-cpu
+- https://news.ycombinator.com/item?id=44685050
+
 ## Understand CPU Branch Instructions Better
 
 - https://chrisfeilbach.com/2025/07/05/understand-cpu-branch-instructions-better/
