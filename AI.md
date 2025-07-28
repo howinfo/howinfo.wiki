@@ -398,10 +398,14 @@
 - https://cacm.acm.org/news/the-collapse-of-gpt/
 - https://news.ycombinator.com/item?id=44010705
 
-## Windsurf SWE-1: Our First Frontier Models
+## Windsurf
 
-- https://windsurf.com/blog/windsurf-wave-9-swe-1
-- https://news.ycombinator.com/item?id=43998049
+- The Windsurf / Google Deal Keeps Getting Weirder
+  - https://theahura.substack.com/p/tech-things-more-windsurf-drama
+  - https://news.ycombinator.com/item?id=44701697
+- Windsurf SWE-1: Our First Frontier Models
+  - https://windsurf.com/blog/windsurf-wave-9-swe-1
+  - https://news.ycombinator.com/item?id=43998049
 
 ## Show HN: Heygem AI – An Open Source, Free Alternative to Heygen AI
 
