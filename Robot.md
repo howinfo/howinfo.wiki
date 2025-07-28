@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Experimental surgery performed by AI-driven surgical robot
+
+- https://arstechnica.com/science/2025/07/experimental-surgery-performed-by-ai-driven-surgical-robot/
+- https://news.ycombinator.com/item?id=44688096
+
 ## CARA – High precision robot dog using rope
 
 - https://www.aaedmusa.com/projects/cara
