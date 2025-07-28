@@ -1,5 +1,26 @@
 [Climate](Climate)
 
+## Internet Archive
+
+- Internet Archive is now a federal depository library
+  - https://www.kqed.org/news/12049420/sf-based-internet-archive-is-now-a-federal-depository-library-what-does-that-mean
+  - https://news.ycombinator.com/item?id=44685342
+- Now you can watch the Internet Archive preserve documents in real time
+  - https://www.theverge.com/news/672682/internet-archive-microfiche-lo-fi-beats-channel
+  - https://news.ycombinator.com/item?id=44072137
+- Internet Archive Europe – Bringing Collections to Life
+  - https://www.internetarchive.eu
+  - https://news.ycombinator.com/item?id=43464230
+- Music labels will regret coming for the Internet Archive, sound historian says
+  - https://arstechnica.com/tech-policy/2025/03/music-labels-will-regret-coming-for-the-internet-archive-sound-historian-says/
+  - https://news.ycombinator.com/item?id=43322245
+- ArchiveBox is evolving: the future of self-hosted internet archives
+  - https://docs.sweeting.me/s/archivebox-plugin-ecosystem-announcement
+  - https://news.ycombinator.com/item?id=41860909
+- Twitter blog posts from 2019-2024 appear to be missing from Internet Archive
+  - https://twitter.com/0rf/status/1847814884794253671
+  - https://news.ycombinator.com/item?id=41896408
+
 ## Hymn to Babylon, missing for a millennium, has been discovered
 
 - https://phys.org/news/2025-07-hymn-babylon-millennium.html
@@ -87,11 +108,6 @@
 - https://github.com/ayoisaiah/f2
 - https://news.ycombinator.com/item?id=44081850
 
-## Now you can watch the Internet Archive preserve documents in real time
-
-- https://www.theverge.com/news/672682/internet-archive-microfiche-lo-fi-beats-channel
-- https://news.ycombinator.com/item?id=44072137
-
 ## Open Source Society University – Path to a free self-taught education in CS
 
 - https://github.com/ossu/computer-science
@@ -123,11 +139,6 @@
 - https://www.softwareheritage.org
 - https://news.ycombinator.com/item?id=43455098
 
-## Internet Archive Europe – Bringing Collections to Life
-
-- https://www.internetarchive.eu
-- https://news.ycombinator.com/item?id=43464230
-
 ## Ebooks, Kindle and the Erosion of Ownership
 
 - https://www.youtube.com/watch?v=oqt7Ev37IbA
@@ -157,11 +168,6 @@ So, every writer and researcher's nightmare happened to me... I found out a load
 - https://sciop.net/datasets/
 - https://news.ycombinator.com/item?id=43344913
 
-## Music labels will regret coming for the Internet Archive, sound historian says
-
-- https://arstechnica.com/tech-policy/2025/03/music-labels-will-regret-coming-for-the-internet-archive-sound-historian-says/
-- https://news.ycombinator.com/item?id=43322245
-
 ## The BBC is shutting down BBC SOUNDS for non UK listeners
 
 - https://www.bbc.co.uk/sounds/help/questions/listening-outside-the-uk/outside-uk-changes
@@ -186,16 +192,6 @@ So, every writer and researcher's nightmare happened to me... I found out a load
 
 - https://github.com/flokoe/bash-hackers-wiki
 - https://news.ycombinator.com/item?id=42032835
-
-## ArchiveBox is evolving: the future of self-hosted internet archives
-
-- https://docs.sweeting.me/s/archivebox-plugin-ecosystem-announcement
-- https://news.ycombinator.com/item?id=41860909
-
-## Twitter blog posts from 2019-2024 appear to be missing from Internet Archive
-
-- https://twitter.com/0rf/status/1847814884794253671
-- https://news.ycombinator.com/item?id=41896408
 
 ## Twitch limiting uploads to 100 hours, deleting the rest starting April 19th
 
