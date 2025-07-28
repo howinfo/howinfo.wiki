@@ -1,12 +1,16 @@
+## Censorship
+
+- Valve confirms credit card companies pressured it to delist certain adult games
+  - https://www.pcgamer.com/software/platforms/valve-confirms-credit-card-companies-pressured-it-to-delist-certain-adult-games-from-steam/
+  - https://news.ycombinator.com/item?id=44606184
+- Steam, Itch.io are pulling "porn" games. Critics say it's a slippery slope
+  - https://www.wired.com/story/steam-itchio-are-pulling-porn-games-censorship/
+  - https://news.ycombinator.com/item?id=44685011
+
 ## Programming vehicles in games
 
 - https://wassimulator.com/blog/programming/programming_vehicles_in_games.html
 - https://news.ycombinator.com/item?id=44683682
-
-## Steam, Itch.io are pulling "porn" games. Critics say it's a slippery slope
-
-- https://www.wired.com/story/steam-itchio-are-pulling-porn-games-censorship/
-- https://news.ycombinator.com/item?id=44685011
 
 ## Linux Distros for Gaming: CachyOS Takes Over, According to ProtonDB
 
