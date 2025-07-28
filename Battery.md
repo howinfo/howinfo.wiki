@@ -1,3 +1,8 @@
+## CO2 Battery
+
+- https://energydome.com/co2-battery/
+- https://news.ycombinator.com/item?id=44685067
+
 ## Lasagna Battery Cell
 
 - https://amazingribs.com/more-technique-and-science/more-cooking-science/reactive-pans/
