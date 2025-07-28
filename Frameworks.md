@@ -1,5 +1,17 @@
 [GitHub](GitHub)
 
+[Phone](Phone)
+
+## Do not download the app, use the website
+
+- https://idiallo.com/blog/dont-download-apps
+- https://news.ycombinator.com/item?id=44689059
+
+## Font-size-adjust Is Useful
+
+- https://matklad.github.io/2025/07/16/font-size-adjust.html
+- https://news.ycombinator.com/item?id=44658009
+
 ## Show HN: A code editor that integrates into the browser
 
 - https://tachicode.dev
