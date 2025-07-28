@@ -1,3 +1,8 @@
+## Cyberdeck – Pi Zero 2 W with Xbox 360 Chatpad
+
+- https://hackaday.com/2025/07/27/a-very-tidy-handheld-pi-terminal-indeed/
+- https://news.ycombinator.com/item?id=44706753
+
 ## A low power 1U Raspberry Pi cluster server for inexpensive colocation (2021)
 
 - https://github.com/pawl/raspberry-pi-1u-server
