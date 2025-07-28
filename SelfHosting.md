@@ -1,3 +1,8 @@
+## The future is not self-hosted
+
+- https://www.drewlyton.com/story/the-future-is-not-self-hosted/
+- https://news.ycombinator.com/item?id=44682175
+
 ## The future is not self-hosted, but self-sovereign
 
 - https://www.robertmao.com/blog/en/the-future-is-not-self-hosted-but-self-sovereign
