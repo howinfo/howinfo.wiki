@@ -1,3 +1,5 @@
+[AI Cons](AI#Cons)
+
 [Archive](Archive)
 
 [RasPi](RasPi)
