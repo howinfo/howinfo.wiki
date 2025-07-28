@@ -1,3 +1,8 @@
+## Beetroot juice lowers blood pressure by changing oral microbiome: study
+
+- https://news.exeter.ac.uk/faculty-of-health-and-life-sciences/beetroot-juice-lowers-blood-pressure-in-older-people-by-changing-oral-microbiome/
+- https://news.ycombinator.com/item?id=44700923
+
 ## Mitochondria infusions to heal damaged organs
 
 - https://knowablemagazine.org/content/article/technology/2025/mitochondrial-therapy-to-treat-damaged-organs
