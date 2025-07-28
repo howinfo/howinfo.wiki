@@ -104,11 +104,11 @@
 
 ## Cons
 
+[Climate](Climate)
+
 - Mistral's new `environmental audit` shows how much AI is hurting the planet
   - https://arstechnica.com/ai/2025/07/mistrals-new-environmental-audit-shows-how-much-ai-is-hurting-the-planet/
-- The Drying Planet
-  - https://www.propublica.org/article/water-aquifers-groundwater-rising-ocean-levels
-  - https://news.ycombinator.com/item?id=44706148
+  - https://news.ycombinator.com/item?id=44707285
 - Hacker slips malicious `wiping` command into Amazon's Q AI coding assistant
   - https://www.zdnet.com/article/hacker-slips-malicious-wiping-command-into-amazons-q-ai-coding-assistant-and-devs-are-worried/
   - https://news.ycombinator.com/item?id=44675557
