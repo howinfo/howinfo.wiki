@@ -1,5 +1,10 @@
 [Space](Space)
 
+## Bringing a decade old bicycle navigator back to life with open source software
+
+- https://raymii.org/s/blog/Bringing_a_Decade_Old_Bicycle_Navigator_Back_to_Life_with_Open_Source_Software_and_DOOM.html
+- https://news.ycombinator.com/item?id=44693129
+
 ## 2024: The year of the OpenStreetMap vector maps
 
 - https://blog.openstreetmap.org/2024/02/11/2024-announcing-the-year-of-the-openstreetmap-vector-maps/
