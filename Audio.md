@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Missionaries using secret audio devices to evangelise Brazil's isolated peoples
+
+- https://www.theguardian.com/global-development/2025/jul/27/missionaries-using-secret-audio-devices-to-evangelise-brazils-isolated-peoples
+- https://news.ycombinator.com/item?id=44705093
+
 ## Radium Music Editor
 
 - http://users.notam02.no/~kjetism/radium/
