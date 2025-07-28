@@ -1,3 +1,8 @@
+## Show HN: Flyde 1.0 – Like n8n, but in your codebase
+
+- https://github.com/flydelabs/flyde
+- https://news.ycombinator.com/item?id=44703298
+
 ## Visual Basic 6 recreated as a cross-platform IDE in modern .NET – just 'for fun'
 
 - https://devclass.com/2024/11/12/visual-basic-6-recreated-as-a-cross-platform-ide-in-modern-net-just-for-fun/
