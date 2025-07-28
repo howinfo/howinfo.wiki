@@ -1,3 +1,8 @@
+## I've Had It with Microsoft
+
+- https://www.disconnect.blog/p/ive-had-it-with-microsoft
+- https://news.ycombinator.com/item?id=44683683
+
 ## How we rooted Copilot
 
 - https://research.eye.security/how-we-rooted-copilot/
