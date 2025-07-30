@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Show HN: MoebiusXBIN – ASCII and text-mode art editor with custom font support
+
+- https://blog.glyphdrawing.club/moebiusxbin-ascii-and-text-mode-art-editor-with-custom-font-support/
+- https://news.ycombinator.com/item?id=44733742
+
 ## Asciinema: Record and share your terminal sessions
 
 - https://asciinema.org
