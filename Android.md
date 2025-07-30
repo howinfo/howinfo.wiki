@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## Terminal app can now run full graphical Linux apps in the latest Android Canary
+
+- https://www.androidauthority.com/linux-terminal-graphical-apps-3580905/
+- https://news.ycombinator.com/item?id=44681858
+
 ## Running PostmarketOS on Android Termux proot without a custom ROM (2024)
 
 - https://ivonblog.com/en-us/posts/postmarketos-in-termux-proot/
