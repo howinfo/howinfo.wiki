@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Show HN: Convert from MIDI file to ASCII tablature (and more)
+
+- https://github.com/scottvr/gtrsnipe/blob/main/README.md
+- https://news.ycombinator.com/item?id=44698007
+
 ## Audiobook narrators don't have the same profiles as book authors do
 
 - https://goodereader.com/blog/audiobooks/audiobook-narrators-dont-have-the-same-profiles-as-book-authors-do
