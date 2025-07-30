@@ -17,6 +17,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Modernising the Amiga at Forty
+
+- https://benjamin.computer/posts/2025-07-28-amiga40.html
+- https://news.ycombinator.com/item?id=44719532
+
 ## Bernardo and AmigaOS 4 demos on his AmigaOne A1222+, part 2 - PaCommEx 2025
 
 - https://www.youtube.com/watch?v=YqPtgxJP6OU
