@@ -10,6 +10,7 @@
 ## Reddit
 
 - From: https://www.reddit.com/r/degoogle/s/YxmPgFes8a
+- https://yivi.app/en/
 
 EU age verification app to ban any Android system not licensed by Google
 [Discussion](https://www.reddit.com/r/degoogle/?f=flair_name%3A%22Discussion%22)
