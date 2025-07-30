@@ -1,3 +1,8 @@
+## Microsoft bans LibreOffice developer's account without warning, rejects appeal
+
+- https://www.neowin.net/news/microsoft-bans-libreoffice-developers-account-without-warning-rejects-appeal/
+- https://news.ycombinator.com/item?id=44728369
+
 ## LibreOffice slams Microsoft for locking in Office users with complex file formats
 
 - https://www.neowin.net/news/libreoffice-calls-out-microsoft-for-using-complex-file-formats-to-lock-in-office-users/
