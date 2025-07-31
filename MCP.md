@@ -14,6 +14,9 @@
 - Directory of MCP Servers
   - https://github.com/chatmcp/mcpso
   - https://news.ycombinator.com/item?id=44016336
+- Show HN: Mcp-use – Connect any LLM to any MCP
+  - https://github.com/mcp-use/mcp-use
+  - https://news.ycombinator.com/item?id=44747229
 - Show HN: Apple Health MCP Server
   - https://github.com/neiltron/apple-health-mcp
   - https://news.ycombinator.com/item?id=44661673

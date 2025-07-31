@@ -1,12 +1,21 @@
+## Secure Boot
+
+- Secure boot certificate rollover is real but probably won't hurt you
+  - https://mjg59.dreamwidth.org/72892.html
+  - https://news.ycombinator.com/item?id=44747843
+- Linux and Secure Boot certificate expiration
+  - https://lwn.net/SubscriberLink/1029767/08f1d17c020e8292/
+  - https://news.ycombinator.com/item?id=44601045
+
+## QUIC for the kernel
+
+- https://lwn.net/Articles/1029851/
+- https://news.ycombinator.com/item?id=44746948
+
 ## Relax-and-Recover – Linux Disaster Recovery
 
 - https://relax-and-recover.org
 - https://news.ycombinator.com/item?id=44697293
-
-## Linux and Secure Boot certificate expiration
-
-- https://lwn.net/SubscriberLink/1029767/08f1d17c020e8292/
-- https://news.ycombinator.com/item?id=44601045
 
 ## Linux Kernel newbies
 
