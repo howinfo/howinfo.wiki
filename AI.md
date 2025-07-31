@@ -116,6 +116,9 @@
 
 [Climate](Climate)
 
+- Critical Vulnerability Discovered 11 Days After Wix Buys Base44
+  - https://www.wiz.io/blog/critical-vulnerability-base44
+  - https://news.ycombinator.com/item?id=44736101
 - As AI Gets Smarter, It Acts More Evil
   - https://www.honest-broker.com/p/as-ai-gets-smarter-it-acts-more-evil
   - https://news.ycombinator.com/item?id=44704941
