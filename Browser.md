@@ -8,6 +8,11 @@
   - https://kite.kagi.com
   - https://news.ycombinator.com/item?id=44518473
 
+## Servo
+
+- https://www.spacebar.news/servo-undercover-web-browser-engine/
+- https://news.ycombinator.com/item?id=44744324
+
 ## AI
 
 - Show HN: Local AI Browser, Open source alternative to Perplexity Comet

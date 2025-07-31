@@ -1,3 +1,8 @@
+## Show HN: AgentMail – Email infra for AI agents
+
+- https://chat.agentmail.to
+- https://news.ycombinator.com/item?id=44745820
+
 ## A list of disposable email domains
 
 - https://github.com/disposable-email-domains/disposable-email-domains

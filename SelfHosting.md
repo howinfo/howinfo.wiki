@@ -1,3 +1,8 @@
+## Ubiquiti launches UniFi OS Server for self-hosting
+
+- https://lazyadmin.nl/home-network/unifi-os-server/
+- https://news.ycombinator.com/item?id=44746603
+
 ## My Self-Hosting Setup
 
 - https://codecaptured.com/blog/my-ultimate-self-hosting-setup/

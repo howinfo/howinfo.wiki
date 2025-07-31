@@ -4,6 +4,10 @@
 
 [Sandbox](Sandbox)
 
+## Launch HN: Gecko Security (YC F24) – AI That Finds Vulnerabilities in Code
+
+- https://news.ycombinator.com/item?id=44747204
+
 ## Show HN: TheProtector – Linux Bash script for the paranoid admin on a budget
 
 - https://github.com/IHATEGIVINGAUSERNAME/theProtector
