@@ -1,3 +1,6 @@
+- Sourcebot is a self-hosted tool that helps you understand your codebase
+  - https://github.com/sourcebot-dev/sourcebot
+  - https://news.ycombinator.com/item?id=44734891
 - Local AI FOSS web interface
   - OpenWebUI
     - https://docs.openwebui.com
