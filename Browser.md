@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Orion Browser by Kagi
+
+- https://kagi.com/orion/
+- https://news.ycombinator.com/item?id=44745843
+
 ## News
 
 - Kite News
