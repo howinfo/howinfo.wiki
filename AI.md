@@ -126,6 +126,9 @@
 
 [Climate](Climate)
 
+- OpenAI's ChatGPT Agent casually clicks through "I am not a robot" verification
+  - https://arstechnica.com/information-technology/2025/07/openais-chatgpt-agent-casually-clicks-through-i-am-not-a-robot-verification-test/
+  - https://news.ycombinator.com/item?id=44716653
 - Critical Vulnerability Discovered 11 Days After Wix Buys Base44
   - https://www.wiz.io/blog/critical-vulnerability-base44
   - https://news.ycombinator.com/item?id=44736101
