@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Fixing too much battery usage of MacBook Pro M1 Max
+
+- https://manuel.bernhardt.io/posts/2025-07-24-macbook-pro-insomnia
+- https://news.ycombinator.com/item?id=44745897
+
 ## Memory Efficiency in iOS: Reducing footprint and beyond
 
 - https://antongubarenko.substack.com/p/memory-efficiency-in-ios-reducing
