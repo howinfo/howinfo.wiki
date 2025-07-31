@@ -5,6 +5,11 @@
 - https://slint.fr
 - https://www.youtube.com/watch?v=V4TImyara0Y
 
+## Show HN: The easiest accessibility (a11y) checker for VSCode
+
+- https://github.com/be-lenka/vscode-be-a11y
+- https://news.ycombinator.com/item?id=44724855
+
 ## I'm more proud of these 128 kilobytes than anything I've built since
 
 - https://medium.com/@mikehall314/im-more-proud-of-these-128-kilobytes-than-anything-i-ve-built-since-53706cfbdc18

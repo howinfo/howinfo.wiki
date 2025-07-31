@@ -1,3 +1,8 @@
+## Zig Profiling on Apple Silicon
+
+- https://blog.bugsiki.dev/posts/zig-profilers/
+- https://news.ycombinator.com/item?id=44718211
+
 ## Resizable structs in Zig
 
 - https://tristanpemble.com/resizable-structs-in-zig/

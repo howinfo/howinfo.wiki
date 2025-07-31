@@ -1,3 +1,8 @@
+## U.S. senators introduce new pirate site blocking bill, "Block BEARD"
+
+- https://torrentfreak.com/u-s-senators-introduce-new-pirate-site-blocking-bill-block-beard/
+- https://news.ycombinator.com/item?id=44746334
+
 ## EU
 
 - EU withheld a study that shows piracy doesn't hurt sales (2017)

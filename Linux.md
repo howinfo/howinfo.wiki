@@ -7,6 +7,11 @@
   - https://lwn.net/SubscriberLink/1029767/08f1d17c020e8292/
   - https://news.ycombinator.com/item?id=44601045
 
+## What is gVisor?
+
+- https://blog.yelinaung.com/posts/gvisor/
+- https://news.ycombinator.com/item?id=44745539
+
 ## QUIC for the kernel
 
 - https://lwn.net/Articles/1029851/

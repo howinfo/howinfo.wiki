@@ -1,3 +1,8 @@
+## NSW Fair Trading – Dark Patterns
+
+- https://www.nsw.gov.au/departments-and-agencies/fair-trading/dark-patterns
+- https://news.ycombinator.com/item?id=44745347
+
 ## Show HN: FLOX – C++ framework for building trading systems
 
 - https://github.com/eeiaao/flox

@@ -12,6 +12,16 @@
 
 [Video](Video)
 
+## AI is a floor raiser, not a ceiling raiser
+
+- https://elroy.bot/blog/2025/07/29/ai-is-a-floor-raiser-not-a-ceiling-raiser.html
+- https://news.ycombinator.com/item?id=44747634
+
+## How Long Before Superintelligence?
+
+- https://nickbostrom.com/superintelligence
+- https://news.ycombinator.com/item?id=44747816
+
 ## We Revamped Our Docs for AI Driven Development
 
 - https://docs.freestyle.sh/blog/docs-revamp

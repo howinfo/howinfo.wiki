@@ -2,6 +2,11 @@
 
 [Cache](Cache)
 
+## Go Assembly Mutation Testing
+
+- https://words.filippo.io/assembly-mutation/
+- https://news.ycombinator.com/item?id=44747870
+
 ## Microsoft enables opt-out telemetry in Go 1.25
 
 - https://devblogs.microsoft.com/go/microsoft-go-telemetry/

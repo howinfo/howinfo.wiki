@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Advanced Rust macros with derive-deftly
+
+- https://diziet.pages.torproject.net/rust-derive-deftly/latest/guide/
+- https://news.ycombinator.com/item?id=44724507
+
 ## StackSafe: Taming recursion in Rust without stack overflow
 
 - https://fast.github.io/blog/stacksafe-taming-recursion-in-rust-without-stack-overflow/
