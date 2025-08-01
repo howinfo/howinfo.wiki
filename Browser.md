@@ -225,6 +225,9 @@
     - https://www.neowin.net/news/microsoft-begins-turning-off-ublock-origin-and-other-extensions-in-edge/
     - https://news.ycombinator.com/item?id=43201974
 - Chrome
+  - The Chrome Speculation Rules API allows the browser to preload and prerender
+    - https://www.docuseal.com/blog/make-any-website-load-faster-with-6-lines-html
+    - https://news.ycombinator.com/item?id=44747241
   - Microsoft is blocking Google Chrome through its family safety feature
     - https://www.theverge.com/news/690179/microsoft-block-google-chrome-family-safety-feature
     - https://news.ycombinator.com/item?id=44330532

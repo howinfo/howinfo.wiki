@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Magentic-UI: Towards Human-in-the-Loop Agentic Systems
+
+- https://arxiv.org/abs/2507.22358
+- https://news.ycombinator.com/item?id=44746321
+
 ## The 14 Pains of Billing for AI Agents
 
 - https://arnon.dk/the-14-pains-of-billing-ai-agents/

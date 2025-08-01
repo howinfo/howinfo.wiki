@@ -1,5 +1,15 @@
 [Architecture](Architecture)
 
+## Problem solving using Markov chains (2007)
+
+- http://math.uchicago.edu/~shmuel/Network-course-readings/Markov_chain_tricks.pdf
+- https://news.ycombinator.com/item?id=44733341
+
+## Fast
+
+- https://www.catherinejue.com/fast
+- https://news.ycombinator.com/item?id=44736967
+
 ## React feels insane
 
 - https://www.youtube.com/watch?v=DLa2FQQzCr4

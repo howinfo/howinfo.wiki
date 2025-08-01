@@ -1,3 +1,8 @@
+## GCP CloudQuarry: Searching for Secrets in Public GCP Images
+
+- https://trufflesecurity.com/blog/guest-post-gcp-cloudquarry-searching-for-secrets-in-public-gcp-images
+- https://news.ycombinator.com/item?id=44746338
+
 ## Google spoofed via DKIM replay attack: A technical breakdown
 
 - https://easydmarc.com/blog/google-spoofed-via-dkim-replay-attack-a-technical-breakdown/

@@ -1,3 +1,8 @@
+## Carbon Language: An experimental successor to C++
+
+- https://docs.carbon-lang.dev/
+- https://news.ycombinator.com/item?id=44745984
+
 ## Generic Containers in C: Vec
 
 - https://uecker.codeberg.page/2025-07-20.html

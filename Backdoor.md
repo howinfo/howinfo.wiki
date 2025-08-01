@@ -13,6 +13,12 @@
 - https://openadp.org
 - https://news.ycombinator.com/item?id=44372918
 
+### Many Countries
+
+- Many countries that said no to ChatControl in 2024 are now undecided
+  - https://digitalcourage.social/@echo_pbreyer/114946559233051667
+  - https://news.ycombinator.com/item?id=44744715
+
 ### Countries
 
 - Africa
@@ -499,3 +505,8 @@
 
 - https://www.404media.co/women-dating-safety-app-tea-breached-users-ids-posted-to-4chan/
 - https://news.ycombinator.com/item?id=44684373
+
+## Hundreds of agencies tap Atherton surveillance system for feds; Fails own rules
+
+- https://www.almanacnews.com/investigative-story/2025/07/30/hundreds-of-agencies-tap-athertons-surveillance-system-for-feds-town-fails-to-follow-own-rules/
+- https://news.ycombinator.com/item?id=44747091

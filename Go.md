@@ -2,6 +2,11 @@
 
 [Cache](Cache)
 
+## Go’s race detector has a mutex blind spot
+
+- https://doublefree.dev/go-race-mutex-blindspot/
+- https://news.ycombinator.com/item?id=44724072
+
 ## Go Assembly Mutation Testing
 
 - https://words.filippo.io/assembly-mutation/

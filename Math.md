@@ -1,3 +1,8 @@
+## The Math Is Haunted
+
+- https://overreacted.io/the-math-is-haunted/
+- https://news.ycombinator.com/item?id=44739315
+
 ## That XOR Trick (2020)
 
 - https://florian.github.io/xor-trick/

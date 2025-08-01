@@ -1,3 +1,8 @@
+## How to Scan Force Pushed Commits for Secrets
+
+- https://trufflesecurity.com/blog/how-to-scan-force-pushed-commits-for-secrets
+- https://news.ycombinator.com/item?id=44747728
+
 ## Show HN: GitGuard - Painless GitHub PR Automations
 
 - https://gitguard.dev
