@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## Ollama's new app
+
+- https://ollama.com/blog/new-app
+- https://news.ycombinator.com/item?id=44739632
+
 ## AI is a floor raiser, not a ceiling raiser
 
 - https://elroy.bot/blog/2025/07/29/ai-is-a-floor-raiser-not-a-ceiling-raiser.html
