@@ -591,8 +591,11 @@ Q: It never will be.
 - https://github.com/QDScholium/ScholiumAI
 - https://news.ycombinator.com/item?id=43261014
 
-## OpenAPI
+## OpenAI
 
+- Stargate Norway
+  - https://openai.com/index/introducing-stargate-norway/
+  - https://news.ycombinator.com/item?id=44742513
 - OpenAI charges by the minute, so speed up your audio
   - https://george.mand.is/2025/06/openai-charges-by-the-minute-so-make-the-minutes-shorter/
   - https://news.ycombinator.com/item?id=44376989
