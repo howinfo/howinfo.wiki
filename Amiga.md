@@ -17,6 +17,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Amiga 40th Anniversary: A Celebration with Friends!
+
+- https://www.youtube.com/watch?v=eJS5E4CPmpY
+- Video shows many different computer models.
+
 ## Modernising the Amiga at Forty
 
 - https://benjamin.computer/posts/2025-07-28-amiga40.html
