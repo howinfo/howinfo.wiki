@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Deep Agents
+
+- https://blog.langchain.com/deep-agents/
+- https://news.ycombinator.com/item?id=44761299
+
 ## Show HN: TraceRoot – Open-source agentic debugging for distributed services
 
 - https://github.com/traceroot-ai/traceroot
