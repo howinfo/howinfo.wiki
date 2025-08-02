@@ -1,5 +1,10 @@
 [Space](Space)
 
+## AlphaEarth Foundations helps map our planet in unprecedented detail
+
+- https://deepmind.google/discover/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/
+- https://lunduke.locals.com/post/7157084/https-deepmind-google-discover-blog-alphaearth-foundations-helps-map-our-planet-in-unprecedented-d
+
 ## A Union Pacific-Norfolk Southern combination would redraw the railroad map
 
 - https://www.trains.com/trn/news-reviews/news-wire/a-union-pacific-norfolk-southern-combination-would-redraw-the-railroad-map/
