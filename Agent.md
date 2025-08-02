@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Show HN: TraceRoot – Open-source agentic debugging for distributed services
+
+- https://github.com/traceroot-ai/traceroot
+- https://news.ycombinator.com/item?id=44759406
+
 ## Magentic-UI: Towards Human-in-the-Loop Agentic Systems
 
 - https://arxiv.org/abs/2507.22358
