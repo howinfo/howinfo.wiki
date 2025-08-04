@@ -65,6 +65,7 @@ I have paid subscription to his YouTube and Twitch. Most daily content is at Twi
 
 - https://www.youtube.com/@MoreReneRebe/videos
 - https://www.twitch.tv/t2sde/videos
+- https://www.patreon.com/renerebe
 
 #### T2 Music album
 
