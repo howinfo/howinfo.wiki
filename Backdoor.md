@@ -95,6 +95,7 @@
     - https://torrentfreak.com/cloudflare-ceo-football-piracy-blocks-will-claim-lives-i-pray-no-one-dies-250526/
     - https://news.ycombinator.com/item?id=44098273
 - Switzerland
+  - [ProtonMail](ProtonMail)
   - How Swiss direct democracy works
     - https://www.swissinfo.ch/eng/swiss-democracy/how-swiss-direct-democracy-works/89073820
     - https://news.ycombinator.com/item?id=44381157
