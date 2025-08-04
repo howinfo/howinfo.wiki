@@ -53,6 +53,43 @@
 - If would like to download, use OBS Studio to record part of screen and computer audio, showing lyrics
 - Or if you have paid for Lunduke Locals, use Firefox AddOn Video DownloadHelper to download video with lyrics from https://lunduke.locals.com/post/6091197/sundaysounds-t2-sde-linux-v20-https-github-com-rxrbln-t2sde-issues-180 . Downloading does not yet work if using FireJail sandboxing like at https://github.com/howinfo/howinfo/wiki/Firefox , so downloading works only without FireJail sandbox, I try sometime to figure out correct FireJail settings for Video DownloadHelper.
 
+## About T2 Linux and music
+
+- https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linux-is-the-only-distro-where-is-all-linux-drivers-f
+
+#### T2 Linux progress
+
+T2 Linux is the only distro where is all Linux drivers for all CPU architectures. Maintainer at Germany has restored all drivers that Linus Torvalds dev group has deleted, so there are working drivers for retro mac wifi, Itanium CPU, etc. 
+
+I have paid subscription to his YouTube and Twitch. Most daily content is at Twitch.
+
+- https://www.youtube.com/@MoreReneRebe/videos
+- https://www.twitch.tv/t2sde/videos
+
+#### T2 Music album
+
+Previously I linked to some music T2 maintainer made with Sono AI, here: https://github.com/howinfo/howinfo/wiki/FOSS-Songs
+How there music sounds has maybe changed, some sound different.
+
+But there is something a lot better. He has made album, where the music quality of music lyrics, etc is very very high. Preview of that album music is here:
+
+https://reticulatingsplin.es
+
+I did buy that album from Bandcamp, where I downloaded album in very many audio formats. Currently I'm listening FLAC high quality version at VLC playlist while coding at Kubuntu. This is very cool very high quality music!
+
+I recommend supporting T2 developer by subscribing to Twitch, buying album, contributing to code, etc. T2 developer has also talked that he may start developing microkernel with those existing Linux drivers. This is the most important project to support, because both Linus Torvalds Linus kernel and Windows are deleting drivers:
+
+- https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
+- https://news.ycombinator.com/item?id=44330422
+
+I have not yet find working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and Android. Win11 and macOS has so limited amount of hardware support, so T2 Linux is very important to support. T2 Linux has working wifi for retro Mac, support for Itanium CPUs, SPARC, Big Endian, etc, that he has tested and fixed. Linux Torvalds Linux often breaks many CPU platforms with some random refactoring changes.
+
+Ubuntu dropped support for all existing [RISC-V](RISC-V) hardware:
+
+- https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
+
+- https://news.ycombinator.com/item?id=44431828
+
 ## OpenBSD
 
 - https://www.openbsd.org/lyrics.html
