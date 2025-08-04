@@ -73,7 +73,7 @@ How there music sounds has maybe changed, some sound different.
 
 But there is something a lot better. He has made album, where the music quality of music lyrics, etc is very very high. Preview of that album music is here:
 
-https://reticulatingsplin.es
+- https://reticulatingsplin.es
 
 I did buy that album from Bandcamp, where I downloaded album in very many audio formats. Currently I'm listening FLAC high quality version at VLC playlist while coding at Kubuntu. This is very cool very high quality music!
 
