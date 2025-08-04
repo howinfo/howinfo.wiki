@@ -1,3 +1,9 @@
+## Proton is moving most of its physical infrastructure out of Switzerland
+
+- https://old.reddit.com/r/ProtonMail/comments/1m8n3yv/proton_is_moving_most_of_its_physical/
+- https://news.ycombinator.com/item?id=44710813
+- https://news.ycombinator.com/item?id=44657556
+
 ## Lumo: Privacy-first AI assistant
 
 - https://proton.me/blog/lumo-ai
