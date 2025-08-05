@@ -1,3 +1,29 @@
+## Microsoft Open Source
+
+- Win11 UI
+  - Microsoft is open sourcing Windows 11's UI framework
+    - https://www.neowin.net/news/microsoft-is-taking-steps-to-open-sourcing-windows-11-user-interface-framework/
+    - https://news.ycombinator.com/item?id=44765600
+- Copilot
+  - https://code.visualstudio.com/blogs/2025/05/19/openSourceAIEditor
+  - https://news.ycombinator.com/item?id=44031344
+- Edit
+  - https://devblogs.microsoft.com/commandline/edit-is-now-open-source/
+  - https://news.ycombinator.com/item?id=44031529
+- Windows Subsystem for Linux
+  - https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/
+  - https://news.ycombinator.com/item?id=44031385
+- 3D Movie Maker
+  - https://github.com/microsoft/Microsoft-3D-Movie-Maker
+  - https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie
+  - https://web.archive.org/web/20220504043113/https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie?s=r
+- MS-DOS
+  - https://github.com/Microsoft/MS-DOS
+- WinFile
+  - https://github.com/Microsoft/winfile
+- GW-Basic
+  -  https://github.com/microsoft/GW-BASIC
+
 ## I've Had It with Microsoft
 
 - https://www.disconnect.blog/p/ive-had-it-with-microsoft
@@ -27,28 +53,6 @@
 
 - https://arstechnica.com/gadgets/2025/06/microsoft-belatedly-attempts-to-tame-usb-c-confusion-with-its-rules-for-pc-oems/
 - https://news.ycombinator.com/item?id=44170597
-
-## Microsoft Open Source
-
-- Copilot
-  - https://code.visualstudio.com/blogs/2025/05/19/openSourceAIEditor
-  - https://news.ycombinator.com/item?id=44031344
-- Edit
-  - https://devblogs.microsoft.com/commandline/edit-is-now-open-source/
-  - https://news.ycombinator.com/item?id=44031529
-- Windows Subsystem for Linux
-  - https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/
-  - https://news.ycombinator.com/item?id=44031385
-- 3D Movie Maker
-  - https://github.com/microsoft/Microsoft-3D-Movie-Maker
-  - https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie
-  - https://web.archive.org/web/20220504043113/https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie?s=r
-- MS-DOS
-  - https://github.com/Microsoft/MS-DOS
-- WinFile
-  - https://github.com/Microsoft/winfile
-- GW-Basic
-  -  https://github.com/microsoft/GW-BASIC
 
 ## The Elite Microsoft Unit Constantly Working to Thwart Hackers
 
