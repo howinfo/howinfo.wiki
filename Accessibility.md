@@ -1,5 +1,10 @@
 [X11](X11)
 
+## In Finnish
+
+- https://www.saavutettavuusvaatimukset.fi/fi/digipalvelulain-vaatimukset
+- https://oddydigital.fi/blogi/saavutettavuuden-huomioiminen-graafisessa-suunnittelussa/
+
 ## Accessibility Distros
 
 - https://slint.fr
