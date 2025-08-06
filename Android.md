@@ -2,6 +2,12 @@
 
 [WASM](WASM)
 
+## Future
+
+- https://rumble.com/v6wyxds-what-is-a-no-identity-phone-does-it-mean-its-untraceable-where-do-you-get-t.html
+- https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
+- https://iode.tech
+
 ## Terminal app can now run full graphical Linux apps in the latest Android Canary
 
 - https://www.androidauthority.com/linux-terminal-graphical-apps-3580905/
