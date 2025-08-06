@@ -4,6 +4,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## RISC-V ESWIN Computing EBC77 Series Single Board Computer (SBC) with Ubuntu
+
+- https://canonical.com/blog/eswin-computing-launches-the-ebc77-series-single-board-computer-with-ubuntu
+- https://news.ycombinator.com/item?id=44586503
+
 ## Three high-performance RISC-V processors to watch in H2 2025
 
 - https://www.cnx-software.com/2025/07/22/three-high-performance-risc-v-processors-to-watch-in-h2-2025-ultrarisc-ur-dp1000-zizhe-a210-and-spacemit-k3/
