@@ -2,9 +2,9 @@
 
 [WASM](WASM)
 
-## Future
+## Some Android Custom ROMs in trouble
 
-- https://rumble.com/v6wyxds-what-is-a-no-identity-phone-does-it-mean-its-untraceable-where-do-you-get-t.html
+- https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
 - https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
 - https://iode.tech
 
