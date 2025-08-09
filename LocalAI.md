@@ -1,3 +1,6 @@
+- I want everything local – Building my offline AI workspace
+  - https://instavm.io/blog/building-my-offline-ai-workspace
+  - https://news.ycombinator.com/item?id=44840013
 - Sourcebot is a self-hosted tool that helps you understand your codebase
   - https://github.com/sourcebot-dev/sourcebot
   - https://news.ycombinator.com/item?id=44734891
