@@ -1,5 +1,7 @@
 [EU](EU)
 
+[Linux](Linux)
+
 [WASM](WASM)
 
 ## Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation
