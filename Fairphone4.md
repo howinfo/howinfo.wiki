@@ -110,11 +110,41 @@ https://postmarketos.org/blog/2024/07/21/pmOS-update-2024-07/
 
 https://news.ycombinator.com/item?id=41031449
 
+## Install Ubuntu Touch
+
+1. Buy:
+
+- Fairphone 4 from your local shop, or from Internet
+- Flipcase from https://shop.fairphone.com/shop/fairphone-4-flipcase-240
+
+
+2. Unlock bootloader: https://www.fairphone.com/en/bootloader-unlocking-code-for-fairphone/
+
+3. Install Android 11 for Fairphone 4: https://support.fairphone.com/hc/en-us/articles/18896094650513-How-to-manually-install-Android-on-your-Fairphone
+
+4. Download UBports Installer: https://devices.ubuntu-touch.io/device/fp4/
+
+Ubuntu:
+```
+sudo snap install ubports-installer
+```
+
+Mac:
+```
+softwareupdate --install-rosetta --agree-to-license
+```
+Download UBports Installer: https://devices.ubuntu-touch.io/device/fp4/
+
+Mac power cable between Fairphone 4 and Mac to install Ubuntu Touch.
+
+5. At UBports Installer GUI, enable right top Settings / [X] Show hidden System-Image Channels
+
+6. Install from edge
+
 ## 2024 is year of Ubuntu Touch at Mobile
 
 At my Fairphone 4, now works also Mobile Internet (maybe 4G ? At Android 5G is possible). Phone calls have good voice quality, SMS, etc. There are navigation apps, etc. New app is Snapz0r, it can be used to install Ubuntu Snap arm64 packages. I imported my contacts in vCard format. So I'm using Fairphone 4 as my main phone, the only one phone that has SIM card. I'm still setting up remaining software. I also recommended this phone to some other local nerd today.
 
-To install Ubuntu Touch, I first installed original Android 11, and then Ubuntu Touch, using Snap based Ubuntu Touch installer.
 
 Here I'm using UT Tweak app to run in multi window mode YouTube, terminal and Morph browser. Connected is bluetooth headset/keyboard/mouse. Currently looking at docs how to at that Ubuntu 20.04 to add new chroot deboostrap for newer Ubuntu 24.04 CLI coding apps to home directory. 
 
