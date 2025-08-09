@@ -2,6 +2,7 @@
 
 - Arch Linux
   - https://omarchy.org
+  - https://www.youtube.com/watch?v=BIaG32Siar8
   - https://world.hey.com/dhh/omarchy-is-out-4666dd31
   - https://lunduke.locals.com/post/7058503/just-in-time-as-gnome-et-al-self-immolate-its-great-to-see-dhh-giving-arch-and-hyprland-the-oma
 - Ubuntu Linux
