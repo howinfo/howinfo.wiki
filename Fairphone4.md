@@ -117,8 +117,10 @@ https://news.ycombinator.com/item?id=41031449
 - Fairphone 4 from your local shop, or from Internet
 - Flipcase from https://shop.fairphone.com/shop/fairphone-4-flipcase-240
 
+2. Unlock bootloader
 
-2. Unlock bootloader: https://www.fairphone.com/en/bootloader-unlocking-code-for-fairphone/
+- https://support.fairphone.com/hc/en-us/articles/10492476238865-How-to-unlock-and-re-lock-the-bootloader
+- https://www.fairphone.com/en/bootloader-unlocking-code-for-fairphone/
 
 3. Install Android 11 for Fairphone 4: https://support.fairphone.com/hc/en-us/articles/18896094650513-How-to-manually-install-Android-on-your-Fairphone
 
