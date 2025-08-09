@@ -57,6 +57,7 @@ Ubuntu Touch
     - touch pad
     - USB-C ports
     - microSD port
+  - EtherCast to external monitor
 - Bluetooth:
   - Mouse
   - Keyboard
@@ -88,7 +89,7 @@ Ubuntu Touch
 - LXC/LXD containers, run any Linux at container
 - Ubuntu Touch OpenStore:
   - Wekan
-  - uWorf: based on Firefox
+  - uWolf: based on Firefox
   - Maps and navigation: uNav, Pure Maps
   - Webber: from URL and Icon make and install web app, similar like [installing PWA app](https://github.com/wekan/wekan/blob/main/docs/Browsers/PWA.md)
 - SMS, Phone calls
