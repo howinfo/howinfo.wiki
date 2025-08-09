@@ -26,8 +26,49 @@ Prices depend on where smartphone is bought:
 ## What is possible
 
 - Ubuntu Touch
-  - Fairphone4 USB-C to https://github.com/howinfo/howinfo/wiki/NexDock USB-C: fullscreen Ubuntu at NexDock
-  - Bluetooth Mouse
+  - Fairphone4 Convergence
+     - USB-C to [NexDock](NexDock) to have fullscreen Ubuntu Touch
+       - "Laptop without computer"
+       - backlist keyboard
+       - touch screen
+       - touch pad
+       - USB-C ports
+       - microSD port
+  - Bluetooth:
+    - Mouse
+    - Keyboard
+    - Headset
+    - PineTime smartwatch https://pine64.org/devices/pinetime/
+      - Battery life: one week
+      - Ubuntu Touch: Amazfish
+      - Waydroid LineageOS Android 13: F-Droid / GadgetBridge
+  - Waydroid, that is LineageOS Android 13
+    - Waydroid Updater: Updates coming often to Waydroid, like Android OS update
+    - if installed with Play Store
+      - Add to your Google account https://docs.waydro.id/faq/google-play-certification
+      - Google Login works best with Brave browser from Play Store, for various Play Store apps that have Google Login
+      - Most payment apps work:
+        - S-mobiili: Shopping coupons, bank, etc
+        - ABC-mobiili: buying gas, carwash, restaurant food, etc
+        - Nordea ID
+        - Finnair Visa
+      - Productivity apps for Android: Wekan, Trello, ClickUp, Miro
+      - These do not work:
+        - OP mobiili: Bank. So instead, use:
+          - SMS and key figure list. Not Android/iOS app. (Actually, iOS app is very slow to type numbers at iOS 26 Beta, maybe OP will improve it later)
+          - Webbrowser:
+          - Morph: Based on Chromium
+          - uWolf: Based on Firefox
+    - F-Droid, from there can be added
+      - Aurora Store, that helps with updates
+      - Termux, for development, pkg command like apt where is build-essential etc
+      - Ga
+  - Convergence, USB cable to NexDock
+  - LXC/LXD containers, run any Linux at container
+- SMS, Phone calls, Mobile Internet
+- Mobile Hotspot
+
+
 - postmarketOS Gnome Edge
   - Fairphone4 USB-C to adapter where USB-A bluetooth keyboard and mouse
   - Fairphone4 display from 200x to 100x zoom to show more
