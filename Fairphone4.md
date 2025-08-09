@@ -54,16 +54,15 @@ Ubuntu Touch
         - Nordea ID
         - Finnair Visa
   - Productivity apps for Android: Wekan, Trello, ClickUp, Miro
-    - These do not work:
-      - OP mobiili: Bank. So instead, use:
-        - SMS and key figure list. Not Android/iOS app. (Actually, iOS app is very slow to type numbers at iOS 26 Beta, maybe OP will improve it later)
-          - Webbrowser:
-          - Morph: Based on Chromium
-          - uWolf: Based on Firefox
   - F-Droid, from there can be added
     - Aurora Store, that helps with updates
     - Termux, for development, pkg command like apt where is build-essential etc
-      - Ga
+  - These do not work:
+    - OP mobiili: Bank. So instead, use:
+      - SMS and key figure list. Not Android/iOS app. (Actually, iOS app is very slow to type numbers at iOS 26 Beta, maybe OP will improve it later)
+        - Webbrowser:
+        - Morph: Based on Chromium
+        - uWolf: Based on Firefox
 - LXC/LXD containers, run any Linux at container
 - Ubuntu Touch OpenStore:
   - Wekan
