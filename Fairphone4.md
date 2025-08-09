@@ -23,6 +23,29 @@ Prices depend on where smartphone is bought:
 - 2nd Fairphone4 with 128 GB internal storage was presentation model at local phone shop for 149 euro, amazing value
 - Somewhere else at web shop, I see Fairphone4 256 GB internal storage model sale for  299 euro
 
+## What devices I recommend
+
+- Smartphone: Fairphone 4 with Ubuntu Touch (because Mobile Internet works), with original green wallet case from Fairphone.
+  - Possible to easily change battery, SIM card and microSD card with fingers only. Other parts with screwdriver.
+  - [Fairphone 5](Fairphone5) may be more fragile https://ounapuu.ee/posts/2024/03/06/fairphone5/
+  - [Fairphone 6](Fairphone6) requires screwdriver to open. USB is only USB 2.0, so no external Convergence Lorimi Desktop with [NexDock](NexDock)
+- Tablet https://volla.online/en/volla-tablet/
+- SmartWatch: PineTime https://pine64.org/devices/pinetime/
+  - Battery life: one week (more expensive Android/iOS smartwatch has battery life usually only one day)
+    - Ubuntu Touch at SmartPhone, and at Laptop Deskto Ubuntu: Amazfish
+    - Waydroid LineageOS Android 13: F-Droid / GadgetBridge
+- Convergence: [NexDock](NexDock)
+- Streaming video to external display:
+  - Try wireless or USB to external display
+  - Or Brave to ChromeCast. Currently researching for alternatives to ChromeCast.
+- External storage:
+  - SSD drive: T9 Shield 4 TB, that has 2000 Mbps fast file transfer.
+  - USB sticks that are fast enough. Maybe with both USB-A and USB-C connectors.
+
+Offtopic, about macOS:
+
+T7 Shield and T9 Shield USB SSD drives can also be used with macOS Mac Silicon, for booting macOS from external drive. At internal drive at M1 Air, I have macOS 26 Beta (minimized) dual boot with Asahi Ubuntu. At external drive T2 Shield 2 TB is macOS 26 Beta, VirtualBox with Ubuntu 25.04 arm64, UTM (Qemu based) with CrystalFetch Win11 downloader from Mac Store.
+
 ## What is possible
 
 Ubuntu Touch
