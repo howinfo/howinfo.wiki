@@ -25,6 +25,7 @@ Prices depend on where smartphone is bought:
 
 ## What devices I recommend
 
+- Tablet: Volla Tablet with Ubuntu Touch https://volla.online/en/volla-tablet/
 - Smartphone: Fairphone 4 with Ubuntu Touch (because Mobile Internet works), with original green wallet case from Fairphone.
   - Possible to easily change battery, SIM card and microSD card with fingers only. Other parts with screwdriver.
   - [Fairphone 5](Fairphone5) I don't know does all same work that works at Fairphone 4 https://ounapuu.ee/posts/2024/03/06/fairphone5/
