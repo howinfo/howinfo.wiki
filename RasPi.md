@@ -1,3 +1,7 @@
+## Android 16 for Raspberry Pi 4
+
+- https://konstakang.com/devices/rpi4/AOSP16/
+
 ## Show HN: Open-source physical rack-mounted GUI for home lab
 
 - https://www.getubo.com/post/gui-for-raspberry-pi-inside-mini-racks
