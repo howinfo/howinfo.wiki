@@ -32,7 +32,7 @@ From:
 
 ## Newer Amiga
 
-- [Amiga](Amiga) that can natively run MorphOS PPC, AmigaOS 4.1 PPC and Linux
+- [Mirari Amiga](https://github.com/howinfo/howinfo/wiki/Amiga#new-next-gen-amiga-computer-for-2025---mirari-announcement---morphos-amigaos-linux---powerpc) that can natively run MorphOS PPC, AmigaOS 4.1 PPC and Linux
   - Or use my PPC Mac Mini G4 that has MorphOS
 - PC that can natively run AROS i386
   - Or try to install AROS to some laptop or desktop, or use at Qemu
