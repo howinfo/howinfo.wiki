@@ -1,3 +1,8 @@
+## Linear sent me down a local-first rabbit hole
+
+- https://bytemash.net/posts/i-went-down-the-linear-rabbit-hole/
+- https://news.ycombinator.com/item?id=44833834
+
 ## Local-first software (2019)
 
 - https://www.inkandswitch.com/essay/local-first/
