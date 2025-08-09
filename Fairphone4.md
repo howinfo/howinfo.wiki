@@ -145,7 +145,7 @@ Mac power cable between Fairphone 4 and Mac to install Ubuntu Touch.
 
 6. Install from channel 24.04-1.x/daily, that provides daily new versions of Ubuntu Touch:
 
-<img src="https://howinfo.github.io/Fairphone4/ub-hidden-channels.png" width="100%" height="auto" alt="Ubuntu Touch channels" />
+<img src="https://howinfo.github.io/Fairphone4/ub-channels.png" width="100%" height="auto" alt="Ubuntu Touch channels" />
 
 ## 2024 is year of Ubuntu Touch at Mobile
 
