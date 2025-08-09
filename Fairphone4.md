@@ -141,7 +141,11 @@ Mac power cable between Fairphone 4 and Mac to install Ubuntu Touch.
 
 5. At UBports Installer GUI, enable right top Settings / [X] Show hidden System-Image Channels
 
-6. Install from edge
+<img src="https://howinfo.github.io/Fairphone4/ub-hidden-channels.png" width="100%" height="auto" alt="Ubuntu Touch hidden channels" />
+
+6. Install from channel 24.04-1.x/daily, that provides daily new versions of Ubuntu Touch:
+
+<img src="https://howinfo.github.io/Fairphone4/ub-hidden-channels.png" width="100%" height="auto" alt="Ubuntu Touch channels" />
 
 ## 2024 is year of Ubuntu Touch at Mobile
 
