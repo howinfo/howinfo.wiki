@@ -94,7 +94,7 @@ Following Google's pulling back of the Android source tree, alternative Android 
 
 - https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
 - https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
-- https://iode.tech
+- This Android has all source code: https://iode.tech
 - [Android](Android)
 
 ## OpenBSD
