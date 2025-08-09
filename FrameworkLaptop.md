@@ -18,7 +18,20 @@ https://frame.work
   - https://www.hardware-corner.net/bosman-m5-local-llm-mini-pc-20250525/
   - https://news.ycombinator.com/item?id=44088055
 
-## Framework desktop
+## Framework Desktop Cluster
+
+- https://www.youtube.com/watch?v=N5xhOqlvRh4
+- https://github.com/geerlingguy/ollama-benchmark/issues/21
+
+I agree with the creator of that video, that clustering many computers is too complex,
+there may not be any speed benefit at all. There is networking overhead making this slower,
+it is hard to divide AI models to many computers, etc.
+It is much better to use only one Framework Desktop computer that has enough RAM,
+and use those AI models that fit to that 128 GB RAM of Framework Desktop.
+
+Currently Framework Desktop is the best, cheapest, smallest, most quiet AI and gaming computer.
+
+## Framework Desktop
 
 - Video
   - https://frame.work/framework-event
