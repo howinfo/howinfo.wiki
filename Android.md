@@ -7,6 +7,7 @@
 - https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
 - https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
 - https://iode.tech
+- Related: https://github.com/howinfo/howinfo/wiki/FOSS-Songs#t2-linux-progress
 
 ## Terminal app can now run full graphical Linux apps in the latest Android Canary
 
