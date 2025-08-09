@@ -27,7 +27,7 @@ Prices depend on where smartphone is bought:
 
 - Smartphone: Fairphone 4 with Ubuntu Touch (because Mobile Internet works), with original green wallet case from Fairphone.
   - Possible to easily change battery, SIM card and microSD card with fingers only. Other parts with screwdriver.
-  - [Fairphone 5](Fairphone5) may be more fragile https://ounapuu.ee/posts/2024/03/06/fairphone5/
+  - [Fairphone 5](Fairphone5) I don't know does all same work that works at Fairphone 4 https://ounapuu.ee/posts/2024/03/06/fairphone5/
   - [Fairphone 6](Fairphone6) requires screwdriver to open. USB is only USB 2.0, so no external Convergence Lorimi Desktop with [NexDock](NexDock)
 - SmartWatch: PineTime https://pine64.org/devices/pinetime/
   - Battery life: one week (more expensive Android/iOS smartwatch has battery life usually only one day)
