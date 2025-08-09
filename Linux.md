@@ -1,3 +1,8 @@
+## The future is T2 Linux from the real Linux maintainer from Germany. Not from Linus Torvalds.
+
+- https://github.com/howinfo/howinfo/wiki/FOSS-Songs#t2-linux-progress
+- https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linux-is-the-only-distro-where-is-all-linux-drivers-f
+
 ## Secure Boot
 
 - Secure boot certificate rollover is real but probably won't hurt you
