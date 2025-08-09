@@ -40,3 +40,7 @@ From:
 ## RISC-V
 
 - Some newer [RISC-V](RISC-V) computer than my [LicheePi4a](LicheePi4A) and [MangoPi](MangoPi)
+
+## Raspberry Pi 5
+
+- With 16 GB RAM
