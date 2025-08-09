@@ -12,7 +12,7 @@ I'm very happy with Fairphone 4, I have 2 of those, each running different OS. F
 
 https://github.com/howinfo/howinfo/wiki/Fairphone4
 
-I would not buy Fairphone5, I think there is not enough working software yet.
+I would not buy Fairphone 5, I don't know is there enough working software yet.
 
 https://github.com/howinfo/howinfo/wiki/Fairphone5
 
