@@ -2,7 +2,7 @@
 
 [WASM](WASM)
 
-## Some Android Custom ROMs in trouble
+## Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation
 
 - https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
 - https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
