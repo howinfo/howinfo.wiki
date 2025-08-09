@@ -83,7 +83,7 @@ I recommend supporting T2 developer by subscribing to Twitch, buying album, cont
 - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
 - https://news.ycombinator.com/item?id=44330422
 
-I have not yet find working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and Android. Win11 and macOS has so limited amount of hardware support, so T2 Linux is very important to support. T2 Linux has working wifi for retro Mac, support for Itanium CPUs, SPARC, Big Endian, etc, that he has tested and fixed. Linux Torvalds Linux often breaks many CPU platforms with some random refactoring changes.
+I have not yet find working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support, so T2 Linux is very important to support. T2 Linux has working wifi for retro Mac, support for Itanium CPUs, SPARC, Big Endian, etc, that he has tested and fixed. Linux Torvalds Linux often breaks many CPU platforms with some random refactoring changes.
 
 Ubuntu dropped support for all existing [RISC-V](RISC-V) hardware:
 
