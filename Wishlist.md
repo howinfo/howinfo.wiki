@@ -37,3 +37,6 @@ From:
 - PC that can natively run AROS i386
   - Or try to install AROS to some laptop or desktop, or use at Qemu
 
+## RISC-V
+
+- Some newer [RISC-V](RISC-V) computer than my [LicheePi4a](LicheePi4A) and [MangoPi](MangoPi)
