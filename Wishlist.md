@@ -1,0 +1,4 @@
+- [Voll Tablet with Ubuntu Touch](https://volla.online/en/volla-tablet/)
+- [LiberuxNexx](LiberuxNexx) with 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies) at this wiki page [Phone](Phone)
+- [Framework Desktop](https://github.com/howinfo/howinfo/wiki/FrameworkLaptop) with 128 GB RAM
+- [Orange Pi 5 Plus with 32 GB RAM](http://orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-plus-32GB.html)
