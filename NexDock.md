@@ -1,3 +1,7 @@
+[Amiga](Amiga)
+
+[Fairphone4](Fairphone4)
+
 ## NexPad and NexDock XL
 
 Date: 2024-07-05
