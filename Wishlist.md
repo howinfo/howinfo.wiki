@@ -43,6 +43,14 @@ From:
 ## RISC-V
 
 - Some newer [RISC-V](RISC-V) computer than my [LicheePi4a](LicheePi4A) and [MangoPi](MangoPi)
+- PineTab arm64 or RISC-V https://pine64.com/product-category/pinetab/
+
+## RISC OS arm64
+
+- Pinebook laptop https://pine64.org/devices/pinebook/
+- Pinebook Pro laptop https://pine64.org/devices/pinebook_pro/
+- Pine A64 SBC https://pine64.org/devices/pine_a64/
+- More devices https://pine64.org/devices/
 
 ## Raspberry Pi 5
 
