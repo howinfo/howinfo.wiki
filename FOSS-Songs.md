@@ -70,9 +70,9 @@ https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linu
 - [X] Possible to build from source from x86_64 with Cross-Compiling to all CPU platforms musl or glibc .iso images
 - [X] Possible to build additional software from source, like Gentoo
 - [X] HTML and PDF docs https://t2sde.org/documentation/
-- [_] A way to update, like apt-get update binary package
-- [_] GUI installer
-- [_] User friendly default settings, like mainstream distros
+- [] A way to update, like apt-get update binary package
+- [] GUI installer
+- [] User friendly default settings, like mainstream distros
 
 [T2 Linux](https://t2sde.org) is the only distro where is all Linux drivers for all CPU architectures. Maintainer at Germany has restored all drivers that Linus Torvalds dev group has deleted, so there are working drivers for retro mac wifi, Itanium CPU, etc. 
 
