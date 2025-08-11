@@ -34,6 +34,8 @@
     - https://smex.org/open-letter-to-samsung-end-forced-israeli-app-installations-in-the-wana-region/
     - https://news.ycombinator.com/item?id=44334167
 - Australia
+  - 2025-08-09 Australians Just Lost Their Privacy Online
+    - https://www.youtube.com/watch?v=706S6yrEjgk
   - Australia's Encryption-Busting Law
     - https://www.wired.com/story/australia-encryption-law-global-impact/
     - https://news.ycombinator.com/item?id=43461503
