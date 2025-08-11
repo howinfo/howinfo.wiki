@@ -332,6 +332,8 @@ Wayland, this brave, less legacy-encumbered choice of a new generation, is mainl
 
 From: https://wearewaylandnow.com
 
+Last updated: 3 August 2025
+
 #### Are we Wayland yet?
 
 Yes, we are [Wayland](https://wayland.freedesktop.org/) now! (mostly)
