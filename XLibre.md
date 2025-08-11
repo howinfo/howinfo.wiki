@@ -55,6 +55,8 @@ https://github.com/johanhelsing/qtws17-compositor
 
 https://ordinary.cafe/@technobaboo/114935252929285259
 
+https://lunduke.locals.com/post/7187083/wayland-waylands-unspoken-linux-advantage-wayland-qt-opengl-physicsengine-ui-toolkit-from
+
 # XLibre
 
 - https://github.com/metux
