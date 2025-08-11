@@ -24,18 +24,36 @@
   - https://news.ycombinator.com/item?id=44537856
 - Wayland Has A Problem With Primary Monitors
   - Video
-    - Brodie Robertson https://www.youtube.com/watch?v=pLzxP4WFe5U
+  - Brodie Robertson https://www.youtube.com/watch?v=pLzxP4WFe5U
   - Issue
-    - https://gitlab.freedesktop.org/wayland/wayland-protocols/-/issues/179
+  - https://gitlab.freedesktop.org/wayland/wayland-protocols/-/issues/179
 - Red Hat Says: Wayland is Perfect, It's Your Software That's Broken
   - Video
-    - Lunduke https://lunduke.locals.com/upost/7069683/red-hat-says-wayland-is-perfect-its-your-software-thats-broken
+  - Lunduke https://lunduke.locals.com/upost/7069683/red-hat-says-wayland-is-perfect-its-your-software-thats-broken
 - Newest Blender has HDR support for Wayland. Not for X11. Links at YouTube video description.
   - Video
-    - Untitled Linux Show https://www.youtube.com/watch?v=rwARreqTCF0
+  - Untitled Linux Show https://www.youtube.com/watch?v=rwARreqTCF0
   - Comments
-    - https://lunduke.locals.com/post/7066792/blender-wayland-hdr-newest-blender-has-hdr-support-for-wayland-not-for-x11-links-at-youtube
+  - https://lunduke.locals.com/post/7066792/blender-wayland-hdr-newest-blender-has-hdr-support-for-wayland-not-for-x11-links-at-youtube
 - YouTux Channel. In a World of Wayland... Be Xorg https://www.youtube.com/watch?v=JyoLieNoc_w
+
+# Wayland's Unspoken Linux Advantage
+
+Wayland/Qt/OpenGL/PhysicsEngine UI toolkit from 8 years ago as less portable
+alternative to Godot/Redot, that has IDE GUI made with it's own UI toolkit, runs at
+Wayland/X11/Linux/Windows/Mac/iOS/Android/UbuntuTouch GUI toolkit?
+Or should there be webpage that shows many videos at iframes?
+Godot/Redot and browsers can read multitouch events.
+Scrolling color text like Amiga demos?
+And X11 should have 3D physics engine, like Excel 97 has flight simulator?
+
+https://www.youtube.com/watch?v=RgagT4WkfGs
+
+https://github.com/evil0sheep/motorcar
+
+https://github.com/johanhelsing/qtws17-compositor
+
+https://ordinary.cafe/@technobaboo/114935252929285259
 
 # XLibre
 
@@ -61,16 +79,16 @@
   - https://blogs.gnome.org/alatiera/2025/06/23/x11-session-removal-faq/
 - First release of XLibre
   - Video
-    - Lunduke https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
-    - SavvyNik https://www.youtube.com/watch?v=soqtivVhjG4
-    - TOTAL OS TODAY. Xlibre 25 Good Linux News Or Just So What? https://www.youtube.com/watch?v=xQSpZHeIIZg
+  - Lunduke https://lunduke.locals.com/post/7045419/the-first-release-of-xlibre-the-xorg-fork-is-available
+  - SavvyNik https://www.youtube.com/watch?v=soqtivVhjG4
+  - TOTAL OS TODAY. Xlibre 25 Good Linux News Or Just So What? https://www.youtube.com/watch?v=xQSpZHeIIZg
 - Gnome
   - Video
-    - Lunduke https://lunduke.locals.com/post/7051142/gnome-attacks-lunduke-xlibre-dev-in-anti-jewish-libelous-defamatory-way
-    - Lunduke https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
+  - Lunduke https://lunduke.locals.com/post/7051142/gnome-attacks-lunduke-xlibre-dev-in-anti-jewish-libelous-defamatory-way
+  - Lunduke https://lunduke.locals.com/post/7051030/gnome-wayland-is-gay
 - Big Tech
   - Video
-    - Lunduke https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
+  - Lunduke https://lunduke.locals.com/post/7033958/phoronix-suggests-open-source-projects-should-be-controlled-by-big-tech
 
 # Are we XLibre yet?
 
@@ -148,7 +166,7 @@ There has been some discussion whether to create packages for XLibre but there i
 
 ## Display Managers
 
-This section will cover display managers.   Long time ago X11 DE use to make their own display managers but this has mostly ceased so making quite a short list.
+This section will cover display managers. Long time ago X11 DE use to make their own display managers but this has mostly ceased so making quite a short list.
 
 ### Current support for X11
 | DM | DE | Works on Xlibre | Remarks |
@@ -176,9 +194,9 @@ If you look at distribution stats.  sddm is the most dominate,  gdm and lightdm 
 https://pkgstats.archlinux.de/packages?query=sddm 
 Please note that even on arch.
 
-Xlibre in for a hard road if cannot match wayback https://gitlab.freedesktop.org/wayback/wayback ability to start as Wayland session so be able to use Wayland Display Managers.   Other wise the barrier to users and distributions to take onboard Xlibre will be very high due to having to change their display manager from distribution default to use a Xlibre session going forwards.
+Xlibre in for a hard road if cannot match wayback https://gitlab.freedesktop.org/wayback/wayback ability to start as Wayland session so be able to use Wayland Display Managers. Other wise the barrier to users and distributions to take onboard Xlibre will be very high due to having to change their display manager from distribution default to use a Xlibre session going forwards.
 
-The important question is how are users going to be able to login in to use a X11 session using Xlibre?   Next question how hard is this?
+The important question is how are users going to be able to login in to use a X11 session using Xlibre? Next question how hard is this?
 
 Lot of ways this is more important question that what X11 desktop environments will support Xlibre.
 
@@ -308,3 +326,80 @@ Now Wayland is the hip new alternative. The new Wayback logo replaces the X.org 
 (Which is why we were delighted to learn about Wayback, and we really want to see it succeed.)
 
 Wayland, this brave, less legacy-encumbered choice of a new generation, is mainly sponsored by the biggest, oldest, richest, most establishment company of any and every organization in software. ®
+
+
+#  We are Wayland now!
+
+From: https://wearewaylandnow.com
+
+#### Are we Wayland yet?
+
+Yes, we are [Wayland](https://wayland.freedesktop.org/) now! (mostly)
+
+#### OK, but where is my:
+
+* Application launcher: [Albert](https://github.com/albertlauncher/albert), [Anyrun](https://github.com/Kirottu/anyrun), [bemenu](https://github.com/Cloudef/bemenu), [dmenu-wayland](https://github.com/nyyManni/dmenu-wayland), [Fuzzel](https://codeberg.org/dnkl/fuzzel), [gmenu](https://code.rocketnine.space/tslocum/gmenu), [nwg-launchers](https://github.com/nwg-piotr/nwg-launchers), [Onagre](https://github.com/oknozor/onagre), [Rofi (lbonn's fork)](https://github.com/lbonn/rofi), [Tofi](https://github.com/philj56/tofi), [Ulauncher](https://ulauncher.io), [walker](https://github.com/abenz1267/walker), [wmenu](https://codeberg.org/adnano/wmenu), [Wofi](https://hg.sr.ht/~scoopta/wofi), [yofi](https://github.com/l4l/yofi)
+* Android apps: [Waydroid](https://github.com/waydroid/waydroid)
+* Clipboard manager: [clapboard](https://github.com/bjesus/clapboard), [cliphist](https://github.com/sentriz/cliphist), [Clipman](https://github.com/chmouel/clipman), [clipse](https://github.com/savedra1/clipse), [CopyQ](https://hluk.github.io/CopyQ/), [gemclip](https://codeberg.org/novenary/gemclip), [Ringboard](https://github.com/SUPERCILEX/clipboard-history), [wayclip](https://sr.ht/~noocsharp/wayclip), [wlsnarf](https://codeberg.org/notchoc/wlsnarf), [wl-clipboard](https://github.com/bugaevc/wl-clipboard)
+* Color picker: [Azote](https://github.com/nwg-piotr/azote), [gcolor3](https://gitlab.gnome.org/World/gcolor3), [grim](https://git.sr.ht/~emersion/grim), [hyprpicker](https://github.com/hyprwm/hyprpicker), [KColorChooser](https://apps.kde.org/kcolorchooser)
+* Compiz support: [Wayfire](https://github.com/WayfireWM/wayfire)
+* Desktop environment: [COSMIC Desktop (Alpha)](https://github.com/pop-os/cosmic-epoch), [Enlightenment (experimental)](https://www.enlightenment.org), [GNOME](https://www.gnome.org/), [KDE Plasma](https://kde.org/plasma-desktop), [LXQt](https://lxqt-project.org) [(Experimental)](https://github.com/lxqt/lxqt-wayland-session/), [MATE Desktop (partial)](https://mate-desktop.org), [Cinnamon](https://github.com/linuxmint/cinnamon) [(Experimental)](https://www.linuxmint.com/rel_virginia_whatsnew.php)
+* Discord clients and workarounds: [AFK handling fix](https://github.com/Colonial-Dev/WayAFK), [Push to talk fix](https://github.com/Rush/wayland-push-to-talk-fix), [Vesktop](https://github.com/Vencord/Vesktop), [WebCord](https://github.com/SpacingBat3/WebCord)
+* Dock: [Glx-Dock / Cairo-Dock](https://glx-dock.org/), [LavaLauncher](https://sr.ht/~leon_plickat/LavaLauncher/), [nwg-dock](https://github.com/nwg-piotr/nwg-dock), [nwg-dock-hyprland](https://github.com/nwg-piotr/nwg-dock-hyprland)
+* Document viewer: [Atril (part of MATE, but can be used standalone)](https://wiki.mate-desktop.org/mate-desktop/applications/atril/), [Evince](https://gitlab.gnome.org/GNOME/evince), [Okular](https://apps.kde.org/okular), [Papers](https://apps.gnome.org/Papers), [Sioyek](https://sioyek.info/), [zathura](https://git.pwmt.org/pwmt/zathura)
+* Email client (GUI): [Evolution](https://help.gnome.org/users/evolution/stable/), [Geary](https://wiki.gnome.org/Apps/Geary), [Thunderbird](https://www.thunderbird.net/en-US/)
+* Emoji handlers: [bemoji](https://github.com/marty-oehme/bemoji), [Emote](https://github.com/tom-james-watson/Emote), [rofimoji](https://github.com/fdw/rofimoji), [smile](https://github.com/mijorus/smile), [wofi-emoji](https://github.com/Zeioth/wofi-emoji), [wofimoji](https://github.com/kenshaw/wofimoji)
+* File manager: [Dolphin](https://apps.kde.org/dolphin), [Nautilus](https://apps.gnome.org/en/Nautilus), [Nemo](https://github.com/linuxmint/nemo), [PCManFM](https://github.com/lxde/pcmanfm), [PCManFM-Qt](https://github.com/lxqt/pcmanfm-qt), [Thunar](https://gitlab.xfce.org/xfce/thunar)
+* Gamma & day/night adjustment tool: [Clight](https://github.com/FedeDP/Clight), [Gammastep](https://gitlab.com/chinstrap/gammastep), [Hyprshade](https://github.com/loqusion/hyprshade), [Hyprsunset](https://github.com/hyprwm/hyprsunset), [wlsunset](https://sr.ht/~kennylevinsen/wlsunset/), [wluma](https://github.com/maximbaz/wluma), [wl-gammactl](https://github.com/mischw/wl-gammactl)
+* Hot corners: [wlhc](https://git.sr.ht/~whynothugo/wlhc)
+* Hotkey daemon: [swhkd](https://github.com/waycrate/swhkd)
+* Image editor: [GIMP](https://gimp.org/), [Inkscape](https://inkscape.org/)
+* Image viewer: [Eye of GNOME](https://gitlab.gnome.org/GNOME/eog), [Gwenview](https://apps.kde.org/gwenview), [imv](https://sr.ht/~exec64/imv/), [loupe](https://gitlab.gnome.org/GNOME/loupe), [LXImage-Qt](https://github.com/lxqt/lximage-qt/), [nomacs](https://nomacs.org/), [swayimg](https://github.com/artemsen/swayimg)
+* KeePass Autotype: [KPUInput](https://keepass.info/help/kb/autotype_wayland.html)
+* Keyboard remapper: [Hawck](https://github.com/snyball/Hawck), [input-remapper](https://github.com/sezanzeb/input-remapper), [Interception Tools](https://gitlab.com/interception/linux/tools), [kanata](https://github.com/jtroo/kanata), [kbct](https://github.com/samvel1024/kbct), [keyd](https://github.com/rvaiya/keyd), [KMonad](https://github.com/kmonad/kmonad), [Makima](https://github.com/cyber-sushi/makima), [xremap](https://github.com/k0kubun/xremap)
+* Keyboard layout switcher: [Tapper](https://kbd-tapper.sourceforge.io/)
+* Keypress screencasting: [showmethekey](https://github.com/AlynxZhou/showmethekey), [wshowkeys (unmaintained)](https://github.com/ammgws/wshowkeys)
+* Login/display manager: [GDM](https://gitlab.gnome.org/GNOME/gdm), [greetd](https://sr.ht/~kennylevinsen/greetd/), [LightDM Elephant Greeter](https://github.com/max-moser/lightdm-elephant-greeter), [QtGreet](https://gitlab.com/marcusbritanicus/QtGreet), [SDDM](https://github.com/sddm/sddm)
+* Network transparency: [Waypipe](https://gitlab.freedesktop.org/mstoeckl/waypipe)
+* Notification daemon: [Dunst](https://dunst-project.org), [Fnott](https://codeberg.org/dnkl/fnott), [mako](https://github.com/emersion/mako), [SwayNotificationCenter](https://github.com/ErikReider/SwayNotificationCenter)
+* On-screen display: [avizo](https://github.com/heyjuvi/avizo), [SwayOSD](https://github.com/ErikReider/SwayOSD)
+* On-screen keyboard: [wf-osk](https://github.com/WayfireWM/wf-osk), [wvkbd](https://github.com/jjsullivan5196/wvkbd)
+* Output/display configuration tool: [gnome-randr-rust (GNOME)](https://github.com/maxwellainatchi/gnome-randr-rust), [kanshi](https://gitlab.freedesktop.org/emersion/kanshi), [kscreen-doctor (KDE Plasma)](https://invent.kde.org/plasma/libkscreen), [nwg-displays](https://github.com/nwg-piotr/nwg-displays), [shikane](https://gitlab.com/w0lff/shikane), [Wallutils](https://github.com/xyproto/wallutils), [wdisplays](https://github.com/artizirk/wdisplays), [wlay](https://github.com/atx/wlay), [wlopm](https://sr.ht/~leon_plickat/wlopm), [wlr-randr](https://sr.ht/~emersion/wlr-randr)
+* Power menu: [nwg-bar](https://github.com/nwg-piotr/nwg-bar), [wlogout](https://github.com/ArtsyMacaw/wlogout)
+* Remote workstation access: [FreeRDP](https://www.freerdp.com/), [GNOME Remote Desktop](https://gitlab.gnome.org/GNOME/gnome-remote-desktop), [KRdp](https://invent.kde.org/plasma/krdp), [Sunshine](https://github.com/LizardByte/Sunshine), [wayvnc](https://github.com/any1/wayvnc)
+* Screen casting: [GNOME Network Displays](https://gitlab.gnome.org/GNOME/gnome-network-displays)
+* Screen lock tool: [gtklock](https://github.com/jovanlanik/gtklock), [hyprlock](https://github.com/hyprwm/hyprlock), [swaylock](https://github.com/swaywm/swaylock), [Waylock](https://codeberg.org/ifreund/waylock)
+* Screen mirroring: [wl-mirror](https://github.com/Ferdi265/wl-mirror)
+* Screen recording tool: [Blue Recorder](https://github.com/xlmnxp/blue-recorder), [GPU Screen Recorder](https://git.dec05eba.com/gpu-screen-recorder/about/), [Kooha](https://github.com/SeaDve/Kooha), [OBS Studio](https://obsproject.com), [Spectacle](https://apps.kde.org/spectacle), [wf-recorder](https://github.com/ammen99/wf-recorder)
+* Screen sharing: [xdg-desktop-portal-hyprland](https://github.com/hyprwm/xdg-desktop-portal-hyprland), [xdg-desktop-portal-wlr](https://github.com/emersion/xdg-desktop-portal-wlr), [xwaylandvideobridge](https://github.com/KDE/xwaylandvideobridge)
+* Screenshot tool: [Flameshot](https://flameshot.org/), [Hyprshot](https://github.com/Gustash/Hyprshot), [ksnip](https://github.com/ksnip/ksnip), [Satty](https://github.com/gabm/satty), [ScreenGrab](https://github.com/lxqt/screengrab), [Shotman](https://git.sr.ht/~whynothugo/shotman), [grim](https://git.sr.ht/~emersion/grim)/[slurp](https://github.com/emersion/slurp), [Spectacle (KDE Plasma)](https://apps.kde.org/spectacle), [swappy](https://github.com/jtheoof/swappy), [WShot](https://github.com/qtilities/wshot/)
+* Scrolling compositor: [niri](https://github.com/YaLTeR/niri/), [scroll](https://github.com/dawsers/scroll)
+* Stacking compositor: [hikari](https://hikari.acmelabs.space), [labwc](https://labwc.github.io/), [Liri shell](https://github.com/lirios/shell)
+* Status bar: [gBar](https://github.com/scorpion-26/gBar), [Hybridbar](https://github.com/hcsubser/hybridbar), [Hyprpanel](https://hyprpanel.com/), [ironbar](https://github.com/JakeStanger/ironbar), [nwg-panel](https://github.com/nwg-piotr/nwg-panel), [sfwbar](https://github.com/LBCrion/sfwbar), [Waybar](https://github.com/Alexays/Waybar), [Yambar](https://codeberg.org/dnkl/yambar)
+* System monitoring widget: [wldash](https://sr.ht/~kennylevinsen/wldash/)
+* Terminal: [Alacritty](https://github.com/alacritty/alacritty), [foot](https://codeberg.org/dnkl/foot/), [Germinal](https://github.com/Keruspe/Germinal), [Ghostty](https://ghostty.org/), [GNOME Terminal](https://gitlab.gnome.org/GNOME/gnome-terminal), [havoc](https://github.com/ii8/havoc), [kitty](https://sw.kovidgoyal.net/kitty/), [Konsole](https://apps.kde.org/konsole), [Ptyxis](https://gitlab.gnome.org/chergert/ptyxis), [QTerminal](https://github.com/lxqt/qterminal/), [Rio](https://github.com/raphamorim/rio), [ROXTerm](https://github.com/realh/roxterm), [Sakura](https://launchpad.net/sakura), [Terminator](https://terminator-gtk3.readthedocs.io/en/latest/), [Tilix](https://gnunn1.github.io/tilix-web/), [WezTerm](https://wezfurlong.org/wezterm/)
+* Tiling compositor: [cagebreak](https://github.com/project-repo/cagebreak), [dwl](https://codeberg.org/dwl/dwl), [Hyprland](https://hyprland.org), [Jay](https://github.com/mahkoh/jay), [miracle-wm](https://github.com/miracle-wm-org/miracle-wm), [niri](https://github.com/YaLTeR/niri), [Pinnacle](https://github.com/pinnacle-comp/pinnacle), [Qtile](https://www.qtile.org), [river](https://github.com/ifreund/river), [scroll](https://github.com/dawsers/scroll), [Sway](https://github.com/swaywm/sway), [SwayFx](https://github.com/WillPower3309/swayfx), [velox](https://github.com/michaelforney/velox), [vivarium](https://github.com/inclement/vivarium)
+* User input simulating tool: [dotool](https://sr.ht/~geb/dotool), [libei](https://gitlab.freedesktop.org/libinput/libei), [wtype](https://github.com/atx/wtype), [ydotool](https://github.com/ReimuNotMoe/ydotool)
+* Video player: [Clapper](https://github.com/Rafostar/clapper), [Dragon Player](https://apps.kde.org/dragonplayer), [Haruna](https://apps.kde.org/haruna), [mpv](https://mpv.io)
+* Wallpaper manager: [Azote](https://github.com/nwg-piotr/azote), [hyprpaper](https://github.com/hyprwm/hyprpaper), [MPVPaper](https://github.com/GhostNaN/mpvpaper), [oguri](https://github.com/vilhalmer/oguri), [swaybg](https://github.com/swaywm/swaybg), [swww](https://github.com/Horus645/swww), [Wallutils](https://github.com/xyproto/wallutils), [waypaper](https://github.com/anufrievroman/waypaper), [wpaperd](https://github.com/danyspin97/wpaperd)
+* Web browser: [Chromium](https://www.chromium.org/), [Firefox](https://www.mozilla.org/firefox/), [Luakit](https://luakit.github.io/), [Nyxt](https://nyxt.atlas.engineer), [Opera](https://www.opera.com/), [qutebrowser](https://qutebrowser.org/)
+* Widgets: [ags](https://github.com/Aylur/ags), [eww](https://github.com/elkowar/eww), [Fabric](https://wiki.ffpy.org/), [Ignis](https://github.com/linkfrg/ignis)
+
+Working in some setups:
+
+* Color management and HDR: [Protocol has been officially merged](https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/14), [experimental support in KDE Plasma](https://wiki.archlinux.org/title/KDE#HDR), [mostly working in Hyprland](https://github.com/hyprwm/Hyprland/pull/8715), [support in programs such as Firefox in the making](https://phabricator.services.mozilla.com/D233252)
+* Global hotkeys and PTT: [Portal has been developed](https://github.com/flatpak/xdg-desktop-portal/pull/711), [implementation in GNOME](https://gitlab.gnome.org/GNOME/xdg-desktop-portal-gnome/-/issues/47#note_2072317) [(ongoing)](https://gitlab.gnome.org/GNOME/xdg-desktop-portal-gnome/-/merge_requests/166), [supported on Hyprland using a custom implementation](https://wiki.hyprland.org/Configuring/Binds/#global-keybinds)
+* Displaylink driver for: [GNOME](https://www.gnome.org), [KDE Plasma](https://kde.org/plasma-desktop), [Hyprland](https://hyprland.org)/[aquamarine](https://github.com/hyprwm/aquamarine), [Sway](https://github.com/swaywm/sway)/[wlroots:](https://gitlab.freedesktop.org/wlroots/wlroots) [Issue on gitlab with a possible patch](https://gitlab.freedesktop.org/wlroots/wlroots/-/issues/1823)
+
+That's great, but you didn't mention nvidia...
+
+* With [extra steps](https://wiki.archlinux.org/title/GDM#Wayland_and_the_proprietary_NVIDIA_driver) it runs, on [GNOME](https://wiki.gnome.org/Initiatives/Wayland/NVIDIA)
+* With [limitations/caveats](https://community.kde.org/Plasma/Wayland/Nvidia) it runs, on [KDE Plasma](https://community.kde.org/Plasma/Wayland/Nvidia)
+* With [limitations/caveats](https://wiki.hyprland.org/Nvidia/) it runs, on [Hyprland](https://hyprland.org/)
+* When using the nouveau driver, it runs on [Sway](https://github.com/swaywm/sway)/[wlroots](https://gitlab.freedesktop.org/wlroots/wlroots)
+
+If you need these, don't switch yet (unusable):
+
+* [Orca](https://orca.gnome.org/), a screen reader is currently broken on Wayland due to a variety of [issues](https://gitlab.gnome.org/GNOME/orca/-/issues/?sort=created_date&state=opened&search=wayland&first_page_size=20).  
+  [#440](https://gitlab.gnome.org/GNOME/orca/-/issues/440), [#455](https://gitlab.gnome.org/GNOME/orca/-/issues/455) and [#483](https://gitlab.gnome.org/GNOME/orca/-/issues/483) are currently blocking the progress.
+* [OBS](https://obsproject.com/) is unusable under Wayland if custom browser docks are needed, see [obs-browser#279](https://github.com/obsproject/obs-browser/issues/279) and [cef#2804](https://github.com/chromiumembedded/cef/issues/2804)
