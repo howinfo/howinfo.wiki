@@ -1,3 +1,7 @@
+## This tiny board could save your Pi!
+
+- https://www.youtube.com/watch?v=DFbX6ANCaYA
+
 ## Android 16 for Raspberry Pi 4
 
 - https://konstakang.com/devices/rpi4/AOSP16/
