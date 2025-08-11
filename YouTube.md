@@ -1,3 +1,8 @@
+### 2025-08-12 YouTube Now BANNING VPNs to Protect Kids
+
+- https://www.youtube.com/watch?v=AHCsxdYLkzY
+- [Backdoor](Backdoor)
+
 ## Yurei – Open source social media researcher powered by Exa AI API and YouTube v3
 
 - https://github.com/KasPeR0990/yurei-app
