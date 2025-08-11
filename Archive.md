@@ -150,6 +150,10 @@
 
 Do you actually own the eBooks you buy? Or is digital ownership just an illusion? With the discovery of Kindle’s recent changes, it’s clearer than ever that buying an eBook isn’t the same as owning a physical book. But this isn’t new—it's been the reality of digital media 'ownership' for years. From DRM to disappearing eBooks and silent edits, from subscription models to paying for 'licenses', let’s talk about the future of digital book ownership, corporate greed, and why this shift matters for ALL of us.
 
+## 2025-08-12 Apple Notes has a serious problem: text disappearing
+
+- https://www.youtube.com/watch?v=XJ0wVByXFGQ
+
 ## Notion and Google Drive Deleted My Work. Why I'm Moving Away From the Cloud
 
 - https://www.youtube.com/watch?v=5XiUcwqOx44

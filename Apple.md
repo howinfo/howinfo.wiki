@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## 2025-08-12 Apple Notes has a serious problem: text disappearing
+
+- https://www.youtube.com/watch?v=XJ0wVByXFGQ
+- [Archive](Archive)
+
 ## Fixing too much battery usage of MacBook Pro M1 Max
 
 - https://manuel.bernhardt.io/posts/2025-07-24-macbook-pro-insomnia
