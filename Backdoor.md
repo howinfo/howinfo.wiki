@@ -96,6 +96,9 @@
   - India wants backdoors into clouds, email, SaaS, for tax inspectors
     - https://www.theregister.com/2025/03/09/asia_tech_news_roundup/
     - https://news.ycombinator.com/item?id=43490888
+- Ireland
+  - 2025-08-08 Ireland BANS Private Messaging!
+    - https://www.youtube.com/watch?v=0fQy5qKPoNc
 - Spain
   - Cloudflare CEO: Football piracy blocks will claim lives
     - https://torrentfreak.com/cloudflare-ceo-football-piracy-blocks-will-claim-lives-i-pray-no-one-dies-250526/
