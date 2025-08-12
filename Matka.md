@@ -2,7 +2,7 @@
 
 From: https://www.itasuomalainen.fi/uutiset--politiikka/murmanskviro-matkapaivakirja-2025-lue-kaikki-osat-6.93.8563.29d18f3bcb
 
-![Matka](https://howinfo.github.io/matka/matka.png)
+![Matka](https://howinfo.github.io/matka/matka.webp)
 
 UUTISET 25.07.2025 klo 09.00
 
@@ -14,7 +14,7 @@ Kaikki tähän mennessä julkaistut osat nyt vapaasti luettavissa.
 
 ## Matkavalmistelut huhtikuussa
 
-![Matka1](https://howinfo.github.io/matka/matka1.png)
+![Matka1](https://howinfo.github.io/matka/matka1.webp)
 
 > Vaadittavat asiakirjat sekä auton tullausdokumentti myös englanniksi. Kuva: Martti Vaskonen
 
@@ -50,7 +50,7 @@ Paukuttelun tulos ei ole kummoinen, räjähdysaineen määrä kerrottuna kahdell
 
 Onneksi nämä ajatukset vaivaavat vain hetken turistia. Illanvietto Neuvolan baarissa on leppoisa.
 
-![Matka2](https://howinfo.github.io/matka/matka2.png)
+![Matka2](https://howinfo.github.io/matka/matka2.webp)
 
 > Asko Julkunen Sonkajärven SDP:n kunnanvaltuuston ryhmästä avaa Suomi-Venäjä-Seuran Iisalmen osaston perustamisesta 80 vuotta -juhlan. Kuva: Martti Vaskonen
 
@@ -58,7 +58,7 @@ Onneksi nämä ajatukset vaivaavat vain hetken turistia. Illanvietto Neuvolan ba
 
 Aamulla huolestuttavia säätietoja, lunta tullut Lapissa 30 senttiä, kelvoton ajokeli. Järki voitti ja siirsimme lähdön seuraavaan etappi paikkaan Savukoskelle vuorokaudella. Käytimme ajan vierailuun Iisalmen Suomi-Venäjä Seuran osaston juhlakokoukseen. Osaston perustamisesta on kulunut 80 vuotta. Silloin päättyi myös Lapin sota. Toinen yö Gasthaus Neuvolassa Sonkajärvellä.
 
-![Matka3](https://howinfo.github.io/matka/matka3.png)
+![Matka3](https://howinfo.github.io/matka/matka3.webp)
 
 > Sonkajärven kirkko on hyvä maamerkki Gasthaus Neuvolan vieressä. Kuva: Martti Vaskonen
 
@@ -90,7 +90,7 @@ Majoituimme nyt koulukaverini uudehkoon mökkiin saman joen varrelle. Naapurina 
 
 ## Matkapäivä 4, ti 6.5.2025 Savukoski - Kirkkoniemi - Murmansk
 
-![Matka4](https://howinfo.github.io/matka/matka4.png)
+![Matka4](https://howinfo.github.io/matka/matka4.webp)
 
 Savukosken mökissä heräsimme kunnolla, kun huomasimme tarkistaa Norjan Storskogin raja-aseman aukiolon. Se oli vain kello 16:een, eikä ilta kuuteen. Kaksi tuntia on paljon 500 kilometrin matkalla, kun on ajettava koko pätkä seitsemään tuntiin. Siis vakavalla naamalla kaupan kautta kohti pohjoista.
 
@@ -120,11 +120,11 @@ Nähtävyyksiä, kahviloita ja kapakoita on tässä satamakaupungissa puoleksi v
 
 ## Torstai 8.5. (Murmansk)
 
-![Matka5](https://howinfo.github.io/matka/matka5.png)
+![Matka5](https://howinfo.github.io/matka/matka5.webp)
 
 Kävely ja käyskentely torstaina kertoivat, että jotakin merkittävää oli tapahtumassa. Kaupoissa oli runsaasti koristeita, mitkä liittyivät Suuren Isänmaallisen sodan Voiton 80-vuotisjuhlaan. Katujen varsien julisteilla ja muistomerkkien kevät puhdistuksilla valmisteltiin 9. toukokuuta pidettävää tapahtumaa. Jotakin suurta oli tulossa. Huomasimme tämän, kun “Viiskulman aukiolla” päälavalla harjoiteltiin suurella joukolla lavalle tulemista ja poistumista. Taustamusiikkina soi ikivihreä Vapaa Venäjä, mikä meillä yhdistetään työväenmusiikki perinteeseen. Mitä huomenna perjantaina tulisi tapahtumaan, oli meille arvoitus, koska mitään painettua käsiohjelmaa ei ollut saatavilla ja muuta kanavaa asian selvittämiseksi ei ollut tiedossamme. Tuumailimme vain, että tässä päälavan vieressä olisi hyvä paikka kuvata. Otin siinä minuutin pituisen videon kenraaliharjoituksesta. Sitten lähdimme pankkiin vaihtamaan rahaa. Toukokuun 9. päivän juhla tarkoitti sitä, että pankit sulkivat ovensa neljäksi päiväksi eteistilojen maksuautomaatteja lukuun ottamatta. Onneksi tilanteeseen oli varautunut rahanvaihdon vapaat harrastajat. Eurot vaihtuivat ruplan seteleiksi virallisen kurssin mukaan vuolaan puhevirran saattelemana pankin eteisessä.
 
-![Matka6](https://howinfo.github.io/matka/matka6.png)
+![Matka6](https://howinfo.github.io/matka/matka6.webp)
 
 > Kuva: Martti Vaskonen
 
@@ -132,7 +132,7 @@ Istumisen vaihdoimme kävelyyn kaupungin itäpuolella näkyvään kerrostalo lä
 
 ## Perjantai 9.5. (Murmansk)
 
-![Matka7](https://howinfo.github.io/matka/matka7.png)
+![Matka7](https://howinfo.github.io/matka/matka7.webp)
 
 > Kuva: Martti Vaskonen
 
@@ -140,7 +140,7 @@ Koska meillä **Askon** kanssa oli vain kolmen korttelin matka Viiskulman aukiol
 
 Merkittävintä päivässä oli armeijan kaluston siirtymisen jälkeen Kuolemattoman rykmentin marssi. Marssi oli monenkirjava tuhansien ja taas tuhansien aikuisten ja lasten kulkue kohti viiden kilometrin kävelyn päässä olevalle yli 40 metriä korkealle Aljoshan muistopatsaalle. Se on rakennettu voitetun Isänmaallisen sodan 1941-1945 kunniaksi. Murmanskin asukkaita nopeasti lämmittänyt ja aurinkoinen sää oli haihduttanut viimeisetkin huolenaiheet. Olen osallistunut jo satoihin mielenosoituksiin ja kulkueisiin. Mitään vastaavaa en ollut aiemmin kokenut. Otin osaa tähän kulkueeseen, valokuvasin sitä ja silloin tällöin pyysin sodassa sukulaisensa menettäneen henkilön kuvaa kantavaa ihmistä kamerani eteen. Pyyntöni ei ollut turha ja se loi käsityksen siitä, että historiaa ei kirjoiteta uudelleen sellaiseen muotoon, mitä “läntinen arvoyhteisö” stubbeineen haluaisi. Etenin kulkueen loppupäässä, missä kävi vilkas puheensorina, jonka välillä katkaisi pienemmän porukan yhteislaulu. Mikään komento ei saisi väkijoukkoa näin laajamittaiseen osallistumiseen. Osallistumisen halu nousi omakohtaisista tai läheisten kokemuksista.
 
-![Matka8](https://howinfo.github.io/matka/matka8.png)
+![Matka8](https://howinfo.github.io/matka/matka8.webp)
 
 > Kuva: Martti Vaskonen
 
@@ -166,7 +166,7 @@ Koska matkanteko oli vaivatonta suuntasimme välillä itään 25 km Apatityyn, a
 
 ## Maanantai 12.5. (Kantalahti - Umba - Kantalahti)
 
-![Matka9](https://howinfo.github.io/matka/matka9.png)
+![Matka9](https://howinfo.github.io/matka/matka9.webp)
 
 > Pysähdyimme hetkeksi vuorta kiertävälle Kantalahti–Umba -tielle ja saimme napatuksi muutaman maisemakuvan. Kuva: Martti Vaskonen.
 
@@ -182,7 +182,7 @@ Katso karttaa hyvä lukija, mitä näet? Kuolan alue on laajuudeltaan noin 100 0
 
 ## Tiistai 13.5. (Kantalahti - Louhi)
 
-![Matka10](https://howinfo.github.io/matka/matka10.png)
+![Matka10](https://howinfo.github.io/matka/matka10.webp)
 
 > Pienet asutukset ovat siellä, missä hyvää vettä on luonnon puolesta tarjolla. Kuvan vuoristopuro laskee rantaan, missä on asutusta ja asukkaat hakevat vettä tien varrelle laskevasta purosta. Kuva: Martti Vaskonen
 
@@ -192,13 +192,13 @@ Kaksi ylimääräistä vapaapäivää ja viikonloppu oli päättynyt jo eilen. S
 
 Louhi jäi meille vain yöpymispaikaksi, sillä halusimme “kalevalan kankahille, karjalan laulumaille”. Ennätimme tosin ihastella kylän koiria, mitkä ylittivät ajoradan suojatietä pitkin peräkkäin hyvässä järjestyksessä. Venäjän koirat ansaitsevat oman kirjansa. Ne näyttävät irtolaisilta, vain harvoilla on panta, mutta ne valvovat herkeämättä ja saavat kukin tahollaan ruokaa omalla reviirillään. Palkkioksi huolenpidosta ne ilmoittavat haukunnalla kaikista poikkeuksista. Pääasiassa ne eivät suhtaudu vihamielisesti uusiin ihmisiin, mutta kytketyt koirat ovat vartiointia varten ja niiden rähinään on suhtauduttava varauksella, eikä niitä kannata lähestyä ennen isäntäväkeä.
 
-![Matka11](https://howinfo.github.io/matka/matka11.png)
+![Matka11](https://howinfo.github.io/matka/matka11.webp)
 
 > Kuva: Martti Vaskonen
 
 ## Keskiviikko 14.5. (Louhi – Pääjärvi)
 
-![Matka12](https://howinfo.github.io/matka/matka12.png)
+![Matka12](https://howinfo.github.io/matka/matka12.webp)
 
 > Kuva: Martti Vaskonen
 
@@ -210,7 +210,7 @@ Puuta Karjalan Tasavallassa on. Suomen metsiin vertaaminen ei onnistu, koska “
 
 > Neuvostoliitto menetti sodan seurauksena 15 prosenttia asukkaistaan, Suomi 2 prosenttia.
 
-![Matka13](https://howinfo.github.io/matka/matka13.png)
+![Matka13](https://howinfo.github.io/matka/matka13.webp)
 
 > Kuva: Martti Vaskonen
 
@@ -218,7 +218,7 @@ Seuraava yllätys on pienessä taajamassa oleva muistomerkki Neuvostoliiton soti
 
 Ennen Kokkosalmea pysähdyimme ihmettelemään tiellä liikkuvia kiviä, sammakoita, jotka olivat matkalla kutupaikoilleen. Vastaavaan muuttomatkaan en ole ennen törmännyt, miksi soratien yli on päästävä henkensä uhalla? Vastaavia alueita oli Pääjärven lähistöllä. Myöhemmin sain vastauksen biologeilta. Eli, sammakot siirtyvät vetisiltä soilta ja suolammilta kuivemmille paikoille sammaleen alle lämpimään talveksi. Vetinen suo on sammakoille kosioreissuja varten, kutemaan ja kesäksi elämään yltäkylläistä elämää. Tässä vaiheessa on siirryttävä ajassa taaksepäin maanantaihin 5.5.2025 Lyytin pubiin Savukoskelle.
 
-![Matka14](https://howinfo.github.io/matka/matka14.png)
+![Matka14](https://howinfo.github.io/matka/matka14.webp)
 
 > Kuva: Martti Vaskonen
 
@@ -226,7 +226,7 @@ Puheissa paikallisen kirvesmiehen kanssa siirryimme aikaan ennen soiden ojitusta
 
 > Kaupassa oli tyypilliseen tapaan kaikkea enemmän kuin riittävästi.
 
-![Matka15](https://howinfo.github.io/matka/matka15.png)
+![Matka15](https://howinfo.github.io/matka/matka15.webp)
 
 > Kuva: Martti Vaskonen
 
@@ -234,7 +234,7 @@ Pääjärvellä on Solo-niminen hotelli, mihin emme voineet tehdä ennakkovaraus
 
 ## Torstai 15.5. (Pääjärvi – Kostamus)
 
-![Matka16](https://howinfo.github.io/matka/matka16.png)
+![Matka16](https://howinfo.github.io/matka/matka16.webp)
 
 > Museorakennuksia Vuokkiniemellä. Kuva: Martti Vaskonen
 
@@ -242,21 +242,21 @@ Pidemmillä reissuilla tulee miettineeksi saman verran omaa elämäänsä kuin v
 
 Elokuva Maa on syntinen laulu perustui nuoren **Timo K. Mukan** romaaniin. Romaanin julkaisun jälkeen Mukka kirjoitti presidentti **Urho Kekkoselle**mat kirjeen, missä avoimesti kertoi saamastaan törkeästä kohtelusta lehdistössä. Kirje auttoi lakimuutokseen “Lex Mukka” (Lex Hymy), millä lehdistön asemaa rajoitettiin 1974. Mukka ennätti kuolla ennen lakimuutosta. Julkisuudessa mustamaalauksella pyrittiin poliittisten tai kaupallisten etujen ajamiseen. Muutoksen seurauksena ajojahdin kohteen oli helpompi puolustaa oikeuksiaan mediaa vastaan. Tällä hetkellä median hampaissa on Venäjä ja venäläiset sata vuotta vanhalla Akateemisen Karjala Seuran tyylillä, “ryssistä saa puhua vain hammasta purren”. Valitettavasti nyt tarpeellista lakimuutosta emme tule näkemään.
 
-![Matka17](https://howinfo.github.io/matka/matka17.png)
+![Matka17](https://howinfo.github.io/matka/matka17.webp)
 
 > Lönnrotin mänty. Kuva: Martti Vaskonen
 
-![Matka18](https://howinfo.github.io/matka/matka18.png)
+![Matka18](https://howinfo.github.io/matka/matka18.webp)
 
 > Miihkali Perttusen patsas. Kuva: Martti Vaskonen
 
 Alkumatka Pääjärveltä kohti varsinaisia Kalevalan laulumaita jatkui samanlaisessa luonnossa pitkin kiemuraista soratietä, suomaisemaa tai metsäistä kangasmaata. Opastaulu kertoi Louhkin piirin jäävän taakse, mutta kannel ei helissyt, vaan ympärillä oli täysi hiljaisuus, elleivät linnut sitä rikkoneet. Kalevalaan tulimme puolelta päivin. Turistien tuloon varustauduttiin täälläkin ja sirkkeli soi paikallisessa majoituspalvelukeskuksessa Kuittijärven rannalla. Otimme kuvia “**Lönnrotin** männyllä”, missä **Elias** kirjoitti talteen karjalaisten runonlaulajien runoja 1834-1835. Nyt Elias purskahtaisi omaan itkuvirteen, jos kuulisi musik-tv ohjelmaa, mitä tarjotaan jokaisessa huoltoaseman kahviossa.
 
-![Matka19](https://howinfo.github.io/matka/matka19.png)
+![Matka19](https://howinfo.github.io/matka/matka19.webp)
 
 > Kiskis-kukkulat. Kuva: Martti Vaskonen
 
-![Matka20](https://howinfo.github.io/matka/matka20.png)
+![Matka20](https://howinfo.github.io/matka/matka20.webp)
 
 > Muistomerkki, Kiskis-kukkulat. Kuva: Martti Vaskonen
 
@@ -282,7 +282,7 @@ Kaupunki syntyi Urho Kekkosen aloittamien neuvottelujen tuloksena 1977-1985. Rak
 
 ## Tiistai 17.5. (Kostamus)
 
-![Matka21](https://howinfo.github.io/matka/matka21.png)
+![Matka21](https://howinfo.github.io/matka/matka21.webp)
 
 > Urho Kekkosen ja Aleksei Kosyginin näköispatsaat. Kuva: Martti Vaskonen
 
@@ -292,7 +292,7 @@ Torille viilettävät yläasteikäiset pojat omilla polkupyörillä. Se on merkk
 
 ## Sunnuntai 18.5. (Kostamus)
 
-![Matka22](https://howinfo.github.io/matka/matka22.png)
+![Matka22](https://howinfo.github.io/matka/matka22.webp)
 
 > Segezan keskuspuisto. Kuva: Martti Vaskonen
 
@@ -300,13 +300,13 @@ Kaupankäynti Kostamuksen torilla alkoi jo yhdeksältä ja samoin lasten pyörä
 
 Valtatie A137 oli hyvässä kunnossa ja Rukajärven tien risteys vain 1,5 tunnin ajon jälkeen. Risteyksestä ei voi erehtyä, siinä on muistomerkki voitosta sodassa suomalais-saksalaisia vastaan. Muistomerkki on paljastettu filmikameroiden aikaan 1969. Valtatieltä taajamaan menevä tie on uusi. Tietä rakennettaessa ei rahaa ole säästetty ja leveä asfalttiväylä jatkuu keskustan läpi järven rantaan, missä on vain muutama talo. Kuvaamme Rukajärveä tyynessä aurinkoisessa säässä. Matkaraportin kirjoittaja matkii rannassa Elias Lönnrotia.
 
-![Matka23](https://howinfo.github.io/matka/matka23.png)
+![Matka23](https://howinfo.github.io/matka/matka23.webp)
 
 > Rukajärvi. Kuva: Martti Vaskonen
 
 Palatessa pysähdymme tekemään tuttavuutta kylän koiran kanssa ja ystävyys sinetöidään lihapiirakalla, mikä oli jäänyt meiltä syömättä. Ihmettelen koirien keskinäisen viestinnän nopeutta. Parin sadan metrin päässä on kauppa ja sieltä noukimme jäätelöt. Meitä kaupan eteen on seurannut kaksi muuta koiraa, ja ne katselevat nyt sillä silmällä, että herkkuja kuuluisi heidänkin saada. Kylmälaukusta löytyi vielä yksi pulla koirille jaettavaksi. Sitten ovat kaikki tyytyväisiä. Matka Segezaan jatkuu.
 
-![Matka24](https://howinfo.github.io/matka/matka24.png)
+![Matka24](https://howinfo.github.io/matka/matka24.webp)
 
 > Kylän koira. Kuva: Martti Vaskonen
 
@@ -316,13 +316,13 @@ Kaupunkien kaavoitus, sen rakenne, on lähtökohta viihtyisälle ympäristölle.
 
 ## Maanantai 19.5.
 
-![Matka25](https://howinfo.github.io/matka/matka25.png)
+![Matka25](https://howinfo.github.io/matka/matka25.webp)
 
 > Petroskoi, Äänisen rantapuisto. Kuva: Martti Vaskonen
 
 Maanantai valikoitui lepopäiväksi. Epämääräiselle kuljeskelulle on venäjän kielessä on sana “kuljaaju”. Tähän Segezan rannat ja puistot soveltuvat hyvin. Kaupungissa on runsaasti mahdollisuuksia kulttuurin parissa, mutta nyt täytyi sulatella kaikkea nähtyä ja koettua. Olin jo lauantaina 17. päivänä lähettänyt _Karjalan Sanomien_ päätoimittajalle viestin, että halusimme vierailla lehden toimituksessa sopivalla hetkellä Petroskoissa 21.-23.6.. Olen harvoin oma-aloitteisesti tunkeutunut kylään, mutta mielestäni nyt elämme poikkeuksellista aikaa ja jokainen tilaisuus vuoropuheluun on käytettävä. Vuoropuhelun odottamista auttoi pyöräily ilman päämäärää. Aika usein käy niin, että eksymällä löytää enemmän, kuin tarkalla suunnittelulla.
 
-![Matka26](https://howinfo.github.io/matka/matka26.png)
+![Matka26](https://howinfo.github.io/matka/matka26.webp)
 
 > Petroskoi. Ääänisen rantapuisto. Kuva: Martti Vaskonen
 
@@ -332,13 +332,13 @@ Segezassa on panostettu rannan rakentamiseen. Tavoitteena on ollut saada rakenne
 
 ## Tiistai 20.5. (Petroskoi)
 
-![Matka27](https://howinfo.github.io/matka/matka27.png)
+![Matka27](https://howinfo.github.io/matka/matka27.webp)
 
 > Petroskoi, Hotelli Aurinko. Kuva: Martti Vaskonen
 
 Aamulla emme vitkastelleet, vaan jätimme tapamme mukaan paketin kahvia kiitokseksi siivoojille hotellihuoneeseen ja ajoimme valtatielle E105. Vajaan tunnin ajon jälkeen näimme tien reunassa suden. Susi ei sännännyt karkuun, vaan ilmeisesti kävi tottuneesti tarkastamassa, olisiko tiellä yliajettu eläin syötäväksi. Muita yllätyksiä ei sattunut ja pääsimme ennakkoon varattuun huoneeseen hotelli Auringossa Petroskoin keskustassa.
 
-![Matka28](https://howinfo.github.io/matka/matka28.png)
+![Matka28](https://howinfo.github.io/matka/matka28.webp)
 
 > Petroskoi, Keskuspuisto. Kuva: Martti Vaskonen
 
@@ -346,13 +346,13 @@ Päivän käytimme kiertelemällä keskustassa ja Petroskoin uusitulla puistokad
 
 Päivän valoisampaan antiin kuului pikavierailu _Kustannus Periodikassa_ Titovinkatu 3:ssa. Sovimme tapaamisen seuraavalle päivälle _Karjalan Sanomien_ päätoimittajan **Mikko Nesvitskin** kanssa.
 
-![Matka29](https://howinfo.github.io/matka/matka29.png)
+![Matka29](https://howinfo.github.io/matka/matka29.webp)
 
 > Petroskoi, Laatta sodasta. Kuva: Martti Vaskonen
 
 ## Keskiviikko 21.5. (Petroskoi)
 
-![Matka30](https://howinfo.github.io/matka/matka30.png)
+![Matka30](https://howinfo.github.io/matka/matka30.webp)
 
 > Asko Julkunen ja Mikko Nesvitski. Kuva: Martti Vaskonen
 
@@ -362,7 +362,7 @@ Ei ihme. Suomen kieli ei ole turvassa edes suomalaisilta. Huomasin tämän 1990-
 
 Näillä synkillä aatoksilla menimme klo 14 _Karjalan Sanomien_ toimitukseen 3. kerrokseen, missä **Mikko Nesvitski** istui kirjoittamassa. Kuuntelimme Mikon selostuksen hänen oman lehtensä tilanteesta sekä suomen kielen kiinnostavuudesta opiskelijoiden keskuudessa. Ei liene yllätys, jos kerron suomen kielen menettäneen opiskelijoita Karjalan Tasavallan alueella. Myös kustantamon lehtien tilaukset ovat pienentyneet Suomessa. Posti ja raha ei liiku rajan yli. Yhteinen näkemys meillä kuitenkin oli siitä, että vuodesta 1809 lähtien valtaosa tästä ajasta oli hyvää riidatonta kanssakäymistä ja kriisiajat lyhyitä. Pietarissa asui 30 000 suomalaista vielä 1917 ja kaupankäynti oli vilkasta ja vilkastui uudestaan 1950-luvulla. Raja rauhana aukeaa nyt sähköpostin muodossa, kun tilasimme **Karjalan Sanomat** pdf-tiedostona. Verkkolehti maksaa alle 20 euroa vuodessa ja ilmestyy kerran viikossa. Suosittelen lämpimästi.
 
-![Matka31](https://howinfo.github.io/matka/matka31.png)
+![Matka31](https://howinfo.github.io/matka/matka31.webp)
 
 > Armas Mashin. Kuva: Martti Vaskonen
 
@@ -372,13 +372,13 @@ Kello 15 siirryimme _Carelia_ kulttuurilehden päätoimittajan **Armas Mashinin*
 
 Keskiviikko oli meille lähtöpäivä Petroskoista ja seuraava yöpaikka olisi Lotinanpelto 200 km päässä. Ehjänä perille pääsee, jos muistaa, että paikallinen liikenne ruuhka-aikaan on petollinen. Kolme ajokaistaa vie liikenneympyrään ja ellet ole onnistunut ennen ympyrään tuloa valitsemaan sopivaa kaistaa, niin peli on siltä osin menetetty. Kaistoilla ei ole viivoja ja viisainta on ajaa ympyrästä ulos samassa jonossa, välittämättä siitä minne kaista vie. Kaistan vaihto ruuhkassa tietää vain peltien kolinaa ja syntipukin rooli on todennäköinen. Ajat siis niin pitkään jonossa, että voit kääntyä takaisin ja seuraavalla tai kolmannella kerralla onnistut jo valitsemaan kaistan, millä pääset kaupungista ulos. Sama sääntö pätee moniin liikenneympyröihin ja tätä vapaavalintaista sääntöä kannattaa noudattaa. Vapaavalintainen sääntö on myös se, että ostat paperikartan, kun se on mahdollista. Petroskoissa tämä jäi tekemättä ja matkanteko vaikeutui myöhemmin tuntuvasti. Lotinanpellossa majoituimme samaan hotelliin kuin kaksi vuotta sitten.
 
-![Matka32](https://howinfo.github.io/matka/matka32.png)
+![Matka32](https://howinfo.github.io/matka/matka32.webp)
 
 > Kahvipaketti lahjaksi hotellisiivoojille. Kuva: Martti Vaskonen
 
 ## Perjantai 23.5.2025
 
-![Matka33](https://howinfo.github.io/matka/matka33.png)
+![Matka33](https://howinfo.github.io/matka/matka33.webp)
 
 > Lotinanpellon rautatieasema. Kuva: Martti Vaskonen
 
@@ -388,7 +388,7 @@ Olhova on sopivan kokoinen 50 000 asukkaan kaupunki ja sen halkaisee Olhavanjoki
 
 Keskustan ruutukaava-alueelta löytyi sopiva hotelli ja jäin sinne kolmeksi päiväksi. Jouduin koko matkan ajan käyttämään käteistä, mikä on kiusallista etenkin ruuhka-aikoina. Mutta toisinkin voi käydä. Tilasin Olhavan kahvilassa oluen ja ruokalistan kuvan perusteella annoksen, mutta en saanut sitä maksetuksi. Käteiskassa tässä paikassa oli liian pieni ja olut ei kuulunut valikoimiin. Sain kehotuksen mennä viereiseen markettiin ja ostaa oluen sieltä. Samalla sain 5000 ruplan (55 euroa) setelin vaihdetuksi. Tällä välin myyjä oli kattanut pöydän, maksoin ja join tuomani oluen annoksen kera. Ruoka ei vastannut täysin listan kuvaa, mutta myös asiakas oli kaukana ihannetapauksesta. Mutkatonta palvelua joka tapauksessa. Käytin perjantain laajassa rantapuistossa valokuvaamiseen. Keskustassa hotellin edessä rakennettiin kuumeisesti esiintymislavaa. Aukiolla vietetään Kemistin päivää 24. lauantaina. Juhla alkaa klo 16 ja kestää klo 22 saakka. Koko päivän ohjelma on maksuton. Kaduilla olevat myyntiteltat on viritelty maksavia. asiakkaita varten.
 
-![Matka34](https://howinfo.github.io/matka/matka34.png)
+![Matka34](https://howinfo.github.io/matka/matka34.webp)
 
 > Kuva: Martti Vaskonen
 
@@ -396,7 +396,7 @@ Keskustan ruutukaava-alueelta löytyi sopiva hotelli ja jäin sinne kolmeksi pä
 
 Läksin heti aamulla pyöräilemään, koska rantoja riitti tutkittavaksi. Uusia rakennuksia rannoilla ei ollut vaan ne olivat edelleen vapaasti kuljettavia puistoja. FosAgrolla on tehtaan lähellä kaksi terveysasemaa ja juhlapäivästä huolimatta parkkipaikalta kävelee miehiä työvaatteissa kohti tuotantolaitoksia. Kaupunki on kasvanut kiinni tehtaaseen. Alkuillasta FosAgron veteraanijärjestö (eläkeelle siirtyneet) tulivat juhlapaikalle iloisena kulkueena seuraamaan lämmittelybändien jälkeen alkavaa ohjelmaa. En jaksanut jäädä ohjelman loppuun vaan käännyin kotimatkalle.
 
-![Matka35](https://howinfo.github.io/matka/matka35.png)
+![Matka35](https://howinfo.github.io/matka/matka35.webp)
 
 > Lokinpesä auton katolla. Kuva: Martti Vaskonen
 
@@ -408,7 +408,7 @@ Venäjä pitää itseään entistä enemmän ortodoksisena kansakuntana. Sunnunt
 
 ## Tiistai 27.5.2025
 
-![Matka36](https://howinfo.github.io/matka/matka36.png)
+![Matka36](https://howinfo.github.io/matka/matka36.webp)
 
 Valitsin Lugaan hitaan, hankalan reitin koska halusin nähdä maaseutua. Matkalla Lugaan Oredezin kautta on sata kilometriä huonosti viitoitettua tietä, mikä on paikoitellen upottavaa, vetistä. Maa on erittäin hienoa hiekkaa ja kun vesi poistaa kitkan hiekan sirujen väliltä, siitä tulee pehmyttä ja upottavaa. Hyvällä tuurilla selvisin muutamasta vaikeasta paikasta. Muuta liikennettä ei juurikaan ollut joten pakollinen tauko olisi ollut pitkä. Pellot olivat suuria ja maatiloja oli harvakseltaan. Sitten alkoi metsätaival. Sekametsää oli paljon ja tukkipinot oli eritelty lajien mukaan: haapa, koivu, havupuu. Ymmärrän nyt hyvin “läntisen arvoyhteisön” halun tuoda oman demokratiansa tännekin. Läntisestä Euroopasta metsät on kaadettu jo 1500-1600 luvulla murto-osiin luontaisesta määrästä. Yksi sotalaiva vaati tuohon aikaan 1000 tammea, lisäksi puuta tarvittiin paljon poltettavaksi sekä rakentamista varten.
 
@@ -416,7 +416,7 @@ Lugassa sain huoneen rakennuksesta nimeltä Hotel Globus. Siinä on kahden henge
 
 **Hotelli Globus** tarjosi hyvän nettiyhteyden ja viihtyisät tilat kirjoittamiselle, biljardin pelaamiseen, pingikseen ja oleskeluun. Eniten porukat kävivät vain saunassa tai tupakkapaikalla ja siksi olin ainoa käyttäjä tässä monitoimisalissa. Autopesulaan oli vain 200 metriä ja 500 rulpalla (5,5 euroa) sai riittävän painepesuohjelman. Päivän työt oli taas paketissa.
 
-![Matka37](https://howinfo.github.io/matka/matka37.png)
+![Matka37](https://howinfo.github.io/matka/matka37.webp)
 
 > Lugan keskustaa. Kuva: Martti Vaskonen
 
@@ -430,7 +430,7 @@ Käytin seuraavat päivät turistina ja kirjoitin välillä hotellin 1. kerrokse
 
 Kokemuksena Pihkova on vaikuttava, eikä edes kallis. Huone maksaa noin 30 euroa päivässä ja ruoka on Suomen hintoihin verrattuna halpaa. Pihkovasta oli kuitenkin lähdettävä ja pakkasin viimeiset matkamuistot. Seuraava päivä on sunnuntai 1. kesäkuuta ja lähden silloin Venäjän ja Viron raja-asemalle.
 
-![Matka38](https://howinfo.github.io/matka/matka38.png)
+![Matka38](https://howinfo.github.io/matka/matka38.webp)
 
 > Pihkovan keskustaa. Kuva: Martti Vaskonen
 
