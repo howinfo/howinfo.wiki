@@ -97,8 +97,11 @@
     - https://www.theregister.com/2025/03/09/asia_tech_news_roundup/
     - https://news.ycombinator.com/item?id=43490888
 - Ireland
-  - 2025-08-08 Ireland BANS Private Messaging!
+  - 2025-08-08 The Irish government plans to grant the Gardaí powers to monitor live conversations on private messaging apps like WhatsApp, Instagram, iMessage, gaming devices, car systems, and satellite networks to oversee all private communications.
     - https://www.youtube.com/watch?v=0fQy5qKPoNc
+    - https://x.com/Pirat_Nation/status/1952882814376083959
+    - https://x.com/Pirat_Nation/status/1953214248492105825
+    - https://districtmagazine.ie/news/the-gardai-are-getting-powers-to-monitor-whatsapp-chats/
 - Spain
   - Cloudflare CEO: Football piracy blocks will claim lives
     - https://torrentfreak.com/cloudflare-ceo-football-piracy-blocks-will-claim-lives-i-pray-no-one-dies-250526/
