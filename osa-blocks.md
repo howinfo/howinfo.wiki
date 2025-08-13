@@ -1,9 +1,8 @@
 
-## 2025-08-13 from https://www.blocked.org.uk/osa-blocks
+## Online Safety Act – shutdowns and site blocks 
 
-A transparency campaign from Open Rights Group Logo
-
-Blocked Sites Reported Sites Online Safety Act Your Stories Statistics About
+- 2025-08-13 from https://www.blocked.org.uk/osa-blocks
+- https://news.ycombinator.com/item?id=44885295
 
 ```
 videy.co | Service Unavailable - Videy 
