@@ -8,6 +8,11 @@
 
 ## Backdoor wars
 
+### Facial recognition vans to be rolled out across the UK 
+
+- Facial recognition vans to be rolled out across the UK
+- https://news.ycombinator.com/item?id=44886913
+
 ### OSA blocks
 
 - [osa-blocks](osa-blocks)
