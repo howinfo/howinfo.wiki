@@ -12,6 +12,7 @@
 
 - Facial recognition vans to be rolled out across the UK
 - https://news.ycombinator.com/item?id=44886913
+- https://en.wikipedia.org/wiki/Orwellian
 
 ### OSA blocks
 
