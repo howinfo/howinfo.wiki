@@ -4,6 +4,11 @@
 
 [CSS](CSS)
 
+## Show HN: Doom port to pure Go – Gore
+
+- https://github.com/AndreRenaud/gore
+- https://news.ycombinator.com/item?id=44882441
+
 ## Oscilloscope
 
 - Is it possible to play doom on an oscilloscope using only lissajous figures?
