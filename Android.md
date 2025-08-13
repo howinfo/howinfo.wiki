@@ -4,6 +4,10 @@
 
 [WASM](WASM)
 
+## F-Droid build servers can't build modern Android apps due to outdated CPUs
+
+- https://news.ycombinator.com/item?id=44884709
+
 ## Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation
 
 - https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
