@@ -8,6 +8,10 @@
 
 ## Backdoor wars
 
+### OSA blocks
+
+- [osa-blocks](osa-blocks)
+
 ### 2025-08-12 YouTube Now BANNING VPNs to Protect Kids
 
 - https://www.youtube.com/watch?v=AHCsxdYLkzY
