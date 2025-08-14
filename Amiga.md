@@ -17,6 +17,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Settlers II Gold Edition coming to the Amiga (AGA)
+
+- https://www.indieretronews.com/2025/08/settlers-ii-gold-edition-hot-news-as.html
+
 ## Amiga 40th Anniversary: A Celebration with Friends!
 
 - https://www.youtube.com/watch?v=eJS5E4CPmpY
