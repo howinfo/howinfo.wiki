@@ -25,6 +25,7 @@
 - https://www.a600gs.com
 - https://www.a1200.com
 - https://www.youtube.com/watch?v=sCori6RvTAE
+- [A600GS vs A1200NG](A600GS-vs-A1200NG)
 
 ## NEW Next Gen Amiga Computer for 2025 - Mirari Announcement - MorphOS AmigaOS Linux - PowerPC
 
