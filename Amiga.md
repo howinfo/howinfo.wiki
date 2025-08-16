@@ -17,6 +17,18 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## New Amiga 68K Web Browser based on Chromium and MUI/ZUI for A600GS and A1200NG
+
+- https://www.a600gs.com/news/News_Release_AmiBrowser.pdf
+- https://www.a600gs.com
+- https://www.a1200.com
+- https://www.youtube.com/watch?v=sCori6RvTAE
+
+## NEW Next Gen Amiga Computer for 2025 - Mirari Announcement - MorphOS AmigaOS Linux - PowerPC
+
+- https://www.youtube.com/watch?v=0xOxPA4QPlI
+- Development progress of new Amiga computer
+
 ## Settlers II Gold Edition coming to the Amiga (AGA)
 
 - https://www.indieretronews.com/2025/08/settlers-ii-gold-edition-hot-news-as.html
@@ -83,11 +95,6 @@
 
 - https://asm-basic-coder.neocities.org/rants/amigaapilearn
 - https://news.ycombinator.com/item?id=44151086
-
-## NEW Next Gen Amiga Computer for 2025 - Mirari Announcement - MorphOS AmigaOS Linux - PowerPC
-
-- https://www.youtube.com/watch?v=0xOxPA4QPlI
-- Development progress of new Amiga computer 
 
 ## MorphOS at Qemu
 
