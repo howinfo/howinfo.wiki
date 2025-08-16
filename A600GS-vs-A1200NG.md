@@ -1,6 +1,15 @@
 [Amiga](Amiga)
 
-Q: Does A1200NG have case?
+## New Amiga Web Browser for A600GS and A1200NG
+
+- AmiBrowser is an HTML 5 capable web browser built for 68K A600GS and A1200NG with Zune/MUI.
+- It uses Chromium ARM libraries to power the native rendering of the web pages.
+- https://www.a600gs.com/news/News_Release_AmiBrowser.pdf
+- https://www.a600gs.com
+- https://www.a1200.com
+- https://www.youtube.com/watch?v=sCori6RvTAE
+
+## Q: Does A1200NG have case?
 
 A: No, the **A1200NG** is sold as a standalone **motherboard**, not as a complete computer with a case. It is designed to be a modern replacement board for the classic Commodore Amiga 1200, allowing it to be installed in either an **original Amiga 1200 case** or a **third-party reproduction case**.
 
