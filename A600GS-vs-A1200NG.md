@@ -1,3 +1,5 @@
+[Amiga](Amiga)
+
 Q: Does A1200NG have case?
 
 A: No, the **A1200NG** is sold as a standalone **motherboard**, not as a complete computer with a case. It is designed to be a modern replacement board for the classic Commodore Amiga 1200, allowing it to be installed in either an **original Amiga 1200 case** or a **third-party reproduction case**.
