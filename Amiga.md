@@ -17,8 +17,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
-## New Amiga 68K Web Browser based on Chromium and MUI/ZUI for A600GS and A1200NG
+## New Amiga Web Browser for A600GS and A1200NG
 
+- AmiBrowser is an HTML 5 capable web browser built for 68K A600GS and A1200NG with Zune/MUI.
+- It uses Chromium ARM libraries to power the native rendering of the web pages.
 - https://www.a600gs.com/news/News_Release_AmiBrowser.pdf
 - https://www.a600gs.com
 - https://www.a1200.com
