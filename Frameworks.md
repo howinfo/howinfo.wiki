@@ -4,6 +4,11 @@
 
 [Phone](Phone)
 
+## Web apps in a single, portable, self-updating, vanilla HTML file
+
+- https://hyperclay.com
+- https://news.ycombinator.com/item?id=44937991
+
 ## Show HN: Astro dev blog template with interactive colorschemes
 
 - https://multiterm.stelclementine.com
