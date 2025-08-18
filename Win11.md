@@ -1,3 +1,9 @@
+## Windows key with Linux CLI
+
+```
+sudo strings /sys/firmware/acpi/tables/MSDM
+```
+
 ## New Windows 11 build adds self-healing `quick machine recovery` feature
 
 - https://arstechnica.com/gadgets/2025/07/new-windows-11-build-adds-self-healing-quick-machine-recovery-feature/
