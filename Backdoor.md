@@ -138,6 +138,9 @@
   - VPN use surges in UK as new online safety rules kick in
     - https://www.ft.com/content/356674b0-9f1d-4f95-b1d5-f27570379a9b
     - https://news.ycombinator.com/item?id=44706653
+  - UK drops demand for backdoor into Apple encryption
+    - https://www.theverge.com/news/761240/uk-apple-us-encryption-back-door-demands-dropped
+    - https://news.ycombinator.com/item?id=44950600
   - UK backing down on Apple encryption backdoor after pressure from US
     - https://arstechnica.com/tech-policy/2025/07/uk-backing-down-on-apple-encryption-backdoor-after-pressure-from-us/
     - https://news.ycombinator.com/item?id=44635745
