@@ -131,6 +131,9 @@
 
 [Climate](Climate)
 
+- Theo was wrong about AI costs (they keep going up)
+  - https://www.youtube.com/watch?v=mRWLQGMGY80
+  - Theo needs to follow carefully, that his T3 AI Chat service does not become too expensive
 - OpenAI's ChatGPT Agent casually clicks through "I am not a robot" verification
   - https://arstechnica.com/information-technology/2025/07/openais-chatgpt-agent-casually-clicks-through-i-am-not-a-robot-verification-test/
   - https://news.ycombinator.com/item?id=44716653
