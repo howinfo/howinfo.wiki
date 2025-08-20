@@ -1,3 +1,9 @@
+## AWS in 2025: The Stuff You Think You Know That's Now Wrong
+
+- https://www.lastweekinaws.com/blog/aws-in-2025-the-stuff-you-think-you-know-thats-now-wrong/
+- https://archive.is/wM8Xt
+- https://news.ycombinator.com/item?id=44962844
+
 ## AWS Lambda Silent Crash – A Platform Failure, Not an Application Bug
 
 - https://lyons-den.com/whitepapers/aws-lambda-silent-crash.pdf
