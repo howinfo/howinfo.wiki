@@ -1,3 +1,8 @@
+## Custom telescope mount using harmonic drives and ESP32
+
+- https://www.svendewaerhert.com/blog/telescope-mount/
+- https://news.ycombinator.com/item?id=44949895
+
 ## Show HN: Physical Pomodoro Timer with ESP32 and e-paper screen
 
 - https://github.com/Rukenshia/pomodoro

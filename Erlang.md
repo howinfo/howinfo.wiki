@@ -1,6 +1,13 @@
 [Elixir](Elixir)
 
+[Ruby](Ruby)
+
 [WASM](WASM)
+
+## Tidewave Web: in-browser coding agent for Rails and Phoenix
+
+- https://tidewave.ai/blog/tidewave-web-phoenix-rails
+- https://news.ycombinator.com/item?id=44960316
 
 ## AtomVM
 

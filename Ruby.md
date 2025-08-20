@@ -1,3 +1,10 @@
+[Erlang](Erlang)
+
+## Tidewave Web: in-browser coding agent for Rails and Phoenix
+
+- https://tidewave.ai/blog/tidewave-web-phoenix-rails
+- https://news.ycombinator.com/item?id=44960316
+
 ## DHH RoR dev customizations to distros
 
 - Arch Linux

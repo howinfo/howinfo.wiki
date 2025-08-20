@@ -1,5 +1,15 @@
 [SVG](SVG)
 
+## Perfect Freehand – Draw perfect pressure-sensitive freehand lines
+
+- https://www.perfectfreehand.com
+- https://news.ycombinator.com/item?id=44955624
+
+## D2 (text to diagram tool) now supports ASCII renders
+
+- https://d2lang.com/blog/ascii/
+- https://news.ycombinator.com/item?id=44954524
+
 ## Show HN: MoebiusXBIN – ASCII and text-mode art editor with custom font support
 
 - https://blog.glyphdrawing.club/moebiusxbin-ascii-and-text-mode-art-editor-with-custom-font-support/

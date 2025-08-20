@@ -26,12 +26,14 @@
 ### OpenADP, needs volunteers to help prevent mass secret surveillance
 
 - https://openadp.org
+- https://archive.is/0rNO9
 - https://news.ycombinator.com/item?id=44372918
 
 ### Many Countries
 
 - Many countries that said no to ChatControl in 2024 are now undecided
   - https://digitalcourage.social/@echo_pbreyer/114946559233051667
+  - https://archive.is/g2t1N
   - https://news.ycombinator.com/item?id=44744715
 
 ### Countries
@@ -39,31 +41,38 @@
 - Africa
   - Internet shutdowns at record high in Africa as access 'weaponised'
     - https://www.theguardian.com/technology/2025/mar/09/internet-shutdowns-record-high-africa-2024-access-weaponised
+    - https://archive.is/HoMMS
     - https://news.ycombinator.com/item?id=43325628
 - West Asia and North Africa (WANA)
   - Samsung Embeds IronSource Spyware App on Phones Across WANA
     - https://smex.org/open-letter-to-samsung-end-forced-israeli-app-installations-in-the-wana-region/
+    - https://archive.is/eaSSj
     - https://news.ycombinator.com/item?id=44334167
 - Australia
   - 2025-08-09 Australians Just Lost Their Privacy Online
     - https://www.youtube.com/watch?v=706S6yrEjgk
   - Australia's Encryption-Busting Law
     - https://www.wired.com/story/australia-encryption-law-global-impact/
+    - https://archive.is/EbEz2
     - https://news.ycombinator.com/item?id=43461503
     - https://news.ycombinator.com/item?id=43458717
 - Canada
   - Canada's "Strong Borders Act" (Bill C-2) Contains Four Surveillance Provisions
     - https://easydns.com/blog/2025/06/05/canadas-strong-borders-act-bill-c-2-contains-four-surveillance-trojans/
+    - https://archive.is/Sxge1
     - https://news.ycombinator.com/item?id=44195056
 - Europe
   - Researchers confirm two journalists were hacked with Paragon spyware
     - https://techcrunch.com/2025/06/12/researchers-confirm-two-journalists-were-hacked-with-paragon-spyware/
+    - https://archive.is/Lp0YR
     - https://news.ycombinator.com/item?id=44259039
   - US-backed Israeli company's spyware used to target European journalists
     - https://apnews.com/article/spyware-italy-paragon-meloni-pegasus-f36dd32106f44398ee24001317ccf2bb
+    - https://archive.is/X7vlR
     - https://news.ycombinator.com/item?id=44259398
   - EU Commission refuses to disclose authors behind its mass surveillance proposal
     - https://old.reddit.com/r/europe/comments/1l2655n/the_eu_commission_refuses_to_disclose_the/
+    - https://archive.is/SKnZo
     - https://news.ycombinator.com/item?id=44168134
   - EU plans new mass surveillance law mandating data retention, built-in backdoors
     - https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14680-Impact-assessment-on-retention-of-data-by-service-providers-for-criminal-proceedings-_en
@@ -71,28 +80,37 @@
     - https://www.linkedin.com/posts/jjlaine_eu-yritt%C3%A4%C3%A4-ajaa-l%C3%A4pi-uutta-massavalvontahanketta-activity-7332969186245197824-78lY/
   - European Cloud Computing Platforms
     - https://european-alternatives.eu/category/cloud-computing-platforms
+    - https://archive.is/eVi0L
     - https://news.ycombinator.com/item?id=43318738
     - https://plausible.io/blog/european-alternatives-trends-privacy-tech
+    - https://archive.is/SjxMU
     - https://news.ycombinator.com/item?id=43458509
     - https://upcloud.com/blog/european-cloud-global-reach
+    - https://archive.is/Pq44S
     - https://news.ycombinator.com/item?id=43458717
   - Migrating from AWS to a European Cloud – How We Cut Costs by 62%
     - https://www.hopsworks.ai/post/migrating-from-aws-to-a-european-cloud-how-we-cut-costs-by-62
+    - https://archive.is/JKa0u
     - https://news.ycombinator.com/item?id=43361366
   - Europe hates encryption
     - https://www.youtube.com/watch?v=7DKTbOZNZJ8
 - France
   - Digital vassals? French Government exposes citizens data to US
     - https://brusselssignal.eu/2025/07/digital-vassals-french-government-exposes-citizens-data-to-us/
+    - https://archive.is/eK2NP
     - https://news.ycombinator.com/item?id=44624114
   - France rejects backdoor mandate
     - https://www.eff.org/deeplinks/2025/03/win-encryption-france-rejects-backdoor-mandate
+    - https://archive.is/5IrFW
     - https://news.ycombinator.com/item?id=43440513
   - France rejects controversial encryption backdoor provision
     - https://www.techradar.com/computing/cyber-security/france-rejects-controversial-encryption-backdoor-provision
+    - https://archive.is/a64nw
   - Frances Proposes Law Requiring Tech Companies to Provide Encrypted Data
     - https://www.cysecurity.news/2025/03/frances-proposes-law-requiring-tech.html
+    - https://archive.is/FwIQ3
     - https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B0907.html
+    - https://archive.is/S6JVj
     - https://www.youtube.com/watch?v=B3dGSr9txDU
 - Germany
   - 2025-08-20 A German company won a case in the German Supreme Court that reopens the idea that ad blockers may be breaking the law
@@ -101,56 +119,74 @@
     - https://lunduke.locals.com/post/7209421/a-german-company-won-a-case-in-the-german-supreme-court-that-reopens-the-idea-that-ad-blockers-may-b
   - Example of data collection by the German government
     - https://privacysniffs.com/data-retention-law/germany/
+    - https://archive.is/rmj1t
 - India
   - India: Income Tax Bill allows officials to forcibly access social media, email
     - https://www.thehindu.com/business/Economy/parliamentary-panel-retains-income-tax-bill-provisions-allowing-tax-officials-to-forcibly-access-social-media-private-email/article69837600.ece
+    - https://archive.is/Vp27Z
     - https://news.ycombinator.com/item?id=44636896
   - India's alarm over Chinese spying rocks the surveillance industry
     - https://www.reuters.com/world/china/indias-alarm-over-chinese-spying-rocks-surveillance-industry-2025-05-28/
+    - https://archive.is/N0Jc9
     - https://news.ycombinator.com/item?id=44161806
   - India wants backdoors into clouds, email, SaaS, for tax inspectors
     - https://www.theregister.com/2025/03/09/asia_tech_news_roundup/
+    - https://archive.is/I4EkA
     - https://news.ycombinator.com/item?id=43490888
 - Ireland
   - 2025-08-08 The Irish government plans to grant the Gardaí powers to monitor live conversations on private messaging apps like WhatsApp, Instagram, iMessage, gaming devices, car systems, and satellite networks to oversee all private communications.
     - https://www.youtube.com/watch?v=0fQy5qKPoNc
     - https://x.com/Pirat_Nation/status/1952882814376083959
+    - https://archive.is/W8tNW
     - https://x.com/Pirat_Nation/status/1953214248492105825
+    - https://archive.is/kJ5WL
     - https://districtmagazine.ie/news/the-gardai-are-getting-powers-to-monitor-whatsapp-chats/
+    - https://archive.is/kLwa5
 - Spain
   - Cloudflare CEO: Football piracy blocks will claim lives
     - https://torrentfreak.com/cloudflare-ceo-football-piracy-blocks-will-claim-lives-i-pray-no-one-dies-250526/
+    - https://archive.is/rI0XP
     - https://news.ycombinator.com/item?id=44098273
 - Switzerland
   - [ProtonMail](ProtonMail)
   - How Swiss direct democracy works
     - https://www.swissinfo.ch/eng/swiss-democracy/how-swiss-direct-democracy-works/89073820
+    - https://archive.is/IDvxt
     - https://news.ycombinator.com/item?id=44381157
   - Switzerland Drifts Toward a Surveillance State Due to New Controversial Laws
     - https://news.itsfoss.com/swiss-privacy-bill-controversy/
+    - https://archive.is/nQjvK
     - https://news.ycombinator.com/item?id=44184366
   - US restricts Switzerland’s access to AI chips
     - https://www.swissinfo.ch/eng/multinational-companies/us-restricts-switzerlands-access-to-ai-chips/88781270
+    - https://archive.is/j5dTT
     - https://en.wikipedia.org/wiki/Crypto_Wars
+    - https://archive.is/93V9O
   - Proton threatens to quit Switzerland over new surveillance law
     - https://www.techradar.com/vpn/vpn-privacy-security/we-would-be-less-confidential-than-google-proton-threatens-to-quit-switzerland-over-new-surveillance-law
+    - https://archive.is/tF10n
     - https://news.ycombinator.com/item?id=44014808
       - This law change died in the "Vernehmlassung" which is early in the process. It's dead with opposition from all sides of the political spectrum. It had no chance. https://www.inside-it.ch/vupf-revision-faellt-in-der-vernehmlassung-komplett-durch-20250507
   - Secure encryption and online anonymity are now at risk in Switzerland
     - https://www.techradar.com/vpn/vpn-privacy-security/secure-encryption-and-online-anonymity-are-now-at-risk-in-switzerland-heres-what-you-need-to-know
+    - https://archive.is/M0ZTw
     - https://news.ycombinator.com/item?id=43501973
 - UK
   - VPN use surges in UK as new online safety rules kick in
     - https://www.ft.com/content/356674b0-9f1d-4f95-b1d5-f27570379a9b
+    - https://archive.is/lEn2l
     - https://news.ycombinator.com/item?id=44706653
   - UK drops demand for backdoor into Apple encryption
     - https://www.theverge.com/news/761240/uk-apple-us-encryption-back-door-demands-dropped
+    - https://archive.is/86HbG
     - https://news.ycombinator.com/item?id=44950600
   - UK backing down on Apple encryption backdoor after pressure from US
     - https://arstechnica.com/tech-policy/2025/07/uk-backing-down-on-apple-encryption-backdoor-after-pressure-from-us/
+    - https://archive.is/NYUvG
     - https://news.ycombinator.com/item?id=44635745
   - British ICC chief prosecutor lost access to email and has bank accounts frozen after Trump sanctions on top court
     - https://www.lbc.co.uk/world-news/british-icc-chief-prosecutor-lost-email-bank-accounts-frozen-trump-sanctions/
+    - https://archive.is/PK1QRdf
     - https://news.ycombinator.com/item?id=44167069
   - Live facial recognition cameras may become 'commonplace' as police use soars
     - https://www.theguardian.com/technology/2025/may/24/police-live-facial-recognition-cameras-england-and-wales

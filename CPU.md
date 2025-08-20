@@ -107,6 +107,9 @@
 
 ## GPU
 
+- How to Think About GPUs
+  - https://jax-ml.github.io/scaling-book/gpus/
+  - https://news.ycombinator.com/item?id=44943666
 - A GPU Calculator That Helps Calculate What GPU to Use
   - https://calculator.inference.ai
   - https://news.ycombinator.com/item?id=44676961
