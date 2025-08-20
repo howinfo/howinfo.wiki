@@ -1,3 +1,27 @@
+[Archive](Archive)
+
+## Notion releases offline mode
+
+- https://www.notion.com/help/guides/working-offline-in-notion-everything-you-need-to-know
+- https://news.ycombinator.com/item?id=44954665
+
+## Notion and Google Drive Deleted My Work. Why I'm Moving Away From the Cloud
+
+- https://www.youtube.com/watch?v=5XiUcwqOx44
+
+So, every writer and researcher's nightmare happened to me... I found out a load of my work, both business and acad>
+
+## AI is deleting code
+
+- https://news.ycombinator.com/item?id=43298275
+- [AI](AI)
+
+## AI is deleting Home Directory
+
+- Claude AI Tried to Nuke My Home Directory
+  - https://old.reddit.com/r/ClaudeAI/comments/1jfidvb/claude_tried_to_nuke_my_home/
+  - https://news.ycombinator.com/item?id=43427236
+
 ## Europe on a Roll: Plans Open Source Alternative to Confluence and Jira
 
 - https://news.itsfoss.com/europe-open-source-alternative-confluence/
