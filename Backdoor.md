@@ -498,3 +498,8 @@
 
 - https://www.almanacnews.com/investigative-story/2025/07/30/hundreds-of-agencies-tap-athertons-surveillance-system-for-feds-town-fails-to-follow-own-rules/
 - https://news.ycombinator.com/item?id=44747091
+
+## Medical cannabis patient data exposed by unsecured database
+
+- https://archive.is/Mp0qt
+- https://news.ycombinator.com/item?id=44954702
