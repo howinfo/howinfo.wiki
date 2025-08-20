@@ -1,5 +1,10 @@
 [Erlang](Erlang)
 
+## Rails Charts Using ECharts from Apache
+
+- https://github.com/railsjazz/rails_charts
+- https://news.ycombinator.com/item?id=44938667
+
 ## Tidewave Web: in-browser coding agent for Rails and Phoenix
 
 - https://tidewave.ai/blog/tidewave-web-phoenix-rails
