@@ -13,6 +13,7 @@
 - Facial recognition vans to be rolled out across the UK
 - https://news.ycombinator.com/item?id=44886913
 - https://en.wikipedia.org/wiki/Orwellian
+- https://archive.is/c1KZ0
 
 ### OSA blocks
 
@@ -94,6 +95,10 @@
     - https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B0907.html
     - https://www.youtube.com/watch?v=B3dGSr9txDU
 - Germany
+  - 2025-08-20 A German company won a case in the German Supreme Court that reopens the idea that ad blockers may be breaking the law
+    - https://www.bleepingcomputer.com/news/legal/mozilla-warns-germany-could-soon-declare-ad-blockers-illegal/
+    - https://archive.is/3RSZv
+    - https://lunduke.locals.com/post/7209421/a-german-company-won-a-case-in-the-german-supreme-court-that-reopens-the-idea-that-ad-blockers-may-b
   - Example of data collection by the German government
     - https://privacysniffs.com/data-retention-law/germany/
 - India
