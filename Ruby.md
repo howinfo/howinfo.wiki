@@ -1,5 +1,10 @@
 [Erlang](Erlang)
 
+## How I Made Ruby Faster Than Ruby
+
+- https://noteflakes.com/articles/2025-08-18-how-to-make-ruby-faster
+- https://news.ycombinator.com/item?id=44939423
+
 ## Rails Charts Using ECharts from Apache
 
 - https://github.com/railsjazz/rails_charts
