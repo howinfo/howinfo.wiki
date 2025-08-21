@@ -1,3 +1,7 @@
+## NGI EU
+
+- https://ngi.eu
+
 ## Bootstrapping a side project into a profitable seven-figure business
 
 - https://projectionlab.com/blog/we-reached-1m-arr-with-zero-funding
