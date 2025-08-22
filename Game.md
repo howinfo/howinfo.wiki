@@ -1,3 +1,8 @@
+## Unity reintroduces the Runtime Fee through its Industry license
+
+- https://unity.com/products/unity-industry
+- https://news.ycombinator.com/item?id=44973269
+
 ## Censorship
 
 - Valve confirms credit card companies pressured it to delist certain adult games
