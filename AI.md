@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## DeepSeek-v3.1
+
+- https://api-docs.deepseek.com/news/news250821
+- https://news.ycombinator.com/item?id=44976764
+
 ## Ollama's new app
 
 - https://ollama.com/blog/new-app
