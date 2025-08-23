@@ -53,6 +53,12 @@ ls /*/*/tcl*
 ls /*/*/*/tcl*
 ```
 
+## Mac
+
+```
+brew install tcl-tk
+```
+
 ## Issues download with Git-Bug
 
 1. Install newest Go from https://go.dev/dl and install https://go.dev/doc/install
