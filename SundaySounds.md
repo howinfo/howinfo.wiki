@@ -2,9 +2,16 @@
 
 ## Coding Songs: Rhytmic, Peaceful, POP etc
 
+- [T2Linux](T2Linux)
 - [FOSS Songs](FOSS-Songs)
 - [Anastacia](Anastacia)
 - [Paige Siegwardt](Paige-Siegwardt)
+- Daughtry
+  - Separate Ways: https://www.youtube.com/watch?v=I9iXHAgjXhA
+- Within Temptation
+  - Supernova: https://www.youtube.com/watch?v=Z3nb_r18ug0
+- Royale Lynn
+  - GREED: https://www.youtube.com/watch?v=MQWG-etLkJk
 - BoA
   - Be the one: https://www.youtube.com/watch?v=m9zhifDm8S0
 - B.o.B
@@ -132,7 +139,9 @@
   - [Freestyler](Freestyler)
   - Something Going On: https://www.youtube.com/watch?v=MSqDIWI__Ew
 - Future Crew Demo: [Second Reality](Second-Reality)
-- The Rasmus - In the Shadows: https://www.youtube.com/watch?v=7gwO8-oqwFw
+- The Rasmus
+  - In the Shadows: https://www.youtube.com/watch?v=7gwO8-oqwFw
+  - 2025 Break These Chains: https://www.youtube.com/watch?v=dj_kypliLno
 
 ### In Finnish
 
