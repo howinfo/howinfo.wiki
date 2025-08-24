@@ -49,11 +49,11 @@ Android:
 
 macOS touch screen support:
 
-- I (xet7) have not yet find working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support.
+- I have not yet found working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support.
 
 ## Donate and contribute code to T2 Linux
 
-[xet7](https://github.com/xet7) is donating and contributing to T2, because xet7 needs newest T2 for all his CPUs like i386/amd64/armhf/armv7/arm64/680x0/ppc/risc-v/s390x . He recommends supporting T2 developer by subscribing to Twitch, buying album, contributing to code, etc.
+I'm is donating and contributing to T2, because I need newest T2 for all my CPUs like i386/amd64/armhf/armv7/arm64/680x0/ppc/risc-v/s390x . I recommend supporting T2 developer by subscribing to Twitch, buying album, contributing to code, etc.
 
 - https://www.twitch.tv/t2sde/videos Most daily content
 - https://www.youtube.com/@MoreReneRebe/videos
