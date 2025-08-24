@@ -38,15 +38,15 @@ Windows:
 Ubuntu:
 
 - Ubuntu dropped support for all existing [RISC-V](RISC-V) hardware:
-  - https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
-  - https://news.ycombinator.com/item?id=44431828
+- https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
+- https://news.ycombinator.com/item?id=44431828
 
 Android:
 
 -  Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation
-  - https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
-  - https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
-  - This Android has all source code: https://iode.tech
+- https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
+- https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
+- This Android has all source code: https://iode.tech
 - [Android](Android)
 
 macOS:
