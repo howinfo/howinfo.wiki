@@ -1,6 +1,7 @@
 ## T2 Linux
 
 - Distro website: https://t2sde.org
+- [xet7](https://github.com/xet7) is supporting and contributing to T2, because xet7 needs newest T2 for all his CPUs like i386/amd64/armhf/armv7/arm64/680x0/ppc/risc-v/s390x. Other distros, like Linus Torvalds group and Windows are just removing CPU support and/or drivers.
 - It is worth it to contribute to T2SDE distro, that has working Linux kernel for many CPUs, and it's possible to crosscompile from amd64 to many CPU architectures.
 - Distro and Linux kernel development at YouTube: https://www.youtube.com/@MoreReneRebe
 - Music Accounts of T2SDE maintainer:
