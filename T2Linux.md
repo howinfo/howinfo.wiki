@@ -22,24 +22,24 @@ Distro website: https://t2sde.org
 
 https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linux-is-the-only-distro-where-is-all-linux-drivers-f
 
-## Compared to other distros
+## Compared to others
 
 Linus Torvalds:
 
 - They are often removing drivers and architectures from Linux kernel
 - They often break many Linux kernel architectures by doing "cleanups" 
 
-Windows:
-
-- Windows is deleting drivers:
-  - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
-  - https://news.ycombinator.com/item?id=44330422
-
 Ubuntu:
 
 - Ubuntu dropped support for all existing [RISC-V](RISC-V) hardware:
 - https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
 - https://news.ycombinator.com/item?id=44431828
+
+Windows:
+
+- Windows is deleting drivers:
+  - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
+  - https://news.ycombinator.com/item?id=44330422
 
 Android:
 
