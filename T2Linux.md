@@ -2,7 +2,7 @@
 
 Distro website: https://t2sde.org
 
-2025-08-24 Done and In Progress:
+2025-08-24 Progress:
 
 - [X] All Linux CPU architectures and drivers. it's possible to crosscompile from amd64 to many CPU architectures. Maintainer at Germany has restored all drivers that Linus Torvalds group has deleted, so there are working drivers for retro mac wifi, Itanium CPU, etc.
 - [X] Large amount of most up-to-date software available: XFCE desktop, Wayland, many programming languages, etc
