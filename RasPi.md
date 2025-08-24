@@ -1,3 +1,8 @@
+## TrueNAS on Arm is finally a thing
+
+- https://www.jeffgeerling.com/blog/2025/truenas-on-arm-finally-thing
+- https://news.ycombinator.com/item?id=44989215
+
 ## This tiny board could save your Pi!
 
 - https://www.youtube.com/watch?v=DFbX6ANCaYA
