@@ -1,4 +1,10 @@
-### 2025-08-12 YouTube Now BANNING VPNs to Protect Kids
+## 2025-08-24 YouTube used AI to edit videos without telling users
+
+- https://www.bbc.com/future/article/20250822-youtube-is-using-ai-to-edit-videos-without-permission
+- https://archive.is/mz5UA
+- https://news.ycombinator.com/item?id=45003073
+
+## 2025-08-12 YouTube Now BANNING VPNs to Protect Kids
 
 - https://www.youtube.com/watch?v=AHCsxdYLkzY
 - [Backdoor](Backdoor)
