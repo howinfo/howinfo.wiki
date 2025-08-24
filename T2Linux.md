@@ -53,7 +53,7 @@ Android:
 - This Android has all source code: https://iode.tech
 - [Android](Android)
 
-## Donate and contribute code to T2 Linux
+## Donate and contribute code to T2
 
 I'm is donating and contributing to T2, because I need newest T2 for all my CPUs like i386/amd64/armhf/armv7/arm64/680x0/ppc/risc-v/s390x . I recommend supporting T2 developer by subscribing to Twitch, buying album, contributing to code, etc.
 
