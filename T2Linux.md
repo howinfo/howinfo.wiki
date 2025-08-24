@@ -1,6 +1,10 @@
-T2 Linux Distro website: https://t2sde.org
+## T2 Linux Distro website
 
-2025-08-24 Progress:
+- https://t2sde.org
+
+## T2 Progress
+
+2025-08-24:
 
 - [X] All Linux CPU architectures and drivers
 - [X] Crosscompiling from amd64 to many CPU architectures.
