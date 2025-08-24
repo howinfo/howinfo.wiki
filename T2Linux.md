@@ -61,7 +61,7 @@ I'm is donating and contributing to T2, because I need newest T2 for all my CPUs
 
 - https://www.twitch.tv/t2sde/videos Most daily content
 - https://www.youtube.com/@MoreReneRebe/videos
-- https://www.patreon.com/renerebe
+- https://www.patreon.com/renerebe . After you have donated at Patreon, you can see T2 Discord channel join link at https://www.patreon.com/posts/99798534
 
 ## T2 Music album
 
