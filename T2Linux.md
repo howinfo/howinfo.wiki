@@ -1,6 +1,4 @@
-## T2 Linux
-
-Distro website: https://t2sde.org
+T2 Linux Distro website: https://t2sde.org
 
 2025-08-24 Progress:
 
