@@ -24,10 +24,10 @@ https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linu
 
 ## Compared to other distros
 
-Linus Torvalds kernel:
+Linus Torvalds:
 
-- They are often removing drivers and architectures
-- They often break many architectures of Linux by doing "cleanups" 
+- They are often removing drivers and architectures from Linux kernel
+- They often break many Linux kernel architectures by doing "cleanups" 
 
 Windows:
 
@@ -44,9 +44,9 @@ Ubuntu:
 Android:
 
 -  Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation
-- https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
-- https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
-- This Android has all source code: https://iode.tech
+  - https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
+  - https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
+  - This Android has all source code: https://iode.tech
 - [Android](Android)
 
 macOS:
