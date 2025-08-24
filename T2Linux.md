@@ -41,6 +41,10 @@ Windows:
   - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
   - https://news.ycombinator.com/item?id=44330422
 
+macOS:
+
+- I have not yet found working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support.
+
 Android:
 
 -  Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation
@@ -48,10 +52,6 @@ Android:
 - https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
 - This Android has all source code: https://iode.tech
 - [Android](Android)
-
-macOS:
-
-- I have not yet found working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support.
 
 ## Donate and contribute code to T2 Linux
 
