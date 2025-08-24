@@ -1,9 +1,66 @@
 ## T2 Linux
 
-- Distro website: https://t2sde.org
-- [xet7](https://github.com/xet7) is supporting and contributing to T2, because xet7 needs newest T2 for all his CPUs like i386/amd64/armhf/armv7/arm64/680x0/ppc/risc-v/s390x. Other distros, like Linus Torvalds group and Windows are just removing CPU support and/or drivers.
+Distro website: https://t2sde.org
+
+2025-08-24 Done and In Progress:
+
+- [X] All Linux CPU architectures and drivers. it's possible to crosscompile from amd64 to many CPU architectures. Maintainer at Germany has restored all drivers that Linus Torvalds group has deleted, so there are working drivers for retro mac wifi, Itanium CPU, etc.
+- [X] Large amount of most up-to-date software available: XFCE desktop, Wayland, many programming languages, etc
+- [X] .iso images for installing to many CPU architectures
+- [X] Text-based installer like BSD, adds root user account
+- [X] Possible to build from source from x86_64 with Cross-Compiling to all CPU platforms musl or glibc .iso images
+- [X] Possible to build additional software from source, like Gentoo
+- [X] HTML and PDF docs https://t2sde.org/documentation/
+- [ ] A way to update, like apt-get update binary package
+- [ ] GUI installer
+- [ ] User friendly default settings, like mainstream distros
+- [ ] Maybe: Microkernel
+- [ ] Maybe: Mobile T2 Linux, maybe collaboration with postmarketOS
+
+https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linux-is-the-only-distro-where-is-all-linux-drivers-f
+
+
+-  Other distros, like Linus Torvalds group and Windows are just removing CPU support and/or drivers.
 - It is worth it to contribute to T2SDE distro, that has working Linux kernel for many CPUs, and it's possible to crosscompile from amd64 to many CPU architectures.
 - Distro and Linux kernel development at YouTube: https://www.youtube.com/@MoreReneRebe
+If possible, donations recommended, because maintainer of T2 SDE Linux is fixing Linux to work at many CPU architectures. Original maintainers of Linux often break many architectures of Linux by doing "cleanups" and removing architectures and working drivers like PPC network drivers. Only T2SDE has crosscompiling Linux to this many CPU architectures. Also, often some architectures are also removed from Qemu, so it's not possible to use Qemu to compile, and some CPU architectures are very slow, so crosscompile with additional patches from T2SDE is only way to get working Linux distro for this many CPUs.
+
+
+T2 developer has also talked that he may start developing microkernel with those existing Linux drivers. This is the most important project to support, because both Linus Torvalds Linus kernel and Windows are deleting drivers:
+
+- https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
+- https://news.ycombinator.com/item?id=44330422
+
+Ubuntu dropped support for all existing [RISC-V](RISC-V) hardware:
+
+- https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
+- https://news.ycombinator.com/item?id=44431828
+
+Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation:
+
+- https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
+- https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
+- This Android has all source code: https://iode.tech
+- [Android](Android)
+
+## Donate and contribute code to T2 Linux
+
+[xet7](https://github.com/xet7) is donating and contributing to T2, because xet7 needs newest T2 for all his CPUs like i386/amd64/armhf/armv7/arm64/680x0/ppc/risc-v/s390x . He recommends supporting T2 developer by subscribing to Twitch, buying album, contributing to code, etc.
+
+- https://www.twitch.tv/t2sde/videos Most daily content
+- https://www.youtube.com/@MoreReneRebe/videos
+- https://www.patreon.com/renerebe
+
+#### T2 Music album
+
+This paid T2 Music album is much higher quality of music lyrics, sound etc than free music at Suno.com . Preview of that album music is here:
+
+- https://reticulatingsplin.es
+
+I did buy that album from Bandcamp, where I downloaded album in very many audio formats. Currently I'm listening FLAC high quality version at VLC playlist while coding at Kubuntu. This is very cool very high quality music !
+
+#### T2 Music at Suno.com
+
 - Music Accounts of T2SDE maintainer:
   - https://suno.com/@enchantingsamplingartists895
   - https://suno.com/@hardheadedsongs112
@@ -50,65 +107,9 @@
     - https://suno.com/song/82d7e864-d6b0-42e2-a869-ec09e6176c1d
   - A world reborn
     - https://suno.com/song/f81a1e8d-115f-4afa-801c-9e24f14ec0ea
-- Songs: https://github.com/rxrbln/t2sde/issues/180 . If possible, donations recommended, because maintainer of T2 SDE Linux is fixing Linux to work at many CPU architectures. Original maintainers of Linux often break many architectures of Linux by doing "cleanups" and removing architectures and working drivers like PPC network drivers. Only T2SDE has crosscompiling Linux to this many CPU architectures. Also, often some architectures are also removed from Qemu, so it's not possible to use Qemu to compile, and some CPU architectures are very slow, so crosscompile with additional patches from T2SDE is only way to get working Linux distro for this many CPUs.
-- If would like to download, use OBS Studio to record part of screen and computer audio, showing lyrics
+- Songs: https://github.com/rxrbln/t2sde/issues/180
 - Or if you have paid for Lunduke Locals, use Firefox AddOn Video DownloadHelper to download video with lyrics from https://lunduke.locals.com/post/6091197/sundaysounds-t2-sde-linux-v20-https-github-com-rxrbln-t2sde-issues-180 . Downloading does not yet work if using FireJail sandboxing like at https://github.com/howinfo/howinfo/wiki/Firefox , so downloading works only without FireJail sandbox, I try sometime to figure out correct FireJail settings for Video DownloadHelper.
 
-## About T2 Linux and music
+## Touch Screen
 
-- https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linux-is-the-only-distro-where-is-all-linux-drivers-f
-
-#### T2 Linux progress
-
-https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linux-is-the-only-distro-where-is-all-linux-drivers-f
-
-2025-08-11 Done and In Progress:
-
-- [X] All Linux CPU architectures and drivers
-- [X] Large amount of most up-to-date software available: XFCE desktop, Wayland, many programming languages, etc
-- [X] .iso images for installing to many CPU architectures
-- [X] Text-based installer like BSD, adds root user account
-- [X] Possible to build from source from x86_64 with Cross-Compiling to all CPU platforms musl or glibc .iso images
-- [X] Possible to build additional software from source, like Gentoo
-- [X] HTML and PDF docs https://t2sde.org/documentation/
-- [ ] A way to update, like apt-get update binary package
-- [ ] GUI installer
-- [ ] User friendly default settings, like mainstream distros
-
-[T2 Linux](https://t2sde.org) is the only distro where is all Linux drivers for all CPU architectures. Maintainer at Germany has restored all drivers that Linus Torvalds dev group has deleted, so there are working drivers for retro mac wifi, Itanium CPU, etc. 
-
-I have paid subscription to his YouTube and Twitch. Most daily content is at Twitch.
-
-- https://www.youtube.com/@MoreReneRebe/videos
-- https://www.twitch.tv/t2sde/videos
-- https://www.patreon.com/renerebe
-
-#### T2 Music album
-
-Previously I linked to some music T2 maintainer made with Sono AI, here: https://github.com/howinfo/howinfo/wiki/FOSS-Songs
-How there music sounds has maybe changed, some sound different.
-
-But there is something a lot better. He has made album, where the music quality of music lyrics, etc is very very high. Preview of that album music is here:
-
-- https://reticulatingsplin.es
-
-I did buy that album from Bandcamp, where I downloaded album in very many audio formats. Currently I'm listening FLAC high quality version at VLC playlist while coding at Kubuntu. This is very cool very high quality music!
-
-I recommend supporting T2 developer by subscribing to Twitch, buying album, contributing to code, etc. T2 developer has also talked that he may start developing microkernel with those existing Linux drivers. This is the most important project to support, because both Linus Torvalds Linus kernel and Windows are deleting drivers:
-
-- https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
-- https://news.ycombinator.com/item?id=44330422
-
-I have not yet find working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support, so [T2 Linux](https://t2sde.org) is very important to support. [T2 Linux](https://t2sde.org) has working wifi for retro Mac, support for Itanium CPUs, SPARC, Big Endian, etc, that he has tested and fixed. Linux Torvalds Linux often breaks many CPU platforms with some random refactoring changes.
-
-Ubuntu dropped support for all existing [RISC-V](RISC-V) hardware:
-
-- https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
-- https://news.ycombinator.com/item?id=44431828
-
-Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation:
-
-- https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
-- https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
-- This Android has all source code: https://iode.tech
-- [Android](Android)
+I (xet7) have not yet find working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support.
