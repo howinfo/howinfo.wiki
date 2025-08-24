@@ -6,7 +6,7 @@ Distro website: https://t2sde.org
 
 - [X] All Linux CPU architectures and drivers
 - [X] Crosscompiling from amd64 to many CPU architectures.
-- [X] Maintainer at Germany has restored all drivers that Linus Torvalds group has deleted, so there are working drivers for PPC Mac WiFi, Itanium CPU, etc
+- [X] Maintainer at Germany has restored all drivers that Linus Torvalds kernel has deleted, so there are working drivers for PPC Mac WiFi, Itanium CPU, etc
 - [X] Large amount of most up-to-date software available: XFCE desktop, Wayland, many programming languages, etc. T2 packages at Repology: https://repology.org/repository/t2
 - [X] .iso images for installing to many CPU architectures
 - [X] Possible to build from source from x86_64 with Cross-Compiling to all CPU platforms musl or glibc .iso images
@@ -24,7 +24,7 @@ https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linu
 
 ## Compared to other distros
 
-Linus Torvalds group:
+Linus Torvalds kernel:
 
 - They are often removing drivers and architectures
 - They often break many architectures of Linux by doing "cleanups" 
