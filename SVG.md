@@ -2,6 +2,11 @@
 
 [Doom](Doom)
 
+## An interactive guide to SVG paths
+
+- https://www.joshwcomeau.com/svg/interactive-guide-to-paths/
+- https://news.ycombinator.com/item?id=44941605
+
 ## SVGs that feel like GIFs
 
 - https://koaning.io/posts/svg-gifs/
