@@ -29,15 +29,17 @@ Linus Torvalds kernel:
 - They are often removing drivers and architectures
 - They often break many architectures of Linux by doing "cleanups" 
 
-Windows is deleting drivers:
+Windows:
 
-- https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
-- https://news.ycombinator.com/item?id=44330422
+- Windows is deleting drivers:
+  - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
+  - https://news.ycombinator.com/item?id=44330422
 
-Ubuntu dropped support for all existing [RISC-V](RISC-V) hardware:
+Ubuntu:
 
-- https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
-- https://news.ycombinator.com/item?id=44431828
+- Ubuntu dropped support for all existing [RISC-V](RISC-V) hardware:
+  - https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
+  - https://news.ycombinator.com/item?id=44431828
 
 Android:
 
@@ -47,7 +49,7 @@ Android:
 - This Android has all source code: https://iode.tech
 - [Android](Android)
 
-macOS touch screen support:
+macOS:
 
 - I have not yet found working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support.
 
