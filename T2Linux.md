@@ -51,7 +51,7 @@ macOS touch screen support:
 
 - I (xet7) have not yet find working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support.
 
-### Donate and contribute code to T2 Linux
+## Donate and contribute code to T2 Linux
 
 [xet7](https://github.com/xet7) is donating and contributing to T2, because xet7 needs newest T2 for all his CPUs like i386/amd64/armhf/armv7/arm64/680x0/ppc/risc-v/s390x . He recommends supporting T2 developer by subscribing to Twitch, buying album, contributing to code, etc.
 
@@ -59,7 +59,7 @@ macOS touch screen support:
 - https://www.youtube.com/@MoreReneRebe/videos
 - https://www.patreon.com/renerebe
 
-### T2 Music album
+## T2 Music album
 
 This paid T2 Music album is much higher quality of music lyrics, sound etc than free music at Suno.com . Preview of that album music is here:
 
@@ -67,7 +67,7 @@ This paid T2 Music album is much higher quality of music lyrics, sound etc than 
 
 I did buy that album from Bandcamp, where I downloaded album in very many audio formats. Currently I'm listening FLAC high quality version at VLC playlist while coding at Kubuntu. This is very cool very high quality music !
 
-#### T2 Music at Suno.com
+## T2 Music at Suno.com
 
 Music Accounts of T2SDE maintainer:
 
