@@ -4,14 +4,15 @@ Distro website: https://t2sde.org
 
 2025-08-24 Progress:
 
-- [X] All Linux CPU architectures and drivers. it's possible to crosscompile from amd64 to many CPU architectures. Maintainer at Germany has restored all drivers that Linus Torvalds group has deleted, so there are working drivers for retro mac wifi, Itanium CPU, etc.
+- [X] All Linux CPU architectures and drivers
+- [X] Crosscompiling from amd64 to many CPU architectures.
+- [X] Maintainer at Germany has restored all drivers that Linus Torvalds group has deleted, so there are working drivers for retro mac wifi, Itanium CPU, etc
 - [X] Large amount of most up-to-date software available: XFCE desktop, Wayland, many programming languages, etc
 - [X] .iso images for installing to many CPU architectures
-- [X] Text-based installer like BSD, adds root user account
 - [X] Possible to build from source from x86_64 with Cross-Compiling to all CPU platforms musl or glibc .iso images
-- [X] Possible to build additional software from source, like Gentoo
+- [X] svn repo ./t2 command for installing software, compiling, etc
 - [X] HTML and PDF docs https://t2sde.org/documentation/
-- [ ] A way to update, like apt-get update binary package
+- [X] TUI installer like BSD, adds root user account
 - [ ] GUI installer
 - [ ] User friendly default settings, like mainstream distros
 - [ ] Maybe: Microkernel
@@ -21,12 +22,17 @@ https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linu
 
 
 -  Other distros, like Linus Torvalds group and Windows are just removing CPU support and/or drivers.
-- It is worth it to contribute to T2SDE distro, that has working Linux kernel for many CPUs, and it's possible to crosscompile from amd64 to many CPU architectures.
 - Distro and Linux kernel development at YouTube: https://www.youtube.com/@MoreReneRebe
 If possible, donations recommended, because maintainer of T2 SDE Linux is fixing Linux to work at many CPU architectures. Original maintainers of Linux often break many architectures of Linux by doing "cleanups" and removing architectures and working drivers like PPC network drivers. Only T2SDE has crosscompiling Linux to this many CPU architectures. Also, often some architectures are also removed from Qemu, so it's not possible to use Qemu to compile, and some CPU architectures are very slow, so crosscompile with additional patches from T2SDE is only way to get working Linux distro for this many CPUs.
 
+#### Other distros
 
-T2 developer has also talked that he may start developing microkernel with those existing Linux drivers. This is the most important project to support, because both Linus Torvalds Linus kernel and Windows are deleting drivers:
+Linus Torvalds group:
+
+- They are often removing drivers and architectures
+- They often break many architectures of Linux by doing "cleanups" 
+
+Windows is deleting drivers:
 
 - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
 - https://news.ycombinator.com/item?id=44330422
@@ -36,14 +42,15 @@ Ubuntu dropped support for all existing [RISC-V](RISC-V) hardware:
 - https://www.omgubuntu.co.uk/2025/06/ubuntu-riscv-rva23-support
 - https://news.ycombinator.com/item?id=44431828
 
-Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation:
+Android:
 
+-  Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation
 - https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
 - https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
 - This Android has all source code: https://iode.tech
 - [Android](Android)
 
-## Donate and contribute code to T2 Linux
+#### Donate and contribute code to T2 Linux
 
 [xet7](https://github.com/xet7) is donating and contributing to T2, because xet7 needs newest T2 for all his CPUs like i386/amd64/armhf/armv7/arm64/680x0/ppc/risc-v/s390x . He recommends supporting T2 developer by subscribing to Twitch, buying album, contributing to code, etc.
 
