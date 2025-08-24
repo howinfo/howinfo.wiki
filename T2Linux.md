@@ -22,7 +22,7 @@ Distro website: https://t2sde.org
 
 https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linux-is-the-only-distro-where-is-all-linux-drivers-f
 
-### Compared to other distros
+## Compared to other distros
 
 Linus Torvalds group:
 
