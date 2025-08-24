@@ -12,7 +12,7 @@
 - [X] Large amount of most up-to-date software available: XFCE desktop, Wayland, many programming languages, etc. T2 packages at Repology: https://repology.org/repository/t2
 - [X] .iso images for installing to many CPU architectures
 - [X] Possible to build from source from x86_64 with Cross-Compiling to all CPU platforms musl or glibc .iso images
-- [X] svn repo ./t2 command for installing software, compiling, etc
+- [X] svn repo `./t2` command for installing software, compiling, etc
   - [X] Compiling In English: https://xanthe.cc/?lang=en&a=18
   - [X] Compiling In Finnish: https://xanthe.cc/?lang=fi&a=18
 - [X] HTML and PDF docs https://t2sde.org/documentation/
