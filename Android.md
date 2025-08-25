@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Google to make sideloading Android apps safer by verifying developer identity
+
+- https://www.androidauthority.com/android-developer-verification-requirements-3590911/
+- https://news.ycombinator.com/item?id=45016036
+
 ## F-Droid build servers can't build modern Android apps due to outdated CPUs
 
 - https://news.ycombinator.com/item?id=44884709
