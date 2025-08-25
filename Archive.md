@@ -1,5 +1,10 @@
 [Climate](Climate)
 
+## My ZIP isn't your ZIP: Identifying and exploiting semantic gaps between parsers
+
+- https://www.usenix.org/conference/usenixsecurity25/presentation/you
+- https://news.ycombinator.com/item?id=44970583
+
 ## Archive webpages
 
 - https://archive.is
