@@ -1,3 +1,8 @@
+## Standard Thermal: Energy Storage 500x Cheaper Than Batteries
+
+- https://austinvernon.site/blog/standardthermal.html
+- https://news.ycombinator.com/item?id=45012942
+
 ## CO2 Battery
 
 - https://energydome.com/co2-battery/
