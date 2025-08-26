@@ -4,6 +4,16 @@
 sudo strings /sys/firmware/acpi/tables/MSDM
 ```
 
+## Microsoft Confirms August 2025 Update Causes Severe Lag in Windows 11 24H2, and Windows 10
+
+- https://cybersecuritynews.com/windows-update-causes-lag/
+- https://lunduke.locals.com/post/7223523/poll-year-of-linux-vs-big-os-neo-feudal-rule-what-kind-of-future-disclosure
+
+## Microsoft Confirms Disappearing SSDs on Windows 11. Here's How to Avoid It
+
+- https://www.pcworld.com/article/2885419/microsoft-confirms-missing-ssds-on-windows-11-heres-how-to-avoid-it.html
+- https://lunduke.locals.com/post/7223523/poll-year-of-linux-vs-big-os-neo-feudal-rule-what-kind-of-future-disclosure
+
 ## New Windows 11 build adds self-healing `quick machine recovery` feature
 
 - https://arstechnica.com/gadgets/2025/07/new-windows-11-build-adds-self-healing-quick-machine-recovery-feature/
