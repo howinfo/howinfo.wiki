@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Google to require developer verification to install and sideload Android apps
+
+- https://9to5google.com/2025/08/25/android-apps-developer-verification/
+- https://news.ycombinator.com/item?id=45017028
+
 ## Google to make sideloading Android apps safer by verifying developer identity
 
 - https://www.androidauthority.com/android-developer-verification-requirements-3590911/
