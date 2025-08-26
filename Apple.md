@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Why Developers Are Struggling on Apple's Increasingly Hostile Platforms
+
+- https://www.magiclasso.co/insights/apple-development/
+- https://news.ycombinator.com/item?id=45008322
+
 ## 2025-08-12 Apple Notes has a serious problem: text disappearing
 
 - https://www.youtube.com/watch?v=XJ0wVByXFGQ
