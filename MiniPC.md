@@ -1,3 +1,14 @@
+## I Bought an N100 Mini PC, Then Another
+
+- https://blog.alexellis.io/n100-mini-computer/
+- https://news.ycombinator.com/item?id=45024271
+- Note: Passive cooling is too hot and dangerous
+
+## The MiniPC Revolution
+
+- https://jadarma.github.io/blog/posts/2025/08/the-minipc-revolution/
+- https://news.ycombinator.com/item?id=45015814
+
 ## DHH about MiniPC
 
 https://www.linkedin.com/feed/update/urn:li:activity:7353848445364809728/
@@ -25,10 +36,3 @@ Whichever machine fits your budget, it's frankly incredible that we have this ki
 So it's no wonder that Beelink has been selling these units like hotcakes since I started talking about them on X as the ideal, cheap Omarchy desktop computers. It's such a symbiotic relationship. There are a ton of programmers who have become Linux curious, and Beelink offers a no-brainer option to give that a try at a bargain.
 
 I just love when that happens. The perfect intersection of hardware, software, and timing. That's what we got here. It's a Beelink, baby!
-
-----
-
-## The MiniPC Revolution
-
-- https://jadarma.github.io/blog/posts/2025/08/the-minipc-revolution/
-- https://news.ycombinator.com/item?id=45015814
