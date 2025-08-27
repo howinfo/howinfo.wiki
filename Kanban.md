@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Malleable Software
+
+- https://www.mdubakov.me/malleable-software-will-eat-the-saas-world/
+- https://news.ycombinator.com/item?id=45036754
+
 ## Notion releases offline mode
 
 - https://www.notion.com/help/guides/working-offline-in-notion-everything-you-need-to-know
