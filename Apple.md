@@ -8,6 +8,12 @@
 
 [Rust](Rust)
 
+## Apple Blocks iTorrent App from EU Alternative App Marketplace
+
+- https://www.macrumors.com/2025/08/27/apple-blocks-itorrent-app-eu/
+- https://archive.is/SIo7d
+- https://news.ycombinator.com/item?id=45043211
+
 ## Why Developers Are Struggling on Apple's Increasingly Hostile Platforms
 
 - https://www.magiclasso.co/insights/apple-development/
