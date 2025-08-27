@@ -1,17 +1,24 @@
+## 2025-08-26 Microsoft Confirms Windows 11 update KB5063878 bricking SSD disks. Uninstall KB5063878 now.
+
+- https://www.pcworld.com/article/2885419/microsoft-confirms-missing-ssds-on-windows-11-heres-how-to-avoid-it.html
+- https://archive.is/Q1vAY
+- https://lunduke.locals.com/post/7223523/poll-year-of-linux-vs-big-os-neo-feudal-rule-what-kind-of-future-disclosure
+
 ## Windows key with Linux CLI
 
 ```
 sudo strings /sys/firmware/acpi/tables/MSDM
 ```
 
+## 2025-08-27 Word documents will be saved to the cloud automatically on Windows going forward
+
+- https://www.ghacks.net/2025/08/27/your-word-documents-will-be-saved-to-the-cloud-automatically-on-windows-going-forward/
+- https://archive.is/ZoPt0
+- https://news.ycombinator.com/item?id=45037621
+
 ## Microsoft Confirms August 2025 Update Causes Severe Lag in Windows 11 24H2, and Windows 10
 
 - https://cybersecuritynews.com/windows-update-causes-lag/
-- https://lunduke.locals.com/post/7223523/poll-year-of-linux-vs-big-os-neo-feudal-rule-what-kind-of-future-disclosure
-
-## Microsoft Confirms Windows 11 update KB5063878 bricking SSD disks. Uninstall KB5063878 now.
-
-- https://www.pcworld.com/article/2885419/microsoft-confirms-missing-ssds-on-windows-11-heres-how-to-avoid-it.html
 - https://lunduke.locals.com/post/7223523/poll-year-of-linux-vs-big-os-neo-feudal-rule-what-kind-of-future-disclosure
 
 ## New Windows 11 build adds self-healing `quick machine recovery` feature
