@@ -9,7 +9,7 @@ sudo strings /sys/firmware/acpi/tables/MSDM
 - https://cybersecuritynews.com/windows-update-causes-lag/
 - https://lunduke.locals.com/post/7223523/poll-year-of-linux-vs-big-os-neo-feudal-rule-what-kind-of-future-disclosure
 
-## Microsoft Confirms Windows 11 update KB5063878 bricking SSD disks. Uninstall that update.
+## Microsoft Confirms Windows 11 update KB5063878 bricking SSD disks. Uninstall KB5063878 now.
 
 - https://www.pcworld.com/article/2885419/microsoft-confirms-missing-ssds-on-windows-11-heres-how-to-avoid-it.html
 - https://lunduke.locals.com/post/7223523/poll-year-of-linux-vs-big-os-neo-feudal-rule-what-kind-of-future-disclosure
