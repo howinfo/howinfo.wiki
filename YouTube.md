@@ -1,3 +1,32 @@
+## 2025-08-27 Google Fixed YouTube, now it works!
+
+Previously, downloading videos from YouTube with
+yt-dlp required CLI option cookies from browser
+brave or chrome, to prove that I'm not a robot.
+
+Now, that cookies option is not needed anymore.
+Videos are viewable with brave, and downloadable with yt-dlp,
+without logging in to my paid Google Workplace account.
+When logged in to my paid Google Workplace account,
+using my paid YouTube Premium, YouTube videos show error:
+"Video unavailable. Content unavailable."
+When I tried to post about it to YouTube Community,
+I got error "Failed to post. Content violates Community Policy."
+So, when I'm logged in to my paid Google Workplace account,
+I just open YouTube videos at new incognito window to view them.
+
+Huge thanks to Google for fixing YouTube !
+
+## 2025-08-26 Firefox AddOn "Video DownloadHelper" now requires a license to remove QR code from videos
+
+This is for funding development of this Firefox AddOn.
+
+But payment of 20.50 euro for lifetime license at page
+https://www.downloadhelper.net/convert
+with Stripe failed after clicking Pay button. Yes, I tried.
+
+GitHub page at https://github.com/aclap-dev/video-downloadhelper
+
 ## 2025-08-24 YouTube used AI to edit videos without telling users
 
 - https://www.bbc.com/future/article/20250822-youtube-is-using-ai-to-edit-videos-without-permission
