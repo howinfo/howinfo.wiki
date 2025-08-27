@@ -1,3 +1,9 @@
+## Switch 2 game development is strange
+
+- https://www.polygon.com/switch-2-development-kits-nintendo/
+- https://archive.is/di4Lk
+- https://news.ycombinator.com/item?id=45044707
+
 ## Librebox: An open source, Roblox-compatible game engine
 
 - https://github.com/librebox-devs/librebox-demo
