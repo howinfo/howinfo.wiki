@@ -1,21 +1,8 @@
-## 2025-08-27 Google Fixed YouTube, now it works!
+## 2025-08-28 YouTube not working at Finland
 
-Previously, downloading videos from YouTube with
-yt-dlp required CLI option cookies from browser
-brave or chrome, to prove that I'm not a robot.
+If not logged in, there is message for every user: "Login and make sure, that you are not a bot".
 
-Now, that cookies option is not needed anymore.
-Videos are viewable with brave, and downloadable with yt-dlp,
-without logging in to my paid Google Workplace account.
-When logged in to my paid Google Workplace account,
-using my paid YouTube Premium, YouTube videos show error:
-"Video unavailable. Content unavailable."
-When I tried to post about it to YouTube Community,
-I got error "Failed to post. Content violates Community Policy."
-So, when I'm logged in to my paid Google Workplace account,
-I just open YouTube videos at new incognito window to view them.
-
-Huge thanks to Google for fixing YouTube !
+If logged in, there is message for paid YouTube Premium users: "Video unavailable. Content unavailable."
 
 ## 2025-08-26 Firefox AddOn "Video DownloadHelper" now requires a license
 
