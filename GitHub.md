@@ -1,3 +1,8 @@
+## 2025-08-28 The GitHub website is slow on Safari
+
+- https://github.com/orgs/community/discussions/170758
+- https://news.ycombinator.com/item?id=45037365
+
 ## How to Scan Force Pushed Commits for Secrets
 
 - https://trufflesecurity.com/blog/how-to-scan-force-pushed-commits-for-secrets
