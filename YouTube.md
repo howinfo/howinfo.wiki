@@ -17,8 +17,9 @@ I just open YouTube videos at new incognito window to view them.
 
 Huge thanks to Google for fixing YouTube !
 
-## 2025-08-26 Firefox AddOn "Video DownloadHelper" now requires a license to remove QR code from videos
+## 2025-08-26 Firefox AddOn "Video DownloadHelper" now requires a license
 
+to remove QR code from videos downloaded with "Video DownloadHelper".
 This is for funding development of this Firefox AddOn.
 
 But payment of 20.50 euro for lifetime license at page
