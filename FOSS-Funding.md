@@ -1,3 +1,8 @@
+## Fossjobs: A job board for Free and Open Source jobs
+
+- https://www.fossjobs.net
+- https://news.ycombinator.com/item?id=45050538
+
 ## NGI EU
 
 - https://ngi.eu
