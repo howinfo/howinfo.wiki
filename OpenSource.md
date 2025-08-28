@@ -1,3 +1,8 @@
+## Open Source is one person
+
+- https://opensourcesecurity.io/2025/08-oss-one-person/
+- https://news.ycombinator.com/item?id=45047460
+
 ## Measuring the Impact of AI on Experienced Open-Source Developer Productivity
 
 - https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
