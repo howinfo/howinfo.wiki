@@ -1,3 +1,7 @@
+- Meta might be secretly scanning your phone's camera roll
+  - https://www.zdnet.com/article/meta-might-be-secretly-scanning-your-phones-camera-roll-how-to-check-and-turn-it-off/
+  - https://archive.is/i8ZQu
+  - https://news.ycombinator.com/item?id=45062910
 - Meta violated privacy law, jury says in menstrual data fight
   - https://www.courthousenews.com/meta-violated-privacy-law-jury-says-in-menstrual-data-fight/
   - https://news.ycombinator.com/item?id=44763949
