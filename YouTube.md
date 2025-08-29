@@ -2,15 +2,17 @@
 
 **2025-08-28**
 
-If logged in, there is message for paid YouTube Premium users for every video: "Video unavailable. Content unavailable."
+If logged in, for paid Google workplace user like me, for paid YouTube Premium user like me,
+at every video: "Video unavailable. Content unavailable."
 
 If not logged in, there is message "Login and make sure, that you are not a bot".
 
 **2025-08-09**
 
-If logged in, there is message for paid YouTube Premium users: "Video unavailable. Content unavailable."
+If logged in, same as yesterday, like described above.
 
-If not logged in, now th is reCAPTCHA to check that I'm not a robot.
+If not logged in, now there is reCAPTCHA to check that I'm not a robot.
+After that, it is possible to view YouTube video.
 
 ## 2025-08-26 Firefox AddOn "Video DownloadHelper" now requires a license
 
