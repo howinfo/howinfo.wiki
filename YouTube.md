@@ -1,8 +1,16 @@
-## 2025-08-28 YouTube not working at Finland
+## YouTube not working at Finland
 
-If not logged in, there is message for every user: "Login and make sure, that you are not a bot".
+**2025-08-28**
+
+If logged in, there is message for paid YouTube Premium users for every video: "Video unavailable. Content unavailable."
+
+If not logged in, there is message "Login and make sure, that you are not a bot".
+
+**2025-08-09**
 
 If logged in, there is message for paid YouTube Premium users: "Video unavailable. Content unavailable."
+
+If not logged in, now th is reCAPTCHA to check that I'm not a robot.
 
 ## 2025-08-26 Firefox AddOn "Video DownloadHelper" now requires a license
 
