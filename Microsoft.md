@@ -24,6 +24,13 @@
 - GW-Basic
   -  https://github.com/microsoft/GW-BASIC
 
+## Microsoft can't guarantee data sovereignty – OVHcloud says 'We told you so'
+
+- https://www.theregister.com/2025/08/27/ovhcloud_interview/
+- https://archive.is/75jAz
+- https://archive.is/Xu1Hf
+- https://news.ycombinator.com/item?id=45061153
+
 ## I've Had It with Microsoft
 
 - https://www.disconnect.blog/p/ive-had-it-with-microsoft
