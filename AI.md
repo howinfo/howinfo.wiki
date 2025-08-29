@@ -136,6 +136,10 @@
 
 [Climate](Climate)
 
+- Taco Bell rethinks AI drive-through after man orders 18,000 waters
+  - https://www.bbc.com/news/articles/ckgyk2p55g8o
+  - https://archive.is/euKCh
+  - https://news.ycombinator.com/item?id=45065391
 - Theo was wrong about AI costs (they keep going up)
   - https://www.youtube.com/watch?v=mRWLQGMGY80
   - Theo needs to follow carefully, that his T3 AI Chat service does not become too expensive

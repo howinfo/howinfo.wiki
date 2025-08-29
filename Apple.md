@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Apple Health lies to you about your six months sleep average
+
+- https://github.com/reschandreas/saverage
+- https://news.ycombinator.com/item?id=45063704
+
 ## Apple Blocks iTorrent App from EU Alternative App Marketplace
 
 - https://www.macrumors.com/2025/08/27/apple-blocks-itorrent-app-eu/
