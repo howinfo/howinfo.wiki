@@ -399,6 +399,10 @@
 
 ## Claude
 
+- If you have a Claude account, they're going to train on your data moving forward
+  - https://old.reddit.com/r/LocalLLaMA/comments/1n2ubjx/if_you_have_a_claude_personal_account_they_are/
+  - https://archive.is/TGJwz
+  - https://news.ycombinator.com/item?id=45062738
 - AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms
   - https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
   - https://news.ycombinator.com/item?id=43985489
