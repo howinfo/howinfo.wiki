@@ -320,6 +320,10 @@
 
 ## Jobs
 
+- New evidence strongly suggest AI is killing jobs for young programmers
+  - https://www.understandingai.org/p/new-evidence-strongly-suggest-ai
+  - https://archive.is/DNGnD
+  - https://news.ycombinator.com/item?id=45056064
 - CEOs Start Saying the Quiet Part Out Loud: AI Will Wipe Out Jobs
   - https://www.wsj.com/tech/ai/ai-white-collar-job-loss-b9856259
   - https://news.ycombinator.com/item?id=44451455
