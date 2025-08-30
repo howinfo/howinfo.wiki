@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## WebLibre: The Privacy-Focused fork of Android Firefox Browser
+
+- https://docs.weblibre.eu
+- https://news.ycombinator.com/item?id=45036939
+
 ## Orion Browser by Kagi
 
 - https://kagi.com/orion/
