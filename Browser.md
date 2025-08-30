@@ -2,10 +2,17 @@
 
 [SmallWeb](SmallWeb)
 
-## WebLibre: The Privacy-Focused fork of Android Firefox Browser
+## Forks of Android Firefox
 
-- https://docs.weblibre.eu
-- https://news.ycombinator.com/item?id=45036939
+- Firefox Focus (By Mozilla itself)
+- Iceraven
+- Fennec
+- Waterfox
+- Tor
+- IronFox
+- WebLibre
+  - https://docs.weblibre.eu
+  - https://news.ycombinator.com/item?id=45036939
 
 ## Orion Browser by Kagi
 
