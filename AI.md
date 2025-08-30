@@ -140,6 +140,10 @@
   - https://www.latimes.com/business/story/2025-08-20/say-farewell-to-the-ai-bubble-and-get-ready-for-the-crash
   - https://archive.is/Pdzas
   - https://news.ycombinator.com/item?id=44964548
+- The warning signs the AI bubble is about to burst
+  - https://www.telegraph.co.uk/business/2025/08/20/ai-report-triggering-panic-and-fear-on-wall-street/
+  - https://archive.is/BKiyp
+  - https://news.ycombinator.com/item?id=44986576
 - Mark Zuckerberg freezes AI hiring amid bubble fears
   - https://www.telegraph.co.uk/business/2025/08/21/zuckerberg-freezes-ai-hiring-amid-bubble-fears/
   - https://archive.is/oOArs
@@ -147,6 +151,14 @@
 - Sam Altman says 'yes,' AI is in a bubble
   - https://www.theverge.com/ai-artificial-intelligence/759965/sam-altman-openai-ai-bubble-interview
   - https://archive.is/Xl4Ng
+- Is the AI bubble about to pop? Sam Altman is prepared either way
+  - https://arstechnica.com/information-technology/2025/08/sam-altman-calls-ai-a-bubble-while-seeking-500b-valuation-for-openai/
+  - https://archive.is/HkmPv
+  - https://news.ycombinator.com/item?id=44978710
+- 'It's almost tragic': Bubble or not, the AI backlash is validating
+  - https://fortune.com/2025/08/24/is-ai-a-bubble-market-crash-gary-marcus-openai-gpt5/
+  - https://archive.is/b0rBq
+  - https://news.ycombinator.com/item?id=45003087
 - A Hitchhiker's Guide to the AI Bubble
   - https://fluxus.io/article/a-hitchhikers-guide-to-the-ai-bubble
   - https://archive.is/qdkER
