@@ -1,7 +1,15 @@
-## 2025-08-26 Microsoft Confirms Windows 11 update KB5063878 bricking SSD disks. Uninstall KB5063878 now.
+## 2025-08-26 Win11 update KB5063878 and KB5062660 bricking SSD and HDD disks. Uninstall KB5063878 and KB5062660 now.
 
+- https://www.bleepingcomputer.com/news/microsoft/microsoft-says-recent-KB5063878-windows-update-didnt-kill-your-ssd/
+  - https://archive.is/6VnQK
+  - https://news.ycombinator.com/item?id=45066714
+- https://www.bleepingcomputer.com/news/microsoft/microsoft-reportedly-fixing-ssd-failures-caused-by-windows-updates/
+  - https://archive.is/wHh9A
 - https://www.pcworld.com/article/2885419/microsoft-confirms-missing-ssds-on-windows-11-heres-how-to-avoid-it.html
-- https://archive.is/Q1vAY
+  - https://archive.is/Q1vAY
+- https://x.com/Necoru_cat/status/1956130393050243325
+  - https://archive.is/syLpT
+- https://lunduke.locals.com/post/7229657/ssd-brick-windows-11-update-kb5063878-and-kb5062660-bricking-ssd-and-hdd-disks-uninstall-kb5
 - https://lunduke.locals.com/post/7223523/poll-year-of-linux-vs-big-os-neo-feudal-rule-what-kind-of-future-disclosure
 
 ## Windows key with Linux CLI
