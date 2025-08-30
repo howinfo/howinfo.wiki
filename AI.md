@@ -136,6 +136,21 @@
 
 [Climate](Climate)
 
+- Say farewell to the AI bubble, and get ready for the crash
+  - https://www.latimes.com/business/story/2025-08-20/say-farewell-to-the-ai-bubble-and-get-ready-for-the-crash
+  - https://archive.is/Pdzas
+  - https://news.ycombinator.com/item?id=44964548
+- Mark Zuckerberg freezes AI hiring amid bubble fears
+  - https://www.telegraph.co.uk/business/2025/08/21/zuckerberg-freezes-ai-hiring-amid-bubble-fears/
+  - https://archive.is/oOArs
+  - https://news.ycombinator.com/item?id=44971273
+- Sam Altman says 'yes,' AI is in a bubble
+  - https://www.theverge.com/ai-artificial-intelligence/759965/sam-altman-openai-ai-bubble-interview
+  - https://archive.is/Xl4Ng
+- A Hitchhiker's Guide to the AI Bubble
+  - https://fluxus.io/article/a-hitchhikers-guide-to-the-ai-bubble
+  - https://archive.is/qdkER
+  - https://news.ycombinator.com/item?id=44750121
 - Taco Bell rethinks AI drive-through after man orders 18,000 waters
   - https://www.bbc.com/news/articles/ckgyk2p55g8o
   - https://archive.is/euKCh
