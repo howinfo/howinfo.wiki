@@ -17,6 +17,21 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Native AROS x86
+
+At any Amiga, native is always better experience than emulated.
+
+You can natively run AROS i386 or AROS amd64 using officially supported hardware like
+ASUS P8Z68-V LX (or Gigabyte GA-MA770T UD3/UD3P)
+like mentioned at https://arosnews.github.io/aros-x86-summary-2024/
+using AROS distro that contains a lot of software like AROS One or Icaros:
+https://aros.sourceforge.io/download.html
+
+## NEW Next Gen Amiga Computer for 2025 - Mirari Announcement - MorphOS AmigaOS Linux - PowerPC
+
+- https://www.youtube.com/watch?v=0xOxPA4QPlI
+- Development progress of new Amiga computer
+
 ## New Amiga Web Browser for A600GS and A1200NG
 
 - AmiBrowser is an HTML 5 capable web browser built for 68K A600GS and A1200NG with Zune/MUI.
@@ -26,11 +41,6 @@
 - https://www.a1200.com
 - https://www.youtube.com/watch?v=sCori6RvTAE
 - [A600GS vs A1200NG](A600GS-vs-A1200NG)
-
-## NEW Next Gen Amiga Computer for 2025 - Mirari Announcement - MorphOS AmigaOS Linux - PowerPC
-
-- https://www.youtube.com/watch?v=0xOxPA4QPlI
-- Development progress of new Amiga computer
 
 ## Settlers II Gold Edition coming to the Amiga (AGA)
 
