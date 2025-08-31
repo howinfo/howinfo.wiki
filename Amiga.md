@@ -27,6 +27,11 @@ like mentioned at https://arosnews.github.io/aros-x86-summary-2024/
 using AROS distro that contains a lot of software like AROS One or Icaros:
 https://aros.sourceforge.io/download.html
 
+## MorphOS at PPC Mac Mini G4 Radeon
+
+This Mac has best silent experience with MorphOS. Because other Macs are too noisy,
+like PowerBook G4 and G5 tower. There is modern web browser [Wayfarer](https://wayfarer.icu), etc.
+
 ## NEW Next Gen Amiga Computer for 2025 - Mirari Announcement - MorphOS AmigaOS Linux - PowerPC
 
 - https://www.youtube.com/watch?v=0xOxPA4QPlI
