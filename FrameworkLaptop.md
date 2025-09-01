@@ -7,6 +7,10 @@ https://frame.work
 - QA about future
   - https://www.youtube.com/watch?v=os_fHy1mB_M
 
+## $1800 Framework Laptop is noisy and gets hot also at BIOS
+
+- https://www.youtube.com/watch?v=5lYdFxJQd_c
+
 ## Framework 13 AMD Setup with FreeBSD
 
 - https://euroquis.nl/freebsd/2025/03/16/framework.html
