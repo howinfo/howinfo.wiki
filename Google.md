@@ -1,3 +1,25 @@
+## 2025-09-03 Google Dodges All Remedies in Search Engine Monopoly Case
+
+From Lunduke:
+
+- Google will not need to sell Chrome. Or Android.
+  And Google will be allowed to continue providing 80%+ of Mozilla's revenue.
+  In fact, no real punishment at all.
+- Lunduke was first to report about this news, and knew about it before people at Google and Mozilla.
+- https://lunduke.locals.com/post/7245803/google-dodges-all-remedies-in-search-engine-monopoly-case
+- https://lunduke.substack.com/p/google-dodges-all-remedies-in-search
+
+From xet7:
+
+Judge did have the power to destroy Chrome/Chromium, Android, Firefox etc.
+But that would be the end of those free to download web browsers,
+end of money money coming to many companies, governments, etc.
+Many that like money numbers that have many zeros would be sad.
+
+I presume, that in future, many of the law cases just do not change anything.
+
+For Big Tech, illegal is the new legal.
+
 ## GCP CloudQuarry: Searching for Secrets in Public GCP Images
 
 - https://trufflesecurity.com/blog/guest-post-gcp-cloudquarry-searching-for-secrets-in-public-gcp-images
