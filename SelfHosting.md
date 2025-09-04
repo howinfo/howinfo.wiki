@@ -1,3 +1,9 @@
+## Making a Linux home server sleep on idle and wake on demand (2023)
+
+- https://dgross.ca/blog/linux-home-server-auto-sleep
+- https://archive.is/hZ6xP
+- https://news.ycombinator.com/item?id=45108066
+
 ## Matrix.org
 
 - Matrix.org homeserver grinds to a halt after RAID meltdown
