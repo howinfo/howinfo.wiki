@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Thunk: Build Rust program to support Windows XP, Vista and more
+
+- https://github.com/felixmaker/thunk
+- https://news.ycombinator.com/item?id=45095002
+
 ## Show HN: LightCycle, a FOSS game in Rust based on Tron
 
 - https://github.com/Tortured-Metaphor/LightCycle
