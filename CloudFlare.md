@@ -4,6 +4,12 @@
 
 [Sandbox](Sandbox)
 
+## 2025-09-04 Mis-issued certificates for 1.1.1.1 DNS service pose a threat to the Internet
+
+- https://arstechnica.com/security/2025/09/mis-issued-certificates-for-1-1-1-1-dns-service-pose-a-threat-to-the-internet/
+- https://archive.is/EOzkY
+- https://news.ycombinator.com/item?id=45120193
+
 ## Cloudflare starts blocking pirate sites for UK users
 
 - https://torrentfreak.com/cloudflare-starts-blocking-pirate-sites-for-uk-users-thats-a-pretty-big-deal-250715/
