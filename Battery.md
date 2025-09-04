@@ -1,3 +1,9 @@
+## Finnish City Inaugurates 1 MW/100 MWh Sand Battery
+
+- https://cleantechnica.com/2025/08/30/finnish-city-inaugurates-1-mw-100-mwh-sand-battery/
+- https://archive.is/8HV5Q
+- https://news.ycombinator.com/item?id=45112653
+
 ## Standard Thermal: Energy Storage 500x Cheaper Than Batteries
 
 - https://austinvernon.site/blog/standardthermal.html
