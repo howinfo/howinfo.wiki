@@ -4,6 +4,10 @@
   - Microsoft is open sourcing Windows 11's UI framework
     - https://www.neowin.net/news/microsoft-is-taking-steps-to-open-sourcing-windows-11-user-interface-framework/
     - https://news.ycombinator.com/item?id=44765600
+- Bringing BASIC back: Microsoft's 6502 BASIC is now Open Source
+  - https://opensource.microsoft.com/blog/2025/09/03/microsoft-open-source-historic-6502-basic/
+  - https://archive.is/ptTdI
+  - https://news.ycombinator.com/item?id=45117406
 - Copilot
   - https://code.visualstudio.com/blogs/2025/05/19/openSourceAIEditor
   - https://news.ycombinator.com/item?id=44031344

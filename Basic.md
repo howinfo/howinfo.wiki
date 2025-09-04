@@ -1,3 +1,9 @@
+## Bringing BASIC back: Microsoft's 6502 BASIC is now Open Source
+
+- https://opensource.microsoft.com/blog/2025/09/03/microsoft-open-source-historic-6502-basic/
+- https://archive.is/ptTdI
+- https://news.ycombinator.com/item?id=45117406
+
 ## Solving a Childhood Mystery: How BASIC Games Learned to Win
 
 - https://sublevelgames.github.io/blogs/2025-07-20-basic-game-hexapawn/
