@@ -1,5 +1,10 @@
 [CloudFlare](CloudFlare)
 
+## Show HN: Moribito – A TUI for LDAP Viewing/Queries
+
+- https://github.com/ericschmar/moribito
+- https://news.ycombinator.com/item?id=45102664
+
 ## Breaking WebAuthn, FIDO2, and Forging Passkeys
 
 - https://www.nullpt.rs/forging-passkeys
