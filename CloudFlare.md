@@ -13,6 +13,7 @@
 ## Cloudflare starts blocking pirate sites for UK users
 
 - https://torrentfreak.com/cloudflare-starts-blocking-pirate-sites-for-uk-users-thats-a-pretty-big-deal-250715/
+- https://archive.is/9PGpO
 - https://news.ycombinator.com/item?id=44571563
 
 ## Show HN: Pangolin – Open source alternative to Cloudflare Tunnels
@@ -23,16 +24,19 @@
 ## Cloudflare Sandboxes
 
 - https://developers.cloudflare.com/changelog/2025-06-24-announcing-sandboxes/
+- https://archive.is/io40Q
 - https://news.ycombinator.com/item?id=44384002
 
 ## How Cloudflare blocked a monumental 7.3 Tbps DDoS attack
 
 - https://blog.cloudflare.com/defending-the-internet-how-cloudflare-blocked-a-monumental-7-3-tbps-ddos/
+- https://archive.is/Djpd8
 - https://news.ycombinator.com/item?id=44330585
 
 ## We shipped FinalizationRegistry in Workers: why you should never use it
 
 - https://blog.cloudflare.com/we-shipped-finalizationregistry-in-workers-why-you-should-never-use-it/
+- https://archive.is/XsXZr
 - https://news.ycombinator.com/item?id=44247428
 
 ## Durable Object for each user, placed near user

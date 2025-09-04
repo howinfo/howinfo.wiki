@@ -1,3 +1,14 @@
+## Matrix.org
+
+- Matrix.org homeserver grinds to a halt after RAID meltdown
+  - https://www.theregister.com/2025/09/03/matrixorg_raid_failure/
+  - https://archive.is/emCse
+  - https://news.ycombinator.com/item?id=45116777
+- Matrix.org service offline: corrupted database
+  - https://status.matrix.org
+  - https://archive.is/QTouL
+  - https://news.ycombinator.com/item?id=45108131
+
 ## Ubiquiti launches UniFi OS Server for self-hosting
 
 - https://lazyadmin.nl/home-network/unifi-os-server/
