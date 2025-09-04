@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Show HN: LightCycle, a FOSS game in Rust based on Tron
+
+- https://github.com/Tortured-Metaphor/LightCycle
+- https://news.ycombinator.com/item?id=45110748
+
 ## Advanced Rust macros with derive-deftly
 
 - https://diziet.pages.torproject.net/rust-derive-deftly/latest/guide/
