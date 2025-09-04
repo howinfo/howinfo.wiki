@@ -1,18 +1,8 @@
-## YouTube not working at Finland
+## 2025-09-04 YouTube Is Pausing Premium Family Plans If You Not Watching from Same Address
 
-**2025-08-28**
-
-If logged in, for paid Google workplace user like me, for paid YouTube Premium user like me,
-at every video: "Video unavailable. Content unavailable."
-
-If not logged in, there is message "Login and make sure, that you are not a bot".
-
-**2025-08-09**
-
-If logged in, same as yesterday, like described above.
-
-If not logged in, now there is reCAPTCHA to check that I'm not a robot.
-After that, it is possible to view YouTube video.
+- https://www.cnet.com/tech/services-and-software/youtube-is-pausing-premium-family-plans-if-you-arent-watching-from-the-same-address/
+- https://archive.is/d5Cra
+- https://news.ycombinator.com/item?id=45119458
 
 ## 2025-08-26 Firefox AddOn "Video DownloadHelper" now requires a license
 
