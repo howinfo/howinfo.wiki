@@ -2,6 +2,12 @@
 
 [Haskell](Haskell)
 
+## How we built an interpreter for Swift
+
+- https://www.bitrig.app/blog/swift-interpreter
+- https://archive.is/n3Few
+- https://news.ycombinator.com/item?id=45129160
+
 ## Automatically Packaging a Haskell Library as a Swift Binary XCFramework
 
 - https://alt-romes.github.io/posts/2025-07-05-packaging-a-haskell-library-as-a-swift-binary-xcframework.html
