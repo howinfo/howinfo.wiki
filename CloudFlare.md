@@ -4,7 +4,21 @@
 
 [Sandbox](Sandbox)
 
-## 2025-09-04 Mis-issued certificates for 1.1.1.1 DNS service pose a threat to the Internet
+## CloudFlare and mis-issued 1.1.1.1. certificates
+
+2025-09-05 Cloudflare says it should have caught mis-issued 1.1.1.1 certificates earlier:
+
+- https://arstechnica.com/information-technology/2025/09/the-number-of-mis-issued-1-1-1-1-certificates-grows-heres-the-latest/
+- https://archive.is/lFI54
+- https://news.ycombinator.com/item?id=45133043
+
+"The reason for the caution is the pivotal role TLS plays in securing the web and
+the fragility of the public key infrastructure that the entire system relies on.
+This root of trust can come crashing down with the failure of a single CA.
+Once a valid certificate is issued to an unauthorized party, it’s trivial for
+that party to cryptographically impersonate the site the mis-issued certificate lists."
+
+2025-09-04 Mis-issued certificates for 1.1.1.1 DNS service pose a threat to the Internet:
 
 - https://arstechnica.com/security/2025/09/mis-issued-certificates-for-1-1-1-1-dns-service-pose-a-threat-to-the-internet/
 - https://archive.is/EOzkY
