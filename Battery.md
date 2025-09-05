@@ -1,3 +1,9 @@
+## UK's largest battery storage facility at Tilbury substation
+
+- https://www.nationalgrid.com/national-grid-connects-uks-largest-battery-storage-facility-tilbury-substation
+- https://archive.is/NofTx
+- https://news.ycombinator.com/item?id=45091119
+
 ## Finnish City Inaugurates 1 MW/100 MWh Sand Battery
 
 - https://cleantechnica.com/2025/08/30/finnish-city-inaugurates-1-mw-100-mwh-sand-battery/

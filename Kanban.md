@@ -1,5 +1,11 @@
 [Archive](Archive)
 
+## Atlassian sticks to its guns as customers slam software update to Trello
+
+- https://www.afr.com/technology/atlassian-sticks-with-product-overhaul-despite-customer-backlash-20250725-p5mhrs
+- https://archive.is/9svYh
+- https://www.youtube.com/watch?v=45fbNFMd_vc
+
 ## Atlassian Acquires Cycle
 
 - https://www.atlassian.com/blog/announcements/cycle-joining-atlassian
