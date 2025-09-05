@@ -1,5 +1,11 @@
 [Archive](Archive)
 
+## Atlassian Acquires Cycle
+
+- https://www.atlassian.com/blog/announcements/cycle-joining-atlassian
+- https://archive.is/wZkpp
+- https://news.ycombinator.com/item?id=45133761
+
 ## Malleable Software
 
 - https://www.mdubakov.me/malleable-software-will-eat-the-saas-world/
