@@ -13,6 +13,11 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 
+## Run a legal LTE network at home for $100
+
+- https://lantian.pub/en/article/modify-computer/legal-lte-network-at-home-for-100-bucks.lantian/
+- https://news.ycombinator.com/item?id=45082155
+
 ## Do not download the app, use the website
 
 - https://idiallo.com/blog/dont-download-apps
