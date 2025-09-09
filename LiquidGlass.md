@@ -1,3 +1,17 @@
+## Design
+
+- Liquid Glass
+  - https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
+  - https://www.youtube.com/watch?v=jGztGfRujSE
+- macOS Doc Evolution: 10.0 - present
+  - https://www.youtube.com/watch?v=AjO3MMZaJDY
+
+## Liquid Glass in the Browser: Refraction with CSS and SVG 
+
+- https://kube.io/blog/liquid-glass-css-svg/
+- https://archive.is/o8Q3n
+- https://news.ycombinator.com/item?id=45174297
+
 ## Show HN: CSS generator for a high-def glass effect like LiquidGlass
 
 - https://glass3d.dev
