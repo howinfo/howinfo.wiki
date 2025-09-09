@@ -134,6 +134,9 @@
 
 ## DuckDB
 
+- DuckDB NPM packages 1.3.3 and 1.29.2 compromised with malware
+  - https://github.com/duckdb/duckdb-node/security/advisories/GHSA-w62p-hx95-gf2c
+  - https://archive.is/HZ4IZ
 - DuckDB Is a Protocol
   - https://www.summer.io/blog/duckdb-is-a-protocol
   - https://news.ycombinator.com/item?id=44247545

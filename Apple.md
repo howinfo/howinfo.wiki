@@ -8,6 +8,20 @@
 
 [Rust](Rust)
 
+## iPhone Air
+
+- https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/
+- https://archive.is/1MQJf
+- https://news.ycombinator.com/item?id=45186015
+- https://archive.is/yS3ub
+
+## Memory Integrity Enforcement
+
+- https://security.apple.com/blog/memory-integrity-enforcement/
+- https://archive.is/LQcuu
+- https://news.ycombinator.com/item?id=45186265
+- https://archive.is/ExA9s
+
 ## Apple Health lies to you about your six months sleep average
 
 - https://github.com/reschandreas/saverage
