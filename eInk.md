@@ -1,3 +1,10 @@
+## E-paper display reaches the realm of LCD screens
+
+- https://spectrum.ieee.org/e-paper-display-modos
+- https://archive.is/mvfBD
+- https://news.ycombinator.com/item?id=45185756
+- https://archive.is/aM9Dw
+
 ## Whatever happened to cheap eReaders?
 
 - https://shkspr.mobi/blog/2025/05/whatever-happened-to-cheap-ereaders/

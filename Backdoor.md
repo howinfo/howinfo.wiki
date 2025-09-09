@@ -8,6 +8,13 @@
 
 ## Backdoor wars
 
+### ICE is using fake cell towers to spy on people's phones
+
+- https://www.forbes.com/sites/the-wiretap/2025/09/09/how-ice-is-using-fake-cell-towers-to-spy-on-peoples-phones/
+- https://archive.is/TgSBE
+- https://news.ycombinator.com/item?id=45184368
+- https://archive.is/cs2f1
+
 ### "FreeVPN.One" Chrome VPN Extension with 100k Installs Screenshots All Sites Users Visit
 
 - https://cyberinsider.com/chrome-vpn-extension-with-100k-installs-screenshots-all-sites-users-visit/
