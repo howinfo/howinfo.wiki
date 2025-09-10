@@ -1,5 +1,11 @@
 [Archive](Archive)
 
+## Jiratui – A Textual UI for interacting with Atlassian Jira from your shell
+
+- https://jiratui.sh
+- https://github.com/whyisdifficult/jiratui
+- https://news.ycombinator.com/item?id=45198481
+
 ## Atlassian sticks to its guns as customers slam software update to Trello
 
 - https://www.afr.com/technology/atlassian-sticks-with-product-overhaul-despite-customer-backlash-20250725-p5mhrs
