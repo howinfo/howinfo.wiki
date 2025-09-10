@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## term.everything - Run any GUI app in the terminal❗
+
+- https://github.com/mmulet/term.everything
+- https://news.ycombinator.com/item?id=45181535
+
 ## Perfect Freehand – Draw perfect pressure-sensitive freehand lines
 
 - https://www.perfectfreehand.com
