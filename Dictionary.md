@@ -50,3 +50,20 @@ While this is not a completely direct comparison (one cycle does not equal one o
 At a very rough estimate, the M1 Air is hundreds of millions or even billions of times faster in computational power than computers from 1933 to 1945. The difference is so vast that it is difficult to grasp without comparable performance metrics. It is like comparing a sprinter to the speed of a snail, but the difference is even more exponential. The M1 Air can perform in seconds what the most powerful computers of the 1940s would have taken years or even decades to do."
 
 - https://lunduke.locals.com/post/7101037/freebsd-dealing-with-profane-anti-jewish-contributor
+
+## Some terms
+
+From https://lunduke.locals.com/upost/7230402/microsoft-fires-intifada-employees?cid=8427236
+
+- Intifada
+  - https://en.wikipedia.org/wiki/Intifada
+  - https://fi.wikipedia.org/wiki/Intifada
+- Rule of BlackRock
+- James Damore
+- ELORG = KGB
+- Davos Group: You Will Own Nothing and be happy https://www.youtube.com/watch?v=y5PwQSc-oSw
+- 4GW = 4th generational warfare
+- Soros-funded NGO doing something for 15 years in Portland and Seattle
+  - https://oversight.house.gov/wp-content/uploads/2025/02/ONeil-Written-Testimony.pdf
+  - https://economictimes.indiatimes.com/news/international/world-news/lefts-dark-money-network-tyler-oneil-exposes-usaids-long-history-with-george-soros/videoshow/118605540.cms
+  - https://www.counterextremism.com/supremacy/black-bloc
