@@ -1,3 +1,20 @@
+## Windows 11 is 100x more expensive in time required than Linux Mint
+
+This can be seen when using paid repair services like 100 euro per hour,
+compared to Linux where MintUpdate has automatic updates 3 checkboxes to enable.
+
+Updating Win11:
+
+- Removing many preinstalled different versions of MS365, one by one
+- Windows Update: many gigabytes of updates
+- Windows Store: many updates
+- MS365: Install updates manually by clicking
+- Computer manufacturer driver updates:
+  [HP](https://support.hp.com/fi-fi/help/hp-support-assistant),
+  [Huawei](https://consumer.huawei.com/en/support/pc-manager/),
+  [Lenovo](https://support.lenovo.com/fi/fi/solutions/ht505081-lenovo-vantage-using-your-pc-just-got-easier)
+- Every software has it's own installer and updater
+
 ## 2025-08-26 Win11 update KB5063878 and KB5062660 bricking SSD and HDD disks. Uninstall KB5063878 and KB5062660 now.
 
 - https://www.bleepingcomputer.com/news/microsoft/microsoft-says-recent-KB5063878-windows-update-didnt-kill-your-ssd/

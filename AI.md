@@ -136,6 +136,12 @@
 
 [Climate](Climate)
 
+- "Trust stupid, hallucinating, evil AI ? If you are not doing your own thinking with your own brains, you are becoming stupider than AI"
+  - "Because if you are not using your own brains daily, you forget how to use them"
+  - https://lunduke.locals.com/post/7258674/will-ai-choke-off-the-supply-of-knowledge-https-www-msn-com-en-us-money-technology-will-ai-choke?cid=8422301
+- Elites want to hack all people
+  - https://www.youtube.com/watch?v=HUXq9vT-WDw
+  - https://lunduke.locals.com/post/7260598/elites-hack-elites-want-to-hack-all-people-https-www-youtube-com-watch-v-huxq9vt-wdw
 - Say farewell to the AI bubble, and get ready for the crash
   - https://www.latimes.com/business/story/2025-08-20/say-farewell-to-the-ai-bubble-and-get-ready-for-the-crash
   - https://archive.is/Pdzas
