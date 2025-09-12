@@ -70,6 +70,8 @@
     - https://news.ycombinator.com/item?id=43461503
     - https://news.ycombinator.com/item?id=43458717
 - Canada
+  - 2025-09-12 People at Canada can not watch news about Canada, because news is hosted at USA.
+    - https://www.youtube.com/watch?v=4KGmIW9uXOI
   - Canada's "Strong Borders Act" (Bill C-2) Contains Four Surveillance Provisions
     - https://easydns.com/blog/2025/06/05/canadas-strong-borders-act-bill-c-2-contains-four-surveillance-trojans/
       - https://archive.is/Sxge1
@@ -155,6 +157,9 @@
       - https://archive.is/kJ5WL
     - https://districtmagazine.ie/news/the-gardai-are-getting-powers-to-monitor-whatsapp-chats/
       - https://archive.is/kLwa5
+- Nepal
+  - 2025-09-12 Nepal banned social media. People protested, and 19 protesters died.
+    - https://www.youtube.com/watch?v=4KGmIW9uXOI
 - Spain
   - Cloudflare CEO: Football piracy blocks will claim lives
     - https://torrentfreak.com/cloudflare-ceo-football-piracy-blocks-will-claim-lives-i-pray-no-one-dies-250526/
@@ -162,6 +167,10 @@
     - https://news.ycombinator.com/item?id=44098273
 - Switzerland
   - [ProtonMail](ProtonMail)
+  - Swiss government looks to undercut privacy tech, stoking fears of mass surveillance
+    - https://therecord.media/switzerland-digital-privacy-law-proton-privacy-surveillance
+    - https://archive.is/thyd0
+    - https://lunduke.locals.com/post/7273046/https-therecord-media-switzerland-digital-privacy-law-proton-privacy-surveillance
   - How Swiss direct democracy works
     - https://www.swissinfo.ch/eng/swiss-democracy/how-swiss-direct-democracy-works/89073820
       - https://archive.is/IDvxt
