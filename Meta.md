@@ -1,3 +1,5 @@
+- Meta Pirated Over 200 TB of Copyrighted Works
+  - https://www.youtube.com/shorts/Jk4E7mvHIfs
 - Meta might be secretly scanning your phone's camera roll
   - https://www.zdnet.com/article/meta-might-be-secretly-scanning-your-phones-camera-roll-how-to-check-and-turn-it-off/
   - https://archive.is/i8ZQu
