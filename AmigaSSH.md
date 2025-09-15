@@ -65,6 +65,11 @@ To get markdown code syntax, at keyboard type:
 Currently GitHub does not have good experience for IBrowse webbrowser,
 so I'm searhing for alternatives.
 
+GitHub does load GitHub wiki pages.
+
+But sometimes GitHub shows text:
+"Uh oh! There was an error while loading"
+
 Also, cloning big Git repos at MorphOS at PPC Mac Mini that has
 1 GB of RAM takes a lot of CPU power, and sometimes may get stuck,
 requiring power off and power on, so I'm researching for alternatives,
