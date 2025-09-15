@@ -245,3 +245,20 @@ git merge upstream/main
 git add --all && git commit -m "Fix typo" && git push
 '''
 
+#### Git status, is there anything not yet committed
+
+'''
+git status
+'''
+
+#### Git differences, is there any changes in files
+
+'''
+git diff
+'''
+
+#### Git differences, is there any changes in specific file
+
+'''
+git diff CHANGELOG.md
+'''
