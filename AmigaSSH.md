@@ -143,7 +143,14 @@ Host z
 ssh c2
 '''
 
-### Transfer one file
+##### MorphOS System:Applications/Transfer GUI file transfer
+
+Transferring files like ssh/scp.
+
+GUI like FileZilla.
+
+
+#### Transfer one file at Shell
 
 '''
 scp music.mod c2:/root/music/
@@ -167,13 +174,15 @@ rsync -aur --progress c2:/root/filesdir .
 
 #### S:user-startup
 
-Add these and then reboot:
+Add these:
 
 '''
 setenv HOME "System:HOME"
 
 Assign T: System:HOME
 '''
+
+Then reboot with command 'reboot' at Shell , or from top menu Shutdown / Reboot.
 
 #### Git config
 
