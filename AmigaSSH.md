@@ -16,18 +16,26 @@ For AmigaOS® 3.0, 3.1, 3.1.4, 3.2, 3.5, 3.9, 4.1FE and MorphOS.
 
 https://www.ibrowse-dev.net
 
-Google Search does now allow search at IBrowse. Adding DuckDuckGo:
+Google Search does now allow search at IBrowse:
 
 Google Search:
 "Upgrade your browser.
 Your browser is not supported anymore.
 Continue by upgrading to newest version. [Read more]"
 
+From https://duckduckgo.com/duckduckgo-help-pages/features/non-javascript
+
+Adding DuckDuckGo non-Javascript search versions, HTML and Lite, to IBrowse: 
+
 IBrowse / Settings / Settings / GUI / URL Toolbar:
 
-- Title: DuckDuckGo
+- Title: DuckHTML
 - Button: Search
-- URL: https://duckduckgo.com/?q=%s
+- URL: https://html.duckduckgo.com/html/?q=%s
+
+- Title: DuckLite
+- Button: Search
+- URL: https://lite.duckduckgo.com/lite/?q=%s
 
 IBrowse / Settings / Settings / GUI / Shortcuts, added these:
 
@@ -51,6 +59,16 @@ To get markdown code syntax, at keyboard type:
 - https://morph.zone/modules/newbb_plus/viewtopic.php?topic_id=13606&forum=12
 - https://www.morphos-storage.net/?find=GitDesktop
 - http://aminet.net/package/dev/misc/GitDesktop
+
+#### About GitHub
+
+Currently GitHub does not have good experience for IBrowse webbrowser,
+so I'm searhing for alternatives.
+
+Also, cloning big Git repos at MorphOS at PPC Mac Mini that has
+1 GB of RAM takes a lot of CPU power, and sometimes may get stuck,
+requiring power off and power on, so I'm researching for alternatives,
+like trying to get [Fossil SCM](Fossil) working at AmigaOS/MorphOS/AROS.
 
 #### Create directories
 
