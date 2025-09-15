@@ -37,7 +37,7 @@ IBrowse / Settings / Settings / GUI / URL Toolbar:
 - Button: Search
 - URL: https://lite.duckduckgo.com/lite/?q=%s
 
-IBrowse / Settings / Settings / GUI / Shortcuts, added these:
+IBrowse / Settings / Settings / GUI / Shortcuts, added these Shortcut Buttons:
 
 - Aminet / http://aminet.net
 - MorphOS-Storage / https://www.morphos-storage.net
@@ -45,7 +45,7 @@ IBrowse / Settings / Settings / GUI / Shortcuts, added these:
 - Howinfo Amiga / https://github.com/howinfo/howinfo/wiki/Amiga
 - Howinfo SSH / https://github.com/howinfo/howinfo/wiki/AmigaSSH
 
-Also there added setting, shortcut amount of rows: 2
+Also there added setting, shortcut buttons amount of rows: 2
 
 #### Flow Studio IDE
 
