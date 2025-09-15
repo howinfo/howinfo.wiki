@@ -47,6 +47,11 @@ IBrowse / Settings / Settings / GUI / Shortcuts, added these Shortcut Buttons:
 
 Also there added setting, shortcut buttons amount of rows: 2
 
+Search related:
+
+- http://www.ibrowse-dev.net/opensearch/
+- https://mycroftproject.com/search-engines.html
+
 #### GitDesktop: Git GUI for MorphOS, some features like GitHub Desktop or VSCode
 
 - https://morph.zone/modules/newbb_plus/viewtopic.php?topic_id=13606&forum=12
