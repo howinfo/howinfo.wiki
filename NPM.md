@@ -1,3 +1,9 @@
+## Self Propagating NPM Malware Compromises over 40 Packages
+
+- https://www.stepsecurity.io/blog/ctrl-tinycolor-and-40-npm-packages-compromised
+- https://archive.is/m4V4Q
+- https://news.ycombinator.com/item?id=45260741
+
 ## NPM debug and chalk packages compromised
 
 - https://www.aikido.dev/blog/npm-debug-and-chalk-packages-compromised
