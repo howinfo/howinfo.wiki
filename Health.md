@@ -294,28 +294,53 @@
 
 ## Cancer
 
+- Denmark close to wiping out cancer-causing HPV strains after vaccine roll-out
+  - https://www.gavi.org/vaccineswork/denmark-close-wiping-out-leading-cancer-causing-hpv-strains-after-vaccine-roll-out
+  - https://archive.is/NTdvC
+  - https://news.ycombinator.com/item?id=45265745
+  - https://archive.is/Ui8Mi
 - Nearly 20% of cancer drugs defective in 4 African nations
   - https://www.dw.com/en/nearly-20-of-cancer-drugs-defective-in-4-african-nations/a-73062221
+  - https://archive.is/rPCBi
   - https://news.ycombinator.com/item?id=44417549
+  - https://archive.is/w0MTZ
 - Pancreatic Cancer Vaccines Eradicate Disease in Preclinical Studies
   - https://bioengineer.org/pancreatic-cancer-vaccines-eradicate-disease-in-preclinical-studies/
+  - https://archive.is/YUZG3
   - https://news.ycombinator.com/item?id=44246489
+  - https://archive.is/4SeGR
 - We’re secretly winning the war on cancer
   - https://www.vox.com/health/415812/cancer-death-rates-myeloma-immunotherapy-smoking
+  - https://archive.is/nsJe5
   - https://news.ycombinator.com/item?id=44219379
+  - https://archive.is/QqNZH
 - Cancer Institute Employees Can't Publish on These Topics Without Approval
   - https://www.propublica.org/article/national-cancer-institute-flagged-topics-vaccines-autism-rfk-jr
+  - https://archive.is/Bxz5J
   - https://news.ycombinator.com/item?id=43324279
+  - https://archive.is/awKCj
 - World-first experimental cancer treatment paves way for clinical trial
   - https://www.wehi.edu.au/news/world-first-experimental-cancer-treatment-paves-way-for-clinical-trial/
+  - https://archive.is/wy2dE
   - https://news.ycombinator.com/item?id=43199210
-- https://www.iflscience.com/researchers-develop-groundbreaking-technology-to-revert-cancer-cells-into-normal-cells-77394
+  - https://archive.is/IcD2R
+- Researchers Revert Cancer Cells into Normal Cells
+  - https://onlinelibrary.wiley.com/doi/10.1002/advs.202402132
+  - https://archive.is/WVLRH
+  - https://www.iflscience.com/researchers-develop-groundbreaking-technology-to-revert-cancer-cells-into-normal-cells-77394
+  - https://archive.is/DjGgo
+  - https://news.ycombinator.com/item?id=42519094
+  - https://archive.is/qKmsk
 - A New AI Tool for Cancer
   - https://hms.harvard.edu/news/new-artificial-intelligence-tool-cancer
+  - https://archive.is/9j0yq
   - https://news.ycombinator.com/item?id=41893029
+  - https://archive.is/2TCZ0
 - Biotech designed first-of-its-kind therapy for rare cancer; waits for patients
   - https://www.inquirer.com/health/philadelphia-biotech-adaptimmune-cancer-tecelra-synovial-sarcoma-20241008.html
+  - https://archive.is/FxkcO
   - https://news.ycombinator.com/item?id=41781812
+  - https://archive.is/KgcA9
 
 ## Diabetes
 
