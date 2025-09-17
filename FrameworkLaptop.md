@@ -37,6 +37,11 @@ Currently Framework Desktop is the best, cheapest, smallest, most quiet AI and g
 
 ## Framework Desktop
 
+- How to make the Framework Desktop run even quieter
+  - https://noctua.at/en/how-to-make-the-framework-desktop-run-even-quieter
+  - https://archive.is/3rTKn
+  - https://news.ycombinator.com/item?id=45266039
+  - https://archive.is/Tsuvq
 - Video
   - https://frame.work/framework-event
   - Framework (2nd Gen) Event | 2025 Launch Event https://www.youtube.com/watch?v=dnCGwii7FqY
