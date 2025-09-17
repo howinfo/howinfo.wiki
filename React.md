@@ -1,5 +1,9 @@
 [VR](VR)
 
+## React feels insane
+
+- https://www.youtube.com/watch?v=DLa2FQQzCr4
+
 ## React is winning by default and slowing innovation
 
 - https://www.lorenstew.art/blog/react-won-by-default/
