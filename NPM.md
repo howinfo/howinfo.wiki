@@ -1,3 +1,10 @@
+## Which NPM package has the largest version number?
+
+- https://adamhl.dev/blog/largest-number-in-npm-package/
+- https://archive.is/w732T
+- https://news.ycombinator.com/item?id=45245678
+- https://archive.is/26YrB
+
 ## Oh no, not again a meditation on NPM supply chain attacks
 
 - https://tane.dev/2025/09/oh-no-not-again...-a-meditation-on-npm-supply-chain-attacks/
