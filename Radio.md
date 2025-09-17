@@ -5,7 +5,9 @@
 ## Things you can do with a Software Defined Radio (2024)
 
 - https://blinry.org/50-things-with-sdr/
+- https://archive.is/uHq8V
 - https://news.ycombinator.com/item?id=45262835
+- https://archive.is/wpPNS
 
 ## Low cost mmWave 60GHz radar sensor for advanced sensing
 
