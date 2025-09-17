@@ -194,6 +194,11 @@
       - https://archive.is/M0ZTw
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - 'Privatisation premium': billions from UK energy bills paid to shareholders
+    - https://www.theguardian.com/politics/2025/sep/17/privatisation-premium-billions-from-uk-energy-bills-paid-to-shareholders
+    - https://archive.is/4vYGj
+    - https://news.ycombinator.com/item?id=45278112
+    - https://archive.is/eWANf
   - Facial recognition vans to be rolled out across the UK
     - https://news.ycombinator.com/item?id=44886913
     - https://en.wikipedia.org/wiki/Orwellian
