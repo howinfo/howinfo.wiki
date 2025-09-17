@@ -8,6 +8,13 @@
 
 [StyleGuide](StyleGuide)
 
+## "Your" vs. "My" in user interfaces
+
+- https://adamsilver.io/blog/your-vs-my-in-user-interfaces/
+- https://archive.is/oYtXV
+- https://news.ycombinator.com/item?id=45257627
+- https://archive.is/E3e5x
+
 ## XMLUI
 
 - https://blog.jonudell.net/2025/07/18/introducing-xmlui/

@@ -3,6 +3,13 @@
 - https://github.com/alexveden/cex
 - https://news.ycombinator.com/item?id=45246278
 
+## In Defense of C++
+
+- https://dayvster.com/blog/in-defense-of-cpp/
+- https://archive.is/q5ZOV
+- https://news.ycombinator.com/item?id=45266947
+- https://archive.is/8ofcA
+
 ## Carbon Language: An experimental successor to C++
 
 - https://docs.carbon-lang.dev/
