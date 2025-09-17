@@ -4,10 +4,19 @@
 
 [SVG](SVG)
 
+## The "most hated" CSS feature: cos() and sin()
+
+- https://css-tricks.com/the-most-hated-css-feature-cos-and-sin/
+- https://archive.is/mG2Ck
+- https://news.ycombinator.com/item?id=45267336
+- https://archive.is/wip/l4YBn
+
 ## It's time for modern CSS to kill the SPA
 
 - https://www.jonoalderson.com/conjecture/its-time-for-modern-css-to-kill-the-spa/
+- https://archive.is/WaqBm
 - https://news.ycombinator.com/item?id=44688489
+- https://archive.is/Qp85u
 
 ## Best CSS clamp calculator and visualizer
 
