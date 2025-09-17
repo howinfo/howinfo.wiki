@@ -1,3 +1,10 @@
+## Steam, Discord, Twitch, Reddit to testify before Congress over 'radicalization'
+
+- https://www.polygon.com/steam-discord-twitch-reddit-congress-politics/
+- https://archive.is/WxAdn
+- https://news.ycombinator.com/item?id=45280486
+- https://archive.is/Coeox
+
 ## Not Buying American Anymore
 
 - https://xd1.dev/2025/09/not-buying-american-anymore
