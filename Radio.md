@@ -2,6 +2,11 @@
 
 [Solar](Solar)
 
+## Things you can do with a Software Defined Radio (2024)
+
+- https://blinry.org/50-things-with-sdr/
+- https://news.ycombinator.com/item?id=45262835
+
 ## Low cost mmWave 60GHz radar sensor for advanced sensing
 
 - https://www.infineon.com/part/BGT60TR13C
