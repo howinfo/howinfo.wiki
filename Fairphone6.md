@@ -1,5 +1,12 @@
 [Phone](Phone)
 
+## 2025-06-25 Fairphone 6 Announced With Same-Day Linux Support Patches
+
+- https://www.phoronix.com/news/Fairphone-6-Linux
+- https://archive.is/Y85H0
+- https://news.ycombinator.com/item?id=44376609
+- https://archive.is/gSkTN
+
 ## Fairphone 6: USB is only USB 2.0, so no Lorimi Desktop
 
 - At 50 min 50 sec of Ubuntu Touch Q&A 168 video:
