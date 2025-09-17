@@ -1,3 +1,10 @@
+## Tesla settles two lawsuits on 2019 California crashes related to Autopilot
+
+- https://www.reuters.com/business/autos-transportation/tesla-settles-two-lawsuits-2019-california-crashes-related-autopilot-software-2025-09-16/
+- https://archive.is/CQW5d
+- https://news.ycombinator.com/item?id=45281558
+- https://archive.is/YE6tb
+
 ## Tesla is trying to hide 3 Robotaxi accidents
 
 - https://electrek.co/2025/09/17/tesla-hide-3-robotaxi-accidents/
