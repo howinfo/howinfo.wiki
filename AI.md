@@ -12,6 +12,13 @@
 
 [Video](Video)
 
+## Alibaba's new AI chip: Key specifications comparable to H20
+
+- https://news.futunn.com/en/post/62202518/alibaba-s-new-ai-chip-unveiled-key-specifications-comparable-to
+- https://archive.is/d9Ezu
+- https://news.ycombinator.com/item?id=45273747
+- https://archive.is/Bu0Bz
+
 ## DeepSeek-v3.1
 
 - https://api-docs.deepseek.com/news/news250821

@@ -1,3 +1,10 @@
+## Not Buying American Anymore
+
+- https://xd1.dev/2025/09/not-buying-american-anymore
+- https://archive.is/s4p6J
+- https://news.ycombinator.com/item?id=45277346
+- https://archive.is/GC1fK
+
 ## Ending crime and disorder on America's streets
 
 - https://www.whitehouse.gov/presidential-actions/2025/07/ending-crime-and-disorder-on-americas-streets/
