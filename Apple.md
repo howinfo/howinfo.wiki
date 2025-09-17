@@ -8,6 +8,14 @@
 
 [Rust](Rust)
 
+## Apple Photos App Corrupts Images
+
+- https://tenderlovemaking.com/2025/09/17/apple-photos-app-corrupts-images/
+- https://archive.is/oIIKe
+- https://news.ycombinator.com/item?id=45274277
+- https://archive.is/urzES
+- [Archive](Archive)
+
 ## iPhone Air
 
 - https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/
