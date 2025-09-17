@@ -148,6 +148,11 @@
 
 [Climate](Climate)
 
+- Anthropic irks White House with limits on models’ use
+  - https://www.semafor.com/article/09/17/2025/anthropic-irks-white-house-with-limits-on-models-uswhite-house-with-limits-on-models-use
+  - https://archive.is/3Rwgb
+  - https://news.ycombinator.com/item?id=45279143
+  - https://archive.is/8AW17
 - AI firm DeepSeek writes less-secure code for groups China disfavors
   - https://www.washingtonpost.com/technology/2025/09/16/deepseek-ai-security/
   - https://archive.is/pYzPq
