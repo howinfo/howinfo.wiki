@@ -1,3 +1,10 @@
+## Tesla is trying to hide 3 Robotaxi accidents
+
+- https://electrek.co/2025/09/17/tesla-hide-3-robotaxi-accidents/
+- https://archive.is/9lgf8
+- https://news.ycombinator.com/item?id=45281593
+- https://archive.is/XgwZN
+
 ## Tesla Is Redesigning Door Handles That Drew Safety Scrutiny
 
 - https://www.bloomberg.com/news/articles/2025-09-17/tesla-is-redesigning-door-handles-that-drew-scrutiny-over-safety
