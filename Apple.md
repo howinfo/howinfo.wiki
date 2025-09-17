@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## I launched a Mac utility; now there are 5 clones on the App Store using my story
+
+- https://news.ycombinator.com/item?id=45269827
+- https://archive.is/rP7DT
+
 ## Apple Explains Why Mac Users in the EU Can't Use iPhone Mirroring
 
 - https://www.thurrott.com/apple/322065/apple-explains-why-mac-users-in-the-eu-cant-use-iphone-mirroring
