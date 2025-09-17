@@ -1,3 +1,5 @@
+[Email](Email)
+
 ## 2025-09-03 Google Dodges All Remedies in Search Engine Monopoly Case
 
 From Lunduke:
