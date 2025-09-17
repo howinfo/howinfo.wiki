@@ -1,5 +1,12 @@
 [Architecture](Architecture)
 
+## Programming Deflation
+
+- https://tidyfirst.substack.com/p/programming-deflation
+- https://archive.is/PtkPP
+- https://news.ycombinator.com/item?id=45249985
+- https://archive.is/kWj5G
+
 ## Why do we keep gravitating toward complexity?
 
 - https://kyrylo.org/software/2025/08/21/why-do-software-developers-love-complexity.html
