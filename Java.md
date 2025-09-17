@@ -1,3 +1,24 @@
+## Oracle Releases Java 25
+
+- https://www.oracle.com/news/announcement/oracle-releases-java-25-2025-09-16/
+- https://archive.is/7XK98
+- https://news.ycombinator.com/item?id=45271383
+- https://archive.is/TNHSp
+
+## Java 25 General Availability
+
+- https://jdk.java.net/25/
+- https://archive.is/Bs0xU
+- https://news.ycombinator.com/item?id=45271180
+- https://archive.is/UxDOK
+
+## Java 25: Oracle is Cool Again
+
+- https://redmonk.com/kholterhoff/2025/09/17/java-25-oracle-is-cool-again/
+- https://archive.is/E3XU4
+- https://news.ycombinator.com/item?id=45278336
+- https://archive.is/LjVZe
+
 ## Show HN: I wrote a Java decompiler in pure C language
 
 - https://github.com/neocanable/garlic
