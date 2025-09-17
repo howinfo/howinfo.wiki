@@ -1,3 +1,10 @@
+## Gmail Mail Delivery Subsystem Being Used for Spam Delivery Bypassing Filters
+
+- https://old.reddit.com/r/GMail/comments/1mulonu/mail_delivery_subsystem_spam/
+- https://archive.is/TO0Qm
+- https://news.ycombinator.com/item?id=45277167
+- https://archive.is/JPBBp
+
 ## Show HN: AgentMail – Email infra for AI agents
 
 - https://chat.agentmail.to
