@@ -54,6 +54,9 @@ A lot of blogs on this are AI generated and such as this is developing, so just 
 - Semgrep
   - https://semgrep.dev/blog/2025/security-advisory-npm-packages-using-secret-scanning-tools-to-steal-credentials/
   - https://archive.is/8r4cZ
+- wiz.io
+  - https://www.wiz.io/blog/shai-hulud-npm-supply-chain-attack
+  - https://archive.is/5XEkz
 
 ## Active NPM supply chain attack: Tinycolor and 40 Packages Compromised
 
