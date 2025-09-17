@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Notion API importer, with Databases to Bases conversion bounty
+
+- https://github.com/obsidianmd/obsidian-importer/issues/421
+- https://news.ycombinator.com/item?id=45271942
+
 ## Jiratui – A Textual UI for interacting with Atlassian Jira from your shell
 
 - https://jiratui.sh

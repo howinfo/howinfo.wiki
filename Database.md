@@ -304,6 +304,9 @@
 
 ## SQLite
 
+- SQLiteData: A fast, lightweight replacement for SwiftData using SQL and CloudKit
+  - https://github.com/pointfreeco/sqlite-data
+  - https://news.ycombinator.com/item?id=45275582
 - PSA: SQLite WAL checksums fail silently and may lose data
   - https://avi.im/blag/2025/sqlite-wal-checksum/
   - https://news.ycombinator.com/item?id=44671373
