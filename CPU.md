@@ -1,3 +1,10 @@
+## Optimizing ClickHouse for Intel's 280 core processors
+
+- https://clickhouse.com/blog/optimizing-clickhouse-intel-high-core-count-cpu
+- https://archive.is/94OUN
+- https://news.ycombinator.com/item?id=45279792
+- https://archive.is/J8Lq5
+
 ## Efficient Computer's Electron E1 CPU – 100x more efficient than Arm?
 
 - https://morethanmoore.substack.com/p/efficient-computers-electron-e1-cpu
