@@ -1,5 +1,12 @@
 [Rust](Rust)
 
+## PyPI Blog: Token Exfiltration Campaign via GitHub Actions Workflows
+
+- https://blog.pypi.org/posts/2025-09-16-github-actions-token-exfiltration/
+- https://archive.is/dR45Z
+- https://news.ycombinator.com/item?id=45268084
+- https://archive.is/P1lDF
+
 ## uv: Python package manager, made with Rust
 
 - uv: An extremely fast Python package and project manager, written in Rust
