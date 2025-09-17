@@ -1,3 +1,10 @@
+## A better future for JavaScript that won't happen
+
+- https://drewdevault.com/2025/09/17/2025-09-17-An-impossible-future-for-JS.html
+- https://archive.is/8k3Of
+- https://news.ycombinator.com/item?id=45281086
+- https://archive.is/MzEnj
+
 ## Tinycolor supply chain attack post-mortem
 
 - https://sigh.dev/posts/ctrl-tinycolor-post-mortem/

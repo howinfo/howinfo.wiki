@@ -1,3 +1,10 @@
+## Tesla Is Redesigning Door Handles That Drew Safety Scrutiny
+
+- https://www.bloomberg.com/news/articles/2025-09-17/tesla-is-redesigning-door-handles-that-drew-scrutiny-over-safety
+- https://archive.is/8jB9b
+- https://news.ycombinator.com/item?id=45281410
+- https://archive.is/Hn6MW
+
 ## Tesla said it didn't have key data in a fatal crash, then a hacker found it
 
 - https://www.washingtonpost.com/technology/2025/08/29/tesla-autopilot-crashes-evidence-testimony-wrongful-death/
