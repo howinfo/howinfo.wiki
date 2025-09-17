@@ -1,3 +1,10 @@
+## Oh no, not again a meditation on NPM supply chain attacks
+
+- https://tane.dev/2025/09/oh-no-not-again...-a-meditation-on-npm-supply-chain-attacks/
+- https://archive.is/S8QqM
+- https://news.ycombinator.com/item?id=45273824
+- https://archive.is/CljkA
+
 ## Self Propagating NPM Malware Compromises over 40 Packages
 
 - https://www.stepsecurity.io/blog/ctrl-tinycolor-and-40-npm-packages-compromised

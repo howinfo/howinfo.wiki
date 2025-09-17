@@ -113,6 +113,11 @@
 
 ## Pros
 
+- 2025-09-17 AI fares better than doctors at predicting deadly complications after surgery
+  - https://hub.jhu.edu/2025/09/17/artificial-intelligence-predicts-post-surgery-complications/
+  - https://archive.is/Hui8G
+  - https://news.ycombinator.com/item?id=45273355
+  - https://archive.is/m3iCS
 - Ask HN: Where are the AI-driven profits or promotions?
   - https://news.ycombinator.com/item?id=44547505
 - Adding a feature because ChatGPT incorrectly thinks it exists

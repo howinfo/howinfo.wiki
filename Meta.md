@@ -1,3 +1,8 @@
+- Meta RayBan AR glasses shows Lumus waveguide structures in leaked video
+  - https://kguttag.com/2025/09/16/meta-rayban-ar-glasses-shows-lumus-waveguide-structures-in-leaked-video/
+  - https://archive.is/o1mA7
+  - https://news.ycombinator.com/item?id=45266215
+  - https://archive.is/g7O6a
 - Meta Pirated Over 200 TB of Copyrighted Works
   - https://www.youtube.com/shorts/Jk4E7mvHIfs
 - Meta might be secretly scanning your phone's camera roll

@@ -5,6 +5,11 @@
 - [NovaCustomLaptop](NovaCustomLaptop)
 - [Qubes](Qubes)
 
+## The Asus Gaming Laptop ACPI Firmware Bug: A Deep Technical Investigation
+
+- https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive
+- https://news.ycombinator.com/item?id=45271484
+
 ## Microsoft reveals new Surface Pro laptops with up to 22 hours of battery life
 
 - https://www.laptopmag.com/laptops/windows-laptops/microsoft-surface-laptop-surface-pro-laptops-arrow-lake

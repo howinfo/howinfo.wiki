@@ -1,5 +1,12 @@
 Note: These links about Azure are from news about opinions of someone else. These are not opinions of maintainer of this news wiki.
 
+## Obtaining Global Admin in Every Entra ID Tenant
+
+- https://dirkjanm.io/obtaining-global-admin-in-every-entra-id-tenant-with-actor-tokens/
+- https://archive.is/wip/PeVoH
+- https://news.ycombinator.com/item?id=45275626
+- https://archive.is/d8jRI
+
 ## Azure API vulnerability and roles misconfiguration compromise corporate networks
 
 - https://www.token.security/blog/azures-role-roulette-how-over-privileged-roles-and-api-vulnerabilities-expose-enterprise-networks
