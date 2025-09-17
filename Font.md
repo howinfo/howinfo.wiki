@@ -1,3 +1,10 @@
+## How to self-host a web font from Google Fonts
+
+- https://blog.velocifyer.com/Posts/3,0,0,2025-8-13,+how+to+self+host+a+font+from+google+fonts.html
+- https://archive.is/cSRqa
+- https://news.ycombinator.com/item?id=45250202
+- https://archive.is/e6piE
+
 ## Show HN: Fontofweb – Discover Fonts Used on a Website or Websites Using Font(s)
 
 - https://fontofweb.com
