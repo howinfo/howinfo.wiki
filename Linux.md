@@ -1,8 +1,8 @@
 ## Stu Does Linux - Linux Lessons for Kids
 
 - https://www.teacherspayteachers.com/store/stu-does-linux
-- https://lunduke.locals.com/post/7284386/announcement-it-took-me-almost-a-year-but-the-wait-is-over-stu-does-linux-linux-lessons-for-kid
 - https://archive.is/P4V3v
+- https://lunduke.locals.com/post/7284386/announcement-it-took-me-almost-a-year-but-the-wait-is-over-stu-does-linux-linux-lessons-for-kid
 
 ## WinBoat: Run Windows apps on Linux with seamless integration
 
