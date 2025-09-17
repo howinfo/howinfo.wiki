@@ -8,6 +8,13 @@
 
 [Rust](Rust)
 
+## Apple Explains Why Mac Users in the EU Can't Use iPhone Mirroring
+
+- https://www.thurrott.com/apple/322065/apple-explains-why-mac-users-in-the-eu-cant-use-iphone-mirroring
+- https://archive.is/wip/aehSl
+- https://news.ycombinator.com/item?id=45274984
+- https://archive.is/wip/Pvxr6
+
 ## Plugin System at Iina media player
 
 - https://iina.io/plugins/
