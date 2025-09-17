@@ -5,6 +5,11 @@
 - [NovaCustomLaptop](NovaCustomLaptop)
 - [Qubes](Qubes)
 
+## I made a mechanical laptop
+
+- https://www.youtube.com/watch?v=kGHAUogFsYY
+- https://lunduke.locals.com/post/7283512/pretty-cool-build-https-youtu-be-kghauogfsyy-si-vhjeaqsnvpankr4
+
 ## The Asus Gaming Laptop ACPI Firmware Bug: A Deep Technical Investigation
 
 - https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive
