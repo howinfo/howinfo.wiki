@@ -1,3 +1,10 @@
+## Tinycolor supply chain attack post-mortem
+
+- https://sigh.dev/posts/ctrl-tinycolor-post-mortem/
+- https://archive.is/r50RL
+- https://news.ycombinator.com/item?id=45278657
+- https://archive.is/wip/UkwXI
+
 ## Which NPM package has the largest version number?
 
 - https://adamhl.dev/blog/largest-number-in-npm-package/
