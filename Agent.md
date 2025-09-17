@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Launch HN: Rowboat (YC S24) – Open-source IDE for multi-agent systems
+
+- https://github.com/rowboatlabs/rowboat
+- https://news.ycombinator.com/item?id=45264867
+
 ## Deep Agents
 
 - https://blog.langchain.com/deep-agents/
