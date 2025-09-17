@@ -8,6 +8,13 @@
 
 ## Backdoor wars
 
+### Massive Attack turns concert into facial recognition surveillance experiment
+
+- https://www.gadgetreview.com/massive-attack-turns-concert-into-facial-recognition-surveillance-experiment
+- https://archive.is/0rTS6
+- https://news.ycombinator.com/item?id=45255400
+- https://archive.is/aSejG
+
 ### ICE is using fake cell towers to spy on people's phones
 
 - https://www.forbes.com/sites/the-wiretap/2025/09/09/how-ice-is-using-fake-cell-towers-to-spy-on-peoples-phones/
