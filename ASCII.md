@@ -1,5 +1,12 @@
 [SVG](SVG)
 
+## I just want an 80×25 console, but that's no longer possible
+
+- https://changelog.complete.org/archives/10881-i-just-want-an-80x25-console-but-thats-no-longer-possible
+- https://archive.is/MRRsS
+- https://news.ycombinator.com/item?id=45271664
+- https://archive.is/2pu34
+
 ## term.everything - Run any GUI app in the terminal❗
 
 - https://github.com/mmulet/term.everything
