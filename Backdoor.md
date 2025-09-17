@@ -194,6 +194,11 @@
       - https://archive.is/M0ZTw
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - Introducing Stargate UK
+    - https://openai.com/index/introducing-stargate-uk/
+    - https://archive.is/FrVU4
+    - https://news.ycombinator.com/item?id=45272653
+    - https://archive.is/uZXmx
   - 'Privatisation premium': billions from UK energy bills paid to shareholders
     - https://www.theguardian.com/politics/2025/sep/17/privatisation-premium-billions-from-uk-energy-bills-paid-to-shareholders
     - https://archive.is/4vYGj
