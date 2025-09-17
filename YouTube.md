@@ -1,3 +1,10 @@
+## 2025-09-17 YouTube addresses lower view counts which seem to be caused by ad blockers
+
+- https://9to5google.com/2025/09/16/youtube-lower-view-counts-ad-blockers/
+- https://archive.is/Zg60u
+- https://news.ycombinator.com/item?id=45276262
+- https://archive.is/VOlmK
+
 ## 2025-09-04 YouTube Is Pausing Premium Family Plans If You Not Watching from Same Address
 
 - https://www.cnet.com/tech/services-and-software/youtube-is-pausing-premium-family-plans-if-you-arent-watching-from-the-same-address/

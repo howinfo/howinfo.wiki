@@ -114,6 +114,9 @@
 
 ## GPU
 
+- Gluon: a GPU programming language based on the same compiler stack as Triton
+  - https://github.com/triton-lang/triton/blob/main/python/tutorials/gluon/01-intro.py
+  - https://news.ycombinator.com/item?id=45280592
 - How to Think About GPUs
   - https://jax-ml.github.io/scaling-book/gpus/
   - https://news.ycombinator.com/item?id=44943666
