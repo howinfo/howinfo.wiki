@@ -8,6 +8,13 @@
 
 [Swift](Swift)
 
+## Wild Performance Tricks in Rust
+
+- https://davidlattimore.github.io/posts/2025/09/02/rustforge-wild-performance-tricks.html
+- https://archive.is/3B2sC
+- https://news.ycombinator.com/item?id=45281147
+- https://archive.is/tLYHJ
+
 ## Thunk: Build Rust program to support Windows XP, Vista and more
 
 - https://github.com/felixmaker/thunk
