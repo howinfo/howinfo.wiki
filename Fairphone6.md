@@ -6,6 +6,12 @@
 - https://archive.is/Y85H0
 - https://news.ycombinator.com/item?id=44376609
 - https://archive.is/gSkTN
+- https://shop.fairphone.com/the-fairphone-gen-6
+- https://archive.is/Sekdf
+- https://news.ycombinator.com/item?id=44375451
+- https://archive.is/P16c1
+- https://fosstodon.org/@z3ntu/114743293125862512
+- https://archive.is/LHcTw
 
 ## Fairphone 6: USB is only USB 2.0, so no Lorimi Desktop
 
