@@ -1,3 +1,10 @@
+## Scammed out of $130K via fake Google call, spoofed Google email and auth sync 
+
+- https://bewildered.substack.com/p/i-was-scammed-out-of-130000-and-google
+- https://archive.is/tfIG0
+- https://news.ycombinator.com/item?id=45264726
+- https://archive.is/gKXTm
+
 ## Gmail Mail Delivery Subsystem Being Used for Spam Delivery Bypassing Filters
 
 - https://old.reddit.com/r/GMail/comments/1mulonu/mail_delivery_subsystem_spam/
