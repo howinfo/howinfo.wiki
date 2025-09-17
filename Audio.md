@@ -2,6 +2,13 @@
 
 [Health](Health)
 
+## Noise Cancelling a Fan
+
+- https://chillphysicsenjoyer.substack.com/p/noise-cancelling-a-fan
+- https://archive.is/TB0WC
+- https://news.ycombinator.com/item?id=45255004
+- https://archive.is/S0yNU
+
 ## Show HN: Convert from MIDI file to ASCII tablature (and more)
 
 - https://github.com/scottvr/gtrsnipe/blob/main/README.md
