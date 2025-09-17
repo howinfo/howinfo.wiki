@@ -6,6 +6,10 @@
 
 - [LiberuxNexx](LiberuxNexx) with 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies) at this wiki page [Phone](Phone)
 
+## Mini Laptop
+
+- [GPD Pocket 4](GPD4)
+
 ## Desktop PC
 
 - [Framework Desktop](https://github.com/howinfo/howinfo/wiki/FrameworkLaptop) with 128 GB RAM
