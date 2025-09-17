@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Show HN: A PSX/DOS style 3D game written in Rust with a custom software renderer
+
+- https://totenarctanz.itch.io/a-scavenging-trip
+- https://news.ycombinator.com/item?id=45270981
+
 ## Wild Performance Tricks in Rust
 
 - https://davidlattimore.github.io/posts/2025/09/02/rustforge-wild-performance-tricks.html
