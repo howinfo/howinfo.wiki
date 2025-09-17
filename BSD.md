@@ -24,6 +24,10 @@
 
 ## FreeBSD
 
+- KDE and Hyprland on FreeBSD is becoming a reality
+  - https://social.linux.pizza/@thesaigoneer/115208264535939811
+  - https://archive.is/wip/TU5yP
+  - https://lunduke.locals.com/post/7282557/kde-and-hyprland-on-freebsd-is-becoming-a-reality-https-social-linux-pizza-thesaigoneer-11520826
 - Poudriere Inside FreeBSD VNET Jail
   - https://vermaden.wordpress.com/2025/07/03/poudriere-inside-freebsd-vnet-jail/
   - https://news.ycombinator.com/item?id=44450746
