@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Experimenting with Apple’s AI models inside Shortcuts
+
+- https://sixcolors.com/post/2025/06/experimenting-with-apples-ai-models-inside-shortcuts/
+- https://archive.is/XcZ3B
+
 ## I launched a Mac utility; now there are 5 clones on the App Store using my story
 
 - https://news.ycombinator.com/item?id=45269827
