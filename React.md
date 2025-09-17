@@ -1,5 +1,12 @@
 [VR](VR)
 
+## React is winning by default and slowing innovation
+
+- https://www.lorenstew.art/blog/react-won-by-default/
+- https://archive.is/xY6Fh
+- https://news.ycombinator.com/item?id=45252715
+- https://archive.is/XudZf
+
 ## Migrating to React Native's new architecture
 
 - https://shopify.engineering/react-native-new-architecture
