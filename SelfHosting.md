@@ -1,3 +1,10 @@
+## I wish my web server were in the corner of my room (2022)
+
+- https://interconnected.org/home/2022/10/10/servers
+- https://archive.is/mBZxh
+- https://news.ycombinator.com/item?id=45226135
+- https://archive.is/imR8m
+
 ## Making a Linux home server sleep on idle and wake on demand (2023)
 
 - https://dgross.ca/blog/linux-home-server-auto-sleep
