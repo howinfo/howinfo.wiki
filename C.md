@@ -1,3 +1,8 @@
+## Cex.C – Comprehensively EXtended C Language
+
+- https://github.com/alexveden/cex
+- https://news.ycombinator.com/item?id=45246278
+
 ## Carbon Language: An experimental successor to C++
 
 - https://docs.carbon-lang.dev/
