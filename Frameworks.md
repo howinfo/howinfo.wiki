@@ -4,6 +4,11 @@
 
 [Phone](Phone)
 
+## Wait4X allows you to wait for a port or a service to enter the requested state
+
+- https://github.com/wait4x/wait4x
+- https://news.ycombinator.com/item?id=45235167
+
 ## Web apps in a single, portable, self-updating, vanilla HTML file
 
 - https://hyperclay.com
