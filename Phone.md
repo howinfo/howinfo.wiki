@@ -13,6 +13,11 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 
+## I built my own phone because innovation is sad rn
+
+- https://www.youtube.com/watch?v=qy_9w_c2ub0
+- https://news.ycombinator.com/item?id=45245050
+
 ## 2025-09-17 Linux phones are more important now than ever
 
 - https://feddit.org/post/18353777
