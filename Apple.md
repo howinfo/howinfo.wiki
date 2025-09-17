@@ -8,6 +8,13 @@
 
 [Rust](Rust)
 
+## AI chat icons at Mac App Store
+
+- https://blog.jim-nielsen.com/2025/mac-app-flea-market/
+- https://archive.is/ulP6p
+- https://news.ycombinator.com/item?id=45246971
+- https://archive.is/oUXoD
+
 ## Experimenting with Apple’s AI models inside Shortcuts
 
 - https://sixcolors.com/post/2025/06/experimenting-with-apples-ai-models-inside-shortcuts/
