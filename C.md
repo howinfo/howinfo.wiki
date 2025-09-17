@@ -1,3 +1,8 @@
+## Show HN: STT –> LLM –> TTS pipeline in C
+
+- https://github.com/RhinoDevel/mt_llm/tree/main/stt_llm_tts-pipeline-example
+- https://news.ycombinator.com/item?id=45272639
+
 ## Cex.C – Comprehensively EXtended C Language
 
 - https://github.com/alexveden/cex
