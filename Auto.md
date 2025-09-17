@@ -1,3 +1,10 @@
+## Bringing fully autonomous rides to Nashville, in partnership with Lyft
+
+- https://waymo.com/blog/2025/09/waymo-is-coming-to-nashville-in-partnership-with-lyft
+- https://archive.is/eM2Ce
+- https://news.ycombinator.com/item?id=45275415
+- https://archive.is/k20Go
+
 ## BYD EV teardown in Japan reveals secrets to its affordability
 
 - https://insideevs.com/news/738606/byd-ev-teardown-impresses-japan/
