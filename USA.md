@@ -1,3 +1,10 @@
+## Social Security admin denies DB data leak, DOGEs questions about a copy
+
+- https://www.theregister.com/2025/09/17/ssa_denies_doge_whistleblower_claim/
+- https://archive.is/qdRa3
+- https://news.ycombinator.com/item?id=45279288
+- https://archive.is/7S9Qy
+
 ## Steam, Discord, Twitch, Reddit to testify before Congress over 'radicalization'
 
 - https://www.polygon.com/steam-discord-twitch-reddit-congress-politics/
