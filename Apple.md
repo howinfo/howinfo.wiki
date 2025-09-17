@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Plugin System at Iina media player
+
+- https://iina.io/plugins/
+- https://news.ycombinator.com/item?id=45264190
+
 ## Apple Photos App Corrupts Images
 
 - https://tenderlovemaking.com/2025/09/17/apple-photos-app-corrupts-images/
