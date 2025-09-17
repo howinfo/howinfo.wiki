@@ -148,6 +148,11 @@
 
 [Climate](Climate)
 
+- AI firm DeepSeek writes less-secure code for groups China disfavors
+  - https://www.washingtonpost.com/technology/2025/09/16/deepseek-ai-security/
+  - https://archive.is/pYzPq
+  - https://news.ycombinator.com/item?id=45278740
+  - https://archive.is/sfX4h
 - Theo: It's not just you (Claude did get dumber)
   - https://www.youtube.com/watch?v=Px2ksfuAowo
 - "Trust stupid, hallucinating, evil AI ? If you are not doing your own thinking with your own brains, you are becoming stupider than AI"
