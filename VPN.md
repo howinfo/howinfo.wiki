@@ -1,3 +1,9 @@
+### "FreeVPN.One" Chrome VPN Extension with 100k Installs Screenshots All Sites Users Visit
+
+- https://cyberinsider.com/chrome-vpn-extension-with-100k-installs-screenshots-all-sites-users-visit/
+- https://archive.is/Xs83v
+- https://news.ycombinator.com/item?id=45044149
+
 ## PureVPN IPv6 Leak
 
 - https://anagogistis.com/posts/purevpn-ipv6-leak/

@@ -28,13 +28,6 @@
 - https://archive.is/Xs83v
 - https://news.ycombinator.com/item?id=45044149
 
-### Facial recognition vans to be rolled out across the UK 
-
-- Facial recognition vans to be rolled out across the UK
-- https://news.ycombinator.com/item?id=44886913
-- https://en.wikipedia.org/wiki/Orwellian
-  - https://archive.is/c1KZ0
-
 ### OSA blocks
 
 - [osa-blocks](osa-blocks)
@@ -201,6 +194,10 @@
       - https://archive.is/M0ZTw
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - Facial recognition vans to be rolled out across the UK
+    - https://news.ycombinator.com/item?id=44886913
+    - https://en.wikipedia.org/wiki/Orwellian
+    - https://archive.is/c1KZ0
   - VPN use surges in UK as new online safety rules kick in
     - https://www.ft.com/content/356674b0-9f1d-4f95-b1d5-f27570379a9b
       - https://archive.is/lEn2l
