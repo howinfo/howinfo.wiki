@@ -1,3 +1,10 @@
+## 2025-09-19 YouTube Downloader GUI
+
+- https://stacher.io
+- https://windowsread.me/p/best-youtube-downloaders
+- https://archive.is/dEtHR
+- https://lunduke.locals.com/post/7296243/https-windowsread-me-p-best-youtube-downloaders-another-reason-to-not-take-money-from-big-tech
+
 ## 2025-09-17 YouTube addresses lower view counts which seem to be caused by ad blockers
 
 - https://9to5google.com/2025/09/16/youtube-lower-view-counts-ad-blockers/
