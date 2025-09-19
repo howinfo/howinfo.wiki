@@ -8,6 +8,9 @@
 
 ## MCP
 
+- R MCP Server
+  - https://github.com/finite-sample/rmcp
+  - https://news.ycombinator.com/item?id=45270015
 - Any-LLM: A unified API to access any LLM provider
   - https://blog.mozilla.ai/introducing-any-llm-a-unified-api-to-access-any-llm-provider/
   - https://news.ycombinator.com/item?id=44649531
