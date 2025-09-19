@@ -4,6 +4,13 @@
 
 [Sandbox](Sandbox)
 
+## Time Spent on Hardening
+
+- https://third-bit.com/2025/09/18/time-spent-on-hardening/
+- https://archive.is/hA1JG
+- https://news.ycombinator.com/item?id=45305909
+- https://archive.is/pu6Xf
+
 ## Launch HN: Gecko Security (YC F24) – AI That Finds Vulnerabilities in Code
 
 - https://news.ycombinator.com/item?id=44747204
