@@ -1,5 +1,12 @@
 [Erlang](Erlang)
 
+## Ruby Central's Attack on RubyGems
+
+- https://pup-e.com/goodbye-rubygems.pdf
+- https://archive.is/gSlhE
+- https://news.ycombinator.com/item?id=45299170
+- https://archive.is/Dpg06
+
 ## How I Made Ruby Faster Than Ruby
 
 - https://noteflakes.com/articles/2025-08-18-how-to-make-ruby-faster
