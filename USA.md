@@ -1,3 +1,10 @@
+## $100K fee added to H1B applications
+
+- https://www.reuters.com/business/media-telecom/trump-mulls-adding-new-100000-fee-h-1b-visas-bloomberg-news-reports-2025-09-19/
+- https://archive.is/tIAQv
+- https://news.ycombinator.com/item?id=45305845
+- https://archive.is/ZTx0Z
+
 ## Social Security admin denies DB data leak, DOGEs questions about a copy
 
 - https://www.theregister.com/2025/09/17/ssa_denies_doge_whistleblower_claim/
