@@ -1,3 +1,17 @@
+## Less is safer: How Obsidian reduces the risk of supply chain attacks
+
+- https://obsidian.md/blog/less-is-safer/
+- https://archive.is/cotfz
+- https://news.ycombinator.com/item?id=45307242
+- https://archive.is/Uu7ua
+
+## Pnpm has a new setting to stave off supply chain attacks
+
+- https://pnpm.io/blog/releases/10.16
+- https://archive.is/i6UJR
+- https://news.ycombinator.com/item?id=45286526
+- https://archive.is/TaRf9
+
 ## A better future for JavaScript that won't happen
 
 - https://drewdevault.com/2025/09/17/2025-09-17-An-impossible-future-for-JS.html
