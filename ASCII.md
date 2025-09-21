@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## MapSCII – World map in terminal
+
+- https://github.com/rastapasta/mapscii
+- https://news.ycombinator.com/item?id=45293012
+
 ## Tabby – A Terminal for the Modern Age
 
 - https://github.com/Eugeny/tabby
