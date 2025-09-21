@@ -8,6 +8,13 @@
 
 [Rust](Rust)
 
+## Disk Utility still can't check and repair APFS volumes and containers
+
+- https://eclecticlight.co/2021/11/19/disk-utility-still-cant-check-and-repair-apfs-volumes-and-containers/
+- https://archive.is/cxA27
+- https://news.ycombinator.com/item?id=45322623
+- https://archive.is/WidJ0
+
 ## AI chat icons at Mac App Store
 
 - https://blog.jim-nielsen.com/2025/mac-app-flea-market/
