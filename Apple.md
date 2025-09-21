@@ -8,6 +8,13 @@
 
 [Rust](Rust)
 
+## iFixit iPhone Air teardown
+
+- https://www.ifixit.com/News/113171/iphone-air-teardown
+- https://archive.is/qeFZL
+- https://news.ycombinator.com/item?id=45319690
+- https://archive.is/tmE1Q
+
 ## Disk Utility still can't check and repair APFS volumes and containers
 
 - https://eclecticlight.co/2021/11/19/disk-utility-still-cant-check-and-repair-apfs-volumes-and-containers/
