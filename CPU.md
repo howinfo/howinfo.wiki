@@ -1,3 +1,10 @@
+## Optimizing ClickHouse for Intel's 280 core processors
+
+- https://clickhouse.com/blog/optimizing-clickhouse-intel-high-core-count-cpu
+- https://archive.is/94OUN
+- https://news.ycombinator.com/item?id=45279792
+- https://archive.is/J8Lq5
+
 ## Efficient Computer's Electron E1 CPU – 100x more efficient than Arm?
 
 - https://morethanmoore.substack.com/p/efficient-computers-electron-e1-cpu
@@ -107,6 +114,9 @@
 
 ## GPU
 
+- Gluon: a GPU programming language based on the same compiler stack as Triton
+  - https://github.com/triton-lang/triton/blob/main/python/tutorials/gluon/01-intro.py
+  - https://news.ycombinator.com/item?id=45280592
 - How to Think About GPUs
   - https://jax-ml.github.io/scaling-book/gpus/
   - https://news.ycombinator.com/item?id=44943666

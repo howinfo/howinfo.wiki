@@ -1,5 +1,12 @@
 [Climate](Climate)
 
+## Apple Photos App Corrupts Images 
+
+- https://tenderlovemaking.com/2025/09/17/apple-photos-app-corrupts-images/
+- https://archive.is/oIIKe
+- https://news.ycombinator.com/item?id=45274277
+- https://archive.is/urzES
+
 ## My ZIP isn't your ZIP: Identifying and exploiting semantic gaps between parsers
 
 - https://www.usenix.org/conference/usenixsecurity25/presentation/you

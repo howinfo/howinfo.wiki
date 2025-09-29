@@ -1,12 +1,17 @@
+## The future is T2 Linux from the real Linux maintainer from Germany. Not from Linus Torvalds.
+
+- https://github.com/howinfo/howinfo/wiki/T2Linux
+
+## Stu Does Linux - Linux Lessons for Kids
+
+- https://www.teacherspayteachers.com/store/stu-does-linux
+- https://archive.is/P4V3v
+- https://lunduke.locals.com/post/7284386/announcement-it-took-me-almost-a-year-but-the-wait-is-over-stu-does-linux-linux-lessons-for-kid
+
 ## WinBoat: Run Windows apps on Linux with seamless integration
 
 - https://github.com/TibixDev/winboat
 - https://news.ycombinator.com/item?id=45099124
-
-## The future is T2 Linux from the real Linux maintainer from Germany. Not from Linus Torvalds.
-
-- https://github.com/howinfo/howinfo/wiki/FOSS-Songs#t2-linux-progress
-- https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linux-is-the-only-distro-where-is-all-linux-drivers-f
 
 ## Secure Boot
 

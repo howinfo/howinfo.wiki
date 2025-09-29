@@ -1,10 +1,20 @@
-## Design
+# Design
 
-- Liquid Glass
-  - https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
-  - https://www.youtube.com/watch?v=jGztGfRujSE
-- macOS Doc Evolution: 10.0 - present
-  - https://www.youtube.com/watch?v=AjO3MMZaJDY
+## Liquid Glass
+
+- https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
+- https://www.youtube.com/watch?v=jGztGfRujSE
+
+## macOS 26 Tahoe review: Power under glass
+
+- https://sixcolors.com/post/2025/09/macos-26-tahoe-review-power-under-glass/
+- https://archive.is/2fg9j
+- https://news.ycombinator.com/item?id=45280040
+- https://archive.is/wip/1faiK
+
+## macOS Doc Evolution: 10.0 - present
+
+- https://www.youtube.com/watch?v=AjO3MMZaJDY
 
 ## Liquid Glass in the Browser: Refraction with CSS and SVG 
 

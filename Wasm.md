@@ -4,10 +4,19 @@
 
 [Elixir](Elixir)
 
+## 2025-09-17 WASM 3.0 Completed
+
+- https://webassembly.org/news/2025-09-17-wasm-3.0/
+- https://archive.is/bCdJF
+- https://news.ycombinator.com/item?id=45279384
+- https://archive.is/SYNkO
+
 ## When Is WebAssembly Going to Get DOM Support?
 
 - https://queue.acm.org/detail.cfm?id=3746174
+- https://archive.is/GeZ72
 - https://news.ycombinator.com/item?id=44655921
+- https://archive.is/6eFpt
 
 ## Breaking the WASM/JS communication performance barrier
 

@@ -237,6 +237,11 @@
     - https://www.neowin.net/news/microsoft-begins-turning-off-ublock-origin-and-other-extensions-in-edge/
     - https://news.ycombinator.com/item?id=43201974
 - Chrome
+  - 2025-09-20 Google stuffs Chrome full of AI features whether you like it or not
+    - https://www.theregister.com/2025/09/18/google_chrome_ai_browser/
+    - https://archive.is/hdBsi
+    - https://news.ycombinator.com/item?id=45310471
+    - https://archive.is/10S9S
   - The Chrome Speculation Rules API allows the browser to preload and prerender
     - https://www.docuseal.com/blog/make-any-website-load-faster-with-6-lines-html
     - https://news.ycombinator.com/item?id=44747241

@@ -1,5 +1,17 @@
 [Archive](Archive)
 
+## Lethal Trifecta attack leaking private data in Notion AI agents
+
+- https://twitter.com/simonw/status/1969111931152634010
+- https://archive.is/PhDZL
+- https://news.ycombinator.com/item?id=45307095
+- https://archive.is/9oWhi
+
+## Notion API importer, with Databases to Bases conversion bounty
+
+- https://github.com/obsidianmd/obsidian-importer/issues/421
+- https://news.ycombinator.com/item?id=45271942
+
 ## Jiratui – A Textual UI for interacting with Atlassian Jira from your shell
 
 - https://jiratui.sh

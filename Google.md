@@ -1,3 +1,12 @@
+[Email](Email)
+
+## A new experimental Google app for Windows
+
+- https://blog.google/products/search/google-app-windows-labs/
+- https://archive.is/OozR1
+- https://news.ycombinator.com/item?id=45263317
+- https://archive.is/kIn7O
+
 ## 2025-09-03 Google Dodges All Remedies in Search Engine Monopoly Case
 
 From Lunduke:

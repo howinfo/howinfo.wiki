@@ -8,6 +8,57 @@
 
 [Rust](Rust)
 
+## iFixit iPhone Air teardown
+
+- https://www.ifixit.com/News/113171/iphone-air-teardown
+- https://archive.is/qeFZL
+- https://news.ycombinator.com/item?id=45319690
+- https://archive.is/tmE1Q
+
+## Disk Utility still can't check and repair APFS volumes and containers
+
+- https://eclecticlight.co/2021/11/19/disk-utility-still-cant-check-and-repair-apfs-volumes-and-containers/
+- https://archive.is/cxA27
+- https://news.ycombinator.com/item?id=45322623
+- https://archive.is/WidJ0
+
+## AI chat icons at Mac App Store
+
+- https://blog.jim-nielsen.com/2025/mac-app-flea-market/
+- https://archive.is/ulP6p
+- https://news.ycombinator.com/item?id=45246971
+- https://archive.is/oUXoD
+
+## Experimenting with Apple’s AI models inside Shortcuts
+
+- https://sixcolors.com/post/2025/06/experimenting-with-apples-ai-models-inside-shortcuts/
+- https://archive.is/XcZ3B
+
+## I launched a Mac utility; now there are 5 clones on the App Store using my story
+
+- https://news.ycombinator.com/item?id=45269827
+- https://archive.is/rP7DT
+
+## Apple Explains Why Mac Users in the EU Can't Use iPhone Mirroring
+
+- https://www.thurrott.com/apple/322065/apple-explains-why-mac-users-in-the-eu-cant-use-iphone-mirroring
+- https://archive.is/wip/aehSl
+- https://news.ycombinator.com/item?id=45274984
+- https://archive.is/wip/Pvxr6
+
+## Plugin System at Iina media player
+
+- https://iina.io/plugins/
+- https://news.ycombinator.com/item?id=45264190
+
+## Apple Photos App Corrupts Images
+
+- https://tenderlovemaking.com/2025/09/17/apple-photos-app-corrupts-images/
+- https://archive.is/oIIKe
+- https://news.ycombinator.com/item?id=45274277
+- https://archive.is/urzES
+- [Archive](Archive)
+
 ## iPhone Air
 
 - https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/

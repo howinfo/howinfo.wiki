@@ -4,6 +4,13 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## Writing an operating system kernel from scratch – RISC-V/OpenSBI/Zig
+
+- https://popovicu.com/posts/writing-an-operating-system-kernel-from-scratch/
+- https://archive.is/b2spQ
+- https://news.ycombinator.com/item?id=45236479
+- https://archive.is/wip/6n8m1
+
 ## RISC-V ESWIN Computing EBC77 Series Single Board Computer (SBC) with Ubuntu
 
 - https://canonical.com/blog/eswin-computing-launches-the-ebc77-series-single-board-computer-with-ubuntu

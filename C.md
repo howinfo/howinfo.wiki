@@ -1,3 +1,20 @@
+## Show HN: STT –> LLM –> TTS pipeline in C
+
+- https://github.com/RhinoDevel/mt_llm/tree/main/stt_llm_tts-pipeline-example
+- https://news.ycombinator.com/item?id=45272639
+
+## Cex.C – Comprehensively EXtended C Language
+
+- https://github.com/alexveden/cex
+- https://news.ycombinator.com/item?id=45246278
+
+## In Defense of C++
+
+- https://dayvster.com/blog/in-defense-of-cpp/
+- https://archive.is/q5ZOV
+- https://news.ycombinator.com/item?id=45266947
+- https://archive.is/8ofcA
+
 ## Carbon Language: An experimental successor to C++
 
 - https://docs.carbon-lang.dev/

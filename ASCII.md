@@ -1,5 +1,24 @@
 [SVG](SVG)
 
+## MapSCII – World map in terminal
+
+- https://github.com/rastapasta/mapscii
+- https://news.ycombinator.com/item?id=45293012
+
+## Tabby – A Terminal for the Modern Age
+
+- https://github.com/Eugeny/tabby
+- https://archive.is/sRGyb
+- https://news.ycombinator.com/item?id=45272692
+- https://archive.is/usnHS
+
+## I just want an 80×25 console, but that's no longer possible
+
+- https://changelog.complete.org/archives/10881-i-just-want-an-80x25-console-but-thats-no-longer-possible
+- https://archive.is/MRRsS
+- https://news.ycombinator.com/item?id=45271664
+- https://archive.is/2pu34
+
 ## term.everything - Run any GUI app in the terminal❗
 
 - https://github.com/mmulet/term.everything

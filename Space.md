@@ -1,5 +1,12 @@
 [Maps](Maps)
 
+## Moon helium deal is biggest purchase of natural resources from space
+
+- https://www.washingtonpost.com/technology/2025/09/16/moon-mining-helium-quantum-computing/
+- https://archive.is/wJXJD
+- https://news.ycombinator.com/item?id=45278618
+- https://archive.is/KayD0
+
 ## Project Lyra – Exploring Interstellar Objects
 
 - https://i4is.org/what-we-do/technical/project-lyra/

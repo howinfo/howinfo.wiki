@@ -8,6 +8,13 @@
 
 ## Backdoor wars
 
+### Massive Attack turns concert into facial recognition surveillance experiment
+
+- https://www.gadgetreview.com/massive-attack-turns-concert-into-facial-recognition-surveillance-experiment
+- https://archive.is/0rTS6
+- https://news.ycombinator.com/item?id=45255400
+- https://archive.is/aSejG
+
 ### ICE is using fake cell towers to spy on people's phones
 
 - https://www.forbes.com/sites/the-wiretap/2025/09/09/how-ice-is-using-fake-cell-towers-to-spy-on-peoples-phones/
@@ -20,13 +27,6 @@
 - https://cyberinsider.com/chrome-vpn-extension-with-100k-installs-screenshots-all-sites-users-visit/
 - https://archive.is/Xs83v
 - https://news.ycombinator.com/item?id=45044149
-
-### Facial recognition vans to be rolled out across the UK 
-
-- Facial recognition vans to be rolled out across the UK
-- https://news.ycombinator.com/item?id=44886913
-- https://en.wikipedia.org/wiki/Orwellian
-  - https://archive.is/c1KZ0
 
 ### OSA blocks
 
@@ -194,6 +194,20 @@
       - https://archive.is/M0ZTw
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - Introducing Stargate UK
+    - https://openai.com/index/introducing-stargate-uk/
+    - https://archive.is/FrVU4
+    - https://news.ycombinator.com/item?id=45272653
+    - https://archive.is/uZXmx
+  - 'Privatisation premium': billions from UK energy bills paid to shareholders
+    - https://www.theguardian.com/politics/2025/sep/17/privatisation-premium-billions-from-uk-energy-bills-paid-to-shareholders
+    - https://archive.is/4vYGj
+    - https://news.ycombinator.com/item?id=45278112
+    - https://archive.is/eWANf
+  - Facial recognition vans to be rolled out across the UK
+    - https://news.ycombinator.com/item?id=44886913
+    - https://en.wikipedia.org/wiki/Orwellian
+    - https://archive.is/c1KZ0
   - VPN use surges in UK as new online safety rules kick in
     - https://www.ft.com/content/356674b0-9f1d-4f95-b1d5-f27570379a9b
       - https://archive.is/lEn2l

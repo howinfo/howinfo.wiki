@@ -1,4 +1,11 @@
-Recommended: Micron/Crucial and Samsung. About external SSD, I have Samsung T7 500GB and Samsung T7 Shield 2TB.
+## Samsung 870 QVO 4TB SATA SSD-s: how are they doing after 4 years of use?
+
+- https://ounapuu.ee/posts/2025/09/15/samsung-870-qvo/
+- https://archive.is/s34yS
+- https://news.ycombinator.com/item?id=45247259
+- https://archive.is/5dk6y
+
+## Recommended: Micron/Crucial and Samsung. About external SSD, I have Samsung T7 500GB and Samsung T7 Shield 2TB.
 
 Not recommended: Sandisk and WD (Western Digital), files can disappear anytime.
 

@@ -1,22 +1,37 @@
+## How big a solar battery do I need to store all my home's electricity?
+
+- https://shkspr.mobi/blog/2025/09/how-big-a-solar-battery-do-i-need-to-store-all-my-homes-electricity/
+- https://archive.is/wOP3A
+- https://news.ycombinator.com/item?id=45248899
+- https://archive.is/sF92w
+
 ## In a First, Solar Was Europe's Biggest Source of Power Last Month
 
 - https://e360.yale.edu/digest/solar-biggest-power-source-europe-june-2025
+- https://archive.is/RA424
 - https://news.ycombinator.com/item?id=44533843
+- https://archive.is/4PqAc
 
 ## Solar power has begun to transform the world’s energy system
 
 - https://www.newyorker.com/news/annals-of-a-warming-planet/46-billion-years-on-the-sun-is-having-a-moment
+- https://archive.is/2bETV
 - https://news.ycombinator.com/item?id=44509254
+- https://archive.is/H2Nbs
 
 ## How the little-known 'dark roof' lobby may be making US cities hotter
 
 - https://www.theguardian.com/environment/2025/jun/01/dark-roof-lobby
+- https://archive.is/4N4Ui
 - https://news.ycombinator.com/item?id=44168788
+- https://archive.is/RpjeO
 
 ## Chinese 'kill switches' found in US solar farms
 
 - https://www.telegraph.co.uk/business/2025/05/15/chinese-kill-switches-found-in-us-solar-farms/
+- https://archive.is/zULsC
 - https://news.ycombinator.com/item?id=44006818
+- https://archive.is/HpTZR
 
 ## 'Strange metals' point to a whole new way to understand electricity
 

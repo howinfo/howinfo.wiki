@@ -13,6 +13,23 @@
 - [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 
+## 2025-09-20 Ask HN: What is the actual state of Linux phones?
+
+- https://news.ycombinator.com/item?id=45303924
+- https://archive.is/g60K2
+
+## I built my own phone because innovation is sad rn
+
+- https://www.youtube.com/watch?v=qy_9w_c2ub0
+- https://news.ycombinator.com/item?id=45245050
+
+## 2025-09-17 Linux phones are more important now than ever
+
+- https://feddit.org/post/18353777
+- https://archive.is/wQmV7
+- https://news.ycombinator.com/item?id=45256651
+- https://archive.is/Nvl43
+
 ## Run a legal LTE network at home for $100
 
 - https://lantian.pub/en/article/modify-computer/legal-lte-network-at-home-for-100-bucks.lantian/

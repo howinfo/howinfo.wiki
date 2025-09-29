@@ -12,6 +12,13 @@
 
 [Video](Video)
 
+## Alibaba's new AI chip: Key specifications comparable to H20
+
+- https://news.futunn.com/en/post/62202518/alibaba-s-new-ai-chip-unveiled-key-specifications-comparable-to
+- https://archive.is/d9Ezu
+- https://news.ycombinator.com/item?id=45273747
+- https://archive.is/Bu0Bz
+
 ## DeepSeek-v3.1
 
 - https://api-docs.deepseek.com/news/news250821
@@ -106,6 +113,16 @@
 
 ## Pros
 
+- 2025-09-18 Google DeepMind claims 'historic' AI breakthrough in problem solving
+  - https://www.theguardian.com/technology/2025/sep/17/google-deepmind-claims-historic-ai-breakthrough-in-problem-solving
+  - https://archive.is/l1mrI
+  - https://news.ycombinator.com/item?id=45279446
+  - https://archive.is/v2gPn
+- 2025-09-17 AI fares better than doctors at predicting deadly complications after surgery
+  - https://hub.jhu.edu/2025/09/17/artificial-intelligence-predicts-post-surgery-complications/
+  - https://archive.is/Hui8G
+  - https://news.ycombinator.com/item?id=45273355
+  - https://archive.is/m3iCS
 - Ask HN: Where are the AI-driven profits or promotions?
   - https://news.ycombinator.com/item?id=44547505
 - Adding a feature because ChatGPT incorrectly thinks it exists
@@ -136,6 +153,16 @@
 
 [Climate](Climate)
 
+- Anthropic irks White House with limits on models’ use
+  - https://www.semafor.com/article/09/17/2025/anthropic-irks-white-house-with-limits-on-models-uswhite-house-with-limits-on-models-use
+  - https://archive.is/3Rwgb
+  - https://news.ycombinator.com/item?id=45279143
+  - https://archive.is/8AW17
+- AI firm DeepSeek writes less-secure code for groups China disfavors
+  - https://www.washingtonpost.com/technology/2025/09/16/deepseek-ai-security/
+  - https://archive.is/pYzPq
+  - https://news.ycombinator.com/item?id=45278740
+  - https://archive.is/sfX4h
 - Theo: It's not just you (Claude did get dumber)
   - https://www.youtube.com/watch?v=Px2ksfuAowo
 - "Trust stupid, hallucinating, evil AI ? If you are not doing your own thinking with your own brains, you are becoming stupider than AI"

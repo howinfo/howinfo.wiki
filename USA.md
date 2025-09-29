@@ -1,3 +1,31 @@
+## $100K fee added to H1B applications
+
+- https://www.reuters.com/business/media-telecom/trump-mulls-adding-new-100000-fee-h-1b-visas-bloomberg-news-reports-2025-09-19/
+- https://archive.is/tIAQv
+- https://news.ycombinator.com/item?id=45305845
+- https://archive.is/ZTx0Z
+
+## Social Security admin denies DB data leak, DOGEs questions about a copy
+
+- https://www.theregister.com/2025/09/17/ssa_denies_doge_whistleblower_claim/
+- https://archive.is/qdRa3
+- https://news.ycombinator.com/item?id=45279288
+- https://archive.is/7S9Qy
+
+## Steam, Discord, Twitch, Reddit to testify before Congress over 'radicalization'
+
+- https://www.polygon.com/steam-discord-twitch-reddit-congress-politics/
+- https://archive.is/WxAdn
+- https://news.ycombinator.com/item?id=45280486
+- https://archive.is/Coeox
+
+## Not Buying American Anymore
+
+- https://xd1.dev/2025/09/not-buying-american-anymore
+- https://archive.is/s4p6J
+- https://news.ycombinator.com/item?id=45277346
+- https://archive.is/GC1fK
+
 ## Ending crime and disorder on America's streets
 
 - https://www.whitehouse.gov/presidential-actions/2025/07/ending-crime-and-disorder-on-americas-streets/

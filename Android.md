@@ -4,6 +4,13 @@
 
 [WASM](WASM)
 
+## As Android developer verification gets ready to go, a new reason to be worried
+
+- https://www.androidauthority.com/android-sideload-offline-3598988/
+- https://archive.is/8KEh6
+- https://news.ycombinator.com/item?id=45301845
+- https://archive.is/6mBcm
+
 ## Google to require developer verification to install and sideload Android apps
 
 - https://9to5google.com/2025/08/25/android-apps-developer-verification/

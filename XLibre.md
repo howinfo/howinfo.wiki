@@ -106,6 +106,10 @@ An incompatible alternative, Wayland, is being aggessively pushed by IBM = Red H
 
 ## Distributions
 
+- 2025-09-13 XLibre on OpenBSD, FreeBSD, GhostBSD, NetBSD, & DragonFlyBSD
+  - https://lunduke.locals.com/upost/7277096/xlibre-on-openbsd-freebsd-ghostbsd-netbsd-dragonflybsd
+  - https://www.youtube.com/watch?v=9yp-KKf7tHg
+
 ### First-party support
 
 The maintainers of the distribution created packages for XLibre themselves and maintain them.

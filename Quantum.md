@@ -1,3 +1,8 @@
+## You can't test if quantum uses complex numbers
+
+- https://algassert.com/post/2501
+- https://news.ycombinator.com/item?id=45248628
+
 ## Major quantum computing advance made obsolete by teenager (2018)
 
 - https://www.quantamagazine.org/teenager-finds-classical-alternative-to-quantum-recommendation-algorithm-20180731/

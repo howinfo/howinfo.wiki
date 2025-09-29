@@ -1,9 +1,25 @@
 [Architecture](Architecture)
 
+## Programming Deflation
+
+- https://tidyfirst.substack.com/p/programming-deflation
+- https://archive.is/PtkPP
+- https://news.ycombinator.com/item?id=45249985
+- https://archive.is/kWj5G
+
+## Why do we keep gravitating toward complexity?
+
+- https://kyrylo.org/software/2025/08/21/why-do-software-developers-love-complexity.html
+- https://archive.is/BCwOB
+- https://news.ycombinator.com/item?id=45256043
+- https://archive.is/5QFFE
+
 ## Problem solving using Markov chains (2007)
 
 - http://math.uchicago.edu/~shmuel/Network-course-readings/Markov_chain_tricks.pdf
+- https://archive.is/2pXzd
 - https://news.ycombinator.com/item?id=44733341
+- https://archive.is/I2Bd1
 
 ## Fast
 
