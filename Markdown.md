@@ -1,3 +1,10 @@
+## Use the Accept Header to Serve Markdown Instead of HTML to LLMs
+
+- https://www.skeptrune.com/posts/use-the-accept-header-to-serve-markdown-instead-of-html-to-llms/
+- https://archive.is/7z8Bj
+- https://news.ycombinator.com/item?id=45409001
+- https://archive.is/XAJmm
+
 ## Copy Excel to Markdown Table (and vice versa)
 
 - https://thisdavej.com/copy-table-in-excel-and-paste-as-a-markdown-table/

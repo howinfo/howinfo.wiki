@@ -1,5 +1,12 @@
 [Archive](Archive)
 
+## Show HN: Free developer-first OneNote alternative
+
+- https://app.janta.dev
+- https://archive.is/YLSaG
+- https://news.ycombinator.com/item?id=45409769
+- https://archive.is/Jy9Sg
+
 ## Lethal Trifecta attack leaking private data in Notion AI agents
 
 - https://twitter.com/simonw/status/1969111931152634010
