@@ -4,6 +4,13 @@
 
 [Sandbox](Sandbox)
 
+## Supermicro server motherboards can be infected with unremovable malware
+
+- https://arstechnica.com/security/2025/09/supermicro-server-motherboards-can-be-infected-with-unremovable-malware/
+- https://archive.is/EFbFF
+- https://news.ycombinator.com/item?id=45363465
+- https://archive.is/V2pxc
+
 ## Launch HN: Gecko Security (YC F24) – AI That Finds Vulnerabilities in Code
 
 - https://news.ycombinator.com/item?id=44747204
