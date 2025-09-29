@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Handy – Free open-source speech-to-text app written in Rust
+
+- https://handy.computer
+- https://news.ycombinator.com/item?id=45399106
+
 ## Show HN: A PSX/DOS style 3D game written in Rust with a custom software renderer
 
 - https://totenarctanz.itch.io/a-scavenging-trip
