@@ -1,3 +1,10 @@
+## A Postmark backdoor that’s downloading emails
+
+- https://www.koi.security/blog/postmark-mcp-npm-malicious-backdoor-email-theft
+- https://archive.is/ppGIh
+- https://news.ycombinator.com/item?id=45395957
+- https://archive.is/CKdAa
+
 ## Less is safer: How Obsidian reduces the risk of supply chain attacks
 
 - https://obsidian.md/blog/less-is-safer/
