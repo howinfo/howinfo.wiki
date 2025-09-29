@@ -8,6 +8,13 @@
 
 [Swift](Swift)
 
+## Beyond OpenMP in C++ and Rust: Taskflow, Rayon, Fork Union
+
+- https://ashvardanian.com/posts/beyond-openmp-in-cpp-rust/
+- https://archive.is/c5yRP
+- https://news.ycombinator.com/item?id=45402820
+- https://archive.is/HKKEt
+
 ## Handy – Free open-source speech-to-text app written in Rust
 
 - https://handy.computer
