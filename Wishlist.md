@@ -1,3 +1,10 @@
+## AI tools I wish existed
+
+- https://sharif.io/28-ideas-2025
+- https://archive.is/e86Jc
+- https://news.ycombinator.com/item?id=45421812
+- https://archive.is/sHHSd
+
 ## Tablet
 
 - [Volla Tablet with Ubuntu Touch](https://volla.online/en/volla-tablet/)
