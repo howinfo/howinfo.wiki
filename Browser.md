@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Browsh: A fully-modern text-based browser, rendering to TTY and browsers
+
+- https://github.com/browsh-org/browsh
+- https://news.ycombinator.com/item?id=45421039
+
 ## Forks of Android Firefox
 
 - Firefox Focus (By Mozilla itself)
