@@ -1,3 +1,7 @@
+## RasPi 500+ keyboard computer with 16 GB RAM
+
+- https://www.raspberrypi.com/products/raspberry-pi-500-plus/
+
 ## TrueNAS on Arm is finally a thing
 
 - https://www.jeffgeerling.com/blog/2025/truenas-on-arm-finally-thing
