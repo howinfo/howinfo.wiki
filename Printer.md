@@ -1,3 +1,8 @@
+## An open hardware printer you can understand, repair, and upgrade
+
+- https://www.crowdsupply.com/open-tools/open-printer
+- https://news.ycombinator.com/item?id=45419333
+
 ## Writing your own CUPS printer driver in 100 lines of Python (2018)
 
 - https://behind.pretix.eu/2018/01/20/cups-driver/
