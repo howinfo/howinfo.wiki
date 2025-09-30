@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Google to merge Android and ChromeOS in 2026
+
+- https://www.theregister.com/2025/09/25/google_android_chromeos/
+- https://news.ycombinator.com/item?id=45418918
+
 ## As Android developer verification gets ready to go, a new reason to be worried
 
 - https://www.androidauthority.com/android-sideload-offline-3598988/
