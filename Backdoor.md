@@ -62,6 +62,8 @@
       - https://archive.is/eaSSj
     - https://news.ycombinator.com/item?id=44334167
 - Australia
+  - 2025-10-01 Github Is My Favorite Social Media - Australia requiring age verification checks etc.
+    - https://www.youtube.com/watch?v=m34KVZzdwiw
   - 2025-08-09 Australians Just Lost Their Privacy Online
     - https://www.youtube.com/watch?v=706S6yrEjgk
   - Australia's Encryption-Busting Law
@@ -194,6 +196,11 @@
       - https://archive.is/M0ZTw
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - Imgur pulls out of UK as data watchdog threatens fine
+    - https://www.express.co.uk/news/uk/2115228/image-site-imgur-pulls-out
+    - https://archive.is/wGoEO
+    - https://news.ycombinator.com/item?id=45424888
+    - https://archive.is/rrSUH
   - UK once again demands backdoor to Apple's encrypted cloud storage
     - https://arstechnica.com/tech-policy/2025/10/uk-once-again-demands-backdoor-to-apples-encrypted-cloud-storage/
     - https://archive.is/oODGN
