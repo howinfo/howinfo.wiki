@@ -8,6 +8,13 @@
 
 [Rust](Rust)
 
+## Apple Shelves Vision Headset Revamp to Prioritize Meta-Like AI Glasses
+
+- https://www.bloomberg.com/news/articles/2025-10-01/apple-shelves-vision-headset-revamp-to-prioritize-meta-like-ai-smart-glasses
+- https://archive.is/2CLXe
+- https://news.ycombinator.com/item?id=45443885
+- https://archive.is/zBzhV
+
 ## Detect Electron apps on Mac that hasn't been updated to fix the system wide lag
 
 - https://gist.github.com/tkafka/e3eb63a5ec448e9be6701bfd1f1b1e58
