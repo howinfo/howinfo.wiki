@@ -201,6 +201,11 @@
     - https://archive.is/wGoEO
     - https://news.ycombinator.com/item?id=45424888
     - https://archive.is/rrSUH
+  - UK makes new attempt to access Apple cloud data
+    - https://www.ft.com/content/d101fd62-14f9-4f51-beff-ea41e8794265
+    - https://archive.is/pk8X4
+    - https://news.ycombinator.com/item?id=45437014
+    - https://archive.is/Fy75L
   - Government issues new data demand for UK Apple users
     - https://www.bbc.co.uk/news/articles/c740r0m4mzjo
     - https://archive.is/wiwV7
