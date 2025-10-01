@@ -194,6 +194,11 @@
       - https://archive.is/M0ZTw
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - UK once again demands backdoor to Apple's encrypted cloud storage
+    - https://arstechnica.com/tech-policy/2025/10/uk-once-again-demands-backdoor-to-apples-encrypted-cloud-storage/
+    - https://archive.is/oODGN
+    - https://news.ycombinator.com/item?id=45440226
+    - https://archive.is/Upc5X
   - Introducing Stargate UK
     - https://openai.com/index/introducing-stargate-uk/
     - https://archive.is/FrVU4
