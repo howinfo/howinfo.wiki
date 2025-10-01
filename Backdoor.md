@@ -201,6 +201,11 @@
     - https://archive.is/wGoEO
     - https://news.ycombinator.com/item?id=45424888
     - https://archive.is/rrSUH
+  - Government issues new data demand for UK Apple users
+    - https://www.bbc.co.uk/news/articles/c740r0m4mzjo
+    - https://archive.is/wiwV7
+    - https://news.ycombinator.com/item?id=45438901
+    - https://archive.is/iXLtF
   - UK once again demands backdoor to Apple's encrypted cloud storage
     - https://arstechnica.com/tech-policy/2025/10/uk-once-again-demands-backdoor-to-apples-encrypted-cloud-storage/
     - https://archive.is/oODGN
