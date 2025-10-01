@@ -29,3 +29,13 @@ Also see: [Quake](Quake)
 
 - https://github.com/desgeeko/pdfsyntax/blob/main/docs/browse.md
 - https://news.ycombinator.com/item?id=43000303
+
+## Ask HN: What is nowadays (opensource) way of converting HTML to PDF?
+
+- https://news.ycombinator.com/item?id=45404760
+- https://archive.is/BnMXh
+- https://weasyprint.org/
+
+
+
+
