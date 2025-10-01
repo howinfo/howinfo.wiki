@@ -12,6 +12,13 @@
 
 [Video](Video)
 
+## Cursor 1.7
+
+- https://cursor.com/changelog/1-7
+- https://archive.is/ikRFT
+- https://news.ycombinator.com/item?id=45437735
+- https://archive.is/dZGib
+
 ## Alibaba's new AI chip: Key specifications comparable to H20
 
 - https://news.futunn.com/en/post/62202518/alibaba-s-new-ai-chip-unveiled-key-specifications-comparable-to
