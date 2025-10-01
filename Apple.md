@@ -8,6 +8,13 @@
 
 [Rust](Rust)
 
+## Detect Electron apps on Mac that hasn't been updated to fix the system wide lag
+
+- https://gist.github.com/tkafka/e3eb63a5ec448e9be6701bfd1f1b1e58
+- https://archive.is/Um4lb
+- https://news.ycombinator.com/item?id=45437112
+- https://archive.is/Dm7tF
+
 ## Electron Apps Causing System-Wide Lag on Tahoe
 
 - https://mjtsai.com/blog/2025/09/30/electron-apps-causing-system-wide-lag-on-tahoe/
