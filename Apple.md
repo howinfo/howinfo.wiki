@@ -8,6 +8,13 @@
 
 [Rust](Rust)
 
+## Electron Apps Causing System-Wide Lag on Tahoe
+
+- https://mjtsai.com/blog/2025/09/30/electron-apps-causing-system-wide-lag-on-tahoe/
+- https://archive.is/VyeTk
+- https://news.ycombinator.com/item?id=45437172
+- https://archive.is/ceO4q
+
 ## iFixit iPhone Air teardown
 
 - https://www.ifixit.com/News/113171/iphone-air-teardown
