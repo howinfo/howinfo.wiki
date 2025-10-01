@@ -1,3 +1,10 @@
+## Microsoft makes Windows 10 extended security updates FREE for an extra year for EU area
+
+- https://www.windowscentral.com/microsoft/windows-10/major-backtrack-as-microsoft-makes-windows-10-extended-security-updates-free-for-an-extra-year-but-only-in-certain-markets
+- https://archive.is/ZQyc9
+- https://www.microsoft.com/en-us/windows/extended-security-updates
+- https://archive.is/wip/J8QfK
+
 ## Microsoft extends free Windows 10 security updates into 2026
 
 - https://arstechnica.com/gadgets/2025/06/microsoft-extends-free-windows-10-security-updates-into-2026-with-strings-attached/
