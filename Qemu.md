@@ -1,5 +1,12 @@
 [VirtualBox](VirtualBox)
 
+## Blockdiff: We built our own file format for VM disk snapshots
+
+- https://cognition.ai/blog/blockdiff
+- https://archive.is/PAqq5
+- https://news.ycombinator.com/item?id=45433926
+- https://archive.is/430rj
+
 ## Define policy forbidding use of AI code generators
 
 - https://github.com/qemu/qemu/commit/3d40db0efc22520fa6c399cf73960dced423b048
