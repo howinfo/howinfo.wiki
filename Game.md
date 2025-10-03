@@ -1,3 +1,10 @@
+## Show HN: Autism Simulator
+
+- https://autism-simulator.vercel.app
+- https://archive.is/CZ7XB
+- https://news.ycombinator.com/item?id=45438346
+- https://archive.is/y9Y8g
+
 ## Switch 2 game development is strange
 
 - https://www.polygon.com/switch-2-development-kits-nintendo/
