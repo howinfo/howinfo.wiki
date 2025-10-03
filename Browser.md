@@ -2,6 +2,13 @@
 
 [SmallWeb](SmallWeb)
 
+## Show HN: Glide, an extensible, keyboard-focused web browser
+
+- https://blog.craigie.dev/introducing-glide/
+- https://archive.is/0N9SH
+- https://news.ycombinator.com/item?id=45430294
+- https://archive.is/WR8dw
+
 ## Browsh: A fully-modern text-based browser, rendering to TTY and browsers
 
 - https://github.com/browsh-org/browsh
