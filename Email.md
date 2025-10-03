@@ -1,3 +1,17 @@
+## Send Gmail end-to-end encrypted emails to anyone
+
+- https://workspaceupdates.googleblog.com/2025/10/send-gmail-end-to-end-encrypted-emails-in-gmail.html
+- https://archive.is/RVjAb
+- https://news.ycombinator.com/item?id=45458482
+- https://archive.is/Pexp5
+
+## Gmail will no longer support checking emails from third-party accounts via POP
+
+- https://support.google.com/mail/answer/16604719?hl=en
+- https://archive.is/IL8wL
+- https://news.ycombinator.com/item?id=45439670
+- https://archive.is/njsab
+
 ## Scammed out of $130K via fake Google call, spoofed Google email and auth sync 
 
 - https://bewildered.substack.com/p/i-was-scammed-out-of-130000-and-google
