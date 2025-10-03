@@ -2,20 +2,32 @@
 
 [Cache](Cache)
 
+## FyneDesk: A full desktop environment for Linux written in Go
+
+- https://github.com/FyshOS/fynedesk
+- https://news.ycombinator.com/item?id=45458122
+- https://archive.is/7xthu
+
 ## Go’s race detector has a mutex blind spot
 
 - https://doublefree.dev/go-race-mutex-blindspot/
+- https://archive.is/CsqJt
 - https://news.ycombinator.com/item?id=44724072
+- https://archive.is/XfkYb
 
 ## Go Assembly Mutation Testing
 
 - https://words.filippo.io/assembly-mutation/
+- https://archive.is/ZA1af
 - https://news.ycombinator.com/item?id=44747870
+- https://archive.is/CdRtA
 
 ## Microsoft enables opt-out telemetry in Go 1.25
 
 - https://devblogs.microsoft.com/go/microsoft-go-telemetry/
+- https://archive.is/kC55q
 - https://news.ycombinator.com/item?id=44544408
+- https://archive.is/w82dK
 
 ## The Evolution of Caching Libraries in Go
 
