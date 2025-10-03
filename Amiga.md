@@ -29,15 +29,23 @@ like mentioned at https://arosnews.github.io/aros-x86-summary-2024/
 using AROS distro that contains a lot of software like AROS One or Icaros:
 https://aros.sourceforge.io/download.html
 
+## Apollo A6000 that has working keyboard and redesigned Vampire FPGA 68080 board with many improvements
+
+- https://a6000.net
+- Price: 1000 euro
+- Live Demo and Q&A With The Apollo Team https://www.youtube.com/watch?v=mMiGrvHQpho
+- https://lunduke.locals.com/post/7334101/amiga-a6000-vampire-fpga-68080-amiga-a6000-live-demo-and-q-a-with-the-apollo-team-https
+
 ## MorphOS at PPC Mac Mini G4 Radeon
 
 This Mac has best silent experience with MorphOS. Because other Macs are too noisy,
 like PowerBook G4 and G5 tower. There is modern web browser [Wayfarer](https://wayfarer.icu), etc.
 
-## NEW Next Gen Amiga Computer for 2025 - Mirari Announcement - MorphOS AmigaOS Linux - PowerPC
+## Upcoming Amiga Mirari: AmigaOS 4.x/MorphOS/PPCLinux
 
-- https://www.youtube.com/watch?v=0xOxPA4QPlI
 - Development progress of new Amiga computer
+- https://mirari.vitasys.nl
+- https://www.youtube.com/watch?v=0xOxPA4QPlI
 
 ## New Amiga Web Browser for A600GS and A1200NG
 
