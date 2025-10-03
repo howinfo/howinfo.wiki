@@ -8,6 +8,13 @@
 
 ## Backdoor wars
 
+### EU funds are flowing into spyware companies, and politicians are demanding answers
+
+- https://www.theregister.com/2025/10/02/eu_spyware_funding/
+- https://archive.is/zdXTC
+- https://news.ycombinator.com/item?id=45448825
+- https://archive.is/k0aOX
+
 ### Massive Attack turns concert into facial recognition surveillance experiment
 
 - https://www.gadgetreview.com/massive-attack-turns-concert-into-facial-recognition-surveillance-experiment

@@ -1,3 +1,12 @@
+## Anti-aging breakthrough: Stem cells reverse signs of aging in monkeys
+
+- https://www.nad.com/news/anti-aging-breakthrough-stem-cells-reverse-signs-of-aging-in-monkeys
+- https://archive.md/uwR3d
+- https://www.cell.com/cell/fulltext/S0092-8674(25)00571-9
+- https://archive.is/FUVY1
+- https://news.ycombinator.com/item?id=45454460
+- https://archive.is/HS8En
+
 ## Ageing accelerates around age 50 ― some organs faster than others
 
 - https://www.nature.com/articles/d41586-025-02333-z
