@@ -8,6 +8,13 @@
 
 ## Backdoor wars
 
+### Almost 1B Salesforce records stolen, hacker group claims
+
+- https://www.reuters.com/sustainability/boards-policy-regulation/almost-1-billion-salesforce-records-stolen-hacker-group-claims-2025-10-03/
+- https://archive.is/UPDmD
+- https://news.ycombinator.com/item?id=45468925
+- https://archive.is/pmsHJ
+
 ### Discord customer service data breach leaks user info and scanned photo IDs
 
 - https://www.theverge.com/news/792032/discord-customer-service-data-breach-hack
