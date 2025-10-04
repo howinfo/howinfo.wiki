@@ -8,6 +8,13 @@
 
 ## Backdoor wars
 
+### Discord customer service data breach leaks user info and scanned photo IDs
+
+- https://www.theverge.com/news/792032/discord-customer-service-data-breach-hack
+- https://archive.is/g3pgp
+- https://news.ycombinator.com/item?id=45469436
+- https://archive.is/eJKDv
+
 ### EU funds are flowing into spyware companies, and politicians are demanding answers
 
 - https://www.theregister.com/2025/10/02/eu_spyware_funding/
