@@ -2,6 +2,37 @@
 
 [Solar](Solar)
 
+## MeshCore Project - The most reliable off grid messaging system for low bandwidth radios
+
+- https://www.meshcore.co.uk
+- [MeshCore Source code at GitHub](https://github.com/ripplebiz/MeshCore)
+- [Scotts first Article about MeshCore!](https://buymeacoffee.com/ripplebiz/some-big-news)
+- [Sounds for T-Deck at Google Drive](https://drive.google.com/file/d/1Ldye-X4Mkdk3TkbMtfBIkOiXFcFZDDgg/view?usp=sharing)
+- https://www.youtube.com/watch?v=wfsCVjDWdmU
+- [T-Deck Pro](https://lilygo.cc/products/t-deck-pro)
+- [T-Deck Plus](https://www.lilygo.cc/utb1aw)
+- [LilyGo T-Watch ULTRA](https://lilygo.cc/products/t-watch-ultra?srsltid=AfmBOopiD0sOxRmGtyr8EYYi_wDsoPg2bbz3pvv0o-om5VRQ1k-Yg0SH)
+- [T-LoRa Pager](https://lilygo.cc/products/t-lora-pager?variant=45360116465845)
+- [The Heltec V3 Bender case](https://www.zerofox3d.com/bendtastic)
+- [SENSECAP T1000E Tracker](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html?sensecap_affiliate=vOQcWZ9&referring_service=link) 10%  DISCOUNT CODE: H5VAOW4A
+- *** EXTRA DISCOUNT WITH COUPON CODE:  DZV7PWSU ***
+- [LILYGO T5 S3 PRO (available soon)](https://www.lilygo.cc/products/t5-e-paper-s3-pro?bg_ref=xknMV5FzPY)
+- [LORA MOBILE ANTENNA](https://amzn.to/48z7xxL)
+- [Mesh Radio video](https://www.youtube.com/watch?v=mdN1iy4MKOI)
+- [McGill Microwave Antennas (choose 868MHz for UK and EU)](https://www.mcgillmicrowave.com/antennas/helium-antennas/?gad_source=1)
+- [Heltec T114 Mesh Node](https://heltec.org/project/mesh-node-t114/) 10% OFF WITH COUPON CODE: 8UX2EZWC
+- [Aliexpress](https://s.click.aliexpress.com/e/_omaV2jT) 2 USD OFF WITH COUPON CODE: UIZAVRL9
+- [Zero Fox 3D - Awesome enclosures for your mesh nodes](https://www.zerofox3d.com/bendtastic)
+- [SEEED Studio SENSECAP T1000E Tracker](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html?sensecap_affiliate=vOQcWZ9&referring_service=link) 10%  DISCOUNT CODE: H5VAOW4A 
+- [Paradar Antenna](https://amzn.to/3McUzew)
+- [Good quality SMA pigtail](https://amzn.to/3Mc6oSe)
+- [Paradar Yagi 12.5dbi](https://amzn.to/4dvt7oC]
+- [9.5dbi](https://amzn.to/4dvt7oC)
+- [Discord](https://discord.com/invite/H62Re4DCeD)
+- [Facebook](https://www.facebook.com/MeshCoreOfficial/)
+- [Donate](https://store.meshcore.co.uk/products/donate-to-the-meshcore-project)
+- [Contact me](mailto:andy@cloudsto.com)
+
 ## Things you can do with a Software Defined Radio (2024)
 
 - https://blinry.org/50-things-with-sdr/
