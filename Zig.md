@@ -1,3 +1,10 @@
+## Zig Builds Are Getting Faster
+
+- https://mitchellh.com/writing/zig-builds-getting-faster
+- https://archive.is/pAH5M
+- https://news.ycombinator.com/item?id=45468698
+- https://archive.is/PXYrt
+
 ## Zig Profiling on Apple Silicon
 
 - https://blog.bugsiki.dev/posts/zig-profilers/
