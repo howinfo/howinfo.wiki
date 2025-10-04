@@ -1,5 +1,15 @@
 [Archive](Archive)
 
+## Why HTML is better than you think it is
+
+- https://www.youtube.com/watch?v=8YBBfNJacDk
+- Tony on X: https://x.com/tonyennis
+- Html First: https://html-first.com
+- Mini JS: https://mini-js.com
+- Base Styles: https://base-styles.com
+- Tony's talk at big Sky: https://www.youtube.com/watch?v=aknX6xq8Vfg
+- Una at Google IO: https://www.youtube.com/watch?v=VTCIStB6y8s
+
 ## Show HN: Free developer-first OneNote alternative
 
 - https://app.janta.dev
