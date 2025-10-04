@@ -304,6 +304,11 @@
 
 ## SQLite
 
+- Litestream v0.5.0
+  - https://fly.io/blog/litestream-v050-is-here/
+  - https://archive.is/91zlS
+  - https://news.ycombinator.com/item?id=45453936
+  - https://archive.is/vMNFT
 - SQLiteData: A fast, lightweight replacement for SwiftData using SQL and CloudKit
   - https://github.com/pointfreeco/sqlite-data
   - https://news.ycombinator.com/item?id=45275582
