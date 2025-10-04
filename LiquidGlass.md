@@ -1,5 +1,12 @@
 # Design
 
+## Fluid Glass
+
+- https://chiuhans111.github.io/fluidglass/
+- https://archive.is/4HIoO
+- https://news.ycombinator.com/item?id=45422147
+- https://archive.is/CnBPm
+
 ## Liquid Glass
 
 - https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
