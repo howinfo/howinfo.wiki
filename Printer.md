@@ -1,7 +1,13 @@
 ## An open hardware printer you can understand, repair, and upgrade
 
 - https://www.crowdsupply.com/open-tools/open-printer
+- https://archive.is/Tr2zA
 - https://news.ycombinator.com/item?id=45419333
+- https://archive.is/KoKVj
+- https://www.notebookcheck.net/Open-Printer-is-an-open-source-inkjet-printer-with-DRM-free-ink-and-roll-paper-support.1126929.0.html
+- https://archive.is/HUQVX
+- https://news.ycombinator.com/item?id=45423404
+- https://archive.is/3UA38
 
 ## Writing your own CUPS printer driver in 100 lines of Python (2018)
 
