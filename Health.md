@@ -303,6 +303,11 @@
 
 ## Cancer
 
+- Scientists are discovering a powerful new way to prevent cancer (Economist)
+  - https://www.economist.com/science-and-technology/2025/09/02/scientists-are-discovering-a-powerful-new-way-to-prevent-cancer
+  - https://archive.is/vOR6x
+  - https://news.ycombinator.com/item?id=45472614
+  - https://archive.is/5LHri
 - Denmark close to wiping out cancer-causing HPV strains after vaccine roll-out
   - https://www.gavi.org/vaccineswork/denmark-close-wiping-out-leading-cancer-causing-hpv-strains-after-vaccine-roll-out
   - https://archive.is/NTdvC
