@@ -308,6 +308,9 @@ https://github.com/TheGeekOnSkates/RetroDisk
 
 ## Cobol
 
+- Webbol: A minimal static web server written in COBOL
+  - https://github.com/jmsdnns/webbol
+  - https://news.ycombinator.com/item?id=45463251
 - Cobol on Wheelchair: web framework
   - MIT license
   - Repo https://github.com/azac/cobol-on-wheelchair
