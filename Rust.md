@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## 2023 Advent of Code in Ada and Rust
+
+- https://github.com/johnperry-math/AoC2023
+- https://news.ycombinator.com/item?id=45473861
+
 ## Beyond OpenMP in C++ and Rust: Taskflow, Rayon, Fork Union
 
 - https://ashvardanian.com/posts/beyond-openmp-in-cpp-rust/
