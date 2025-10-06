@@ -1,3 +1,8 @@
+## 2023 Advent of Code in Ada and Rust
+
+- https://github.com/johnperry-math/AoC2023
+- https://news.ycombinator.com/item?id=45473861
+
 ## Ada crate of the year 2024 announced
 
 - https://blog.adacore.com/ada-spark-crate-of-the-year-2024-winners-announced
