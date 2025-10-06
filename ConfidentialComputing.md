@@ -2,6 +2,13 @@
 
 [Rust](Rust)
 
+## CHERI with a Linux on top
+
+- https://lwn.net/Articles/1037974/
+- https://archive.is/tdEyu
+- https://news.ycombinator.com/item?id=45487629
+- https://archive.is/LZyKY
+
 ## Battering RAM: Low-Cost Interposer Attacks on Confidential Computing
 
 - https://batteringram.eu
