@@ -1,5 +1,12 @@
 [Maps](Maps)
 
+## One to two Starlink satellites are falling back to Earth each day
+
+- https://earthsky.org/human-world/1-to-2-starlink-satellites-falling-back-to-earth-each-day/
+- https://archive.is/7gcDU
+- https://news.ycombinator.com/item?id=45493143
+- https://archive.is/YmjjY
+
 ## Moon helium deal is biggest purchase of natural resources from space
 
 - https://www.washingtonpost.com/technology/2025/09/16/moon-mining-helium-quantum-computing/
