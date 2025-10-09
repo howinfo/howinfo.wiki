@@ -1,3 +1,10 @@
+## PWA Browser Scorecards
+
+- https://pwascore.com
+- https://archive.is/afrfQ
+- https://news.ycombinator.com/item?id=45521704
+- https://archive.is/KjnL8
+
 ## Show HN: FTWA – Turn any website into an app
 
 - https://ftwa.mathix.dev
