@@ -308,6 +308,11 @@
     - https://archive.is/rYAtn
     - https://news.ycombinator.com/item?id=42971761
 - USA
+  - ICE bought vehicles equipped with fake cell towers to spy on phones
+    - https://techcrunch.com/2025/10/07/ice-bought-vehicles-equipped-with-fake-cell-towers-to-spy-on-phones/
+    - https://archive.is/TJwIW
+    - https://news.ycombinator.com/item?id=45505854
+    - https://archive.is/0V4pl
   - Occasionally USPS sends me pictures of other people's mail
     - https://the418.substack.com/p/a-bug-in-the-mail
     - https://archive.is/YQJuB

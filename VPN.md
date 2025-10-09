@@ -1,4 +1,11 @@
-### "FreeVPN.One" Chrome VPN Extension with 100k Installs Screenshots All Sites Users Visit
+## Who owns Express VPN, Nord, Surfshark? VPN relationships explained (2024)
+
+- https://windscribe.com/blog/the-vpn-relationship-map/
+- https://archive.is/SjjpJ
+- https://news.ycombinator.com/item?id=45469376
+- https://archive.is/JGLEI
+
+## "FreeVPN.One" Chrome VPN Extension with 100k Installs Screenshots All Sites Users Visit
 
 - https://cyberinsider.com/chrome-vpn-extension-with-100k-installs-screenshots-all-sites-users-visit/
 - https://archive.is/Xs83v
