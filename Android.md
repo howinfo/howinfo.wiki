@@ -4,6 +4,13 @@
 
 [WASM](WASM)
 
+## Hackers can steal 2FA codes and private messages from Android phones
+
+- https://arstechnica.com/security/2025/10/no-fix-yet-for-attack-that-lets-hackers-pluck-2fa-codes-from-android-phones/
+- https://archive.is/wl5dk
+- https://news.ycombinator.com/item?id=45574613
+- https://archive.is/5fIH7
+
 ## Google to merge Android and ChromeOS in 2026
 
 - https://www.theregister.com/2025/09/25/google_android_chromeos/
