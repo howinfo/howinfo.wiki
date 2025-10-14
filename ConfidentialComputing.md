@@ -2,6 +2,13 @@
 
 [Rust](Rust)
 
+## Two Paths to Memory Safety: CHERI and OMA
+
+- https://ednutting.com/2025/10/05/cheri-vs-oma.html
+- https://archive.is/vXfGG
+- https://news.ycombinator.com/item?id=45566660
+- https://archive.is/uZ6ZR
+
 ## CHERI with a Linux on top
 
 - https://lwn.net/Articles/1037974/

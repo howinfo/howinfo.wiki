@@ -1,3 +1,11 @@
+## German state replaces Microsoft Exchange and Outlook with open-source email
+
+- https://www.zdnet.com/article/german-state-replaces-microsoft-exchange-and-outlook-with-open-source-email/
+- https://archive.is/RDWaL
+- https://news.ycombinator.com/item?id=45572509
+- https://archive.is/0cEVn
+- https://www.open-xchange.com
+
 ## Send Gmail end-to-end encrypted emails to anyone
 
 - https://workspaceupdates.googleblog.com/2025/10/send-gmail-end-to-end-encrypted-emails-in-gmail.html
