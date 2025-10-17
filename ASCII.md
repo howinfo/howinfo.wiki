@@ -1,5 +1,12 @@
 [SVG](SVG)
 
+## Printing Petscii Faster
+
+- https://retrogamecoders.com/printing-petscii-faster/
+- https://archive.is/dhd7D
+- https://news.ycombinator.com/item?id=45544500
+- https://archive.is/pNafX
+
 ## MapSCII – World map in terminal
 
 - https://github.com/rastapasta/mapscii
