@@ -1,5 +1,12 @@
 [Time](Time)
 
+## JMAP for Calendars, Contacts and Files Now in Stalwart
+
+- https://stalw.art/blog/jmap-collaboration/
+- https://archive.is/VknfA
+- https://news.ycombinator.com/item?id=45672336
+- https://archive.is/94cqo
+
 ## Sketchy Calendar
 
 - https://www.inkandswitch.com/ink/notes/sketchy-calendar/
