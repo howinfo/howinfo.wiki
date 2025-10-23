@@ -29,6 +29,12 @@
   - https://terminusdb.org
   - https://github.com/terminusdb/terminusdb
 
+## MongoDB
+
+- Show HN: EloqDoc: MongoDB-compatible doc DB with object storage as first citizen
+  - https://github.com/eloqdata/eloqdoc
+  - https://news.ycombinator.com/item?id=45634638
+
 ## Positron – A next-generation data science IDE
 
 - https://positron.posit.co
