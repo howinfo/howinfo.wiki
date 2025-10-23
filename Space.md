@@ -1,5 +1,12 @@
 [Maps](Maps)
 
+## Starcloud
+
+- https://blogs.nvidia.com/blog/starcloud/
+- https://archive.is/BXWAF
+- https://news.ycombinator.com/item?id=45667458
+- https://archive.is/tuJ9V
+
 ## One to two Starlink satellites are falling back to Earth each day
 
 - https://earthsky.org/human-world/1-to-2-starlink-satellites-falling-back-to-earth-each-day/
