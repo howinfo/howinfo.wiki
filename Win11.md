@@ -1,3 +1,8 @@
+## BitLocker encryption permanently locks users' backup drives causing loss of data
+
+- https://www.tomshardware.com/software/windows/bitlocker-reportedly-auto-locks-users-backup-drives-causing-loss-of-3tb-of-valuable-data-windows-automatic-disk-encryption-can-permanently-lock-your-drives
+- https://news.ycombinator.com/item?id=45635271
+
 ## Windows 11 is 100x more expensive in time required than Linux Mint
 
 This can be seen when using paid repair services like 100 euro per hour,
