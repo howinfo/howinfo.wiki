@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Microsoft 365 Copilot – Arbitrary Data Exfiltration via Mermaid Diagrams
+
+- https://www.adamlogue.com/microsoft-365-copilot-arbitrary-data-exfiltration-via-mermaid-diagrams-fixed/
+- https://news.ycombinator.com/item?id=45715837
+
 ## Patat: Terminal-based presentations using Pandoc
 
 - https://github.com/jaspervdj/patat
