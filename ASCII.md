@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Fluxwing: ASCII-first UX design system with derivation model
+
+- https://fluxwing.com
+- https://news.ycombinator.com/item?id=45716142
+
 ## Microsoft 365 Copilot – Arbitrary Data Exfiltration via Mermaid Diagrams
 
 - https://www.adamlogue.com/microsoft-365-copilot-arbitrary-data-exfiltration-via-mermaid-diagrams-fixed/
