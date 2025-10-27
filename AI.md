@@ -160,6 +160,18 @@
 
 [Climate](Climate)
 
+- Nobody can understand is the big tech AI money loop actually moving money to some direction or is it just hype and big numbers generation:
+  - https://www.youtube.com/watch?v=YBUtFzxWSd0
+- Big Tech is building many more data centers, using too much electricity and clean water:
+  - https://www.businessinsider.com/data-center-locations-us-map-ai-boom-2025-9
+  - https://www.youtube.com/watch?v=t-8TDOFqkQA
+- OpenAI is not concentrating to solve real problems:
+  - https://www.youtube.com/watch?v=55Z4cg5Fyu4
+- AI is causing many problems, like making you dumber:
+  - https://www.youtube.com/watch?v=G-cdVurdoeA
+- AI can cause Psychosis:
+  - https://www.youtube.com/watch?v=zkGk_A4noxI
+  - https://news.ycombinator.com/item?id=45597524
 - Anthropic irks White House with limits on models’ use
   - https://www.semafor.com/article/09/17/2025/anthropic-irks-white-house-with-limits-on-models-uswhite-house-with-limits-on-models-use
   - https://archive.is/3Rwgb
