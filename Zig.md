@@ -1,3 +1,10 @@
+## How I turned Zig into my favorite language to write network programs in
+
+- https://lalinsky.com/2025/10/26/zio-async-io-for-zig.html
+- https://archive.is/RJqD8
+- https://news.ycombinator.com/item?id=45716109
+- https://archive.is/9zVS4
+
 ## Zig Builds Are Getting Faster
 
 - https://mitchellh.com/writing/zig-builds-getting-faster
