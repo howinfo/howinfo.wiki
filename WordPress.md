@@ -1,3 +1,8 @@
+## How to Fix WordPress Elementor Missing Array Warning
+
+- https://www.youtube.com/watch?v=-TSGUI6dK4g
+- https://news.ycombinator.com/item?id=45692285
+
 ## The FAIR Package Manager: Decentralized WordPress infrastructure
 
 - https://joost.blog/path-forward-for-wordpress/

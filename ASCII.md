@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Patat: Terminal-based presentations using Pandoc
+
+- https://github.com/jaspervdj/patat
+- https://news.ycombinator.com/item?id=45638476
+
 ## Asciicn – ASCII UI components for React
 
 - https://asciicn.fldr.zip

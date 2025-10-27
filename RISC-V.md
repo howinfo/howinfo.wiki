@@ -4,6 +4,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## Cheapest ARM Debugger is RISC-V
+
+- https://bogdanthegeek.github.io/blog/projects/v003-dap/
+- https://news.ycombinator.com/item?id=45637129
+
 ## Writing an operating system kernel from scratch – RISC-V/OpenSBI/Zig
 
 - https://popovicu.com/posts/writing-an-operating-system-kernel-from-scratch/
