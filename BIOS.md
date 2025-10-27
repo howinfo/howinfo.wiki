@@ -1,3 +1,10 @@
+## Ubios: China's Alternative to UEFI
+
+- https://pbxscience.com/ubios-chinas-alternative-to-uefi-and-the-new-era-of-firmware-standards/
+- https://archive.is/ZPtNR
+- https://news.ycombinator.com/item?id=45686707
+- https://archive.is/8tuXL
+
 ## ReBarUEFI: Resizable BAR for almost any UEFI system
 
 - https://github.com/xCuri0/ReBarUEFI
