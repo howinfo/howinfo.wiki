@@ -161,6 +161,8 @@
 [Climate](Climate)
 
 - Nobody can understand is the big tech AI money loop actually moving money to some direction or is it just hype and big numbers generation:
+  - https://archive.is/CbMRu
+  - https://www.bloomberg.com/news/features/2025-10-07/openai-s-nvidia-amd-deals-boost-1-trillion-ai-boom-with-circular-deals
   - https://www.youtube.com/watch?v=YBUtFzxWSd0
 - Big Tech is building many more data centers, using too much electricity and clean water:
   - https://www.businessinsider.com/data-center-locations-us-map-ai-boom-2025-9
