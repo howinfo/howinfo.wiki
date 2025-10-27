@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Writing a RISC-V Emulator in Rust
+
+- https://book.rvemu.app
+- https://news.ycombinator.com/item?id=45709819
+
 ## 2023 Advent of Code in Ada and Rust
 
 - https://github.com/johnperry-math/AoC2023
