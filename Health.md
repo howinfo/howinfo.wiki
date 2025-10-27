@@ -1,3 +1,10 @@
+## Swiss smart socks help diabetics feel their feet again
+
+- https://newatlas.com/diabetes/smart-socks-diabetics-feel-feet/
+- https://archive.is/5v0aP
+- https://news.ycombinator.com/item?id=45720404
+- https://archive.is/02C3H
+
 ## Anti-aging breakthrough: Stem cells reverse signs of aging in monkeys
 
 - https://www.nad.com/news/anti-aging-breakthrough-stem-cells-reverse-signs-of-aging-in-monkeys
