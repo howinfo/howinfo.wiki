@@ -2,6 +2,34 @@
 
 [Haskell](Haskell)
 
+## The Swift SDK for Android
+
+- https://www.swift.org/blog/nightly-swift-sdk-for-android/
+- https://news.ycombinator.com/item?id=45698570
+- https://www.swift.org/documentation/articles/swift-sdk-for-android-getting-started.html
+- SwiftUI to Jetpack Compose: https://skip.tools
+  - https://skip.tools/blog/fully-native-android-swift-apps/
+  - https://skip.tools/docs/samples/skipapp-showcase-fuse/
+  - You don't need to use the transpiler anymore. Skip added native Swift execution on Android recently. It has much greater compatibility than the transpiler (though they maintain both).
+  - https://github.com/skiptools/skipapp-showcase/
+- And a less mature but very interesting project with a SwiftUI-like API for UI across macOS/Linux/Windows plus some emerging support for Android and even a TUI target contributed by Miguel de Icaza: https://swiftcrossui.dev
+- https://developer.android.com/compose
+- iOS market share
+  - https://counterpointresearch.com/en/insights/us-smartphone-market-share
+  - https://sqmagazine.co.uk/iphone-vs-android-statistics/
+- By mapping some “low-level” components to platform primitives:
+  - https://reactnative.dev/docs/intro-react-native-components
+- At Proton they use Rust for shared logic (their claim is more than 80% of the codebase iirc), and platform specifics for the rest.
+  - https://proton.me/blog/authenticator-rust
+- Flutter has a long-standing issue where every interaction is subject to a 1-frame delay on iOS (P2 since 2022)…
+  - https://github.com/flutter/flutter/issues/110431
+  - Not to mention the stuff with shader compilation lag
+  - "Please kill RN and Flutter already." Just No. Nobody will kill >30% of apps on the iOS store. Flutter is simply a massively superior development experience overall compared to the horrifying disaster that is SwiftUI. SwiftUI is so utterly pathetic that more than a third of all apps are now being written in Flutter.
+    - "The compiler is unable to type-check this expression in reasonable time" -> one of the most atrocious and common errors that increases cortisol levels and reduces life expectancy amongst mobile developers.
+    - Please kill SwiftUI already. For the sake of Humanity.
+  - Having worked with Flutter, I also have the same opinion, I don't think you could pay me enough to use xcode and care about all these half documented apple frameworks.
+    - The app build and upload process is painful enough as it is, I don't want more of it.
+
 ## How we built an interpreter for Swift
 
 - https://www.bitrig.app/blog/swift-interpreter
