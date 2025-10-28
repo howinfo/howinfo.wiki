@@ -170,6 +170,9 @@
 
 ## JSON
 
+- Sick: Indexed deduplicated binary storage for JSON-like data structures
+  - https://github.com/7mind/sick
+  - https://news.ycombinator.com/item?id=45732552
 - Progressive JSON
   - https://overreacted.io/progressive-json/
   - https://news.ycombinator.com/item?id=44147945
