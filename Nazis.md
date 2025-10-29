@@ -1,10 +1,14 @@
 # 2025-10-29 Nazis
 
 - https://lunduke.locals.com/upost/7405523/kde-says-x-users-are-nazis
+- https://forum.lunduke.com/t/the-lunduke-journal-kde-says-x-users-are-nazis/2841
 - Summary: Calling not liked person "Nazi" for many different reasons gets meaningless and confusing very fast
 - "If everyone is Nazi, nobody is Nazi"
 - Below is trying to categorize the confusing situation
 - Note: These are related to recent news, how these are categorized at news. This is not a personal opinion of wiki writer.
+- Related:
+  - [The Lunduke Journal] Lunduke’s Non-Woke Software List (for August, 2025)
+    - https://forum.lunduke.com/t/the-lunduke-journal-lundukes-non-woke-software-list-for-august-2025/2165
 
 ## 1) Dead
 
