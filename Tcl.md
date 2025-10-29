@@ -1,3 +1,8 @@
+## Wacl – A Tcl Distribution for WebAssembly
+
+- https://github.com/ecky-l/wacl
+- https://news.ycombinator.com/item?id=45742616
+
 ## The Tcl Programming Language: A Comprehensive Guide (2nd Edition)
 
 - https://www.magicsplat.com/ttpl/index.html
