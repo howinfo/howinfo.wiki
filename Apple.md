@@ -8,6 +8,13 @@
 
 [Rust](Rust)
 
+## Apple will phase out Rosetta 2 in macOS 28
+
+- https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment
+- https://archive.is/OgC0k
+- https://news.ycombinator.com/item?id=45692116
+- https://archive.is/EaMpk
+
 ## Apple Shelves Vision Headset Revamp to Prioritize Meta-Like AI Glasses
 
 - https://www.bloomberg.com/news/articles/2025-10-01/apple-shelves-vision-headset-revamp-to-prioritize-meta-like-ai-smart-glasses
