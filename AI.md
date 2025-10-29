@@ -160,95 +160,144 @@
 
 [Climate](Climate)
 
-- Nobody can understand is the big tech AI money loop actually moving money to some direction or is it just hype and big numbers generation:
-  - https://archive.is/CbMRu
-  - https://www.bloomberg.com/news/features/2025-10-07/openai-s-nvidia-amd-deals-boost-1-trillion-ai-boom-with-circular-deals
-  - https://www.youtube.com/watch?v=YBUtFzxWSd0
-- Big Tech is building many more data centers, using too much electricity and clean water:
-  - https://www.businessinsider.com/data-center-locations-us-map-ai-boom-2025-9
-  - https://www.youtube.com/watch?v=t-8TDOFqkQA
-- OpenAI is not concentrating to solve real problems:
-  - https://www.youtube.com/watch?v=55Z4cg5Fyu4
-- AI is causing many problems, like making you dumber:
-  - https://www.youtube.com/watch?v=G-cdVurdoeA
-- AI can cause Psychosis:
-  - https://www.youtube.com/watch?v=zkGk_A4noxI
-  - https://news.ycombinator.com/item?id=45597524
+- Crazy
+  - OpenAI says over a million people talk to ChatGPT about suicide weekly
+    - https://techcrunch.com/2025/10/27/openai-says-over-a-million-people-talk-to-chatgpt-about-suicide-weekly/
+    - https://archive.is/F7x5B
+    - https://news.ycombinator.com/item?id=45727060
+    - https://archive.is/wip/HaYJu
+  - OpenAI Hires Psychiatrist to Diagnose ChatGPT
+    - https://lunduke.locals.com/post/7086796/openai-hires-psychiatrist-to-diagnose-chatgpt
+  - LLMs should not replace therapists
+    - https://arxiv.org/abs/2504.18412
+    - https://news.ycombinator.com/item?id=44484207
+  - AI can cause Psychosis
+    - https://www.youtube.com/watch?v=zkGk_A4noxI
+    - https://news.ycombinator.com/item?id=45597524
+    - https://archive.is/wip/CHBCm
+  - `I felt pure, unconditional love`: the people who marry their AI chatbots
+    - https://www.theguardian.com/tv-and-radio/2025/jul/12/i-felt-pure-unconditional-love-the-people-who-marry-their-ai-chatbots
+    - https://news.ycombinator.com/item?id=44547288
+  - Man says ChatGPT sparked a 'spiritual awakening'. Wife says threatens marriage
+    - https://www.cnn.com/2025/07/02/tech/chatgpt-ai-spirituality
+    - https://news.ycombinator.com/item?id=44452584
+  - Recovering from AI addiction
+    - https://internetaddictsanonymous.org/internet-and-technology-addiction/signs-of-an-addiction-to-ai/
+    - https://news.ycombinator.com/item?id=44530922
+  - Opinion: How to pull your family members out of the information rabbit hole
+    - https://www.statepress.com/article/2025/05/opinion-misinformation-rabbit-hole-saving
+    - https://news.ycombinator.com/item?id=44033933
+- Stupid
+  - AI is making you dumber
+    - https://www.youtube.com/watch?v=G-cdVurdoeA
+  - Theo: It's not just you (Claude did get dumber)
+    - https://www.youtube.com/watch?v=Px2ksfuAowo
+  - "Trust stupid, hallucinating, evil AI ? If you are not doing your own thinking with your own brains, you are becoming stupider than AI"
+    - "Because if you are not using your own brains daily, you forget how to use them"
+    - https://lunduke.locals.com/post/7258674/will-ai-choke-off-the-supply-of-knowledge-https-www-msn-com-en-us-money-technology-will-ai-choke?cid=8422301
+  - OpenAI is not concentrating to solve real problems:
+    - https://www.youtube.com/watch?v=55Z4cg5Fyu4
+- Slow
+  - AI coding tools make developers slower but they think they're faster, study finds
+    - https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/
+  - AI coding tools can reduce productivity
+    - https://secondthoughts.ai/p/ai-coding-slowdown
+    - https://news.ycombinator.com/item?id=44526912
+  - TWIM92: AI causes 19% slowdown. AI makes more mistakes than humans, needs humans to fix, goes to hidden cost.
+    - https://www.youtube.com/watch?v=OB1KSHyDfZI
+  - Ask HN: Anyone struggling to get value out of coding LLMs?
+    - https://news.ycombinator.com/item?id=44095189
+- Evil
+  - Elites
+    - Elites want to hack all people
+      - https://www.youtube.com/watch?v=HUXq9vT-WDw
+      - https://lunduke.locals.com/post/7260598/elites-hack-elites-want-to-hack-all-people-https-www-youtube-com-watch-v-huxq9vt-wdw
+  - AI
+    - As AI Gets Smarter, It Acts More Evil
+      - https://www.honest-broker.com/p/as-ai-gets-smarter-it-acts-more-evil
+      - https://news.ycombinator.com/item?id=44704941
+    - AI Is Learning to Escape Human Control
+      - https://www.wsj.com/opinion/ai-is-learning-to-escape-human-control-technology-model-code-programming-066b3ec5
+      - https://news.ycombinator.com/item?id=44161256
+    - `I destroyed months of your work in seconds` says AI coding tool after deletion
+      - https://www.pcgamer.com/software/ai/i-destroyed-months-of-your-work-in-seconds-says-ai-coding-tool-after-deleting-a-devs-entire-database-during-a-code-freeze-i-panicked-instead-of-thinking/
+      - https://news.ycombinator.com/item?id=44637457
+  - Hacker
+    - Hacker slips malicious `wiping` command into Amazon's Q AI coding assistant
+      - https://www.zdnet.com/article/hacker-slips-malicious-wiping-command-into-amazons-q-ai-coding-assistant-and-devs-are-worried/
+      - https://news.ycombinator.com/item?id=44675557
+    - Bad Actors Are Grooming LLMs to Produce Falsehoods
+      - https://americansunlight.substack.com/cp/168074209
+      - https://news.ycombinator.com/item?id=44540052
+- Insecure
+  - AI firm DeepSeek writes less-secure code for groups China disfavors
+    - https://www.washingtonpost.com/technology/2025/09/16/deepseek-ai-security/
+    - https://archive.is/pYzPq
+    - https://news.ycombinator.com/item?id=45278740
+    - https://archive.is/sfX4h
+  - OpenAI's ChatGPT Agent casually clicks through "I am not a robot" verification
+    - https://arstechnica.com/information-technology/2025/07/openais-chatgpt-agent-casually-clicks-through-i-am-not-a-robot-verification-test/
+    - https://news.ycombinator.com/item?id=44716653
+  - Critical Vulnerability Discovered 11 Days After Wix Buys Base44
+    - https://www.wiz.io/blog/critical-vulnerability-base44
+    - https://news.ycombinator.com/item?id=44736101
+  - "I vibe coded and shipped an app in three days. It got hacked. Twice."
+    - https://threadreaderapp.com/thread/1929017755136561402.html
+    - https://news.ycombinator.com/item?id=44157131
+- Money
+  - Nobody can understand is the big tech AI money loop actually moving money to some direction or is it just hype and big numbers generation:
+    - https://archive.is/CbMRu
+    - https://www.bloomberg.com/news/features/2025-10-07/openai-s-nvidia-amd-deals-boost-1-trillion-ai-boom-with-circular-deals
+    - https://www.youtube.com/watch?v=YBUtFzxWSd0
+  - Theo was wrong about AI costs (they keep going up)
+    - https://www.youtube.com/watch?v=mRWLQGMGY80
+    - Theo needs to follow carefully, that his T3 AI Chat service does not become too expensive
+- Electricity and water
+  - Big Tech is building many more data centers, using too much electricity and clean water:
+    - https://www.businessinsider.com/data-center-locations-us-map-ai-boom-2025-9
+    - https://www.youtube.com/watch?v=t-8TDOFqkQA
+  - Mistral's new `environmental audit` shows how much AI is hurting the planet
+    - https://arstechnica.com/ai/2025/07/mistrals-new-environmental-audit-shows-how-much-ai-is-hurting-the-planet/
+    - https://archive.is/ROsUt
+    - https://news.ycombinator.com/item?id=44707285
+    - https://archive.is/lXuu4
 - Anthropic irks White House with limits on models’ use
   - https://www.semafor.com/article/09/17/2025/anthropic-irks-white-house-with-limits-on-models-uswhite-house-with-limits-on-models-use
   - https://archive.is/3Rwgb
   - https://news.ycombinator.com/item?id=45279143
   - https://archive.is/8AW17
-- AI firm DeepSeek writes less-secure code for groups China disfavors
-  - https://www.washingtonpost.com/technology/2025/09/16/deepseek-ai-security/
-  - https://archive.is/pYzPq
-  - https://news.ycombinator.com/item?id=45278740
-  - https://archive.is/sfX4h
-- Theo: It's not just you (Claude did get dumber)
-  - https://www.youtube.com/watch?v=Px2ksfuAowo
-- "Trust stupid, hallucinating, evil AI ? If you are not doing your own thinking with your own brains, you are becoming stupider than AI"
-  - "Because if you are not using your own brains daily, you forget how to use them"
-  - https://lunduke.locals.com/post/7258674/will-ai-choke-off-the-supply-of-knowledge-https-www-msn-com-en-us-money-technology-will-ai-choke?cid=8422301
-- Elites want to hack all people
-  - https://www.youtube.com/watch?v=HUXq9vT-WDw
-  - https://lunduke.locals.com/post/7260598/elites-hack-elites-want-to-hack-all-people-https-www-youtube-com-watch-v-huxq9vt-wdw
-- Say farewell to the AI bubble, and get ready for the crash
-  - https://www.latimes.com/business/story/2025-08-20/say-farewell-to-the-ai-bubble-and-get-ready-for-the-crash
-  - https://archive.is/Pdzas
-  - https://news.ycombinator.com/item?id=44964548
-- The warning signs the AI bubble is about to burst
-  - https://www.telegraph.co.uk/business/2025/08/20/ai-report-triggering-panic-and-fear-on-wall-street/
-  - https://archive.is/BKiyp
-  - https://news.ycombinator.com/item?id=44986576
-- Mark Zuckerberg freezes AI hiring amid bubble fears
-  - https://www.telegraph.co.uk/business/2025/08/21/zuckerberg-freezes-ai-hiring-amid-bubble-fears/
-  - https://archive.is/oOArs
-  - https://news.ycombinator.com/item?id=44971273
-- Sam Altman says 'yes,' AI is in a bubble
-  - https://www.theverge.com/ai-artificial-intelligence/759965/sam-altman-openai-ai-bubble-interview
-  - https://archive.is/Xl4Ng
-- Is the AI bubble about to pop? Sam Altman is prepared either way
-  - https://arstechnica.com/information-technology/2025/08/sam-altman-calls-ai-a-bubble-while-seeking-500b-valuation-for-openai/
-  - https://archive.is/HkmPv
-  - https://news.ycombinator.com/item?id=44978710
-- 'It's almost tragic': Bubble or not, the AI backlash is validating
-  - https://fortune.com/2025/08/24/is-ai-a-bubble-market-crash-gary-marcus-openai-gpt5/
-  - https://archive.is/b0rBq
-  - https://news.ycombinator.com/item?id=45003087
-- A Hitchhiker's Guide to the AI Bubble
-  - https://fluxus.io/article/a-hitchhikers-guide-to-the-ai-bubble
-  - https://archive.is/qdkER
-  - https://news.ycombinator.com/item?id=44750121
+- Bubble
+  - Say farewell to the AI bubble, and get ready for the crash
+    - https://www.latimes.com/business/story/2025-08-20/say-farewell-to-the-ai-bubble-and-get-ready-for-the-crash
+    - https://archive.is/Pdzas
+    - https://news.ycombinator.com/item?id=44964548
+  - The warning signs the AI bubble is about to burst
+    - https://www.telegraph.co.uk/business/2025/08/20/ai-report-triggering-panic-and-fear-on-wall-street/
+    - https://archive.is/BKiyp
+    - https://news.ycombinator.com/item?id=44986576
+  - Mark Zuckerberg freezes AI hiring amid bubble fears
+    - https://www.telegraph.co.uk/business/2025/08/21/zuckerberg-freezes-ai-hiring-amid-bubble-fears/
+    - https://archive.is/oOArs
+    - https://news.ycombinator.com/item?id=44971273
+  - Sam Altman says 'yes,' AI is in a bubble
+    - https://www.theverge.com/ai-artificial-intelligence/759965/sam-altman-openai-ai-bubble-interview
+    - https://archive.is/Xl4Ng
+  - Is the AI bubble about to pop? Sam Altman is prepared either way
+    - https://arstechnica.com/information-technology/2025/08/sam-altman-calls-ai-a-bubble-while-seeking-500b-valuation-for-openai/
+    - https://archive.is/HkmPv
+    - https://news.ycombinator.com/item?id=44978710
+  - 'It's almost tragic': Bubble or not, the AI backlash is validating
+    - https://fortune.com/2025/08/24/is-ai-a-bubble-market-crash-gary-marcus-openai-gpt5/
+    - https://archive.is/b0rBq
+    - https://news.ycombinator.com/item?id=45003087
+  - A Hitchhiker's Guide to the AI Bubble
+    - https://fluxus.io/article/a-hitchhikers-guide-to-the-ai-bubble
+    - https://archive.is/qdkER
+    - https://news.ycombinator.com/item?id=44750121
 - Taco Bell rethinks AI drive-through after man orders 18,000 waters
   - https://www.bbc.com/news/articles/ckgyk2p55g8o
   - https://archive.is/euKCh
   - https://news.ycombinator.com/item?id=45065391
-- Theo was wrong about AI costs (they keep going up)
-  - https://www.youtube.com/watch?v=mRWLQGMGY80
-  - Theo needs to follow carefully, that his T3 AI Chat service does not become too expensive
-- OpenAI's ChatGPT Agent casually clicks through "I am not a robot" verification
-  - https://arstechnica.com/information-technology/2025/07/openais-chatgpt-agent-casually-clicks-through-i-am-not-a-robot-verification-test/
-  - https://news.ycombinator.com/item?id=44716653
-- Critical Vulnerability Discovered 11 Days After Wix Buys Base44
-  - https://www.wiz.io/blog/critical-vulnerability-base44
-  - https://news.ycombinator.com/item?id=44736101
-- As AI Gets Smarter, It Acts More Evil
-  - https://www.honest-broker.com/p/as-ai-gets-smarter-it-acts-more-evil
-  - https://news.ycombinator.com/item?id=44704941
-- Mistral's new `environmental audit` shows how much AI is hurting the planet
-  - https://arstechnica.com/ai/2025/07/mistrals-new-environmental-audit-shows-how-much-ai-is-hurting-the-planet/
-  - https://news.ycombinator.com/item?id=44707285
-- Hacker slips malicious `wiping` command into Amazon's Q AI coding assistant
-  - https://www.zdnet.com/article/hacker-slips-malicious-wiping-command-into-amazons-q-ai-coding-assistant-and-devs-are-worried/
-  - https://news.ycombinator.com/item?id=44675557
-- AI coding tools make developers slower but they think they're faster, study finds
-  - https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/
-- `I destroyed months of your work in seconds` says AI coding tool after deletion
-  - https://www.pcgamer.com/software/ai/i-destroyed-months-of-your-work-in-seconds-says-ai-coding-tool-after-deleting-a-devs-entire-database-during-a-code-freeze-i-panicked-instead-of-thinking/
-  - https://news.ycombinator.com/item?id=44637457
-- `I felt pure, unconditional love`: the people who marry their AI chatbots
-  - https://www.theguardian.com/tv-and-radio/2025/jul/12/i-felt-pure-unconditional-love-the-people-who-marry-their-ai-chatbots
-  - https://news.ycombinator.com/item?id=44547288
 - `Positive review only`: Researchers hide AI prompts in papers
   - https://asia.nikkei.com/Business/Technology/Artificial-intelligence/Positive-review-only-Researchers-hide-AI-prompts-in-papers
   - https://news.ycombinator.com/item?id=44473319
@@ -261,31 +310,12 @@
 - How to prove false statements: Practical attacks on Fiat-Shamir
   - https://www.quantamagazine.org/computer-scientists-figure-out-how-to-prove-lies-20250709/
   - https://news.ycombinator.com/item?id=44519175
-- Bad Actors Are Grooming LLMs to Produce Falsehoods
-  - https://americansunlight.substack.com/cp/168074209
-  - https://news.ycombinator.com/item?id=44540052
-- Recovering from AI addiction
-  - https://internetaddictsanonymous.org/internet-and-technology-addiction/signs-of-an-addiction-to-ai/
-  - https://news.ycombinator.com/item?id=44530922
-- AI coding tools can reduce productivity
-  - https://secondthoughts.ai/p/ai-coding-slowdown
-  - https://news.ycombinator.com/item?id=44526912
-- TWIM92: AI causes 19% slowdown. AI makes more mistakes than humans, needs humans to fix, goes to hidden cost.
-  - https://www.youtube.com/watch?v=OB1KSHyDfZI
 - Why LLMs Can't Write Q/Kdb+: Writing Code Right-to-Left
   - https://medium.com/@gabiteodoru/why-llms-cant-write-q-kdb-writing-code-right-to-left-ea6df68af443
   - https://news.ycombinator.com/item?id=44498766
 - LLMs show cultural theory was right about the death of the author
   - https://www.programmablemutter.com/p/cultural-theory-was-right-about-the
   - https://news.ycombinator.com/item?id=44523189
-- LLMs should not replace therapists
-  - https://arxiv.org/abs/2504.18412
-  - https://news.ycombinator.com/item?id=44484207
-- OpenAI Hires Psychiatrist to Diagnose ChatGPT
-  - https://lunduke.locals.com/post/7086796/openai-hires-psychiatrist-to-diagnose-chatgpt
-- Man says ChatGPT sparked a 'spiritual awakening'. Wife says threatens marriage
-  - https://www.cnn.com/2025/07/02/tech/chatgpt-ai-spirituality
-  - https://news.ycombinator.com/item?id=44452584
 - The NO FAKES act has changed, and it's worse
   - https://www.eff.org/deeplinks/2025/06/no-fakes-act-has-changed-and-its-so-much-worse
   - https://news.ycombinator.com/item?id=44363106
@@ -298,9 +328,6 @@
 - The bitter lesson is coming for tokenization
   - https://lucalp.dev/bitter-lesson-tokenization-and-blt/
   - https://news.ycombinator.com/item?id=44366494
-- "I vibe coded and shipped an app in three days. It got hacked. Twice."
-  - https://threadreaderapp.com/thread/1929017755136561402.html
-  - https://news.ycombinator.com/item?id=44157131
 - AI: Accelerated Incompetence
   - https://www.slater.dev/accelerated-incompetence/
   - https://news.ycombinator.com/item?id=44114631
@@ -313,14 +340,6 @@
 - Why DeepSeek is cheap at scale but expensive to run locally
   - https://www.seangoedecke.com/inference-batching-and-deepseek/
   - https://news.ycombinator.com/item?id=44149238
-- AI Is Learning to Escape Human Control
-  - https://www.wsj.com/opinion/ai-is-learning-to-escape-human-control-technology-model-code-programming-066b3ec5
-  - https://news.ycombinator.com/item?id=44161256
-- Ask HN: Anyone struggling to get value out of coding LLMs?
-  - https://news.ycombinator.com/item?id=44095189
-- Opinion: How to pull your family members out of the information rabbit hole
-  - https://www.statepress.com/article/2025/05/opinion-misinformation-rabbit-hole-saving
-  - https://news.ycombinator.com/item?id=44033933
 
 ## Stopped using AI
 
