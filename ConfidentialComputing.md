@@ -2,6 +2,13 @@
 
 [Rust](Rust)
 
+## New attacks are diluting secure enclave defenses from Nvidia, AMD, and Intel
+
+- https://arstechnica.com/security/2025/10/new-physical-attacks-are-quickly-diluting-secure-enclave-defenses-from-nvidia-amd-and-intel/
+- https://archive.is/LokZt
+- https://news.ycombinator.com/item?id=45746753
+- https://archive.is/vSTCH
+
 ## Two Paths to Memory Safety: CHERI and OMA
 
 - https://ednutting.com/2025/10/05/cheri-vs-oma.html
