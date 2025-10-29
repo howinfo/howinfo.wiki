@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## EuroLLM: LLM made in Europe built to support all 24 official EU languages
+
+- https://eurollm.io
+- https://news.ycombinator.com/item?id=45733707
+
 ## Cursor 1.7
 
 - https://cursor.com/changelog/1-7
