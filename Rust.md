@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Rust cross-platform GPUI components
+
+- https://github.com/longbridge/gpui-component
+- https://news.ycombinator.com/item?id=45719004
+
 ## Writing a RISC-V Emulator in Rust
 
 - https://book.rvemu.app
