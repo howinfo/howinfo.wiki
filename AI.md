@@ -253,6 +253,10 @@
     - https://www.youtube.com/watch?v=mRWLQGMGY80
     - Theo needs to follow carefully, that his T3 AI Chat service does not become too expensive
 - Electricity and water
+  - Data Centers Are Getting Big
+    - https://www.distilled.earth/p/these-data-centers-are-getting-really
+    - https://archive.is/vYElG
+    - https://news.ycombinator.com/item?id=45738440
   - Big Tech is building many more data centers, using too much electricity and clean water:
     - https://www.businessinsider.com/data-center-locations-us-map-ai-boom-2025-9
     - https://www.youtube.com/watch?v=t-8TDOFqkQA
