@@ -4,6 +4,15 @@
 
 [WASM](WASM)
 
+## What we talk about when we talk about sideloading
+
+- https://f-droid.org/2025/10/28/sideloading.html
+- https://archive.is/U4LvF
+- https://keepandroidopen.org
+- https://archive.is/cBkBK
+- https://news.ycombinator.com/item?id=45736479
+- https://archive.is/ATgV3
+
 ## Hackers can steal 2FA codes and private messages from Android phones
 
 - https://arstechnica.com/security/2025/10/no-fix-yet-for-attack-that-lets-hackers-pluck-2fa-codes-from-android-phones/
