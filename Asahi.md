@@ -1,5 +1,27 @@
 # Asahi Linux
 
+## 2025-10-30 DisplayLink: External Display for Asahi at M1 and M2
+
+- Driver
+  - https://github.com/displaylink-rpm/displaylink-rpm/releases
+  - For more info, ask https://gemini.google.com about compiling
+  - https://github.com/DisplayLink/evdi
+  - https://wiki.archlinux.org/title/DisplayLink
+  - https://support.displaylink.com/knowledgebase/articles/679060-porting-the-displaylink-ubuntu-driver-to-other-lin
+  - https://www.synaptics.com/products/displaylink-graphics/downloads/ubuntu
+  - https://support.displaylink.com/knowledgebase/articles/679060
+  - https://discussion.fedoraproject.org/t/displaylink-on-fedora-asahi-remix-38/91021/27
+  - https://discussion.fedoraproject.org/t/displaylink-on-fedora-asahi-remix-38/91021/41
+- DisplayLink Docks, for example:
+  - Many adapters:
+    - [NÖRDIC](https://noerdic.fi/products/nordic-displaylink-usb-a-ja-usb-c-telakointiasemat-1-15-kolmelle-naytolle-3xhdmi-4k30hz-mac-m1-m2-thunderbolt-3-4-lle?variant=44149086650596&country=FI&currency=EUR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic) 168 euro
+    - [Dacota Platinum D203](https://www.power.fi/tietotekniikka/kaapelit-ja-adapterit/telakat/dacota-platinum-d203-displaylink-telakka/p-1881458/) 249 euro
+  - Some adapters:
+    - [NÖRDIC](https://noerdic.fi/products/nordic-1-to-11-usb-a-c-docking-station-2xhdmi-1xvga-2xusb3-0-1xrj45-2xsd-msd-card-reader-2xaudio-displayllink-macbook-m1-m2-m3) 90 euro
+    - [Belkin](https://www.verkkokauppa.com/fi/product/687019/Belkin-USB-C-Dual-Display-Docking-Station-telakka) 149 euro
+  - 2 HDMI:
+    - [OWC](https://cdon.fi/tuote/owc-videoadapteri-24-pin-usb-c-han-til-hdmi-usb-c-kun-strom-hun-sort-solv-4k-tuki-74e362ff45f84f90/) 114 euro
+
 ## 2025-07-17 Asahi Ubuntu
 
 Currently, after installing Asahi Ubuntu, installing all updates with apt and rebooting,
