@@ -4,7 +4,6 @@
 
 - Driver
   - https://github.com/displaylink-rpm/displaylink-rpm/releases
-  - For more info, ask https://gemini.google.com about compiling
   - https://github.com/DisplayLink/evdi
   - https://wiki.archlinux.org/title/DisplayLink
   - https://support.displaylink.com/knowledgebase/articles/679060-porting-the-displaylink-ubuntu-driver-to-other-lin
@@ -21,6 +20,33 @@
     - [Belkin](https://www.verkkokauppa.com/fi/product/687019/Belkin-USB-C-Dual-Display-Docking-Station-telakka) 149 euro
   - 2 HDMI:
     - [OWC](https://cdon.fi/tuote/owc-videoadapteri-24-pin-usb-c-han-til-hdmi-usb-c-kun-strom-hun-sort-solv-4k-tuki-74e362ff45f84f90/) 114 euro
+
+More info at https://gemini.google.com
+
+Ubuntu, driver from DisplayLink/Synaptics webpage.
+```
+sudo apt install evdi-dkms
+
+sudo apt update && sudo apt upgrade
+
+sudo apt install dkms build-essential linux-headers-$(uname -r)
+
+cd ~/Downloads
+
+unzip DisplayLink_USB_Graphics_Software_for_Ubuntu*.zip
+
+chmod +x displaylink-driver*.run
+
+sudo ./displaylink-driver-*.run
+
+sudo systemctl enable displaylink-driver.service
+
+sudo systemctl start displaylink-driver.service
+
+modinfo evdi
+
+sudo reboot
+```
 
 ## 2025-07-17 Asahi Ubuntu
 
