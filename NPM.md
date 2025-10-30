@@ -1,3 +1,17 @@
+## How Cloudflare's client-side security made the NPM supply chain attack non-event
+
+- https://blog.cloudflare.com/how-cloudflares-client-side-security-made-the-npm-supply-chain-attack-a-non/
+- https://archive.is/f1mGj
+- https://news.ycombinator.com/item?id=45717933
+- https://archive.is/FlX1j
+
+## NPM flooded with malicious packages downloaded more than 86,000 times
+
+- https://arstechnica.com/security/2025/10/npm-flooded-with-malicious-packages-downloaded-more-than-86000-times/
+- https://archive.is/6uVMr
+- https://news.ycombinator.com/item?id=45755027
+- https://archive.is/HBxjq
+
 ## A Postmark backdoor that’s downloading emails
 
 - https://www.koi.security/blog/postmark-mcp-npm-malicious-backdoor-email-theft
