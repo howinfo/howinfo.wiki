@@ -1,3 +1,10 @@
+## New analog chip capable of outperforming top-end GPUs by as much as 1000x
+
+- https://www.livescience.com/technology/computing/china-solves-century-old-problem-with-new-analog-chip-that-is-1-000-times-faster-than-high-end-nvidia-gpus
+- https://archive.is/C3n9E
+- https://news.ycombinator.com/item?id=45779181
+- https://archive.is/TG9x6
+
 ## Fastplotlib: GPU-accelerated, fast, and interactive plotting library
 
 - https://medium.com/@caitlin9165/fastplotlib-driving-scientific-discovery-through-data-visualization-418f8bff094c
