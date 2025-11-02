@@ -1,3 +1,13 @@
+## CharlotteOS – An Experimental Modern Operating System
+
+- https://github.com/charlotte-os/Catten
+- https://news.ycombinator.com/item?id=45781397
+
+## Visopsys: OS maintained by a single developer since 1997
+
+- https://visopsys.org
+- https://news.ycombinator.com/item?id=45785858
+
 ## Show HN: MyraOS – My 32-bit operating system in C and ASM (Hack Club project)
 
 - https://github.com/dvir-biton/MyraOS
