@@ -24,6 +24,28 @@
 
 https://lunduke.locals.com/post/7166405/t2-t2sde-linux-t2-linux-progress-t2-linux-is-the-only-distro-where-is-all-linux-drivers-f
 
+## T2: Find files
+
+```
+su
+
+updatedb
+
+locate filename
+```
+
+## T2: Install Git from source
+
+```
+su
+
+cd /usr/src/t2-src
+
+./t2 up
+
+./t2 inst git
+```
+
 ## T2 compared to others
 
 Linus Torvalds:
