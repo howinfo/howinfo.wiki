@@ -46,6 +46,14 @@ cd /usr/src/t2-src
 ./t2 inst git
 ```
 
+Others: nano, etc
+
+Finding what other software can be built and installed:
+
+```
+./t2 find something
+```
+
 ## T2 compared to others
 
 Linus Torvalds:
