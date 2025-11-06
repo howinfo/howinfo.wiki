@@ -8,6 +8,17 @@
 
 [Swift](Swift)
 
+## Can We Trust Rust?
+
+- https://lunduke.locals.com/post/7427579/can-we-trust-rust
+
+It is easy to cause memory corruption with Rust.
+
+They just want their unreadable, write only, unmaintained, buggy,
+vulnerable, insecure, binary blobs including
+(to "speed up compiling" but not having all CPU architectures),
+backdoored Rust everywhere so they can hack everyone.
+
 ## Rust cross-platform GPUI components
 
 - https://github.com/longbridge/gpui-component
