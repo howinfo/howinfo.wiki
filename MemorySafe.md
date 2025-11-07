@@ -1,3 +1,8 @@
+## DARPA: TRACTOR
+
+- https://www.darpa.mil/news/2024/memory-safety-vulnerabilities
+- https://sam.gov/opp/1e45d648886b4e9ca91890285af77eb7/view
+
 ## Understanding Memory Management, Part 7: Advanced Garbage Collection
 
 - https://educatedguesswork.org/posts/memory-management-7/
@@ -26,6 +31,9 @@
 
 ## Rust
 
+- C2Rust
+  - https://c2rust.com
+  - https://github.com/immunant/c2rust
 - Let's be real about dependencies
   - https://wiki.alopex.li/LetsBeRealAboutDependencies
   - https://news.ycombinator.com/item?id=43934343
