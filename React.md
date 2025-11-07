@@ -1,5 +1,10 @@
 [VR](VR)
 
+## The React Handbook for Beginners – JSX, Hooks, and Rendering Explained
+
+- https://www.freecodecamp.org/news/react-handbook-for-beginners-learn-jsx-hooks-rendering/
+- https://archive.is/Rqo02
+
 ## React feels insane
 
 - https://www.youtube.com/watch?v=DLa2FQQzCr4
