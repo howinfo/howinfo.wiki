@@ -203,7 +203,7 @@ libsnappy-dev libssh-dev \
 libvde-dev libvdeplug-dev libvte-2.91-dev \
 libxen-dev liblzo2-dev valgrind xfslibs-dev \
 libnfs-dev libiscsi-dev flex bison meson \
-qemu-utils virt-manager
+qemu-utils virt-manager python3-venv
 
 # Ubuntu:
 sudo apt -y install git libglib2.0-dev libfdt-dev \
@@ -218,7 +218,7 @@ libsnappy-dev libssh-dev \
 libvde-dev libvdeplug-dev libvte-2.91-dev \
 libxen-dev liblzo2-dev valgrind xfslibs-dev \
 libnfs-dev libiscsi-dev flex bison meson \
-qemu-utils virt-manager
+qemu-utils virt-manager python3-venv
 
 git clone --branch master --depth 1 https://gitlab.com/qemu-project/qemu.git
 
