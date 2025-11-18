@@ -1,3 +1,10 @@
+## PayPal bans Linux users with a GPU name containing the string "Apple M1"
+
+- https://vt.social/@lina/115568401302718163
+- https://archive.is/NQLyZ
+- https://news.ycombinator.com/item?id=45962444
+- https://archive.is/e57QC
+
 ## PayPal to support Ethereum and Bitcoin
 
 - https://newsroom.paypal-corp.com/2025-09-15-PayPal-Ushers-in-a-New-Era-of-Peer-to-Peer-Payments,-Reimagining-How-Money-Moves-to-Anyone,-Anywhere
