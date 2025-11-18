@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Desktop TUI: The Non Graphical TUI Desktop
+
+- https://github.com/Julien-cpsn/desktop-tui
+- https://forum.lunduke.com/t/desktop-tui-the-non-graphical-tui-desktop/2847
+
 ## Fluxwing: ASCII-first UX design system with derivation model
 
 - https://fluxwing.com
