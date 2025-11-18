@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Unofficial "Tier 4" Rust Target for older Windows versions
+
+- https://github.com/rust9x/rust
+- https://news.ycombinator.com/item?id=45960852
+
 ## Can We Trust Rust?
 
 - https://lunduke.locals.com/post/7427579/can-we-trust-rust
