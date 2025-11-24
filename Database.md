@@ -313,6 +313,9 @@
 
 ## SQLite
 
+- Building a Durable Execution Engine with SQLite
+  - https://www.morling.dev/blog/building-durable-execution-engine-with-sqlite/
+  - https://news.ycombinator.com/item?id=45992316
 - Litestream v0.5.0
   - https://fly.io/blog/litestream-v050-is-here/
   - https://archive.is/91zlS
