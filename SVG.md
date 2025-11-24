@@ -2,6 +2,11 @@
 
 [Doom](Doom)
 
+## SVG.js v3.2
+
+- https://svgjs.dev/docs/3.2/
+- https://news.ycombinator.com/item?id=46025477
+
 ## An interactive guide to SVG paths
 
 - https://www.joshwcomeau.com/svg/interactive-guide-to-paths/
