@@ -1,3 +1,8 @@
+## Show HN: A WordPress plugin that rewrites image URLs for near-zero-cost delivery
+
+- https://wordpress.org/plugins/bandwidth-saver/
+- https://news.ycombinator.com/item?id=46053385
+
 ## How to Fix WordPress Elementor Missing Array Warning
 
 - https://www.youtube.com/watch?v=-TSGUI6dK4g
