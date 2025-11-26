@@ -2,6 +2,8 @@
 
 [EU age verification app](EU-age-verification-app)
 
+[ChatControl](ChatControl)
+
 ## Solid protocol restores digital agency
 
 - https://www.schneier.com/blog/archives/2025/07/how-solid-protocol-restores-digital-agency.html

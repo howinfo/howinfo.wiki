@@ -1,0 +1,22 @@
+## EU set to adopt ChatControl negotiating mandate tomorrow without discussion
+
+- https://digitalcourage.social/@echo_pbreyer/115611006935923542
+- https://www.parlament.gv.at/dokument/XXVIII/EU/46204/imfname_11544887.pdf
+- https://news.ycombinator.com/item?id=46047951
+
+"Patrick Breyer @echo_pbreyer@digitalcourage.social :
+🇪🇺EU government ambassadors set to adopt #ChatControl negotiating mandate
+tomorrow without discussion, including "voluntary" mass scanning and
+anonymity-destroying age verification.
+https://www.parlament.gv.at/dokument/XXVIII/EU/46204/imfname_11544887.pdf
+The protest continues next year! https://chatcontrol.eu 💪"
+
+## Interview In Finnish: Aura Salla
+
+- https://www.youtube.com/watch?v=qgAOoB2e4_Y
+- Some notes from the interview:
+  - She is against CSAM, breaking encryption, ChatControl etc
+  - EU directives should not be read like a Holy Bible, but instead look at what parts make sense
+  - EU directives should not increase costs and bureacracy, that is too much to apply
+  - There is too much EU regulation, it should be simplified to make possible for EU companies to grow to big
+  - EU is useful to make shopping possible at EU area
