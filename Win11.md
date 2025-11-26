@@ -1,3 +1,10 @@
+## Microsoft finally admits almost all major Windows 11 core features are broken
+
+- https://www.neowin.net/news/microsoft-finally-admits-almost-all-major-windows-11-core-features-are-broken/
+- https://archive.is/z7Sw2
+- https://news.ycombinator.com/item?id=46000098
+- https://archive.is/OMbLP
+
 ## BitLocker encryption permanently locks users' backup drives causing loss of data
 
 - https://www.tomshardware.com/software/windows/bitlocker-reportedly-auto-locks-users-backup-drives-causing-loss-of-3tb-of-valuable-data-windows-automatic-disk-encryption-can-permanently-lock-your-drives

@@ -1,3 +1,8 @@
+## EU council reaches position on Chat Control
+
+- https://www.consilium.europa.eu/en/press/press-releases/2025/11/26/child-sexual-abuse-council-reaches-position-on-law-protecting-children-from-online-abuse/
+- https://news.ycombinator.com/item?id=46056358
+
 ## EU set to adopt ChatControl negotiating mandate tomorrow without discussion
 
 - https://digitalcourage.social/@echo_pbreyer/115611006935923542
