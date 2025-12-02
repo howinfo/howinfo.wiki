@@ -12,7 +12,7 @@ I'm very happy with Fairphone 4, I have 2 of those, each running different OS. F
 
 https://github.com/howinfo/howinfo/wiki/Fairphone4
 
-I would not buy Fairphone 5, I don't know is there enough working software yet.
+Fairphone 5 most likely works well now with Ubuntu Touch and postmarketOS.
 
 https://github.com/howinfo/howinfo/wiki/Fairphone5
 
