@@ -98,7 +98,7 @@ Ubuntu Touch
 
 postmarketOS Gnome Edge, KDE, Phosh, Sway
 
-- Mobile Internet does not work at postmarketOS, so I connect with WLAN to Ubuntu Touch Hotspot
+- Mobile Internet does work newest at postmarketOS
 - Can be installed with Ubuntu Touch installer
 - Fairphone4 USB-C to adapter where USB-A bluetooth keyboard and mouse
 - Fairphone4 display from 200x to 100x zoom to show more
@@ -149,7 +149,7 @@ Mac power cable between Fairphone 4 and Mac to install Ubuntu Touch.
 
 ## Now is the year of Ubuntu Touch at Mobile
 
-At my Fairphone 4, now works also Mobile Internet (maybe 4G ? At Android 5G is possible). Phone calls have good voice quality, SMS, etc. There are navigation apps, etc. New app is Snapz0r, it can be used to install Ubuntu Snap arm64 packages. I imported my contacts in vCard format. So I'm using Fairphone 4 as my main phone, the only one phone that has SIM card. I'm still setting up remaining software. I also recommended this phone to some other local nerd today.
+At my Fairphone 4, now works also Mobile Internet. Phone calls have good voice quality, SMS, etc. There are navigation apps, etc. New app is Snapz0r, it can be used to install Ubuntu Snap arm64 packages. I imported my contacts in vCard format. So I'm using Fairphone 4 as my main phone, the only one phone that has SIM card. I'm still setting up remaining software. I also recommended this phone to some other local nerd today.
 
 Here I'm using UT Tweak app to run in multi window mode YouTube, terminal and Morph browser. Connected is bluetooth headset/keyboard/mouse. Currently looking at docs how to at that Ubuntu 20.04 to add new chroot deboostrap for newer Ubuntu 24.04 CLI coding apps to home directory. 
 
