@@ -172,6 +172,12 @@
 
 [Climate](Climate)
 
+- Deletes data
+  - 2025-11-27 Google Antigravity just deleted the contents of whole drive
+    - https://old.reddit.com/r/google_antigravity/comments/1p82or6/google_antigravity_just_deleted_the_contents_of/
+    - https://archive.is/ABZSI
+    - https://news.ycombinator.com/item?id=46103532
+    - https://archive.is/wip/N6tg8
 - Crazy
   - OpenAI says over a million people talk to ChatGPT about suicide weekly
     - https://techcrunch.com/2025/10/27/openai-says-over-a-million-people-talk-to-chatgpt-about-suicide-weekly/
