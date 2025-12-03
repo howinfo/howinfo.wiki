@@ -1,3 +1,8 @@
+## BebboSSH: SSH2 implementation for Amiga systems (68000, GPLv3)
+
+- https://franke.ms/git/bebbo/bebbossh
+- https://news.ycombinator.com/item?id=46053262
+
 ## AmigaOS
 
 Below settings may be similar at AmigaOS and AROS.
