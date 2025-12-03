@@ -1,3 +1,79 @@
+## Dell: About 1B PCs will not or cannot be upgraded to Windows 11 – OSnews
+
+- https://www.osnews.com/story/143922/dell-about-1-billion-pcs-will-not-or-cannot-be-upgraded-to-windows-11/
+- https://archive.is/Yv00G
+- https://news.ycombinator.com/item?id=46094636
+- https://archive.is/V7XUW
+
+## In wake of Windows 10 retirement, over 780K Windows users skip Win 11 for Linux
+
+- https://www.tomshardware.com/software/linux/in-the-wake-of-windows-10-eol-over-780-000-windows-users-skip-11-for-linux-says-zorin-os-developers-distro-hits-unprecedented-1-million-downloads-in-five-weeks
+- https://archive.is/BaA1n
+- https://news.ycombinator.com/item?id=46036872
+- https://archive.is/wip/Gh10I
+
+## 'Security Disaster'–500M Microsoft Users Say No to Windows 11
+
+- https://www.forbes.com/sites/zakdoffman/2025/12/01/security-disaster-500-million-microsoft-users-say-no-to-windows-11/
+- https://archive.is/xY7Wu
+- https://news.ycombinator.com/item?id=46118906
+- https://archive.is/wq6zo
+
+## Microsoft warns that Windows 11's agentic AI could install malware on your PC
+
+- https://www.windowscentral.com/microsoft/windows-11/microsoft-warns-security-risks-agentic-os-windows-11-xpia-malware
+- https://archive.is/7OsbR
+- https://news.ycombinator.com/item?id=45968910
+- https://archive.is/7vWDh
+
+## Users brutually reject Microsoft's "Copilot for work" in Edge and Windows 11
+
+- https://www.windowslatest.com/2025/11/28/you-heard-wrong-users-brutually-reject-microsofts-copilot-for-work-in-edge-and-windows-11/
+- https://archive.is/XNvXH
+- https://news.ycombinator.com/item?id=46087333
+- https://archive.is/tQ2JP
+
+## Baffling Microsoft ad shows Copilot incorrectly identifying Windows 11 setting
+
+- https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/baffling-microsoft-ad-shows-copilot-ai-incorrectly-identifying-windows-11-setting-then-pretending-it-was-working-as-intended
+- https://archive.is/2bai1
+- https://news.ycombinator.com/item?id=45939724
+- https://archive.is/wip/CDxHm
+
+## YouTube Removes Windows 11 Bypass Tutorials, Claims 'Risk of Physical Harm'
+
+- https://news.itsfoss.com/youtube-removes-windows-11-bypass-tutorials/
+- https://archive.is/hxZns
+- https://news.ycombinator.com/item?id=45850963
+- https://archive.is/6okK9
+
+## Windows 11's preloaded File Explorer still slower than 10, and uses more RAM
+
+- https://www.windowslatest.com/2025/11/28/tested-windows-11s-faster-file-explorer-preloaded-is-still-slower-than-windows-10-and-uses-additional-ram/
+- https://archive.is/QmZdD
+- https://news.ycombinator.com/item?id=46077422
+- https://archive.is/jw8Xq
+
+## WhatsApp on Windows 11, now it opens WebView, uses 1GB RAM all the time
+
+- https://www.windowslatest.com/2025/11/12/meta-just-killed-native-whatsapp-on-windows-11-now-it-opens-webview-uses-1gb-ram-all-the-time/
+- https://archive.is/pUsTp
+- https://news.ycombinator.com/item?id=45895721
+- https://archive.is/krkau
+
+## Microsoft making major changes to how drivers are built, verified on Windows 11
+
+- https://www.windowscentral.com/microsoft/windows-11/microsoft-is-raising-the-bar-and-making-major-changes-to-how-drivers-are-built-and-verified-on-windows-11-heres-the-important-details
+- https://archive.is/VnGqK
+- https://news.ycombinator.com/item?id=45975265
+- https://archive.is/D5D6W
+
+## Windows 11 Computer's Hidden Spy: The Dark Truth About TPM Chips
+
+- https://www.youtube.com/watch?v=t1eX_vvAlUc
+- https://news.ycombinator.com/item?id=45916825
+- https://archive.is/dQRyS
+
 ## Microsoft finally admits almost all major Windows 11 core features are broken
 
 - https://www.neowin.net/news/microsoft-finally-admits-almost-all-major-windows-11-core-features-are-broken/
