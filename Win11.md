@@ -1,3 +1,10 @@
+## Windows 11 26H1 is coming for new processors only
+
+- https://www.theregister.com/2025/11/10/microsoft_breaks_new_ground_with/
+- https://archive.is/WpZTA
+- https://news.ycombinator.com/item?id=45877540
+- https://archive.is/DMzuJ
+
 ## Dell: About 1B PCs will not or cannot be upgraded to Windows 11 – OSnews
 
 - https://www.osnews.com/story/143922/dell-about-1-billion-pcs-will-not-or-cannot-be-upgraded-to-windows-11/
