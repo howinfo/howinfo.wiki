@@ -2,6 +2,11 @@
 
 - https://github.com/howinfo/howinfo/wiki/T2Linux
 
+## Stal/IX: declarative statically linked Linux distribution
+
+- https://stal-ix.github.io
+- https://news.ycombinator.com/item?id=46099393
+
 ## Stu Does Linux - Linux Lessons for Kids
 
 - https://www.teacherspayteachers.com/store/stu-does-linux
