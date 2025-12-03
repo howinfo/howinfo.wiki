@@ -1,3 +1,10 @@
+## US air travelers without REAL IDs will be charged a $45 fee
+
+- https://apnews.com/article/real-id-fee-airport-security-travel-tsa-fe8c7ed55cf3dacafa10d50cc2112eb7
+- https://archive.is/7Zfsn
+- https://news.ycombinator.com/item?id=46115731
+- https://archive.is/nN9MS
+
 ## $100K fee added to H1B applications
 
 - https://www.reuters.com/business/media-telecom/trump-mulls-adding-new-100000-fee-h-1b-visas-bloomberg-news-reports-2025-09-19/
