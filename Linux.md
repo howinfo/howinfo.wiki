@@ -5,6 +5,7 @@
 ## Stal/IX: declarative statically linked Linux distribution
 
 - https://stal-ix.github.io
+- https://github.com/stal-ix/stalix/releases/tag/20251128
 - https://news.ycombinator.com/item?id=46099393
 
 ## Stu Does Linux - Linux Lessons for Kids
