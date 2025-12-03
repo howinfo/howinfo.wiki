@@ -12,6 +12,13 @@
 
 [Video](Video)
 
+## DeepSeek-v3.2: Pushing the frontier of open large language models
+
+- https://huggingface.co/deepseek-ai/DeepSeek-V3.2/resolve/main/assets/paper.pdf
+- https://archive.is/9qfKK
+- https://news.ycombinator.com/item?id=46108780
+- https://archive.is/3Hc3c
+
 ## EuroLLM: LLM made in Europe built to support all 24 official EU languages
 
 - https://eurollm.io
