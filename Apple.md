@@ -8,6 +8,13 @@
 
 [Rust](Rust)
 
+## Apple will not let me join the Developer Program – and will not say why
+
+- https://blog.kulman.sk/apple-developer-program/
+- https://archive.is/6tcMY
+- https://news.ycombinator.com/item?id=46131411
+- https://archive.is/pxP3O
+
 ## Apple will phase out Rosetta 2 in macOS 28
 
 - https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment
