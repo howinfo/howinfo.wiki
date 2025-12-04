@@ -159,6 +159,11 @@
     - https://privacysniffs.com/data-retention-law/germany/
       - https://archive.is/rmj1t
 - India
+  - India orders smartphone makers to preload state-owned cyber safety app
+    - https://www.reuters.com/sustainability/boards-policy-regulation/india-orders-mobile-phones-preloaded-with-government-app-ensure-cyber-safety-2025-12-01/
+    - https://archive.is/92ssO
+    - https://news.ycombinator.com/item?id=46104193
+    - https://archive.is/FTq4D
   - India: Income Tax Bill allows officials to forcibly access social media, email
     - https://www.thehindu.com/business/Economy/parliamentary-panel-retains-income-tax-bill-provisions-allowing-tax-officials-to-forcibly-access-social-media-private-email/article69837600.ece
       - https://archive.is/Vp27Z
