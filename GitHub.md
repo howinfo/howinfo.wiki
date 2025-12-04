@@ -1,3 +1,10 @@
+## Zig quits GitHub, says Microsoft's AI obsession has ruined the service
+
+- https://www.theregister.com/2025/12/02/zig_quits_github_microsoft_ai_obsession/
+- https://archive.is/bpAEZ
+- https://news.ycombinator.com/item?id=46131406
+- https://archive.is/LtCoK
+
 ## 2025-08-28 The GitHub website is slow on Safari
 
 - https://github.com/orgs/community/discussions/170758
