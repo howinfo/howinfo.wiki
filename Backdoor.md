@@ -159,6 +159,13 @@
     - https://privacysniffs.com/data-retention-law/germany/
       - https://archive.is/rmj1t
 - India
+  - India revokes state-run security app order for smartphones after outcry
+    - https://www.reuters.com/world/india/india-cyber-safety-app-mandate-breach-privacy-main-opposition-party-tells-2025-12-03/
+    - https://archive.is/di1XG
+    - https://news.ycombinator.com/item?id=46133068
+    - https://archive.is/idBWN
+    - https://news.ycombinator.com/item?id=46133374
+    - https://archive.is/nR7Sf
   - India orders smartphone makers to preload state-owned cyber safety app
     - https://www.reuters.com/sustainability/boards-policy-regulation/india-orders-mobile-phones-preloaded-with-government-app-ensure-cyber-safety-2025-12-01/
     - https://archive.is/92ssO
