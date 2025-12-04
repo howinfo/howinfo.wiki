@@ -4,6 +4,27 @@
 
 [Sandbox](Sandbox)
 
+## Hackers Use Npmscan.com to Hack Web Apps (Next.js, Nuxt.js, React, Bun)
+
+- https://audits.blockhacks.io/audit/how-hackers-use-npmscan-com
+- https://archive.is/YFN97
+- https://news.ycombinator.com/item?id=46119517
+- https://archive.is/bbKir
+
+## RCE Vulnerability in React and Next.js
+
+- https://github.com/vercel/next.js/security/advisories/GHSA-9qr9-h5gf-34mp
+- https://archive.is/05CIX
+- https://news.ycombinator.com/item?id=46136026
+- https://archive.is/nie1S
+
+## Critical Security Vulnerability in React Server Components
+
+- https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components
+- 
+- https://news.ycombinator.com/item?id=46135784
+- 
+
 ## Supermicro server motherboards can be infected with unremovable malware
 
 - https://arstechnica.com/security/2025/09/supermicro-server-motherboards-can-be-infected-with-unremovable-malware/
