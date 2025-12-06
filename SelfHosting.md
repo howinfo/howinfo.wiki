@@ -1,3 +1,10 @@
+## Self-hosting my photos with Immich
+
+- https://michael.stapelberg.ch/posts/2025-11-29-self-hosting-photos-with-immich/
+- https://archive.is/5mfu1
+- https://news.ycombinator.com/item?id=46095087
+- https://archive.is/RyrDA
+
 ## I wish my web server were in the corner of my room (2022)
 
 - https://interconnected.org/home/2022/10/10/servers
