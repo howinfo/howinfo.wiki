@@ -7,7 +7,7 @@ Website: https://leo-editor.github.io/leo-editor/
 ```
 sudo apt -y install python-is-python3 python3-setuptools python3-pip qt6* *pyqt6*
 
-pip install leo --break-system-packages
+pip install leo --break-system-packages --upgrade
 ```
 
 Source: https://github.com/leo-editor/leo-editor/issues/3985#issuecomment-2209551142
