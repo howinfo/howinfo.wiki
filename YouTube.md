@@ -1,3 +1,10 @@
+## 2025-12-06 YouTube caught making AI-edits to videos and adding misleading AI summaries
+
+- https://www.ynetnews.com/tech-and-digital/article/bj1qbwcklg
+- https://archive.is/SLlU0
+- https://news.ycombinator.com/item?id=46169554
+- https://archive.is/dVjde
+
 ## 2025-10-29 YouTube is taking down videos on performing nonstandard Windows 11 installs
 
 - https://old.reddit.com/r/DataHoarder/comments/1oiz0v0/youtube_is_taking_down_videos_on_performing/
