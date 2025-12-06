@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Ly – A lightweight TUI (ncurses-like) display manager for Linux and BSD
+
+- https://codeberg.org/fairyglade/ly
+- https://news.ycombinator.com/item?id=46101996
+
 ## Desktop TUI: The Non Graphical TUI Desktop
 
 - https://github.com/Julien-cpsn/desktop-tui
