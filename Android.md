@@ -4,6 +4,13 @@
 
 [WASM](WASM)
 
+## Google confirms Android attacks; no fix for most Samsung users
+
+- https://www.forbes.com/sites/zakdoffman/2025/12/08/google-confirms-android-attacks-no-fix-for-most-samsung-users/
+- https://archive.is/krzUC
+- https://news.ycombinator.com/item?id=46194315
+- https://archive.is/hrsNV
+
 ## What we talk about when we talk about sideloading
 
 - https://f-droid.org/2025/10/28/sideloading.html
