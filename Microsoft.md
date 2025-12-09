@@ -1,3 +1,10 @@
+## Microsoft increases Office 365 and Microsoft 365 license prices
+
+- https://office365itpros.com/2025/12/08/microsoft-365-pricing-increase/
+- https://archive.is/a8RJ1
+- https://news.ycombinator.com/item?id=46192186
+- https://archive.is/8PgAL
+
 ## Microsoft Open Source
 
 - Win11 UI
