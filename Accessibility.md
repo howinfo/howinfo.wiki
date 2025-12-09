@@ -1,5 +1,12 @@
 [X11](X11)
 
+## No ARIA is better than bad ARIA
+
+- https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/
+- https://archive.is/XNgMS
+- https://news.ycombinator.com/item?id=46131837
+- https://archive.is/7qzt6
+
 ## In Finnish
 
 - https://www.saavutettavuusvaatimukset.fi/fi/digipalvelulain-vaatimukset
