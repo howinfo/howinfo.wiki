@@ -151,6 +151,11 @@
       - https://archive.is/S6JVj
     - https://www.youtube.com/watch?v=B3dGSr9txDU
 - Germany
+  - 2025-12-09 Berlin: Police can secretly enter homes for state trojan installation
+    - https://www.heise.de/en/news/Berlin-Police-can-secretly-enter-homes-for-state-trojan-installation-11103284.html
+    - https://archive.is/4PvIU
+    - https://news.ycombinator.com/item?id=46172380
+    - https://archive.is/Sg4jQ
   - 2025-08-20 A German company won a case in the German Supreme Court that reopens the idea that ad blockers may be breaking the law
     - https://www.bleepingcomputer.com/news/legal/mozilla-warns-germany-could-soon-declare-ad-blockers-illegal/
       - https://archive.is/3RSZv
