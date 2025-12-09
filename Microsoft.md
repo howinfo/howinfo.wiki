@@ -1,3 +1,10 @@
+## Microsoft has a problem: lack of demand for its AI products
+
+- https://www.windowscentral.com/artificial-intelligence/microsoft-has-a-problem-nobody-wants-to-buy-or-use-its-shoddy-ai
+- https://archive.is/Hjbir
+- https://news.ycombinator.com/item?id=46194615
+- https://archive.is/RQyxz
+
 ## Microsoft increases Office 365 and Microsoft 365 license prices
 
 - https://office365itpros.com/2025/12/08/microsoft-365-pricing-increase/
