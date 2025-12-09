@@ -1,3 +1,10 @@
+## Google 'Looking into' Gmail Hack Locking Users Out with No Recovery
+
+- https://www.forbes.com/sites/daveywinder/2025/12/05/google-looking-into-gmail-hack-locking-users-out-with-no-recovery/
+- https://archive.is/AzoIw
+- https://news.ycombinator.com/item?id=46168699
+- https://archive.is/FQqAO
+
 ## German state replaces Microsoft Exchange and Outlook with open-source email
 
 - https://www.zdnet.com/article/german-state-replaces-microsoft-exchange-and-outlook-with-open-source-email/
