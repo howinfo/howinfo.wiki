@@ -1,3 +1,10 @@
+## Microsoft Scales Back AI Goals Because Almost Nobody Is Using Copilot
+
+- https://www.extremetech.com/computing/microsoft-scales-back-ai-goals-because-almost-nobody-is-using-copilot
+- https://archive.is/HIjg9
+- https://news.ycombinator.com/item?id=46220108
+- https://archive.is/CaWry
+
 ## Microsoft has a problem: lack of demand for its AI products
 
 - https://www.windowscentral.com/artificial-intelligence/microsoft-has-a-problem-nobody-wants-to-buy-or-use-its-shoddy-ai
