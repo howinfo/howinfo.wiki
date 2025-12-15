@@ -12,6 +12,13 @@
 
 [Video](Video)
 
+## Microsoft Copilot AI Comes to LG TVs, and Can't Be Deleted
+
+- https://www.techpowerup.com/344075/microsoft-copilot-ai-comes-to-lg-tvs-and-cant-be-deleted
+- https://archive.is/L4SV0
+- https://news.ycombinator.com/item?id=46268844
+- https://archive.is/tKbBv
+
 ## DeepSeek-v3.2: Pushing the frontier of open large language models
 
 - https://huggingface.co/deepseek-ai/DeepSeek-V3.2/resolve/main/assets/paper.pdf
