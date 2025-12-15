@@ -142,6 +142,7 @@
 ## UNSCII
 
 - http://viznut.fi/unscii/
+- https://news.ycombinator.com/item?id=46270282
 
 ## Detecting Malicious Unicode
 
