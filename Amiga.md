@@ -57,6 +57,10 @@ like PowerBook G4 and G5 tower. There is modern web browser [Wayfarer](https://w
 - https://www.youtube.com/watch?v=sCori6RvTAE
 - [A600GS vs A1200NG](A600GS-vs-A1200NG)
 
+## Amiga 600 PiStorm - A600 Portable Setup Series
+
+- https://www.youtube.com/watch?v=X_AD-wwfpBs
+
 ## Settlers II Gold Edition coming to the Amiga (AGA)
 
 - https://www.indieretronews.com/2025/08/settlers-ii-gold-edition-hot-news-as.html
