@@ -626,6 +626,7 @@ Old Amiga 680x0 software:
   - https://github.com/SparkFountain/blitz-basic-script-full-stack
   - VSCode Blitz2 syntax add-on https://marketplace.visualstudio.com/items?itemName=mickgyver.amiga-blitzbasic2
 - Pascal
+  - [Pascal](Pascal)
   - Turbo Rascal
     - https://lunduke.substack.com/p/turbo-rascal-pascal-compiler-and
     - https://web.archive.org/web/20220512042131/https://lunduke.substack.com/p/turbo-rascal-pascal-compiler-and?s=r
