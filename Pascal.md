@@ -11,7 +11,7 @@
 
 ## Quartex Pascal
 
-- https://quartexdeveloper.com
+- Quartex Pascal Hits 1.0 https://quartexdeveloper.com
 
 ## RAD Studio
 
