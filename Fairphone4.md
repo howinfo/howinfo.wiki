@@ -94,11 +94,13 @@ Ubuntu Touch
   - Maps and navigation: uNav, Pure Maps
   - Webber: from URL and Icon make and install web app, similar like [installing PWA app](https://github.com/wekan/wekan/blob/main/docs/Browsers/PWA.md)
 - SMS, Phone calls
-- Mobile Internet and Hotspot works at Ubuntu Touch  so I usually use Ubuntu Touch Hotspot and share internet via WLAN to Fairphone 4 that has postmarketOS KDE, and iPhone.
+- Mobile Internet and Hotspot works at Ubuntu Touch
+- Camera works at Ubuntu Touch
 
 postmarketOS Gnome Edge, KDE, Phosh, Sway
 
-- Mobile Internet does work newest at postmarketOS
+- Mobile Internet and Hotspot does work newest at postmarketOS
+- Camera does not work with default camera app, but may work with some different camera app
 - Can be installed with Ubuntu Touch installer
 - Fairphone4 USB-C to adapter where USB-A bluetooth keyboard and mouse
 - Fairphone4 display from 200x to 100x zoom to show more
@@ -110,12 +112,40 @@ Easiest is to use web installer: https://flash.postmarketos.org
 
 I currently prefer postmarketOS KDE version.
 
+postmarketOS is full Linux, so it is possible to install LibreOffice, Gimp, Blender etc.
+But Blender does not yet support touch, using bluetooth mouse and bluetooth keyboard is required.
+
+After install, press power button shortly to turn on display. Swipe from bottom to top.
+postmarketOS has password 147147 .
+
+Updating postmarketOS at Terminal, and installing compiler (alpine-sdk) etc:
+
+´´´
+flatpak upgrade
+sudo su
+# Write password: 147147
+apk upgrade
+apk add alpine-sdk zip unzip p7zip git nano keepassxc gimp blender tcl tk go
+´´´
+Removing software:
+´´´
+apk del blender
+´´´
+
 Other links:
 
 - https://postmarketos.org/blog/2024/07/21/pmOS-update-2024-07/
 - https://news.ycombinator.com/item?id=41031449
 
 ## Install Ubuntu Touch
+
+Ubuntu Touch is mobile OS, it has read-only dualboot OS partition like ChromeOS,
+and there is upgrade button at settigs. It is not normal Linux like ´apt-get upgrade´,
+OS partition is write-only with limited disk space. But it is possible to use lxc
+containers to run any distro CLI. It is also possible to install Snap from OpenStore
+and use it to install graphical Linux apps.
+
+Ubuntu Touch OpenStore https://open-store.io where is WeKan https://open-store.io/app/wekan.wekanteam
 
 Installer: https://devices.ubuntu-touch.io/installer/
 
