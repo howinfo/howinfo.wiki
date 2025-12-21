@@ -1,3 +1,19 @@
+## 2025-12-21 Cursor just started their war on GitHub
+
+- https://www.youtube.com/watch?v=1_P1K9i1Oq0
+
+## Ask HN: Is GitHub becoming more and more unstable?
+
+- https://news.ycombinator.com/item?id=46333430
+- https://archive.is/wip/bFtRU
+
+## Migrating Dillo from GitHub
+
+- https://dillo-browser.org/news/migration-from-github/
+- https://archive.is/8EL3u
+- https://news.ycombinator.com/item?id=46096800
+- https://archive.is/BBxlC
+
 ## Zig quits GitHub, says Microsoft's AI obsession has ruined the service
 
 - https://www.theregister.com/2025/12/02/zig_quits_github_microsoft_ai_obsession/
@@ -8,12 +24,16 @@
 ## 2025-08-28 The GitHub website is slow on Safari
 
 - https://github.com/orgs/community/discussions/170758
+- https://archive.is/6O0Gd
 - https://news.ycombinator.com/item?id=45037365
+- https://archive.is/ZAKBz
 
 ## How to Scan Force Pushed Commits for Secrets
 
 - https://trufflesecurity.com/blog/how-to-scan-force-pushed-commits-for-secrets
+- https://archive.is/Hf3g4
 - https://news.ycombinator.com/item?id=44747728
+- https://archive.is/6AEB4
 
 ## Show HN: GitGuard - Painless GitHub PR Automations
 
