@@ -104,13 +104,25 @@ postmarketOS Gnome Edge, KDE, Phosh, Sway
 - Fairphone4 display from 200x to 100x zoom to show more
 - Fairphone4 Chromium Cast to ChromeCast, showing fullscreen of smartphone at TV
 
-## postmarketOS
+## Install postmarketOS
 
-https://postmarketos.org/blog/2024/07/21/pmOS-update-2024-07/
+Easiest is to use web installer: https://flash.postmarketos.org
 
-https://news.ycombinator.com/item?id=41031449
+I currently prefer postmarketOS KDE version.
+
+Other links:
+
+- https://postmarketos.org/blog/2024/07/21/pmOS-update-2024-07/
+- https://news.ycombinator.com/item?id=41031449
 
 ## Install Ubuntu Touch
+
+Installer: https://devices.ubuntu-touch.io/installer/
+
+- I used Ubuntu amd64 .deb package to install.
+- From installer Settings menu, I checked: [X] Show hidden System-Image Channels
+- From Installation options popup, I selected Channel: ´24.04-2.x/daily´,
+  and all checkboxes at that Installation options popup.
 
 1. Buy:
 
