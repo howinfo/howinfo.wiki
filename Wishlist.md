@@ -24,7 +24,10 @@
 
 ## SmartWatch
 
-From:
+I already have PineTime https://pine64.org/devices/pinetime/ that has one week battery life
+and is FLOSS.
+
+Maybe sometime later some of these, but usually these are expensive, and maybe one day battery life:
 - Apple
 - Google
 
