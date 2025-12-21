@@ -1,3 +1,10 @@
+## CC, a new AI productivity agent that connects your Gmail, Calendar and Drive
+
+- https://labs.google/cc/
+- https://archive.is/Ph0p1
+- https://news.ycombinator.com/item?id=46292526
+- https://archive.is/dzWKk
+
 ## Google 'Looking into' Gmail Hack Locking Users Out with No Recovery
 
 - https://www.forbes.com/sites/daveywinder/2025/12/05/google-looking-into-gmail-hack-locking-users-out-with-no-recovery/

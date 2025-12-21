@@ -82,9 +82,9 @@ GitHub page at https://github.com/aclap-dev/video-downloadhelper
 
 ## macOS
 
-1. Install vlc and yt-dlp:
+1. Install vlc and yt-dlp. Deno is needed to solve YouTube download challenges.
 ```
-brew install vlc yt-dlp ffmpeg
+brew install vlc yt-dlp ffmpeg deno
 ```
 2. Edit .zshrc:
 ```
@@ -92,7 +92,9 @@ nano .zshrc
 ```
 3. Add there this. (noglob option make possible that there is no no need to add escape backslash before `?` in YouTube URL)
 ```
-alias yd="noglob /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --embed-subs"
+#alias yd="noglob /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --embed-subs"
+alias yd="noglob  /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson"
+alias yd2="noglob /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --cookies-from-browser brave"
 ```
 If you need to keep separate subtitle files, prevent deleting them by adding option `-k` to end of above command. Having subtitle file is useful when translating subtitle textfiles, and loading subtitle file to Windows Media Player, because Windows Media player can repeat song with subtitles. VLC loses subtitle selection when repeating song.
 
@@ -107,12 +109,16 @@ vlc "filename.webm"
 
 ## Debian or Ubuntu based Linux
 
+Deno is needed to solve YouTube download challenges.
 ```
 sudo apt-get -y install vlc yt-dlp ffmpeg
+curl -fsSL https://deno.land/install.sh | sh
 ```
 Add to .bashrc:
 ```
-alias yd="yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --embed-subs"
+#alias yd="yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --embed-subs"
+alias yd="yt-dlp -f 'bv+ba/b'  --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson"
+alias yd2="yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --cookies-from-browser brave"
 ```
 If you need to keep separate subtitle files, prevent deleting them by adding option `-k` to end of above command. Having subtitle file is useful when translating subtitle textfiles, and loading subtitle file to Windows Media Player, because Windows Media player can repeat song with subtitles. VLC loses subtitle selection when repeating song.
 
