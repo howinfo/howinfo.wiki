@@ -191,6 +191,8 @@
     - https://news.ycombinator.com/item?id=46103532
     - https://archive.is/wip/N6tg8
 - Crazy
+  - OpenAI Wants You To Go Insane
+    - https://www.youtube.com/watch?v=fPW3B6v60nc
   - OpenAI says over a million people talk to ChatGPT about suicide weekly
     - https://techcrunch.com/2025/10/27/openai-says-over-a-million-people-talk-to-chatgpt-about-suicide-weekly/
     - https://archive.is/F7x5B
