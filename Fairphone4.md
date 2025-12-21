@@ -26,15 +26,17 @@ Prices depend on where smartphone is bought:
 ## What devices I recommend
 
 - Tablet: Volla Tablet with Ubuntu Touch https://volla.online/en/volla-tablet/
-- Smartphone: Fairphone 4 with Ubuntu Touch (because Mobile Internet works), with original green wallet case from Fairphone.
+- Smartphone: Fairphone 4 or Fairphone 5 or, with original green wallet case from Fairphone.
   - With fingers only it is possible to easily change battery, SIM card and microSD card. Other parts with screwdriver.
   - [Fairphone 5](Fairphone5) I don't know does all same work that works at Fairphone 4 https://ounapuu.ee/posts/2024/03/06/fairphone5/
   - [Fairphone 6](Fairphone6) requires screwdriver to open. USB is only USB 2.0, so no external Convergence Lorimi Desktop with [NexDock](NexDock)
+- Smartphone, that I have not tried yet: Jolla https://jolla.com
 - SmartWatch: PineTime https://pine64.org/devices/pinetime/
   - Battery life: one week (more expensive Android/iOS smartwatch has battery life usually only one day)
     - Ubuntu Touch at SmartPhone, and at Laptop Deskto Ubuntu: Amazfish
     - Waydroid LineageOS Android 13: F-Droid / GadgetBridge
 - Convergence: [NexDock](NexDock)
+- Jolla:
 - Streaming video to external display:
   - Try wireless or USB to external display
   - Or Brave to ChromeCast. Currently researching for alternatives to ChromeCast.
@@ -111,6 +113,8 @@ postmarketOS Gnome Edge, KDE, Phosh, Sway
 Easiest is to use web installer: https://flash.postmarketos.org
 
 I currently prefer postmarketOS KDE version.
+
+Dual Boot I did not try yet: https://wiki.postmarketos.org/wiki/Dual_Booting
 
 postmarketOS is full Linux, so it is possible to install LibreOffice, Gimp, Blender etc.
 But Blender does not yet support touch, using bluetooth mouse and bluetooth keyboard is required.
