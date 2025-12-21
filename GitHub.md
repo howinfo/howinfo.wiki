@@ -1,3 +1,10 @@
+## GitHub postponing the announced billing change for self-hosted GitHub Actions
+
+- https://news.ycombinator.com/item?id=46304379
+  - https://x.com/jaredpalmer/status/2001373329811181846
+- The PrimeTime: Microsoft is ruining Github
+  - https://www.youtube.com/watch?v=HfJwezWWu08
+
 ## 2025-12-21 Cursor just started their war on GitHub
 
 - https://www.youtube.com/watch?v=1_P1K9i1Oq0
