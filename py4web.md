@@ -36,7 +36,7 @@ from py4web.core import wsgi
 application = wsgi(apps_folder='/home/name/apps')
 ```
 
-Python version: 3.11
+Python version: 3.11 (because it did not work with Python 3.13)
 
 ### Virtualenv
 
