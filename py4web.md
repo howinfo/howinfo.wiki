@@ -1,3 +1,7 @@
+## If at America
+
+For America users: replace eu.pythonanywhere.com with pythonanywhere.com
+
 ## Installing PY4WEB to eu.pythonanywhere.com
 
 https://eu.pythonanywhere.com/user/name/webapps/
@@ -74,6 +78,10 @@ Click: `Start a console in this virtualenv`
 and run pip and py4web commands there.
 
 ### URLs
+
+After all changes, at https://eu.pythonanywhere.com/user/wekan/webapps/
+`Reload name.eu.pythonanywhere.com` and clean browser cache,
+all but not cookies.
 
 https://name.eu.pythonanywhere.com
 
