@@ -10,11 +10,11 @@ Configuration for name.eu.pythonanywhere.com
 
 ### Code
 
-Source code: /home/name
+Source code: `/home/name`
 
-Working directory: /home/name
+Working directory: `/home/name`
 
-WSGI configuration file:/var/www/name_eu_pythonanywhere_com_wsgi.py
+WSGI configuration file: `/var/www/name_eu_pythonanywhere_com_wsgi.py`
 
 ```
 import os
@@ -36,7 +36,7 @@ from py4web.core import wsgi
 application = wsgi(apps_folder='/home/name/apps')
 ```
 
-Python version: 3.11 (because it did not work with Python 3.13)
+Python version: ´3.11´ (because it did not work with Python 3.13)
 
 ### Virtualenv
 
