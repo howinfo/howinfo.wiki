@@ -14,7 +14,7 @@ Source code: `/home/name`
 
 Working directory: `/home/name`
 
-WSGI configuration file: `/var/www/name_eu_pythonanywhere_com_wsgi.py`
+WSGI configuration file: `/var/www/name_eu_pythonanywhere_com_wsgi.py` with this content:
 
 ```
 import os
