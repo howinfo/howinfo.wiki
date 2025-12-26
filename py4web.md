@@ -51,7 +51,7 @@ Force HTTPS: Enabled
 ### Static Files
 
 ```
-URL		Directory
+URL       Directory
 /static/  /home/name/apps/_dashboard/static	 
 /static/  /home/name/apps/_default/static	 
 /static/  /home/name/apps/_documentation/static	 
