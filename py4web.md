@@ -68,6 +68,11 @@ chmod 600 password.txt
 chmod -R 755 /home/name/apps/_dashboard
 ```
 
+Alternatively, at https://eu.pythonanywhere.com/user/wekan/webapps/
+Virtualenv: `/home/name/.virtualenvs/py4web-311`
+Click: `Start a console in this virtualenv`
+and run pip and py4web commands there.
+
 ### URLs
 
 https://name.eu.pythonanywhere.com
