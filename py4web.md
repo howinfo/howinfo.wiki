@@ -10,6 +10,8 @@ Configuration for name.eu.pythonanywhere.com
 
 ### Code
 
+Change all `name` to your own username.
+
 Source code: `/home/name`
 
 Working directory: `/home/name`
