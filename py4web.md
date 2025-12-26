@@ -1,3 +1,9 @@
+# PY4WEB web framework
+
+Website: https://py4web.com
+
+Repo: https://github.com/web2py/py4web
+
 ## If at America
 
 For America users: replace eu.pythonanywhere.com with pythonanywhere.com
