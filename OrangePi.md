@@ -1,3 +1,10 @@
+## OrangePi 6 Plus Review
+
+- https://boilingsteam.com/orange-pi-6-plus-review/
+- https://archive.is/nXW05
+- https://news.ycombinator.com/item?id=46401499
+- https://archive.is/RpN9M
+
 ## OrangePi Equips Board with RISC-V Processor, 4x RJ45 Ports, and OpenWRT Support
 
 - https://linuxgizmos.com/orangepi-equips-gateway-board-with-risc-v-processor-four-rj45-ports-and-openwrt-support/
