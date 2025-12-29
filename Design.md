@@ -8,6 +8,13 @@
 
 [StyleGuide](StyleGuide)
 
+## You can't design software you don't work on
+
+- https://www.seangoedecke.com/you-cant-design-software-you-dont-work-on/
+- https://archive.is/8rR2f
+- https://news.ycombinator.com/item?id=46418415
+- https://archive.is/tzTOi
+
 ## "Your" vs. "My" in user interfaces
 
 - https://adamsilver.io/blog/your-vs-my-in-user-interfaces/
