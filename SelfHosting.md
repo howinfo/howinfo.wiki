@@ -1,3 +1,10 @@
+## Self-hosting is being enshittified
+
+- https://troubled.engineer/posts/selfhosting-in-2025/
+- https://archive.is/T0rrM
+- https://news.ycombinator.com/item?id=46416618
+- https://archive.is/ES42i
+
 ## Self-hosting my photos with Immich
 
 - https://michael.stapelberg.ch/posts/2025-11-29-self-hosting-photos-with-immich/
