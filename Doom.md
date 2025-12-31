@@ -4,6 +4,14 @@
 
 [CSS](CSS)
 
+## Doom at Django
+
+- Doom in Django: testing the limits of LiveView at 600.000 divs/segundo
+  - https://en.andros.dev/blog/7b1b607b/doom-in-django-testing-the-limits-of-liveview-at-600000-divssegundo/
+  - https://archive.is/7W9FL
+  - https://news.ycombinator.com/item?id=46409359
+  - https://archive.is/inLMH
+
 ## Doom at Nextcloud
 
 - https://github.com/YvesCesar/doom_nextcloud
