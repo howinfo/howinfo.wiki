@@ -1,5 +1,12 @@
 # Asahi Linux
 
+## Talk: Asahi Linux - Porting Linux to Apple Silicon
+
+- https://media.ccc.de/v/39c3-asahi-linux-porting-linux-to-apple-silicon
+- TLDR: A lot of upstreaming to Linux kernel, just got USB3 upstreamed some days ago. M1/M2 just got external display working to give this presentation, it is not yet at distros, but will be added. M3 now runs Doom, but GPU acceleration and desktop mode does not work at M3 yet.
+- https://news.ycombinator.com/item?id=46464426
+- https://lunduke.locals.com/post/7567290/asahilinux-talk-asahi-linux-porting-linux-to-apple-silicon-https-media-ccc-de-v-39c3-a
+
 ## 2025-10-30 DisplayLink: External Display for Asahi at M1 and M2
 
 - Driver
