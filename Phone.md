@@ -13,6 +13,14 @@
 - [Furilabs Linux Phone](Furilabs-Linux-Phone)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 
+## Privacy phone
+
+- Punkt. Unveils MC03 Smartphone
+  - https://www.punkt.ch/blogs/news/punkt-unveils-mc03
+  - https://archive.is/qJYcy
+  - https://news.ycombinator.com/item?id=46466364
+  - https://archive.is/VABFn
+
 ## 2025-09-20 Ask HN: What is the actual state of Linux phones?
 
 - https://news.ycombinator.com/item?id=45303924
