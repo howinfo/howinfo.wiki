@@ -170,6 +170,9 @@
 
 ## JSON
 
+- FracturedJson
+  - https://github.com/j-brooke/FracturedJson/wiki
+  - https://news.ycombinator.com/item?id=46464235
 - Sick: Indexed deduplicated binary storage for JSON-like data structures
   - https://github.com/7mind/sick
   - https://news.ycombinator.com/item?id=45732552
