@@ -321,6 +321,10 @@
 
 ## SQLite
 
+- Marmot – A distributed SQLite server with MySQL wire compatible interface
+  - https://github.com/maxpert/marmot
+  - https://news.ycombinator.com/item?id=46460676
+  - https://archive.is/wip/wJFLa
 - Building a Durable Execution Engine with SQLite
   - https://www.morling.dev/blog/building-durable-execution-engine-with-sqlite/
   - https://news.ycombinator.com/item?id=45992316
