@@ -170,6 +170,11 @@
 
 ## JSON
 
+- Show HN: Jsonic – Python JSON serialization that works
+  - https://medium.com/dev-genius/jsonic-python-serialization-that-just-works-3b38d07c426d
+  - https://archive.is/PASmW
+  - https://news.ycombinator.com/item?id=46401879
+  - https://archive.is/qHtTV
 - FracturedJson
   - https://github.com/j-brooke/FracturedJson/wiki
   - https://news.ycombinator.com/item?id=46464235
