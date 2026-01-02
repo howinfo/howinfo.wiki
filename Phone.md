@@ -4,13 +4,13 @@
 
 ## Phone
 
+- [Jolla](Jolla)
 - [Brax3Phone](Brax3Phone)
 - [Fairphone 4](Fairphone4) Great phone, I have 2 of these, 1st for Ubuntu Touch where Mobile Internet and hotspot works, 2nd for postmarketOS KDE
 - [Fairphone 5](Fairphone5)
 - [Fairphone 6](Fairphone6) USB is only USB 2.0, so no convergence to external laptop with Lorimi Desktop
 - [Folding Smartphone](FoldingSmartphone)
 - [Furilabs Linux Phone](Furilabs-Linux-Phone)
-- [Jolla](Jolla)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 
 ## 2025-09-20 Ask HN: What is the actual state of Linux phones?
