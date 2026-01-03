@@ -2,6 +2,17 @@
 
 [SmallWeb](SmallWeb)
 
+## Syntax podcast: Our 2026 Web Dev Predictions
+
+- https://www.youtube.com/watch?v=8YeBQUAjAQM
+
+## Web Browsers have stopped blocking pop-ups
+
+- https://www.smokingonabike.com/2025/12/31/web-browsers-have-stopped-blocking-pop-ups/
+- https://archive.is/OATrM
+- https://news.ycombinator.com/item?id=46446366
+- https://archive.is/FFkV3
+
 ## Show HN: Glide, an extensible, keyboard-focused web browser
 
 - https://blog.craigie.dev/introducing-glide/
