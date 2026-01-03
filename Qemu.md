@@ -1,5 +1,10 @@
 [VirtualBox](VirtualBox)
 
+## Quickemu: Quickly create and run optimised Windows, macOS and Linux VMs
+
+- https://github.com/quickemu-project/quickemu
+- https://news.ycombinator.com/item?id=46430815
+
 ## Run anciet Unix
 
 - https://github.com/felipenlunkes/run-ancient-unix
