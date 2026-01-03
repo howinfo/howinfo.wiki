@@ -11,6 +11,13 @@
   - [ ] ReactOS, In Progress
   - [ ] Lazarus
 
+## ReactOS Starts 2026 with a Major Step Toward Windows NT6 Compatibility
+
+- https://www.phoronix.com/news/ReactOS-Starts-2026
+- https://archive.is/27hhx
+- https://news.ycombinator.com/item?id=46460798
+- https://archive.is/4pcXS
+
 ## ReactOS 0.4.15 Released 2025-03-21
 
 - https://reactos.org/project-news/reactos-0415-released/
