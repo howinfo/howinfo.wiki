@@ -108,6 +108,20 @@ postmarketOS Gnome Edge, KDE, Phosh, Sway
 - Fairphone4 display from 200x to 100x zoom to show more
 - Fairphone4 Chromium Cast to ChromeCast, showing fullscreen of smartphone at TV
 
+## Touch now works at Blender 5 at postmarketOS Fairphone 4
+
+```
+sudo su
+
+password: 147147
+
+apk install blender
+```
+
+I used bluetooth mouse and bluetooth keyboard for setting up resolution and screen direction from Gnome desktop menus and Blender menus, because Blender menus were too small to click with finger touch. After this, menus are big enough at Blender to use finger touch.
+
+<img src="https://howinfo.github.io/Fairphone4/blender.png" width="100%" height="auto" alt="Blender at postmarketOS Gnome" />
+
 ## Install postmarketOS
 
 Easiest is to use web installer: https://flash.postmarketos.org
