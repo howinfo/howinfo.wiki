@@ -1,3 +1,10 @@
+## Microsoft kills official way to activate Windows 11/10 without internet
+
+- https://www.neowin.net/news/report-microsoft-quietly-kills-official-way-to-activate-windows-1110-without-internet/
+- https://archive.is/sfSWy
+- https://news.ycombinator.com/item?id=46480156
+- https://archive.is/mq7Kn
+
 ## Windows 11 26H1 is coming for new processors only
 
 - https://www.theregister.com/2025/11/10/microsoft_breaks_new_ground_with/
