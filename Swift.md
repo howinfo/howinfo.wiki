@@ -2,6 +2,11 @@
 
 [Haskell](Haskell)
 
+## Swift for Android
+
+- https://docs.swifdroid.com/app/
+- https://news.ycombinator.com/item?id=46483023
+
 ## The Swift SDK for Android
 
 - https://www.swift.org/blog/nightly-swift-sdk-for-android/
