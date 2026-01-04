@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Show HN: I used AI to recreate a $4000 piece of audio hardware as a plugin
+
+- https://news.ycombinator.com/item?id=46471648
+- https://archive.is/6c6cS
+
 ## Noise Cancelling a Fan
 
 - https://chillphysicsenjoyer.substack.com/p/noise-cancelling-a-fan
