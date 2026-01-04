@@ -194,6 +194,11 @@
     - https://news.ycombinator.com/item?id=46103532
     - https://archive.is/wip/N6tg8
 - Crazy
+  - Chatbots could be harmful for teens' mental health and social development
+    - https://www.npr.org/2025/12/29/nx-s1-5646633/teens-ai-chatbot-sex-violence-mental-health
+    - https://archive.is/gqowj
+    - https://news.ycombinator.com/item?id=46479635
+    - https://archive.is/Rc9dD
   - OpenAI Wants You To Go Insane
     - https://www.youtube.com/watch?v=fPW3B6v60nc
   - OpenAI says over a million people talk to ChatGPT about suicide weekly
