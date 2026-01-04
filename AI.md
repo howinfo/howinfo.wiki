@@ -139,6 +139,9 @@
 
 ## Pros
 
+- 2026-01-04 Show HN: I used AI to recreate a $4000 piece of audio hardware as a plugin
+  - https://news.ycombinator.com/item?id=46471648
+  - https://archive.is/6c6cS
 - 2025-09-18 Google DeepMind claims 'historic' AI breakthrough in problem solving
   - https://www.theguardian.com/technology/2025/sep/17/google-deepmind-claims-historic-ai-breakthrough-in-problem-solving
   - https://archive.is/l1mrI
