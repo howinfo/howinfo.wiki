@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## What do people usually do with spare Android phones? Any practical use cases?
+
+- https://news.ycombinator.com/item?id=46487023
+- https://archive.is/si1U5
+
 ## Google confirms Android attacks; no fix for most Samsung users
 
 - https://www.forbes.com/sites/zakdoffman/2025/12/08/google-confirms-android-attacks-no-fix-for-most-samsung-users/
