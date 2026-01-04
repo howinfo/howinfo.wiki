@@ -2,6 +2,11 @@
 
 [Haskell](Haskell)
 
+## Swift interface for GNUStep's version of AppKit
+
+- https://github.com/austintatiousness/GNUStepSwiftBridge
+- https://news.ycombinator.com/item?id=46486572
+
 ## Swift DSL for parametric 3D modeling
 
 - https://github.com/tomasf/Cadova
