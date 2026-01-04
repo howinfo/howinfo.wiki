@@ -1,3 +1,10 @@
+## GhostBSD Comes Up with Gershwin, a New Desktop Environment with OS X Like Looks (2025)
+
+- https://itsfoss.com/news/ghostbsd-launches-gershwin/
+- https://archive.is/K0H5F
+- https://news.ycombinator.com/item?id=46483850
+- https://archive.is/dtisK
+
 ## Gershwin-desktop: OS X-like Desktop Environment based on GNUStep
 
 - https://github.com/gershwin-desktop/gershwin-desktop

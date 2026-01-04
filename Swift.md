@@ -2,6 +2,11 @@
 
 [Haskell](Haskell)
 
+## Approachable Swift Concurrency
+
+- https://fuckingapproachableswiftconcurrency.com/en/
+- https://news.ycombinator.com/item?id=46432916
+
 ## Swift interface for GNUStep's version of AppKit
 
 - https://github.com/austintatiousness/GNUStepSwiftBridge
