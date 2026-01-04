@@ -140,6 +140,11 @@
 
 ## DuckDB
 
+- Sirius is a GPU-native SQL engine.
+  - It plugs into existing databases such as DuckDB via the standard Substrait query format,
+    requiring no query rewrites or major system changes.
+  - By offloading query execution to GPUs, Sirius achieves over 10× speedup at the same hardware rental cost!
+  - https://www.sirius-db.com
 - DuckDB NPM packages 1.3.3 and 1.29.2 compromised with malware
   - https://github.com/duckdb/duckdb-node/security/advisories/GHSA-w62p-hx95-gf2c
   - https://archive.is/HZ4IZ
