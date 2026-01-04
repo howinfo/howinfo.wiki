@@ -1,3 +1,12 @@
+## Dear Microsoft
+
+Please add this option to the beginning of your Win11 iso images for amd64 and arm64:
+
+```
+[X] No AI. No telemetry. No ads and offers. Local account only.
+    Minimal questions. No irrelevant multistep questions.
+```
+
 ## Microsoft CEO Brutally Mocked After Saying We Should Stop Calling AI "Slop"
 
 - https://www.youtube.com/watch?v=jgCOnpTdAsE
