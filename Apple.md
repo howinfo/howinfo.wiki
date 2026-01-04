@@ -8,6 +8,12 @@
 
 [Rust](Rust)
 
+## Gershwin-desktop: OS X-like Desktop Environment based on GNUStep
+
+- https://github.com/gershwin-desktop/gershwin-desktop
+- https://news.ycombinator.com/item?id=46484662
+- https://archive.is/FWTJz
+
 ## Apple will not let me join the Developer Program – and will not say why
 
 - https://blog.kulman.sk/apple-developer-program/

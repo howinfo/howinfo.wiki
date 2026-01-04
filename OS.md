@@ -1,3 +1,9 @@
+## Gershwin-desktop: OS X-like Desktop Environment based on GNUStep
+
+- https://github.com/gershwin-desktop/gershwin-desktop
+- https://news.ycombinator.com/item?id=46484662
+- https://archive.is/FWTJz
+
 ## CharlotteOS – An Experimental Modern Operating System
 
 - https://github.com/charlotte-os/Catten
