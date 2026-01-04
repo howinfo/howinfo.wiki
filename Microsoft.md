@@ -7,6 +7,20 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
     Minimal questions. No irrelevant multistep questions.
 ```
 
+## "Microslop" trends on social media
+
+- https://www.windowscentral.com/artificial-intelligence/microslop-trends-on-social-media-backlash-to-microsofts-on-going-ai-obsession-continues
+- https://archive.is/4A2AM
+- https://news.ycombinator.com/item?id=46490908
+- https://archive.is/LVXF7
+
+## Microsoft CEO resorts to blogging in defense of AI
+
+- https://www.gamesradar.com/games/microsoft-ceo-resorts-to-blogging-in-defense-of-ai-says-we-need-to-get-beyond-the-arguments-of-slop-exactly-what-id-say-if-i-was-tired-of-losing-the-arguments-of-slop/
+- https://archive.is/ny4un
+- https://news.ycombinator.com/item?id=46489890
+- https://archive.is/e1LE0
+
 ## Microsoft CEO Brutally Mocked After Saying We Should Stop Calling AI "Slop"
 
 - https://www.youtube.com/watch?v=jgCOnpTdAsE

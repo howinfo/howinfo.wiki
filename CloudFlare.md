@@ -4,6 +4,13 @@
 
 [Sandbox](Sandbox)
 
+## Show HN: OpenWorkers – Self-hosted Cloudflare workers in Rust
+
+- https://openworkers.com/introducing-openworkers
+- https://archive.is/JweCS
+- https://news.ycombinator.com/item?id=46454693
+- https://archive.is/YM7bq
+
 ## CloudFlare and mis-issued 1.1.1.1. certificates
 
 2025-09-05 Cloudflare says it should have caught mis-issued 1.1.1.1 certificates earlier:
