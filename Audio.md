@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## IMS Toucan – Text-to-Speech for over 7000 Languages
+
+- https://github.com/DigitalPhonetics/IMS-Toucan
+- https://news.ycombinator.com/item?id=46471284
+
 ## Show HN: I used AI to recreate a $4000 piece of audio hardware as a plugin
 
 - https://news.ycombinator.com/item?id=46471648

@@ -270,6 +270,10 @@
       - https://americansunlight.substack.com/cp/168074209
       - https://news.ycombinator.com/item?id=44540052
 - Insecure
+  - Eurostar AI vulnerability: when a chatbot goes off the rails
+    - https://www.pentestpartners.com/security-blog/eurostar-ai-vulnerability-when-a-chatbot-goes-off-the-rails/
+    - https://archive.is/seslk
+    - https://news.ycombinator.com/item?id=46492063
   - AI firm DeepSeek writes less-secure code for groups China disfavors
     - https://www.washingtonpost.com/technology/2025/09/16/deepseek-ai-security/
     - https://archive.is/pYzPq

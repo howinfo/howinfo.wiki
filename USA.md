@@ -1,3 +1,15 @@
+## Trump says Venezuela’s Maduro captured after strikes
+
+- https://www.reuters.com/world/americas/loud-noises-heard-venezuela-capital-southern-area-without-electricity-2026-01-03/
+- https://archive.is/E6afe
+- https://news.ycombinator.com/item?id=46473348
+- https://archive.is/DD3PE
+
+## US Government demands access to European police databases and biometrics
+
+- https://media.ccc.de/v/39c3-trump-government-demands-access-to-european-police-databases-and-biometrics
+- https://news.ycombinator.com/item?id=46464929
+
 ## US air travelers without REAL IDs will be charged a $45 fee
 
 - https://apnews.com/article/real-id-fee-airport-security-travel-tsa-fe8c7ed55cf3dacafa10d50cc2112eb7

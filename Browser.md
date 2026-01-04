@@ -2,6 +2,12 @@
 
 [SmallWeb](SmallWeb)
 
+## Server-rendered multiplayer games with Lua (no client code)
+
+- https://cleoselene.com
+- https://news.ycombinator.com/item?id=46491560
+- https://archive.is/s6R5i
+
 ## Syntax podcast: Our 2026 Web Dev Predictions
 
 - https://www.youtube.com/watch?v=8YeBQUAjAQM
