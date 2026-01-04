@@ -1,3 +1,8 @@
+## Microsoft CEO Brutally Mocked After Saying We Should Stop Calling AI "Slop"
+
+- https://www.youtube.com/watch?v=jgCOnpTdAsE
+- https://snscratchpad.com/posts/looking-ahead-2026/
+
 ## Microsoft Scales Back AI Goals Because Almost Nobody Is Using Copilot
 
 - https://www.extremetech.com/computing/microsoft-scales-back-ai-goals-because-almost-nobody-is-using-copilot
