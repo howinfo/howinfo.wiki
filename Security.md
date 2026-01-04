@@ -4,6 +4,13 @@
 
 [Sandbox](Sandbox)
 
+## Using AI generated images to get refunds
+
+- https://www.wired.com/story/scammers-in-china-are-using-ai-generated-images-to-get-refunds/
+- https://archive.is/Fnohy
+- https://news.ycombinator.com/item?id=46440637
+- https://archive.is/OrLJX
+
 ## Hackers Use Npmscan.com to Hack Web Apps (Next.js, Nuxt.js, React, Bun)
 
 - https://audits.blockhacks.io/audit/how-hackers-use-npmscan-com
