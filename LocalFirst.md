@@ -1,3 +1,10 @@
+## LocalFirst: You Keep Using That Word
+
+- https://www.deobald.ca/essays/2026-01-01-localfirst-you-keep-using-that-word/
+- https://archive.is/iGAaf
+- https://news.ycombinator.com/item?id=46506957
+- https://archive.is/QmtAN
+
 ## Linear sent me down a local-first rabbit hole
 
 - https://bytemash.net/posts/i-went-down-the-linear-rabbit-hole/
