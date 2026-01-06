@@ -4,6 +4,13 @@
 
 [ChatControl](ChatControl)
 
+## The Post-American Internet
+
+- https://pluralistic.net/2026/01/01/39c3/
+- https://archive.is/o2Z8P
+- https://news.ycombinator.com/item?id=46509019
+- https://archive.is/oMEvx
+
 ## Solid protocol restores digital agency
 
 - https://www.schneier.com/blog/archives/2025/07/how-solid-protocol-restores-digital-agency.html

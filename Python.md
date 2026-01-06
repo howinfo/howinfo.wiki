@@ -1,5 +1,12 @@
 [Rust](Rust)
 
+## Sandboxing Untrusted Python
+
+- https://gist.github.com/mavdol/2c68acb408686f1e038bf89e5705b28c
+- https://archive.is/PM8s2
+- https://news.ycombinator.com/item?id=46500510
+- https://archive.is/XPHue
+
 ## PyPI Blog: Token Exfiltration Campaign via GitHub Actions Workflows
 
 - https://blog.pypi.org/posts/2025-09-16-github-actions-token-exfiltration/
