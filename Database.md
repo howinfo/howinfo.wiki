@@ -8,6 +8,13 @@
 
 [Turso](Turso)
 
+## Databases in 2025: A Year in Review
+
+- https://www.cs.cmu.edu/~pavlo/blog/2026/01/2025-databases-retrospective.html
+- https://archive.is/dR9Jd
+- https://news.ycombinator.com/item?id=46496103
+- https://archive.is/eIio9
+
 ## Git Branching style for data
 
 - Dolt
