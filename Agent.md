@@ -4,6 +4,20 @@
 
 [MCP](MCP)
 
+## Locating a Photo of a Vehicle in 30 Seconds with GeoSpy
+
+- https://geospy.ai/blog/locating-a-photo-of-a-vehicle-in-30-seconds-with-geospy
+- https://archive.is/GQJMD
+- https://news.ycombinator.com/item?id=46515948
+- https://archive.is/QYCPd
+
+## Why agents matter more than other AI
+
+- https://substack.com/home/post/p-182047799
+- https://archive.is/PE0dg
+- https://news.ycombinator.com/item?id=46507178
+- https://archive.is/XHzes
+
 ## Launch HN: Rowboat (YC S24) – Open-source IDE for multi-agent systems
 
 - https://github.com/rowboatlabs/rowboat

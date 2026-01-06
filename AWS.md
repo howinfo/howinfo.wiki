@@ -1,3 +1,10 @@
+## AWS raises GPU prices 15% on a Saturday, hopes you weren't paying attention
+
+- https://www.theregister.com/2026/01/05/aws_price_increase/
+- https://archive.is/VlOgA
+- https://news.ycombinator.com/item?id=46511153
+- https://archive.is/AOxVo
+
 ## AWS in 2025: The Stuff You Think You Know That's Now Wrong
 
 - https://www.lastweekinaws.com/blog/aws-in-2025-the-stuff-you-think-you-know-thats-now-wrong/

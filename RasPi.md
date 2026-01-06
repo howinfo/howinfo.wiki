@@ -1,3 +1,10 @@
+## Raspberry Pi and mini PC home lab prices hit parity as DRAM costs skyrocket
+
+- https://www.tomshardware.com/raspberry-pi/raspberry-pi-and-mini-pc-home-lab-prices-hit-parity-as-dram-costs-skyrocket-price-hikes-force-hobbyists-to-weigh-up-performance-versus-power-consumption
+- https://archive.is/hj4ea
+- https://news.ycombinator.com/item?id=46514794
+- https://archive.is/bmSH0
+
 ## RasPi 500+ keyboard computer with 16 GB RAM
 
 - https://www.raspberrypi.com/products/raspberry-pi-500-plus/

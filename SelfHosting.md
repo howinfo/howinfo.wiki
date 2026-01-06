@@ -1,3 +1,10 @@
+## How Spotify Made Me Self Host
+
+- https://layandreas.github.io/personal-blog/posts/how-spotify-made-me-self-host/
+- https://archive.is/TWH8q
+- https://news.ycombinator.com/item?id=46517636
+- https://archive.is/vNfBK
+
 ## Self-hosting is being enshittified
 
 - https://troubled.engineer/posts/selfhosting-in-2025/
