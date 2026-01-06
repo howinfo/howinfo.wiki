@@ -7,6 +7,13 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
     Minimal questions. No irrelevant multistep questions.
 ```
 
+## Microsoft Office renamed to "Microsoft 365 Copilot app"
+
+- https://www.office.com
+- https://archive.is/UUurj
+- https://news.ycombinator.com/item?id=46496465
+- https://archive.is/F7Czh
+
 ## "Microslop" trends on social media
 
 - https://www.windowscentral.com/artificial-intelligence/microslop-trends-on-social-media-backlash-to-microsofts-on-going-ai-obsession-continues
