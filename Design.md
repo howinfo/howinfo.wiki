@@ -8,6 +8,13 @@
 
 [StyleGuide](StyleGuide)
 
+## It's hard to justify Tahoe icons
+
+- https://tonsky.me/blog/tahoe-icons/
+- https://archive.is/0Tlw7
+- https://news.ycombinator.com/item?id=46497712
+- https://archive.is/1TZqj
+
 ## You can't design software you don't work on
 
 - https://www.seangoedecke.com/you-cant-design-software-you-dont-work-on/

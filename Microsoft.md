@@ -13,6 +13,8 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 - https://archive.is/UUurj
 - https://news.ycombinator.com/item?id=46496465
 - https://archive.is/F7Czh
+- https://news.ycombinator.com/item?id=46514648
+- https://archive.is/CTaQ4
 
 ## "Microslop" trends on social media
 

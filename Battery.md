@@ -1,3 +1,10 @@
+## Donut Lab’s all-solid-state battery delivers 400 Wh/kg of energy density
+
+- https://www.donutlab.com/ces-battery-announcement/
+- https://archive.is/HUtaI
+- https://news.ycombinator.com/item?id=46505975
+- https://archive.is/FFL5e
+
 ## UK's largest battery storage facility at Tilbury substation
 
 - https://www.nationalgrid.com/national-grid-connects-uks-largest-battery-storage-facility-tilbury-substation

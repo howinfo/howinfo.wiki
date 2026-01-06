@@ -1,5 +1,12 @@
 [Email](Email)
 
+## Lessons from 14 years at Google
+
+- https://addyosmani.com/blog/21-lessons/
+- https://archive.is/SXBpT
+- https://news.ycombinator.com/item?id=46488819
+- https://archive.is/CFoD9
+
 ## A new experimental Google app for Windows
 
 - https://blog.google/products/search/google-app-windows-labs/

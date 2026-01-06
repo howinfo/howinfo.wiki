@@ -4,6 +4,12 @@
 
 [Sandbox](Sandbox)
 
+## Singularity Rootkit: SELinux bypass and netlink filter (ss/conntrack hidden)
+
+- https://github.com/MatheuZSecurity/Singularity
+- https://news.ycombinator.com/item?id=46498658
+- https://archive.is/uGmy9
+
 ## Using AI generated images to get refunds
 
 - https://www.wired.com/story/scammers-in-china-are-using-ai-generated-images-to-get-refunds/
