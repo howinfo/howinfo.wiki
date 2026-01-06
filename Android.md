@@ -4,6 +4,13 @@
 
 [WASM](WASM)
 
+## Google will now only release Android source code twice a year
+
+- https://www.androidauthority.com/aosp-source-code-schedule-3630018/
+- https://archive.is/MZgGJ
+- https://news.ycombinator.com/item?id=46517193
+- https://archive.is/i4XbK
+
 ## What do people usually do with spare Android phones? Any practical use cases?
 
 - https://news.ycombinator.com/item?id=46487023
