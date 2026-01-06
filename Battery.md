@@ -1,3 +1,10 @@
+## Raindrop-Powered Generator Using Carbon Fiber Composites
+
+- https://en.sedaily.com/technology/2025/12/15/unist-develops-raindrop-powered-generator-using-carbon
+- https://archive.is/nHEzj
+- https://news.ycombinator.com/item?id=46435551
+- https://archive.is/hX389
+
 ## Donut Lab’s all-solid-state battery delivers 400 Wh/kg of energy density
 
 - https://www.donutlab.com/ces-battery-announcement/
