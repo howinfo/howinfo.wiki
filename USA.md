@@ -1,3 +1,10 @@
+## Trump, advisers discussing options to acquire Greenland, US Military an option
+
+- https://www.reuters.com/world/trump-advisers-discussing-options-acquiring-greenland-us-military-is-always-an-2026-01-06/
+- https://archive.is/bRX32
+- https://news.ycombinator.com/item?id=46519007
+- https://archive.is/l0eoi
+
 ## Trump says Venezuela’s Maduro captured after strikes
 
 - https://www.reuters.com/world/americas/loud-noises-heard-venezuela-capital-southern-area-without-electricity-2026-01-03/
