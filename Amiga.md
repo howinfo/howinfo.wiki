@@ -19,6 +19,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Native Amiga Filesystems on macOS / Linux / Windows with FUSE
+
+- https://github.com/reinauer/amifuse
+- https://news.ycombinator.com/item?id=46473726
+
 ## Native AROS x86
 
 At any Amiga, native is always better experience than emulated.

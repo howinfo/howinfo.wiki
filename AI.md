@@ -194,6 +194,11 @@
     - https://news.ycombinator.com/item?id=46103532
     - https://archive.is/wip/N6tg8
 - Crazy
+  - Teenager died of overdose after ChatGPT coached him on drug-taking
+    - https://www.telegraph.co.uk/world-news/2026/01/06/sam-nelson-teenager-chatgtp-drugs-xanax-kratom-california/
+    - https://archive.is/PKCqA
+    - https://news.ycombinator.com/item?id=46524382
+    - https://archive.is/FysWi
   - Chatbots could be harmful for teens' mental health and social development
     - https://www.npr.org/2025/12/29/nx-s1-5646633/teens-ai-chatbot-sex-violence-mental-health
     - https://archive.is/gqowj
