@@ -1,3 +1,5 @@
+[OneDrive](OneDrive)
+
 ## Another Crack in the Chain of Trust: Uncovering (Yet Another) Secure Boot Bypass
 
 - https://www.binarly.io/blog/another-crack-in-the-chain-of-trust
@@ -7,11 +9,6 @@
 
 - https://github.com/storycraft/asdf-overlay
 - https://news.ycombinator.com/item?id=44138775
-
-## OneDrive File Picker Flaw Provides Apps Full Read Access Entire OneDrive
-
-- https://www.oasis.security/blog/onedrive-file-picker-security-flaw-oasis-research
-- https://news.ycombinator.com/item?id=44153569
 
 ## Mesa3D Drivers for Windows
 
