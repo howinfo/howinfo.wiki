@@ -1,5 +1,12 @@
 [Erlang](Erlang)
 
+## Ruby Array Pack Bleed
+
+- https://nastystereo.com/security/ruby-pack.html
+- https://archive.is/WaajR
+- https://news.ycombinator.com/item?id=46520566
+- https://archive.is/dJpY3
+
 ## Ruby Central's Attack on RubyGems
 
 - https://pup-e.com/goodbye-rubygems.pdf
