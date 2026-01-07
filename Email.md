@@ -1,3 +1,10 @@
+## Show HN: VaultSandbox – Test your real MailGun/SES/etc. integration
+
+- https://vaultsandbox.com
+- https://archive.is/3aFCl
+- https://news.ycombinator.com/item?id=46512203
+- https://archive.is/xpQWs
+
 ## CC, a new AI productivity agent that connects your Gmail, Calendar and Drive
 
 - https://labs.google/cc/
