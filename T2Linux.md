@@ -106,7 +106,7 @@ SmartPhone:
 
 Amiga:
 
-- [Amiga](Amiga): Currently recommending ArosOne (or Icaros) at VirtualBox x86/amd64:
+- [Amiga](Amiga): Currently recommending ArosOne (or Icaros) at VirtualBox x86/amd64, because it is very fast:
   - A lot of development stuff included
   - Because there is prebuilt packages for VirtualBox and Gambas for Debian 13 amd64,
     I'm using Debian to run VirtualBox
