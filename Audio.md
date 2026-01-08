@@ -2,6 +2,13 @@
 
 [Health](Health)
 
+## Bose is open-sourcing its old smart speakers instead of bricking them
+
+- https://www.theverge.com/news/858501/bose-soundtouch-smart-speakers-open-source
+- https://archive.is/Fzrqe
+- https://news.ycombinator.com/item?id=46541892
+- https://archive.is/W6kkl
+
 ## IMS Toucan – Text-to-Speech for over 7000 Languages
 
 - https://github.com/DigitalPhonetics/IMS-Toucan

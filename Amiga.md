@@ -19,6 +19,12 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Musashi: Motorola 680x0 emulator written in C
+
+- https://github.com/kstenerud/Musashi
+- https://news.ycombinator.com/item?id=46535540
+- https://archive.is/TmWDc
+
 ## Vamos: Run AmigaOS m68k CLI binaries directly on your Mac or PC
 
 - https://github.com/cnvogelg/amitools/blob/main/docs/vamos.md

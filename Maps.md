@@ -1,5 +1,11 @@
 [Space](Space)
 
+## Open Infrastructure Map
+
+- https://openinframap.org
+- https://news.ycombinator.com/item?id=46536866
+- https://archive.is/RB69g
+
 ## AlphaEarth Foundations helps map our planet in unprecedented detail
 
 - https://deepmind.google/discover/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/
