@@ -1,3 +1,9 @@
+## Everything You Need to Know About Email Encryption in 2026
+
+- https://soatok.blog/2026/01/04/everything-you-need-to-know-about-email-encryption-in-2026/
+- https://archive.is/W8wQT
+- https://news.ycombinator.com/item?id=46527119
+
 ## Show HN: VaultSandbox – Test your real MailGun/SES/etc. integration
 
 - https://vaultsandbox.com

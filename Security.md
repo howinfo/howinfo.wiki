@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## JavaScript Analyzer – Burp Suite Extension
+
+- https://github.com/jenish-sojitra/JSAnalyzer
+- https://news.ycombinator.com/item?id=46520802
+
 ## Singularity Rootkit: SELinux bypass and netlink filter (ss/conntrack hidden)
 
 - https://github.com/MatheuZSecurity/Singularity
