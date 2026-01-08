@@ -1,5 +1,11 @@
 [Space](Space)
 
+## Shipmap
+
+- https://www.shipmap.org
+- https://news.ycombinator.com/item?id=46527161
+- https://archive.is/Ds8UU
+
 ## Open Infrastructure Map
 
 - https://openinframap.org
