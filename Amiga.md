@@ -24,6 +24,20 @@
 - https://github.com/reinauer/amifuse
 - https://news.ycombinator.com/item?id=46473726
 
+## Recommended: ArosOne (or Icaros) at VirtualBox x86/amd64:
+
+- A lot of development stuff included
+- Newest VirtualBox. I used Debian 13 amd64: `sudo modprobe -r kvm_intel && sudo modprobe -r kvm`
+- ArosOne at VirtualBox:
+  - Operating System: Other/Unknown (Newest ArosOne 32bit iso install)
+  - 20 GB disk
+  - Network adapter: Intel PRO/1000 MT Desktop (NAT)
+  - Video Memory: 33 MB
+  - RAM: 4096 MB
+  - Resolution at Grub menu: 1024x786, with VirtualBox 
+  - Workbench / AROS / Prefs / Network Preferences:
+    - Name: net0, Device: e1000.device
+
 ## Native AROS x86
 
 At any Amiga, native is always better experience than emulated.

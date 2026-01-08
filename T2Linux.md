@@ -69,21 +69,47 @@ Ubuntu:
 
 Windows:
 
+- [OneDrive steals and deletes files](OneDrive)
 - Windows is deleting drivers:
   - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
   - https://news.ycombinator.com/item?id=44330422
+- [Windows](Windows]
+- [Microsoft](Microsoft) can't guarantee data sovereignty
 
 macOS:
 
 - I have not yet found working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support.
+- macOS corrupted my Betterbird email files
+- When coworker upgraded to newer macOS, it corrupted all local MySQL databases
+- [Apple](Apple): macOS Disk Utility still can't check and repair APFS volumes and containers
 
 Android:
 
--  Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation
+- Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation
 - https://rumble.com/v6x696k-calyx-says-time-out-musings-about-android-custom-roms.html
 - https://lunduke.locals.com/post/7172970/noooooooooooooooooo-following-googles-pulling-back-of-the-android-source-tree-alternative-andr
 - This Android has all source code: https://iode.tech
-- [Android](Android)
+- [Android](Android): Google will now only release Android source code twice a year
+
+SmartPhone:
+
+- [Phone](Phone): Recommending [Ubuntu Touch and postmarketOS](Fairphone4)
+
+Amiga:
+
+- [Amiga](Amiga): Currently recommending ArosOne (or Icaros) at VirtualBox x86/amd64:
+  - A lot of development stuff included
+  - Because there is prebuilt packages for VirtualBox and Gambas for Debian 13 amd64, I'm using Debian to run VirtualBox
+    - Without KVM, so VirtualBox can run: `sudo modprobe -r kvm_intel && sudo modprobe -r kvm`
+  - ArosOne VirtualBox
+    - Operating System: Other/Unknown (Newest ArosOne 32bit iso install)
+    - 20 GB disk
+    - Network adapter: Intel PRO/1000 MT Desktop (NAT)
+    - Video Memory: 33 MB
+    - RAM: 4096 MB
+    - Resolution at Grub menu: 1024x786, with VirtualBox
+    - Workbench / AROS / Prefs / Network Preferences:
+      - Name: net0, Device: e1000.device
 
 ## Donate and contribute code to T2
 
