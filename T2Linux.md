@@ -70,19 +70,27 @@ Ubuntu:
 
 Windows:
 
+- [Microsoft](Microsoft) can't guarantee data sovereignty
 - [OneDrive steals and deletes files](OneDrive)
 - Windows is deleting drivers:
   - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
   - https://news.ycombinator.com/item?id=44330422
 - [Windows](Windows)
-- [Microsoft](Microsoft) can't guarantee data sovereignty
 
 macOS:
 
-- I have not yet found working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support.
-- macOS corrupted my Betterbird email files
-- When coworker upgraded to newer macOS, it corrupted all local MySQL databases
 - [Apple](Apple): macOS Disk Utility still can't check and repair APFS volumes and containers
+- At M1 Air, I have not yet found working external touch screen drivers for macOS 26 beta. My external touch screen only works at Linux, [Win11](Win11) and [Android](Android). [Win11](Win11) and [macOS](Apple) has so limited amount of hardware support.
+- macOS corrupted my Betterbird email files at my M1 Air Apple Silicon
+- When coworker at Intel Mac upgraded to newer macOS, it corrupted all local MySQL databases, I was IT Support fixing it, also spent a lot of time fix showing local website at Intel macOS
+
+Asahi Linux at M1 Air Apple Silicon:
+
+- [Asahi](Asahi):
+  - Soon external display will work at M1/M2 USB/Thunderbolt, and not need workaround anymore
+  - M3 already runs Doom. No desktop yet.
+  - Most supported distro is Fedora
+  - I usually use Asahi Ubuntu
 
 Android:
 
