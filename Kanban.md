@@ -17,6 +17,13 @@
 - https://news.ycombinator.com/item?id=45409769
 - https://archive.is/Jy9Sg
 
+## Notion AI: Unpatched data exfiltration
+
+- https://www.promptarmor.com/resources/notion-ai-unpatched-data-exfiltration
+- https://archive.is/cpOqW
+- https://news.ycombinator.com/item?id=46531565
+- https://archive.is/wenD7
+
 ## Lethal Trifecta attack leaking private data in Notion AI agents
 
 - https://twitter.com/simonw/status/1969111931152634010
