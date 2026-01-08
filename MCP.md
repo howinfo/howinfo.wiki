@@ -8,6 +8,10 @@
 
 ## MCP
 
+- Show HN: ccrider - Search and Resume Your Claude Code Sessions – TUI / MCP / CLI
+  - https://github.com/neilberkman/ccrider
+  - https://news.ycombinator.com/item?id=46512501
+  - https://archive.is/uB7Rg
 - R MCP Server
   - https://github.com/finite-sample/rmcp
   - https://news.ycombinator.com/item?id=45270015

@@ -8,6 +8,12 @@
 
 [Rust](Rust)
 
+## macOS 26.2 update enables 160MHz channels on 5GHz Wi-Fi networks
+
+- https://www.cultofmac.com/news/apple-quietly-boosts-wi-fi-speeds-newer-macs-ipads
+- https://archive.is/GE5Ev
+- https://news.ycombinator.com/item?id=46518293
+
 ## GhostBSD Comes Up with Gershwin, a New Desktop Environment with OS X Like Looks (2025)
 
 - https://itsfoss.com/news/ghostbsd-launches-gershwin/

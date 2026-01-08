@@ -1,3 +1,10 @@
+## Why is the Gmail app 700 MB?
+
+- https://akr.am/blog/posts/why-is-the-gmail-app-700-mb
+- https://archive.is/0ZJ3C
+- https://news.ycombinator.com/item?id=46514692
+- https://archive.is/EZfrO
+
 ## Everything You Need to Know About Email Encryption in 2026
 
 - https://soatok.blog/2026/01/04/everything-you-need-to-know-about-email-encryption-in-2026/

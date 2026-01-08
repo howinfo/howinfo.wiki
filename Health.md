@@ -1,3 +1,14 @@
+## Anti-aging injection regrows knee cartilage and prevents arthritis
+
+- https://scitechdaily.com/anti-aging-injection-regrows-knee-cartilage-and-prevents-arthritis/
+- https://archive.is/Ehaua
+- https://news.ycombinator.com/item?id=46488711
+- https://archive.is/P9PUT
+- https://www.science.org/doi/10.1126/science.adx6649
+- https://archive.is/iy931
+- https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.adx6649&file=science.adx6649_sm.pdf
+- https://archive.is/py34w
+
 ## Swiss smart socks help diabetics feel their feet again
 
 - https://newatlas.com/diabetes/smart-socks-diabetics-feel-feet/
