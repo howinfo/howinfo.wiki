@@ -73,7 +73,7 @@ Windows:
 - Windows is deleting drivers:
   - https://nerds.xyz/2025/06/microsoft-driver-removal-windows-update-legacy-hardware-breaking/
   - https://news.ycombinator.com/item?id=44330422
-- [Windows](Windows]
+- [Windows](Windows)
 - [Microsoft](Microsoft) can't guarantee data sovereignty
 
 macOS:
