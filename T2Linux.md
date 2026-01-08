@@ -60,6 +60,7 @@ Linus Torvalds:
 
 - They are often removing drivers and architectures from Linux kernel
 - They often break many Linux kernel architectures by doing "cleanups" 
+- T2 Linux maintainer has recently sent many T2 Linux kernel fixes to upstream Linus Torvals kernel
 
 Ubuntu:
 
