@@ -4,6 +4,13 @@
 
 [Sandbox](Sandbox)
 
+## We found cryptography bugs in the elliptic library using Wycheproof
+
+- https://blog.trailofbits.com/2025/11/18/we-found-cryptography-bugs-in-the-elliptic-library-using-wycheproof/
+- https://archive.is/e7cZI
+- https://news.ycombinator.com/item?id=46454577
+- https://archive.is/2vl3q
+
 ## JavaScript Analyzer – Burp Suite Extension
 
 - https://github.com/jenish-sojitra/JSAnalyzer
