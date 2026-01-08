@@ -1,3 +1,8 @@
+## Show HN: Stash – Sync Markdown Files with Apple Notes via CLI
+
+- https://github.com/shakedlokits/stash
+- https://news.ycombinator.com/item?id=46514874
+
 ## Use the Accept Header to Serve Markdown Instead of HTML to LLMs
 
 - https://www.skeptrune.com/posts/use-the-accept-header-to-serve-markdown-instead-of-html-to-llms/
