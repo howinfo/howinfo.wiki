@@ -108,9 +108,10 @@ Amiga:
 
 - [Amiga](Amiga): Currently recommending ArosOne (or Icaros) at VirtualBox x86/amd64:
   - A lot of development stuff included
-  - Because there is prebuilt packages for VirtualBox and Gambas for Debian 13 amd64, I'm using Debian to run VirtualBox
-    - Without KVM, so VirtualBox can run: `sudo modprobe -r kvm_intel && sudo modprobe -r kvm`
-  - ArosOne VirtualBox
+  - Because there is prebuilt packages for VirtualBox and Gambas for Debian 13 amd64,
+    I'm using Debian to run VirtualBox
+    Without KVM, so VirtualBox can run: `sudo modprobe -r kvm_intel && sudo modprobe -r kvm`
+  - ArosOne VirtualBox:
     - Operating System: Other/Unknown (Newest ArosOne 32bit iso install)
     - 20 GB disk
     - Network adapter: Intel PRO/1000 MT Desktop (NAT)
