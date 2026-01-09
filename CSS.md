@@ -4,6 +4,13 @@
 
 [SVG](SVG)
 
+## Google AI Studio is now sponsoring Tailwind CSS
+
+- https://twitter.com/OfficialLoganK/status/2009339263251566902
+- https://archive.is/CnRik
+- https://news.ycombinator.com/item?id=46545077
+- https://archive.is/KpAwH
+
 ## The "most hated" CSS feature: cos() and sin()
 
 - https://css-tricks.com/the-most-hated-css-feature-cos-and-sin/
