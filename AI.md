@@ -182,6 +182,11 @@
 
 [Climate](Climate)
 
+- AI coding assistants are getting worse?
+  - https://spectrum.ieee.org/ai-coding-degrades
+  - https://archive.is/zBgJ9
+  - https://news.ycombinator.com/item?id=46542036
+  - https://archive.is/ELXRI
 - Deletes data
   - 2025-12-15 Claude CLI deleted my home directory Wiped my whole Mac
     - https://old.reddit.com/r/ClaudeAI/comments/1pgxckk/claude_cli_deleted_my_entire_home_directory_wiped/
