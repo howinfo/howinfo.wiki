@@ -338,6 +338,9 @@
 
 ## SQLite
 
+- Many small queries are efficient in SQLite
+  - https://sqlite.org/np1queryprob.html
+  - https://news.ycombinator.com/item?id=46564268
 - Rqlite: Distributed Database Built on SQLite
   - https://rqlite.io/docs/features/
   - https://news.ycombinator.com/item?id=46564350
