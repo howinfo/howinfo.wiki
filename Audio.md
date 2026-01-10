@@ -2,6 +2,12 @@
 
 [Health](Health)
 
+## Sopro TTS: A 169M model with zero-shot voice cloning that runs on the CPU
+
+- https://github.com/samuel-vitorino/sopro
+- https://news.ycombinator.com/item?id=46546113
+- https://archive.is/6pqQs
+
 ## Show HN: I made a memory game to teach you to play piano by ear
 
 - https://lend-me-your-ears.specr.net
