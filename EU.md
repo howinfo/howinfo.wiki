@@ -4,6 +4,12 @@
 
 [ChatControl](ChatControl)
 
+## Show HN: EuConform – Offline-first EU AI Act compliance tool (open source)
+
+- https://github.com/Hiepler/EuConform
+- https://news.ycombinator.com/item?id=46557823
+- https://archive.is/hG2L7
+
 ## The Post-American Internet
 
 - https://pluralistic.net/2026/01/01/39c3/
