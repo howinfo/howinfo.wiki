@@ -4,6 +4,15 @@
 
 [ChatControl](ChatControl)
 
+## European Commission issues call for evidence on open source
+
+- https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16213-European-Open-Digital-Ecosystems_en
+- https://archive.is/eVFir
+- https://lwn.net/Articles/1053107/
+- https://archive.is/0OkTU
+- https://news.ycombinator.com/item?id=46550912
+- https://archive.is/1iP7w
+
 ## Show HN: EuConform – Offline-first EU AI Act compliance tool (open source)
 
 - https://github.com/Hiepler/EuConform
