@@ -2,6 +2,13 @@
 
 [Health](Health)
 
+## Building voice agents with Nvidia open models
+
+- https://www.daily.co/blog/building-voice-agents-with-nvidia-open-models/
+- https://archive.is/BuUTA
+- https://news.ycombinator.com/item?id=46528045
+- https://archive.is/KSRZP
+
 ## Sopro TTS: A 169M model with zero-shot voice cloning that runs on the CPU
 
 - https://github.com/samuel-vitorino/sopro
