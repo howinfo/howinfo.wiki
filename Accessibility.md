@@ -1,5 +1,10 @@
 [X11](X11)
 
+## Show HN: Ever wanted to look at yourself in Braille?
+
+- https://github.com/NishantJoshi00/dith
+- https://news.ycombinator.com/item?id=46551065
+
 ## Pole of Inaccessibility
 
 - https://en.wikipedia.org/wiki/Pole_of_inaccessibility
