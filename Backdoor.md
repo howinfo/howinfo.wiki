@@ -397,6 +397,12 @@
     - https://voz.us/en/politics/250215/21114/the-full-transcript-of-jd-vance-s-speech-that-shook-europe.html
     - https://forum.lunduke.com/t/regime-change-and-color-revolutions-coming-to-eu/409
   - [USA](USA)
+- Vietnam
+  - The Vietnam government has banned rooted phones from using any banking app
+    - https://xdaforums.com/t/discussion-the-root-and-mod-hiding-fingerprint-spoofing-keybox-stealing-cat-and-mouse-game.4425939/page-118
+    - https://archive.is/xOXbl
+    - https://news.ycombinator.com/item?id=46555963
+    - https://archive.is/En1Bx
 
 ## Age
 
