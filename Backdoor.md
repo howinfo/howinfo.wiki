@@ -188,6 +188,12 @@
     - https://www.theregister.com/2025/03/09/asia_tech_news_roundup/
       - https://archive.is/I4EkA
     - https://news.ycombinator.com/item?id=43490888
+- Iran
+  - Iran's complete Internet shutdown reaches 24 hours
+    - https://mastodon.social/@netblocks/115866066884567356
+    - https://archive.is/zIFup
+    - https://news.ycombinator.com/item?id=46558794
+    - https://archive.is/iqDaB
 - Ireland
   - 2025-08-08 The Irish government plans to grant the Gardaí powers to monitor live conversations on private messaging apps like WhatsApp, Instagram, iMessage, gaming devices, car systems, and satellite networks to oversee all private communications.
     - https://www.youtube.com/watch?v=0fQy5qKPoNc
