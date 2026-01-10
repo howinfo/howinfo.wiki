@@ -5,6 +5,11 @@
 
 ## Nuclear
 
+- Meta signs 6+ GW of nuclear with 3 companies
+  - https://techcrunch.com/2026/01/09/meta-signs-deals-with-three-nuclear-companies-for-6-plus-gw-of-power/
+  - https://archive.is/tslSo
+  - https://news.ycombinator.com/item?id=46557984
+  - https://archive.is/AKYXf
 - Amazon buys stake in nuclear energy developer in push to power data centres
   - https://www.ft.com/content/00776191-b010-4104-add4-8dc430386911
   - https://news.ycombinator.com/item?id=41858863
