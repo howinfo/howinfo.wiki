@@ -1,5 +1,10 @@
 [X11](X11)
 
+## Pole of Inaccessibility
+
+- https://en.wikipedia.org/wiki/Pole_of_inaccessibility
+- https://news.ycombinator.com/item?id=46482844
+
 ## I used Lego to design a farm for people who are blind – like me
 
 - https://www.bbc.co.uk/news/articles/c4g4zlyqnr0o
