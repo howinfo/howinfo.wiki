@@ -194,6 +194,11 @@
     - https://archive.is/zIFup
     - https://news.ycombinator.com/item?id=46558794
     - https://archive.is/iqDaB
+  - Iran Goes Into IPv6 Blackout
+    - https://radar.cloudflare.com/routing/ir
+    - https://archive.is/pWGUw
+    - https://news.ycombinator.com/item?id=46542683
+    - https://archive.is/zN3M9
 - Ireland
   - 2025-08-08 The Irish government plans to grant the Gardaí powers to monitor live conversations on private messaging apps like WhatsApp, Instagram, iMessage, gaming devices, car systems, and satellite networks to oversee all private communications.
     - https://www.youtube.com/watch?v=0fQy5qKPoNc
