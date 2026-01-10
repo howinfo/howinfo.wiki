@@ -15,6 +15,13 @@
 - https://news.ycombinator.com/item?id=46556210
 - https://archive.is/Nmy2I
 
+## Bose has released API docs and opened the API for its EoL SoundTouch speakers
+
+- https://arstechnica.com/gadgets/2026/01/bose-open-sources-its-soundtouch-home-theater-smart-speakers-ahead-of-eol/
+- https://archive.is/G4QRq
+- https://news.ycombinator.com/item?id=46541892
+- https://archive.is/AhRU3
+
 ## Bose is open-sourcing its old smart speakers instead of bricking them
 
 - https://www.theverge.com/news/858501/bose-soundtouch-smart-speakers-open-source
