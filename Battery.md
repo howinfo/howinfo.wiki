@@ -1,3 +1,10 @@
+## Flint Confirms Biodegradable Paper Batteries Are Now in Production
+
+- https://audioxpress.com/news/flint-confirms-biodegradable-paper-batteries-are-now-in-production
+- https://archive.is/QvXZ2
+- https://news.ycombinator.com/item?id=46547345
+- https://archive.is/BjfHC
+
 ## Raindrop-Powered Generator Using Carbon Fiber Composites
 
 - https://en.sedaily.com/technology/2025/12/15/unist-develops-raindrop-powered-generator-using-carbon
