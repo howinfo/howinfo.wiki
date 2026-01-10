@@ -338,6 +338,9 @@
 
 ## SQLite
 
+- Rqlite: Distributed Database Built on SQLite
+  - https://rqlite.io/docs/features/
+  - https://news.ycombinator.com/item?id=46564350
 - Marmot – A distributed SQLite server with MySQL wire compatible interface
   - https://github.com/maxpert/marmot
   - https://news.ycombinator.com/item?id=46460676
