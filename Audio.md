@@ -2,6 +2,13 @@
 
 [Health](Health)
 
+## Show HN: I made a memory game to teach you to play piano by ear
+
+- https://lend-me-your-ears.specr.net
+- https://archive.is/htgzc
+- https://news.ycombinator.com/item?id=46556210
+- https://archive.is/Nmy2I
+
 ## Bose is open-sourcing its old smart speakers instead of bricking them
 
 - https://www.theverge.com/news/858501/bose-soundtouch-smart-speakers-open-source
