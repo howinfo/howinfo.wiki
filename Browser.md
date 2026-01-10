@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Show HN: ElixirBrowser – Android Chromium fork with extensions, inspired by Kiwi
+
+- https://github.com/SF-FLAM/ElixirBrowser
+- https://news.ycombinator.com/item?id=46556239
+
 ## Server-rendered multiplayer games with Lua (no client code)
 
 - https://cleoselene.com
