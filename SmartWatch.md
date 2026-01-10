@@ -1,3 +1,10 @@
+## Hacking a Casio F-91W digital watch (2023)
+
+- https://medium.com/infosec-watchtower/how-i-hacked-casio-f-91w-digital-watch-892bd519bd15
+- https://archive.is/DVNWt
+- https://news.ycombinator.com/item?id=46489232
+- https://archive.is/KvxBT
+
 ## GitWrist – Allows WearOS devices to interact with the GitHub API
 
 - https://github.com/DaytimeDev/GitWrist
