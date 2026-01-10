@@ -8,6 +8,12 @@
 
 [Swift](Swift)
 
+## Embassy: Modern embedded framework, using Rust and async
+
+- https://github.com/embassy-rs/embassy
+- https://news.ycombinator.com/item?id=46547740
+- https://archive.is/39Ryl
+
 ## Unofficial "Tier 4" Rust Target for older Windows versions
 
 - https://github.com/rust9x/rust
