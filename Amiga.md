@@ -19,6 +19,13 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Amiga Desktops Worth Seeing
+
+- https://datagubbe.se/wbshots/
+- https://archive.is/YrOGH
+- https://news.ycombinator.com/item?id=46557421
+- https://archive.is/uk7ad
+
 ## Amiga Pointer Archive
 
 - https://heckmeck.de/pointers/
