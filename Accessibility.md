@@ -1,5 +1,12 @@
 [X11](X11)
 
+## I used Lego to design a farm for people who are blind – like me
+
+- https://www.bbc.co.uk/news/articles/c4g4zlyqnr0o
+- https://archive.is/ntGXl
+- https://news.ycombinator.com/item?id=46502269
+- https://archive.is/j2YQU
+
 ## No ARIA is better than bad ARIA
 
 - https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/
