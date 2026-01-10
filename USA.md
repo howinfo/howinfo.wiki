@@ -1,3 +1,10 @@
+## The No Fakes Act has a “fingerprinting” trap that kills open source?
+
+- https://old.reddit.com/r/LocalLLaMA/comments/1q7qcux/the_no_fakes_act_has_a_fingerprinting_trap_that/
+- https://archive.is/NUgkE
+- https://news.ycombinator.com/item?id=46550231
+- https://archive.is/gKKx6
+
 ## Trump, advisers discussing options to acquire Greenland, US Military an option
 
 - https://www.reuters.com/world/trump-advisers-discussing-options-acquiring-greenland-us-military-is-always-an-2026-01-06/
