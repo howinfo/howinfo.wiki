@@ -12,6 +12,7 @@
 - [Folding Smartphone](FoldingSmartphone)
 - [Furilabs Linux Phone](Furilabs-Linux-Phone)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
+- [MAKERphone 2](MAKERphone2)
 
 ## Privacy phone
 
