@@ -19,6 +19,13 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Amiga Pointer Archive
+
+- https://heckmeck.de/pointers/
+- https://archive.is/3f1S8
+- https://news.ycombinator.com/item?id=46554897
+- https://archive.is/WHkKC
+
 ## Musashi: Motorola 680x0 emulator written in C
 
 - https://github.com/kstenerud/Musashi
