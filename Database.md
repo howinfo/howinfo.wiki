@@ -247,6 +247,11 @@
 
 ## PostgreSQL
 
+- PgX – Debug Postgres performance in the context of your application code
+  - https://docs.base14.io/blog/introducing-pgx/
+  - https://archive.is/fujku
+  - https://news.ycombinator.com/item?id=46522841
+  - https://archive.is/yyWBk
 - Discovering and recovering from PostgreSQL corruption on Matrix.org
   - https://matrix.org/blog/2025/07/postgres-corruption-postmortem/
   - https://lwn.net/Articles/1031148/
