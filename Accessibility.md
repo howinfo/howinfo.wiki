@@ -1,5 +1,12 @@
 [X11](X11)
 
+## Bindless Oriented Graphics Programming
+
+- https://alextardif.com/BindlessProgramming.html
+- https://archive.is/PJkel
+- https://news.ycombinator.com/item?id=46524051
+- https://archive.is/1cBlY
+
 ## Show HN: Ever wanted to look at yourself in Braille?
 
 - https://github.com/NishantJoshi00/dith
