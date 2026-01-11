@@ -8,6 +8,12 @@
 
 [Rust](Rust)
 
+## Open-source iCloud Photos Downloader (AKA escape from iCloud)
+
+- https://github.com/icloud-photos-downloader/icloud_photos_downloader
+- https://news.ycombinator.com/item?id=46578921
+- https://archive.is/H8IEu
+
 ## Apple Withdraws iOS 18 Security Updates
 
 - https://www.forbes.com/sites/zakdoffman/2025/12/27/apples-iphone-upgrade-hundreds-of-millions-of-users-must-act-now/
