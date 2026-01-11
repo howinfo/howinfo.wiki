@@ -1,3 +1,8 @@
+## Show HN: Ferrite – Markdown editor in Rust with native Mermaid diagram rendering
+
+- https://github.com/OlaProeis/Ferrite
+- https://news.ycombinator.com/item?id=46571980
+
 ## Show HN: Stash – Sync Markdown Files with Apple Notes via CLI
 
 - https://github.com/shakedlokits/stash
