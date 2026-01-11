@@ -1,3 +1,8 @@
+## Bichon: A lightweight, high-performance Rust email archiver with WebUI 
+
+- https://github.com/rustmailer/bichon
+- https://news.ycombinator.com/item?id=46569075
+
 ## Why is the Gmail app 700 MB?
 
 - https://akr.am/blog/posts/why-is-the-gmail-app-700-mb

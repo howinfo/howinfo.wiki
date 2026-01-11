@@ -1,5 +1,12 @@
 [SVG](SVG)
 
+## ASCII-Driven Development
+
+- https://medium.com/@calufa/ascii-driven-development-850f66661351
+- https://archive.is/FEoFw
+- https://news.ycombinator.com/item?id=46538628
+- https://archive.is/Q3in9
+
 ## Ly – A lightweight TUI (ncurses-like) display manager for Linux and BSD
 
 - https://codeberg.org/fairyglade/ly

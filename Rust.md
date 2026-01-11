@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Bichon: A lightweight, high-performance Rust email archiver with WebUI
+
+- https://github.com/rustmailer/bichon
+- https://news.ycombinator.com/item?id=46569075
+
 ## Embassy: Modern embedded framework, using Rust and async
 
 - https://github.com/embassy-rs/embassy
