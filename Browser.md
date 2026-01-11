@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Kagi releases alpha version of Orion for Linux
+
+- https://help.kagi.com/orion/misc/linux-status.html
+- https://news.ycombinator.com/item?id=46553343
+
 ## Show HN: ElixirBrowser – Android Chromium fork with extensions, inspired by Kiwi
 
 - https://github.com/SF-FLAM/ElixirBrowser
