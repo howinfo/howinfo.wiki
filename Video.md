@@ -1,3 +1,8 @@
+## Show HN: VAM Seek – 2D video navigation grid, 15KB, zero server load
+
+- https://github.com/unhaya/vam-seek
+- https://news.ycombinator.com/item?id=46572304
+
 ## 10 AI Video Trends Taking Over the Internet
 
 - https://www.youtube.com/watch?v=P1ikZ8Dic20
