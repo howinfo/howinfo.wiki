@@ -245,6 +245,11 @@
       - https://archive.is/M0ZTw
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - UK Orders Ofcom to Explore Encryption Backdoors
+    - https://reclaimthenet.org/uk-orders-ofcom-to-explore-encryption-backdoors
+    - https://archive.is/KwSjF
+    - https://news.ycombinator.com/item?id=46570158
+    - https://archive.is/rQPiV
   - Imgur pulls out of UK as data watchdog threatens fine
     - https://www.express.co.uk/news/uk/2115228/image-site-imgur-pulls-out
     - https://archive.is/wGoEO
