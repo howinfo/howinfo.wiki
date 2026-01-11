@@ -8,11 +8,19 @@
 
 [Rust](Rust)
 
+## Apple Withdraws iOS 18 Security Updates
+
+- https://www.forbes.com/sites/zakdoffman/2025/12/27/apples-iphone-upgrade-hundreds-of-millions-of-users-must-act-now/
+- https://archive.is/DZP4O
+- https://news.ycombinator.com/item?id=46577635
+- https://archive.is/lE8Kj
+
 ## macOS 26.2 update enables 160MHz channels on 5GHz Wi-Fi networks
 
 - https://www.cultofmac.com/news/apple-quietly-boosts-wi-fi-speeds-newer-macs-ipads
 - https://archive.is/GE5Ev
 - https://news.ycombinator.com/item?id=46518293
+- https://archive.is/VI5gB
 
 ## GhostBSD Comes Up with Gershwin, a New Desktop Environment with OS X Like Looks (2025)
 
