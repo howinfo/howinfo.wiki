@@ -1,3 +1,10 @@
+## HTML-only conditional lazy loading (via preload and media)
+
+- https://orga.cat/blog/html-conditional-lazy-loading/
+- https://archive.is/J8le5
+- https://news.ycombinator.com/item?id=46574640
+- https://archive.is/CwY5S
+
 ## Streaming HTML out of order without JavaScript
 
 - https://lamplightdev.com/blog/2024/01/10/streaming-html-out-of-order-without-javascript/
