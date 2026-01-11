@@ -8,6 +8,10 @@
 
 ## MCP
 
+- Show HN: mcpc – Universal command-line client for Model Context Protocol (MCP)
+  - https://github.com/apify/mcp-cli
+  - https://news.ycombinator.com/item?id=46513163
+  - https://archive.is/bMrPT
 - Show HN: ccrider - Search and Resume Your Claude Code Sessions – TUI / MCP / CLI
   - https://github.com/neilberkman/ccrider
   - https://news.ycombinator.com/item?id=46512501
