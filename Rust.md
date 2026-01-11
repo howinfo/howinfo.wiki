@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Show HN: Ferrite – Markdown editor in Rust with native Mermaid diagram rendering
+
+- https://github.com/OlaProeis/Ferrite
+- https://news.ycombinator.com/item?id=46571980
+
 ## Bichon: A lightweight, high-performance Rust email archiver with WebUI
 
 - https://github.com/rustmailer/bichon
