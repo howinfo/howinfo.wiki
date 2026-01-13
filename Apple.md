@@ -15,6 +15,11 @@
 - https://news.ycombinator.com/item?id=46536897
 - https://archive.is/8b4Y0
 
+## Apple Creator Studio
+
+- https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/
+- https://news.ycombinator.com/item?id=46601157
+
 ## Open-source iCloud Photos Downloader (AKA escape from iCloud)
 
 - https://github.com/icloud-photos-downloader/icloud_photos_downloader
