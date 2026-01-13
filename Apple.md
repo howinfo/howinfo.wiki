@@ -8,6 +8,13 @@
 
 [Rust](Rust)
 
+## Intricuit: A touchscreen add-on for Mac laptops
+
+- https://intricuit.com
+- https://archive.is/nHwlM
+- https://news.ycombinator.com/item?id=46536897
+- https://archive.is/8b4Y0
+
 ## Open-source iCloud Photos Downloader (AKA escape from iCloud)
 
 - https://github.com/icloud-photos-downloader/icloud_photos_downloader
