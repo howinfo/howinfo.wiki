@@ -1,3 +1,10 @@
+## The Pentagon Is Recruiting Elon Musk to Help Them Win a Nuclear War
+
+- https://www.mintpressnews.com/pentagon-recruiting-elon-musk-nuclear-war/289055/
+- https://archive.is/b0ThY
+- http://news.ycombinator.com/item?id=46595863
+- https://archive.is/CNaLO
+
 ## Nuclear Reactor SIM by PeteTimesSix
 
 - https://petetimessix.itch.io/nuclear-reactors
