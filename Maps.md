@@ -1,5 +1,12 @@
 [Space](Space)
 
+## Why NUKEMAP isn't on Google Maps anymore (2019)
+
+- https://blog.nuclearsecrecy.com/2019/12/13/why-nukemap-isnt-on-google-maps-anymore/
+- https://archive.is/RYwki
+- https://news.ycombinator.com/item?id=46615374
+- https://archive.is/DRD3g
+
 ## Show HN: I visualized the entire history of Citi Bike in the browser
 
 - https://bikemap.nyc
