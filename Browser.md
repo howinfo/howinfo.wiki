@@ -66,8 +66,13 @@
 
 ## Servo
 
+- Servo 2025 Stats
+  - https://blogs.igalia.com/mrego/servo-2025-stats/
+  - https://archive.is/DoFIb
+  - https://news.ycombinator.com/item?id=46615167
+  - https://archive.is/jMq2R
 - https://www.spacebar.news/servo-undercover-web-browser-engine/
-- https://news.ycombinator.com/item?id=44744324
+  - https://news.ycombinator.com/item?id=44744324
 
 ## AI
 
