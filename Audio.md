@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## AI generated music barred from Bandcamp
+
+- https://old.reddit.com/r/BandCamp/comments/1qbw8ba/ai_generated_music_on_bandcamp/
+- https://news.ycombinator.com/item?id=46605490
+
 ## Building voice agents with Nvidia open models
 
 - https://www.daily.co/blog/building-voice-agents-with-nvidia-open-models/
