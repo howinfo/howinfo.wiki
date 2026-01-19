@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Vm0: Run sandboxed scheduled agent workflows
+
+- https://github.com/vm0-ai/vm0
+- https://news.ycombinator.com/item?id=46626441
+
 ## Locating a Photo of a Vehicle in 30 Seconds with GeoSpy
 
 - https://geospy.ai/blog/locating-a-photo-of-a-vehicle-in-30-seconds-with-geospy
