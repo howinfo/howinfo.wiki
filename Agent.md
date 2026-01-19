@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Using proxies to hide secrets from Claude Code
+
+- https://www.joinformal.com/blog/using-proxies-to-hide-secrets-from-claude-code/
+- https://news.ycombinator.com/item?id=46605155
+
 ## Provide agents with automated feedback
 
 - https://banay.me/dont-waste-your-backpressure/
