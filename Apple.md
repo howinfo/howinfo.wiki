@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Show HN: Lume 0.2 – Build and Run macOS VMs with unattended setup
+
+- https://cua.ai/docs/lume/guide/getting-started/introduction
+- https://news.ycombinator.com/item?id=46670181
+
 ## Intricuit: A touchscreen add-on for Mac laptops
 
 - https://intricuit.com
