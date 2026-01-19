@@ -1,3 +1,7 @@
+## Modern Linux Using Only 200MB of RAM?
+
+- https://lunduke.locals.com/post/7610390/modern-linux-using-only-200mb-of-ram
+
 ## The future is T2 Linux from the real Linux maintainer from Germany. Not from Linus Torvalds.
 
 - https://github.com/howinfo/howinfo/wiki/T2Linux

@@ -1,3 +1,8 @@
+## Xous Operating System
+
+- https://xous.dev
+- https://news.ycombinator.com/item?id=46619059
+
 ## GhostBSD Comes Up with Gershwin, a New Desktop Environment with OS X Like Looks (2025)
 
 - https://itsfoss.com/news/ghostbsd-launches-gershwin/
