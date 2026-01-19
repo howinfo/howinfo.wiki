@@ -1,5 +1,10 @@
 [Mono](Mono)
 
+## Developer patches Wine to make Photoshop 2021 and 2025 run on Linux
+
+- https://www.tomshardware.com/software/linux/developer-patches-wine-to-make-photoshop-2021-and-2025-run-on-linux-adobe-creative-cloud-installers-finally-work-thanks-to-html-javascript-and-xml-fixes
+- https://news.ycombinator.com/item?id=46676170
+
 ## Wine Releases Framework Mono 6.14 in Taking over the Mono Project
 
 - https://www.phoronix.com/news/Wine-Framework-Mono-6.14
