@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Agent Psychosis: Are We Going Insane?
+
+- https://lucumr.pocoo.org/2026/1/18/agent-psychosis/
+- https://news.ycombinator.com/item?id=46666777
+
 ## Things I learned from burning myself out with AI coding agents
 
 - https://arstechnica.com/information-technology/2026/01/10-things-i-learned-from-burning-myself-out-with-ai-coding-agents/
