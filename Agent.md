@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Things I learned from burning myself out with AI coding agents
+
+- https://arstechnica.com/information-technology/2026/01/10-things-i-learned-from-burning-myself-out-with-ai-coding-agents/
+- https://news.ycombinator.com/item?id=46678224
+
 ## Using proxies to hide secrets from Claude Code
 
 - https://www.joinformal.com/blog/using-proxies-to-hide-secrets-from-claude-code/
