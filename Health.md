@@ -1,3 +1,8 @@
+## Self Sanitizing Door Handle
+
+- https://www.jamesdysonaward.org/en-US/2019/project/self-sanitizing-door-handle/
+- https://news.ycombinator.com/item?id=46633025
+
 ## Anti-aging injection regrows knee cartilage and prevents arthritis
 
 - https://scitechdaily.com/anti-aging-injection-regrows-knee-cartilage-and-prevents-arthritis/
