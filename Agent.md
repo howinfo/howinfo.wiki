@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Provide agents with automated feedback
+
+- https://banay.me/dont-waste-your-backpressure/
+- https://news.ycombinator.com/item?id=46656897
+
 ## Vm0: Run sandboxed scheduled agent workflows
 
 - https://github.com/vm0-ai/vm0
