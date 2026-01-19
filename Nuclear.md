@@ -1,3 +1,8 @@
+## Nuclear elements detected in West Philippine Sea
+
+- https://www.philstar.com/headlines/2026/01/18/2501750/nuclear-elements-detected-west-philippine-sea
+- https://news.ycombinator.com/item?id=46677436
+
 ## The Pentagon Is Recruiting Elon Musk to Help Them Win a Nuclear War
 
 - https://www.mintpressnews.com/pentagon-recruiting-elon-musk-nuclear-war/289055/
