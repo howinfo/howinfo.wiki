@@ -2,6 +2,11 @@
 
 [Haskell](Haskell)
 
+## Skip Is Now Free and Open Source
+
+- https://skip.dev/blog/skip-is-free/
+- https://news.ycombinator.com/item?id=46706906
+
 ## Approachable Swift Concurrency
 
 - https://fuckingapproachableswiftconcurrency.com/en/
