@@ -8,6 +8,12 @@
 
 [StyleGuide](StyleGuide)
 
+## Color is back, and bold.
+
+- https://www.jasonwillems.com/technology/2025/12/17/Tech-Is-Fun-Again/
+- https://news.ycombinator.com/item?id=46733624
+- https://github.com/wekan/wekan/issues/6075
+
 ## It's hard to justify Tahoe icons
 
 - https://tonsky.me/blog/tahoe-icons/
