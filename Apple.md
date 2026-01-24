@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Can you slim macOS down?
+
+- https://eclecticlight.co/2026/01/21/can-you-slim-macos-down/
+- https://news.ycombinator.com/item?id=46702411
+
 ## Show HN: Lume 0.2 – Build and Run macOS VMs with unattended setup
 
 - https://cua.ai/docs/lume/guide/getting-started/introduction
