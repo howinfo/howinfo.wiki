@@ -1,3 +1,8 @@
+## Show HN: ChartGPU – WebGPU-powered charting library (1M points at 60fps)
+
+- https://github.com/ChartGPU/ChartGPU
+- https://news.ycombinator.com/item?id=46706528
+
 ## New analog chip capable of outperforming top-end GPUs by as much as 1000x
 
 - https://www.livescience.com/technology/computing/china-solves-century-old-problem-with-new-analog-chip-that-is-1-000-times-faster-than-high-end-nvidia-gpus
