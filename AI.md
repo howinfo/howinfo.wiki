@@ -248,6 +248,9 @@
   - OpenAI is not concentrating to solve real problems:
     - https://www.youtube.com/watch?v=55Z4cg5Fyu4
 - Slow
+  - AI can 10x developers in creating tech debt
+    - https://stackoverflow.blog/2026/01/23/ai-can-10x-developers-in-creating-tech-debt/
+    - https://news.ycombinator.com/item?id=46740548
   - AI coding tools make developers slower but they think they're faster, study finds
     - https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/
   - AI coding tools can reduce productivity
