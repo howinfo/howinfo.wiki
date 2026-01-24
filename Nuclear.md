@@ -1,3 +1,8 @@
+## Doubting U.S. resolve, Europe looks to bolster its own nuclear arsenal
+
+- https://www.nbcnews.com/politics/white-house/doubting-us-resolve-europe-looks-bolster-nuclear-arsenal-rcna254925
+- https://news.ycombinator.com/item?id=46735308
+
 ## Nuclear elements detected in West Philippine Sea
 
 - https://www.philstar.com/headlines/2026/01/18/2501750/nuclear-elements-detected-west-philippine-sea
