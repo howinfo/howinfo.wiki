@@ -1,5 +1,10 @@
 # Asahi Linux
 
+## Fedora Asahi Remix is now working on Apple M3
+
+- https://bsky.app/profile/did:plc:okydh7e54e2nok65kjxdklvd/post/3mdd55paffk2o
+- https://news.ycombinator.com/item?id=46769051
+
 ## Talk: Asahi Linux - Porting Linux to Apple Silicon
 
 - https://media.ccc.de/v/39c3-asahi-linux-porting-linux-to-apple-silicon
