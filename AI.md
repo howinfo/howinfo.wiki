@@ -248,6 +248,9 @@
   - OpenAI is not concentrating to solve real problems:
     - https://www.youtube.com/watch?v=55Z4cg5Fyu4
 - Slow
+  - After two years of vibecoding, I'm back to writing by hand
+    - https://atmoio.substack.com/p/after-two-years-of-vibecoding-im
+    - https://news.ycombinator.com/item?id=46765460
   - AI can 10x developers in creating tech debt
     - https://stackoverflow.blog/2026/01/23/ai-can-10x-developers-in-creating-tech-debt/
     - https://news.ycombinator.com/item?id=46740548

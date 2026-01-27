@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## iPhone 5s Gets New Software Update 13 Years After Launch
+
+- https://www.macrumors.com/2026/01/26/iphone-5s-software-update/
+- https://news.ycombinator.com/item?id=46774108
+
 ## Can you slim macOS down?
 
 - https://eclecticlight.co/2026/01/21/can-you-slim-macos-down/
