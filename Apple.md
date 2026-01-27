@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Apple introduces new AirTag with longer range and improved findability
+
+- https://www.apple.com/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability/
+- https://news.ycombinator.com/item?id=46765819
+
 ## iPhone 5s Gets New Software Update 13 Years After Launch
 
 - https://www.macrumors.com/2026/01/26/iphone-5s-software-update/
