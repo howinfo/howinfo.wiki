@@ -248,6 +248,9 @@
   - OpenAI is not concentrating to solve real problems:
     - https://www.youtube.com/watch?v=55Z4cg5Fyu4
 - Slow
+  - There is an AI code review bubble
+    - https://www.greptile.com/blog/ai-code-review-bubble
+    - https://news.ycombinator.com/item?id=46766961
   - After two years of vibecoding, I'm back to writing by hand
     - https://atmoio.substack.com/p/after-two-years-of-vibecoding-im
     - https://news.ycombinator.com/item?id=46765460
