@@ -1,5 +1,10 @@
 [OneDrive](OneDrive)
 
+## Microsoft forced me to switch to Linux
+
+- https://www.himthe.dev/blog/microsoft-to-linux
+- https://news.ycombinator.com/item?id=46795864
+
 ## Another Crack in the Chain of Trust: Uncovering (Yet Another) Secure Boot Bypass
 
 - https://www.binarly.io/blog/another-crack-in-the-chain-of-trust
