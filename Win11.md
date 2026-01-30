@@ -1,3 +1,12 @@
+## BitLocker encryption permanently locks users' backup drives causing loss of data
+
+- https://www.tomshardware.com/software/windows/bitlocker-reportedly-auto-locks-users-backup-drives-causing-loss-of-3tb-of-valuable-data-windows-automatic-disk-encryption-can-permanently-lock-your-drives
+- https://news.ycombinator.com/item?id=45635271
+
+## Some PCs can't boot after latest Windows 11 security update
+
+- https://www.tomshardware.com/software/windows/some-pcs-cant-boot-after-latest-windows-11-security-update-no-fix-in-sight-mostly-affects-24h2-and-25h2-versions
+
 ## Microsoft kills official way to activate Windows 11/10 without internet
 
 - https://www.neowin.net/news/report-microsoft-quietly-kills-official-way-to-activate-windows-1110-without-internet/
