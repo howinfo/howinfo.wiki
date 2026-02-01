@@ -1,5 +1,10 @@
 [Space](Space)
 
+## Anciente map of Fairyland. Places from nursery rhymes, fairy tales etc.
+
+- https://collections.leventhalmap.org/search/commonwealth:3f463773q
+- https://news.ycombinator.com/item?id=46782462
+
 ## OpenStreetMap: Everything Everywhere All at Once
 
 - https://www.youtube.com/watch?v=U_GxGnAdWZI
