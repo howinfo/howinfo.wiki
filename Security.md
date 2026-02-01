@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Fuzzing 101
+
+- https://github.com/antonio-morales/Fuzzing101
+- https://news.ycombinator.com/item?id=46807289
+
 ## Show HN: A MitM proxy to see what your LLM tools are sending
 
 - https://github.com/jmuncor/sherlock
