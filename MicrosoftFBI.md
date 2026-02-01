@@ -1,3 +1,8 @@
+## A judge gave the FBI permission to attempt to bypass biometrics
+
+- https://theintercept.com/2026/01/30/washington-post-hannah-natanson-fbi-biometrics-unlock-phone/
+- https://news.ycombinator.com/item?id=46828881
+
 ## Microsoft gave FBI set of BitLocker encryption keys to unlock suspects' laptops
 
 - https://techcrunch.com/2026/01/23/microsoft-gave-fbi-a-set-of-bitlocker-encryption-keys-to-unlock-suspects-laptops-reports/

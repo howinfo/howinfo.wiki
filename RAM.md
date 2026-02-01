@@ -1,3 +1,8 @@
+## SanDisk laughs all the way to the bank as memory price hike drives $3B revenue
+
+- https://www.neowin.net/news/sandisk-laughs-to-the-bank-as-memory-price-hike-drives-3b-revenue-in-q2-2026/
+- https://news.ycombinator.com/item?id=46834109
+
 ## How to Download More RAM
 
 - Interview with John Overton of Kove, Software Defined Memory 
