@@ -1,3 +1,8 @@
+## The dollar is losing credibility, central banks are scrambling for gold
+
+- https://www.theguardian.com/business/2026/jan/16/the-dollar-is-losing-credibility-why-central-banks-are-scrambling-for-gold
+- https://news.ycombinator.com/item?id=46823123
+
 ## Slopaganda: AI images posted by the White House and what they teach us
 
 - https://www.theguardian.com/us-news/2026/jan/29/the-slopaganda-era-10-ai-images-posted-by-the-white-house-and-what-they-teach-us
