@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Show HN: Sandbox Agent SDK – unified API for automating coding agents
+
+- https://github.com/rivet-dev/sandbox-agent
+- https://news.ycombinator.com/item?id=46795584
+
 ## AI2: Open Coding Agents
 
 - https://allenai.org/blog/open-coding-agents
