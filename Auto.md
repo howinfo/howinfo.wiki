@@ -1,3 +1,8 @@
+## I Test Drove a Chinese EV. Now I Don't Want to Buy American Cars Anymore
+
+- https://www.wsj.com/tech/personal-tech/chinese-ev-test-drive-xiaomi-su7-c3e59282
+- https://news.ycombinator.com/item?id=46845654
+
 ## Bringing fully autonomous rides to Nashville, in partnership with Lyft
 
 - https://waymo.com/blog/2025/09/waymo-is-coming-to-nashville-in-partnership-with-lyft
