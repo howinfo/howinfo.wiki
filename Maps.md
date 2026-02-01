@@ -1,5 +1,10 @@
 [Space](Space)
 
+## Simulate Sun Shadows
+
+- https://shademap.app
+- https://news.ycombinator.com/item?id=46816506
+
 ## Opentrees.org (2024)
 
 - https://opentrees.org/#pos=1/-37.8/145
