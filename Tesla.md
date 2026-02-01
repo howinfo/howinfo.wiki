@@ -1,3 +1,8 @@
+## Tesla’s autonomous vehicles are crashing at a rate much higher tha human drivers
+
+- https://electrek.co/2026/01/29/teslas-own-robotaxi-data-confirms-crash-rate-3x-worse-than-humans-even-with-monitor/
+- https://news.ycombinator.com/item?id=46822632
+
 ## Tesla settles two lawsuits on 2019 California crashes related to Autopilot
 
 - https://www.reuters.com/business/autos-transportation/tesla-settles-two-lawsuits-2019-california-crashes-related-autopilot-software-2025-09-16/

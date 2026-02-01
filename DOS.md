@@ -43,3 +43,8 @@
 
 - https://devblogs.microsoft.com/oldnewthing/20250507-00/?p=111157
 - https://news.ycombinator.com/item?id=43971616
+
+## How Much of CP/M's Design Ended Up in MS‑DOS?
+
+- https://nemanjatrifunovic.substack.com/p/how-much-of-cpms-design-ended-up
+- https://news.ycombinator.com/item?id=46837799
