@@ -1,3 +1,13 @@
+## KolibriOS is a tiny yet powerful and fast operating system
+
+- https://kolibrios.org/en
+- https://news.ycombinator.com/item?id=46818976
+
+## 9front OS
+
+- https://9front.org
+- https://news.ycombinator.com/item?id=46819000
+
 ## MicroPythonOS graphical operating system delivers Android-like user experience
 
 - https://www.cnx-software.com/2026/01/29/micropythonos-graphical-operating-system-delivers-android-like-user-experience-on-microcontrollers/

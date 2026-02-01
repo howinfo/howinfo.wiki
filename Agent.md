@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## AI2: Open Coding Agents
+
+- https://allenai.org/blog/open-coding-agents
+- https://news.ycombinator.com/item?id=46783017
+
 ## AGENTS.md outperforms skills in our agent evals
 
 - https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals

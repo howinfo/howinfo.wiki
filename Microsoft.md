@@ -7,6 +7,11 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
     Minimal questions. No irrelevant multistep questions.
 ```
 
+## Microsoft 365 now tracks you in real time?
+
+- https://ztechtalk.com/microsoft-teams
+- https://news.ycombinator.com/item?id=46827003
+
 ## Microsoft Office renamed to "Microsoft 365 Copilot app"
 
 - https://www.office.com
