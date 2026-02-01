@@ -1,3 +1,8 @@
+## MakuluLinux (6.4M Downloads) Ships Persistent Backdoor from Developer's Own C2
+
+- https://werai.ca/security-disclosure.html
+- https://news.ycombinator.com/item?id=46814129
+
 ## Modern Linux Using Only 200MB of RAM?
 
 - https://lunduke.locals.com/post/7610390/modern-linux-using-only-200mb-of-ram
