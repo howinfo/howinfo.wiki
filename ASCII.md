@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Mermaid ASCII: Render Mermaid diagrams in your terminal
+
+- https://github.com/lukilabs/beautiful-mermaid
+- https://news.ycombinator.com/item?id=46804828
+
 ## ASCII-Driven Development
 
 - https://medium.com/@calufa/ascii-driven-development-850f66661351
