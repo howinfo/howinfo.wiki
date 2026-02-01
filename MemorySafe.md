@@ -1,3 +1,8 @@
+## Memory-safety exploits account for 70 percent of vulnerabilities
+
+- https://spectrum.ieee.org/ai-code-rust-great-refactor
+- https://news.ycombinator.com/item?id=46810958
+
 ## DARPA: TRACTOR
 
 - https://www.darpa.mil/news/2024/memory-safety-vulnerabilities
