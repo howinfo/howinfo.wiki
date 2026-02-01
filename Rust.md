@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Ariel OS – a Rust RTOS for IoT Microcontrollers
+
+- https://www.cnx-software.com/2026/01/28/ariel-os-a-rust-rtos-for-iot-microcontrollers/
+- https://news.ycombinator.com/item?id=46794459
+
 ## Rust at Scale: An Added Layer of Security for WhatsApp
 
 - https://engineering.fb.com/2026/01/27/security/rust-at-scale-security-whatsapp/
