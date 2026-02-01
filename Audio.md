@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## GitHub – BenjaminPoilve/minichord: A pocket-sized musical instrument
+
+- https://github.com/BenjaminPoilve/minichord
+- https://news.ycombinator.com/item?id=46795456
+
 ## AI generated music barred from Bandcamp
 
 - https://old.reddit.com/r/BandCamp/comments/1qbw8ba/ai_generated_music_on_bandcamp/
