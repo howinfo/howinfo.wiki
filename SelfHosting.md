@@ -1,3 +1,8 @@
+## My homelab without public internet exposure
+
+- https://giuliomagnifico.blog/post/2026-01-02-homelab-stack-lan/
+- https://news.ycombinator.com/item?id=46835576
+
 ## htmx: Server Sent Event (SSE) Extension
 
 - https://htmx.org/extensions/sse/
