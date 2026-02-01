@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## Show HN: Frame – Managing projects, tasks, and context for Claude Code
+
+- https://news.ycombinator.com/item?id=46802977
+- https://github.com/kaanozhan/Frame
+
 ## Microsoft Copilot AI Comes to LG TVs, and Can't Be Deleted
 
 - https://www.techpowerup.com/344075/microsoft-copilot-ai-comes-to-lg-tvs-and-cant-be-deleted
