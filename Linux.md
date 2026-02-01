@@ -1,3 +1,8 @@
+## GeForce Now Brings GeForce RTX Gaming to Linux PCs
+
+- https://blogs.nvidia.com/blog/geforce-now-thursday-linux/
+- https://news.ycombinator.com/item?id=46811800
+
 ## MakuluLinux (6.4M Downloads) Ships Persistent Backdoor from Developer's Own C2
 
 - https://werai.ca/security-disclosure.html
