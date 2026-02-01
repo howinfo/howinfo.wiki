@@ -1,3 +1,8 @@
+## ArcaOS is a proprietary operating system based on OS/2
+
+- https://en.wikipedia.org/wiki/ArcaOS
+- https://news.ycombinator.com/item?id=46819032
+
 ## KolibriOS is a tiny yet powerful and fast operating system
 
 - https://kolibrios.org/en
