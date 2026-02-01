@@ -1,3 +1,5 @@
+- Waypoint 1.1, a local-first world model for interactive simulation
+  - https://news.ycombinator.com/item?id=46827710
 - I want everything local – Building my offline AI workspace
   - https://instavm.io/blog/building-my-offline-ai-workspace
   - https://news.ycombinator.com/item?id=44840013
