@@ -1,3 +1,8 @@
+## There's a rash of scam spam coming from a real Microsoft address
+
+- https://arstechnica.com/information-technology/2026/01/theres-a-rash-of-scam-spam-coming-from-a-real-microsoft-address/
+- https://news.ycombinator.com/item?id=46793188
+
 ## Bichon: A lightweight, high-performance Rust email archiver with WebUI 
 
 - https://github.com/rustmailer/bichon
