@@ -1,3 +1,8 @@
+## Nintendo DS code editor and scriptable game engine
+
+- https://crl.io/ds-game-engine/
+- https://news.ycombinator.com/item?id=46839215
+
 ## Show HN: Autism Simulator
 
 - https://autism-simulator.vercel.app

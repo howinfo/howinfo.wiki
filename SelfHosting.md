@@ -1,3 +1,8 @@
+## A web server on a single floppy disk
+
+- http://floppy.ddns.net
+- https://news.ycombinator.com/item?id=46804754
+
 ## How Spotify Made Me Self Host
 
 - https://layandreas.github.io/personal-blog/posts/how-spotify-made-me-self-host/

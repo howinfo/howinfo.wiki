@@ -2,6 +2,11 @@
 
 [Haskell](Haskell)
 
+## Swift is a more convenient Rust (2023)
+
+- https://nmn.sh/blog/2023-10-02-swift-is-the-more-convenient-rust
+- https://news.ycombinator.com/item?id=46841374
+
 ## Skip Is Now Free and Open Source
 
 - https://skip.dev/blog/skip-is-free/

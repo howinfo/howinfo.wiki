@@ -1,3 +1,8 @@
+## FOSDEM 2026 – Open-Source Conference in Brussels – Day#1 Recap
+
+- https://gyptazy.com/blog/fosdem-2026-opensource-conference-brussels/
+- https://news.ycombinator.com/item?id=46845103
+
 ## Fosdem 2025
 
 - https://fosdem.org/2025/schedule/streaming/

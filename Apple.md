@@ -8,6 +8,16 @@
 
 [Rust](Rust)
 
+## Reliable 25 Gigabit Ethernet via Thunderbolt
+
+- https://kohlschuetter.github.io/blog/posts/2026/01/27/tb25/
+- https://news.ycombinator.com/item?id=46786575
+
+## Apple Platform Security (Jan 2026)
+
+- https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf
+- https://news.ycombinator.com/item?id=46837814
+
 ## Apple introduces new AirTag with longer range and improved findability
 
 - https://www.apple.com/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability/

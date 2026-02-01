@@ -1,3 +1,8 @@
+## Giving up upstream-ing my patches and feel free to pick them up
+
+- https://mail.openjdk.org/pipermail/hotspot-dev/2026-January/118080.html
+- https://news.ycombinator.com/item?id=46835454
+
 ## Oracle Releases Java 25
 
 - https://www.oracle.com/news/announcement/oracle-releases-java-25-2025-09-16/

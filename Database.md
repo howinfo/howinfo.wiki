@@ -8,6 +8,11 @@
 
 [Turso](Turso)
 
+## Data Processing Benchmark Featuring Rust, Go, Swift, Zig, Julia etc.
+
+- https://github.com/zupat/related_post_gen
+- https://news.ycombinator.com/item?id=46840698
+
 ## Databases in 2025: A Year in Review
 
 - https://www.cs.cmu.edu/~pavlo/blog/2026/01/2025-databases-retrospective.html
