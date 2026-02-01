@@ -1,3 +1,8 @@
+## Why I Always End Up Going Back to C
+
+- https://deplet.ing/why-i-always-end-up-using-c/
+- https://news.ycombinator.com/item?id=46819336
+
 ## Show HN: STT –> LLM –> TTS pipeline in C
 
 - https://github.com/RhinoDevel/mt_llm/tree/main/stt_llm_tts-pipeline-example
