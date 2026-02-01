@@ -1,3 +1,8 @@
+## White House Scraps 'Burdensome' Software Security Rules
+
+- https://www.securityweek.com/white-house-scraps-burdensome-software-security-rules/
+- https://news.ycombinator.com/item?id=46827249
+
 ## The dollar is losing credibility, central banks are scrambling for gold
 
 - https://www.theguardian.com/business/2026/jan/16/the-dollar-is-losing-credibility-why-central-banks-are-scrambling-for-gold
