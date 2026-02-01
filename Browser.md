@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Show HN: I built a small browser engine from scratch in C++
+
+- https://github.com/beginner-jhj/mini_browser
+- https://news.ycombinator.com/item?id=46795540
+
 ## Kagi releases alpha version of Orion for Linux
 
 - https://help.kagi.com/orion/misc/linux-status.html
