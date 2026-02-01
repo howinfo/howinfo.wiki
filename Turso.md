@@ -1,3 +1,16 @@
+## Turso
+
+- The first alpha of Turso: The next evolution of SQLite
+  - https://turso.tech/blog/turso-the-next-evolution-of-sqlite
+  - https://news.ycombinator.com/item?id=44443342
+  - https://news.ycombinator.com/item?id=44433997
+- Turso SQLite Offline Sync Public Beta
+  - https://turso.tech/blog/turso-offline-sync-public-beta
+  - https://news.ycombinator.com/item?id=43535943
+- Turso: Do It Yourself Database CDN with Embedded Replicas
+  - https://turso.tech/blog/do-it-yourself-database-cdn-with-embedded-replicas
+  - https://news.ycombinator.com/item?id=43024866
+
 ## Turso is rewriting SQLite in Rust
 
 Turso is rewriting SQLite in Rust, and using simulator to find corruption bugs like TigerBeetle.

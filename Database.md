@@ -250,6 +250,11 @@
   - https://www.eql.sh/blog/how-is-it-different-from-dune
   - https://news.ycombinator.com/item?id=41853441
 
+## FerretDB
+
+- FerretDB
+  - https://github.com/wekan/ferretdb
+
 ## PostgreSQL
 
 - PgX – Debug Postgres performance in the context of your application code
@@ -260,8 +265,6 @@
 - Discovering and recovering from PostgreSQL corruption on Matrix.org
   - https://matrix.org/blog/2025/07/postgres-corruption-postmortem/
   - https://lwn.net/Articles/1031148/
-- FerretDB
-  - https://github.com/wekan/ferretdb
 - Postgres LISTEN/NOTIFY does not scale
   - https://www.recall.ai/blog/postgres-listen-notify-does-not-scale
   - https://news.ycombinator.com/item?id=44490510
@@ -341,6 +344,35 @@
   - https://engineering.squarespace.com/blog/2025/leveraging-change-data-capture-for-database-migrations-at-scale
   - https://news.ycombinator.com/item?id=44000604
 
+## Litestream
+
+- Litestream Writable VFS
+  - https://fly.io/blog/litestream-writable-vfs/
+  - https://news.ycombinator.com/item?id=46811812
+- Litestream v0.5.0
+  - https://fly.io/blog/litestream-v050-is-here/
+  - https://archive.is/91zlS
+  - https://news.ycombinator.com/item?id=45453936
+  - https://archive.is/vMNFT
+
+## Livestore
+
+- LiveStore: State management based on reactive SQLite and built-in sync engine
+  - https://livestore.dev
+  - https://news.ycombinator.com/item?id=44105412
+- From Prisma Founder to LiveStore: Building local-first apps with Johannes
+Schickling
+  - https://www.youtube.com/watch?v=aKTbGIrkrLE
+  - LiveStore voi synkata selaimen tabit myös offline? Broadcast channel, give name to it to post, to cross-tabs. Or localstorage. Or indexDB. Or shared worker, used at LiveStore
+  - LiveStore can sync browser tabs also offline. Ways:
+    - Use shared worker, this is what LiveStore uses. Other ways would be:
+    - Add broadcast channel, give name to it, post to cross-tabs
+    - Use localstorage from all tabs
+    - Use IndexDB
+  - Pull or push requests for events since time something, or rebase. Just persist event log to D1, turso, postgres, elsewhere.
+  - Store can be CloudFlare Workers, using web sockets get realtime feedback, receives events, lets everyone know. Replicache is similar architecture.
+  - LocalFirstFM podcast has more info
+
 ## SQLite
 
 - Many small queries are efficient in SQLite
@@ -356,11 +388,6 @@
 - Building a Durable Execution Engine with SQLite
   - https://www.morling.dev/blog/building-durable-execution-engine-with-sqlite/
   - https://news.ycombinator.com/item?id=45992316
-- Litestream v0.5.0
-  - https://fly.io/blog/litestream-v050-is-here/
-  - https://archive.is/91zlS
-  - https://news.ycombinator.com/item?id=45453936
-  - https://archive.is/vMNFT
 - SQLiteData: A fast, lightweight replacement for SwiftData using SQL and CloudKit
   - https://github.com/pointfreeco/sqlite-data
   - https://news.ycombinator.com/item?id=45275582
@@ -370,10 +397,6 @@
 - Show HN: AnuDB– Backed on RocksDB, 279x Faster Than SQLite in Parallel Workloads
   - https://github.com/hash-anu/AnuDB
   - https://news.ycombinator.com/item?id=43903414
-- The first alpha of Turso: The next evolution of SQLite
-  - https://turso.tech/blog/turso-the-next-evolution-of-sqlite
-  - https://news.ycombinator.com/item?id=44443342
-  - https://news.ycombinator.com/item?id=44433997
 - Pbf2sqlite: Reading OpenStreetMap into a SQLite Database
   - https://github.com/osmzoso/pbf2sqlite
   - https://news.ycombinator.com/item?id=44432058
@@ -389,22 +412,6 @@
 - Show HN: SQLite JavaScript - extend your database with JavaScript
   - https://github.com/sqliteai/sqlite-js
   - https://news.ycombinator.com/item?id=44061836
-- LiveStore
-  - LiveStore: State management based on reactive SQLite and built-in sync engine
-    - https://livestore.dev
-    - https://news.ycombinator.com/item?id=44105412
-  - From Prisma Founder to LiveStore: Building local-first apps with Johannes
-Schickling
-    - https://www.youtube.com/watch?v=aKTbGIrkrLE
-    - LiveStore voi synkata selaimen tabit myös offline? Broadcast channel, give name to it to post, to cross-tabs. Or localstorage. Or indexDB. Or shared worker, used at LiveStore
-    - LiveStore can sync browser tabs also offline. Ways:
-      - Use shared worker, this is what LiveStore uses. Other ways would be:
-      - Add broadcast channel, give name to it, post to cross-tabs
-      - Use localstorage from all tabs
-      - Use IndexDB
-    - Pull or push requests for events since time something, or rebase. Just persist event log to D1, turso, postgres, elsewhere.
-    - Store can be CloudFlare Workers, using web sockets get realtime feedback, receives events, lets everyone know. Replicache is similar architecture.
-    - LocalFirstFM podcast has more info
 - LumoSQL
   - https://lumosql.org/src/lumosql/doc/trunk/README.md
   - https://news.ycombinator.com/item?id=44105619
@@ -412,13 +419,6 @@ Schickling
   - https://sqlsync.dev/posts/stop-syncing-everything/
   - https://github.com/orbitinghail/graft
   - https://news.ycombinator.com/item?id=43537272
-- Turso
-  - Turso SQLite Offline Sync Public Beta
-    - https://turso.tech/blog/turso-offline-sync-public-beta
-    - https://news.ycombinator.com/item?id=43535943
-  - Turso: Do It Yourself Database CDN with Embedded Replicas
-    - https://turso.tech/blog/do-it-yourself-database-cdn-with-embedded-replicas
-    - https://news.ycombinator.com/item?id=43024866
 - SQLite-on-the-server is misunderstood: Better at hyper-scale than micro-scale
   - https://rivet.gg/blog/2025-02-16-sqlite-on-the-server-is-misunderstood
   - https://news.ycombinator.com/item?id=43244307

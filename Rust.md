@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Rust at Scale: An Added Layer of Security for WhatsApp
+
+- https://engineering.fb.com/2026/01/27/security/rust-at-scale-security-whatsapp/
+- https://news.ycombinator.com/item?id=46791742
+
 ## Show HN: Ferrite – Markdown editor in Rust with native Mermaid diagram rendering
 
 - https://github.com/OlaProeis/Ferrite
