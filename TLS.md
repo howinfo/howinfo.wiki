@@ -1,3 +1,8 @@
+## lego: Let's Encrypt/ACME client and library written in Go
+
+- https://github.com/go-acme/lego
+- https://news.ycombinator.com/item?id=46812050
+
 ## Getting ready to issue IP address certificates
 
 - https://community.letsencrypt.org/t/getting-ready-to-issue-ip-address-certificates/238777
