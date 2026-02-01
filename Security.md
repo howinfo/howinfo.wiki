@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## I still don't understand this SYN attack, but now I can block it easily
+
+- https://boston.conman.org/2026/01/28.2
+- https://news.ycombinator.com/item?id=46804520
+
 ## Fuzzing 101
 
 - https://github.com/antonio-morales/Fuzzing101
