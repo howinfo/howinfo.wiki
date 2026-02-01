@@ -1,3 +1,8 @@
+## You Should Make Web Games
+
+- https://jslegenddev.substack.com/p/you-should-make-web-games
+- https://news.ycombinator.com/item?id=46830445
+
 ## Nintendo DS code editor and scriptable game engine
 
 - https://crl.io/ds-game-engine/
