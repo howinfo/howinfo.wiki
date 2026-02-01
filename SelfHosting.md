@@ -1,3 +1,8 @@
+## htmx: Server Sent Event (SSE) Extension
+
+- https://htmx.org/extensions/sse/
+- https://news.ycombinator.com/item?id=46835318
+
 ## Moltworker: a self-hosted personal AI agent, minus the minis
 
 - https://blog.cloudflare.com/moltworker-self-hosted-ai-agent/

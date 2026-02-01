@@ -1,3 +1,8 @@
+## Show HN: Mystral Native – Run JavaScript games natively with WebGPU (no browser)
+
+- https://github.com/mystralengine/mystralnative
+- https://news.ycombinator.com/item?id=46784221
+
 ## Show HN: ChartGPU – WebGPU-powered charting library (1M points at 60fps)
 
 - https://github.com/ChartGPU/ChartGPU
