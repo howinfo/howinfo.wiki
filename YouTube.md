@@ -1,3 +1,8 @@
+## YouTube blocks background video playback on Brave and other browsers
+
+- https://piunikaweb.com/2026/01/28/youtube-background-play-samsung-internet-brave/
+- https://news.ycombinator.com/item?id=46834441
+
 ## 2025-12-06 YouTube caught making AI-edits to videos and adding misleading AI summaries
 
 - https://www.ynetnews.com/tech-and-digital/article/bj1qbwcklg
