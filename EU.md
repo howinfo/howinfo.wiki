@@ -4,6 +4,11 @@
 
 [ChatControl](ChatControl)
 
+## Euro firms must ditch Uncle Sam's clouds and go EU-native
+
+- https://www.theregister.com/2026/01/30/euro_firms_must_ditch_us/
+- https://news.ycombinator.com/item?id=46835336
+
 ## EuroStack
 
 - https://eurostack.eu
