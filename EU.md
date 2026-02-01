@@ -4,6 +4,10 @@
 
 [ChatControl](ChatControl)
 
+## EuroStack
+
+- https://eurostack.eu
+
 ## European Commission issues call for evidence on open source
 
 - https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16213-European-Open-Digital-Ecosystems_en
