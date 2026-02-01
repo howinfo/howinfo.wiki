@@ -4,6 +4,10 @@
 
 [Sandbox](Sandbox)
 
+## Autonomous cars, drones cheerfully obey prompt injection by road sign
+
+- https://www.theregister.com/2026/01/30/road_sign_hijack_ai/
+
 ## Netbird – Open Source Zero Trust Networking
 
 - https://netbird.io
