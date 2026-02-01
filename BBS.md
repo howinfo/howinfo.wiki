@@ -8,3 +8,13 @@
 
 - https://www.simplenet.directory
 - https://news.ycombinator.com/item?id=46794811
+
+## How to Emulate a C64 Modem and Dial a BBS Using Vice
+
+- https://retrogamecoders.com/vice-c64-modem-emulation/
+- https://news.ycombinator.com/item?id=46704925
+
+## Show HN: Prism.Tools – Free and privacy-focused developer utilities
+
+- https://blgardner.github.io/prism.tools/
+- https://news.ycombinator.com/item?id=46511469
