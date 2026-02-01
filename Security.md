@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Netbird – Open Source Zero Trust Networking
+
+- https://netbird.io
+- https://news.ycombinator.com/item?id=46844870
+
 ## I still don't understand this SYN attack, but now I can block it easily
 
 - https://boston.conman.org/2026/01/28.2
