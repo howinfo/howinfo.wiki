@@ -1,3 +1,8 @@
+## Moltworker: a self-hosted personal AI agent, minus the minis
+
+- https://blog.cloudflare.com/moltworker-self-hosted-ai-agent/
+- https://news.ycombinator.com/item?id=46810828
+
 ## A web server on a single floppy disk
 
 - http://floppy.ddns.net
