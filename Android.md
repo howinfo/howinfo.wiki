@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Nvidia's 10-year effort to make the Shield TV the most updated Android device
+
+- https://arstechnica.com/gadgets/2026/01/inside-nvidias-10-year-effort-to-make-the-shield-tv-the-most-updated-android-device-ever/
+- https://news.ycombinator.com/item?id=46837346
+
 ## Google will now only release Android source code twice a year
 
 - https://www.androidauthority.com/aosp-source-code-schedule-3630018/
