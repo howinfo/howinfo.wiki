@@ -1,3 +1,8 @@
+## Solar panels on land used for biofuels could power all cars and trucks electric
+
+- https://ourworldindata.org/biofuel-land-solar-electric-vehicles
+- https://news.ycombinator.com/item?id=46823464
+
 ## How big a solar battery do I need to store all my home's electricity?
 
 - https://shkspr.mobi/blog/2025/09/how-big-a-solar-battery-do-i-need-to-store-all-my-homes-electricity/
