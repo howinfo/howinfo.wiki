@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## What I learned building an opinionated and minimal coding agent
+
+- https://mariozechner.at/posts/2025-11-30-pi-coding-agent/
+- https://news.ycombinator.com/item?id=46844822
+
 ## Show HN: Sandbox Agent SDK – unified API for automating coding agents
 
 - https://github.com/rivet-dev/sandbox-agent
