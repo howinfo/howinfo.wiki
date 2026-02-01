@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## Exposed Moltbook Database Let Anyone Take Control of Any AI Agent on the Site
+
+- https://www.404media.co/exposed-moltbook-database-let-anyone-take-control-of-any-ai-agent-on-the-site/
+- https://news.ycombinator.com/item?id=46842229
+
 ## Show HN: Frame – Managing projects, tasks, and context for Claude Code
 
 - https://news.ycombinator.com/item?id=46802977
