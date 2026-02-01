@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Show HN: A MitM proxy to see what your LLM tools are sending
+
+- https://github.com/jmuncor/sherlock
+- https://news.ycombinator.com/item?id=46799898
+
 ## We found cryptography bugs in the elliptic library using Wycheproof
 
 - https://blog.trailofbits.com/2025/11/18/we-found-cryptography-bugs-in-the-elliptic-library-using-wycheproof/
