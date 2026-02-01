@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Apple to soon take up to 30% cut from all Patreon creators in iOS app
+
+- https://www.macrumors.com/2026/01/28/patreon-apple-tax/
+- https://news.ycombinator.com/item?id=46801419
+
 ## Reliable 25 Gigabit Ethernet via Thunderbolt
 
 - https://kohlschuetter.github.io/blog/posts/2026/01/27/tb25/
