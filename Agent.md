@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## AGENTS.md outperforms skills in our agent evals
+
+- https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals
+- https://news.ycombinator.com/item?id=46809708
+
 ## Agent Psychosis: Are We Going Insane?
 
 - https://lucumr.pocoo.org/2026/1/18/agent-psychosis/
