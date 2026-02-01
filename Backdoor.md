@@ -8,6 +8,11 @@
 
 ## Backdoor wars
 
+### The companies helping governments hack citizens' phones (2024)
+
+- https://www.fastcompany.com/91024985/spyware-companies-helping-governments-hack-their-citizens
+- https://news.ycombinator.com/item?id=46829340
+
 ### Almost 1B Salesforce records stolen, hacker group claims
 
 - https://www.reuters.com/sustainability/boards-policy-regulation/almost-1-billion-salesforce-records-stolen-hacker-group-claims-2025-10-03/
