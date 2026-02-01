@@ -4,6 +4,11 @@
 
 [Phone](Phone)
 
+## Changes in htmx 4.0
+
+- https://four.htmx.org/htmx-4/
+- https://news.ycombinator.com/item?id=46836060
+
 ## Mitosis: Write Components Once, Run in React, Vue, Qwik, Solid, Angular, Svelte
 
 - https://github.com/BuilderIO/mitosis
