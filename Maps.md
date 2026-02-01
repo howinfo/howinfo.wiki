@@ -1,5 +1,10 @@
 [Space](Space)
 
+## OpenStreetMap: Everything Everywhere All at Once
+
+- https://www.youtube.com/watch?v=U_GxGnAdWZI
+- https://news.ycombinator.com/item?id=46815068
+
 ## Simulate Sun Shadows
 
 - https://shademap.app
