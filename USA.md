@@ -1,3 +1,8 @@
+## Slopaganda: AI images posted by the White House and what they teach us
+
+- https://www.theguardian.com/us-news/2026/jan/29/the-slopaganda-era-10-ai-images-posted-by-the-white-house-and-what-they-teach-us
+- https://news.ycombinator.com/item?id=46816212
+
 ## The No Fakes Act has a “fingerprinting” trap that kills open source?
 
 - https://old.reddit.com/r/LocalLLaMA/comments/1q7qcux/the_no_fakes_act_has_a_fingerprinting_trap_that/
