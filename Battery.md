@@ -1,3 +1,8 @@
+## You are being misled about renewable energy technology
+
+- https://www.youtube.com/watch?v=KtQ9nt2ZeGM
+- https://news.ycombinator.com/item?id=46832811
+
 ## Flint Confirms Biodegradable Paper Batteries Are Now in Production
 
 - https://audioxpress.com/news/flint-confirms-biodegradable-paper-batteries-are-now-in-production
