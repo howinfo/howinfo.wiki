@@ -517,6 +517,9 @@
 
 ## School
 
+- Students using “humanizer” programs to beat accusations of cheating with AI
+  - https://www.nbcnews.com/tech/internet/college-students-ai-cheating-detectors-humanizers-rcna253878
+  - https://news.ycombinator.com/item?id=46799244
 - Why we still can't stop plagiarism in undergraduate computer science (2018)
   - https://kevinchen.co/blog/cant-stop-plagiarism-in-computer-science/
   - https://news.ycombinator.com/item?id=44146599
