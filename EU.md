@@ -4,6 +4,10 @@
 
 [ChatControl](ChatControl)
 
+## Ask HN: European alternative to Vercel/Cloudflare for hosting
+
+- https://news.ycombinator.com/item?id=46781700
+
 ## Euro firms must ditch Uncle Sam's clouds and go EU-native
 
 - https://www.theregister.com/2026/01/30/euro_firms_must_ditch_us/
