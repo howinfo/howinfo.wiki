@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Apple Changes How You Order a Mac
+
+- https://www.macrumors.com/2026/01/31/apple-changes-how-you-order-a-mac/
+- https://news.ycombinator.com/item?id=46840117
+
 ## Apple to soon take up to 30% cut from all Patreon creators in iOS app
 
 - https://www.macrumors.com/2026/01/28/patreon-apple-tax/
