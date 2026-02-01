@@ -4,6 +4,11 @@
 
 [Elixir](Elixir)
 
+## Wasmer 7.0
+
+- https://wasmer.io/posts/wasmer-7
+- https://news.ycombinator.com/item?id=46823832
+
 ## 2025-09-17 WASM 3.0 Completed
 
 - https://webassembly.org/news/2025-09-17-wasm-3.0/
