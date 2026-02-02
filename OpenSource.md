@@ -1,3 +1,8 @@
+## FOSDEM: Open-Source Is Political – Resist Organize Protect
+
+- https://ftp.belnet.be/mirror/FOSDEM/video/2026/janson/SFKNTZ-welcome_to_fosdem_2026.mp4
+- https://news.ycombinator.com/item?id=46848324
+
 ## Open Source is one person
 
 - https://opensourcesecurity.io/2025/08-oss-one-person/
