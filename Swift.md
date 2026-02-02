@@ -2,6 +2,11 @@
 
 [Haskell](Haskell)
 
+## Swift in the Browser with ElementaryUI (Swift FOSDEM 2026 Talk)
+
+- https://www.youtube.com/watch?v=OmQ881sOTIc
+- https://news.ycombinator.com/item?id=46857290
+
 ## Swift is a more convenient Rust (2023)
 
 - https://nmn.sh/blog/2023-10-02-swift-is-the-more-convenient-rust
