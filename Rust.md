@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Show HN: Sklad – Secure, offline-first snippet manager (Rust, Tauri v2)
+
+- https://github.com/Rench321/sklad
+- https://news.ycombinator.com/item?id=46854028
+
 ## Ariel OS – a Rust RTOS for IoT Microcontrollers
 
 - https://www.cnx-software.com/2026/01/28/ariel-os-a-rust-rtos-for-iot-microcontrollers/
