@@ -28,6 +28,11 @@
 - https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf
 - https://news.ycombinator.com/item?id=46837814
 
+## Apple's MacBook Pro DFU port documentation is wrong
+
+- https://lapcatsoftware.com/articles/2026/2/1.html
+- https://news.ycombinator.com/item?id=46852096
+
 ## Apple introduces new AirTag with longer range and improved findability
 
 - https://www.apple.com/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability/

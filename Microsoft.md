@@ -12,6 +12,11 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 - https://ztechtalk.com/microsoft-teams
 - https://news.ycombinator.com/item?id=46827003
 
+## Claude Code is suddenly everywhere inside Microsoft
+
+- https://www.theverge.com/tech/865689/microsoft-claude-code-anthropic-partnership-notepad
+- https://news.ycombinator.com/item?id=46854999
+
 ## Microsoft Office renamed to "Microsoft 365 Copilot app"
 
 - https://www.office.com
