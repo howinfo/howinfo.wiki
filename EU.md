@@ -4,6 +4,11 @@
 
 [ChatControl](ChatControl)
 
+## EU plan to share data with US border force sparks surveillance fears
+
+- https://www.politico.eu/article/eu-moves-open-up-data-for-us-border-checks-sparking-surveillance-chills/
+- https://news.ycombinator.com/item?id=46889249
+
 ## Ask HN: European alternative to Vercel/Cloudflare for hosting
 
 - https://news.ycombinator.com/item?id=46781700
