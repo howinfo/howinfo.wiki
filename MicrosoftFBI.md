@@ -1,3 +1,8 @@
+## FBI couldn't get into WaPo reporter's iPhone because Lockdown Mode enabled
+
+- https://www.404media.co/fbi-couldnt-get-into-wapo-reporters-iphone-because-it-had-lockdown-mode-enabled/
+- https://news.ycombinator.com/item?id=46886237
+
 ## A judge gave the FBI permission to attempt to bypass biometrics
 
 - https://theintercept.com/2026/01/30/washington-post-hannah-natanson-fbi-biometrics-unlock-phone/
