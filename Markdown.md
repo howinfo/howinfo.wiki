@@ -1,3 +1,8 @@
+## Show HN: Mmdr – 1000x faster Mermaid rendering in pure Rust (no browser)
+
+- https://github.com/1jehuang/mermaid-rs-renderer/blob/master/README.md
+- https://news.ycombinator.com/item?id=46885868
+
 ## Show HN: Ferrite – Markdown editor in Rust with native Mermaid diagram rendering
 
 - https://github.com/OlaProeis/Ferrite
