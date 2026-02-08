@@ -1,3 +1,8 @@
+## I write games in C (yes, C) (2016)
+
+- https://jonathanwhiting.com/writing/blog/games_in_c/
+- https://news.ycombinator.com/item?id=46925808
+
 ## SectorC: A C Compiler in 512 bytes (2023)
 
 - https://xorvoid.com/sectorc.html
