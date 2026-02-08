@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## Show HN: Craftplan – Elixir-based micro-ERP for small-scale manufacturers
+
+- https://puemos.github.io/craftplan/
+- https://news.ycombinator.com/item?id=46869383
+
 ## First release: Popcorn – Bring Elixir to the browser
 
 - https://blog.swmansion.com/popcorn-bringing-elixir-to-the-browser-8993a58a00be
