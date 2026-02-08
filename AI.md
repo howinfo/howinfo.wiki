@@ -149,6 +149,9 @@
 
 ## Pros
 
+- How to effectively write quality code with AI
+  - https://heidenstedt.org/posts/2026/how-to-effectively-write-quality-code-with-ai/
+  - https://news.ycombinator.com/item?id=46916586
 - 2026-01-04 Show HN: I used AI to recreate a $4000 piece of audio hardware as a plugin
   - https://news.ycombinator.com/item?id=46471648
   - https://archive.is/6c6cS
