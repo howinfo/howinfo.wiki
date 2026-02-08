@@ -1,3 +1,10 @@
+[Security](Security)
+
+## Credentials for Linux: Bringing Passkeys to the Linux Desktop
+
+- https://alfioemanuele.io/talks/2026/02/01/fosdem-2026-credentials-for-linux.html
+- https://news.ycombinator.com/item?id=46935931
+
 ## GeForce Now Brings GeForce RTX Gaming to Linux PCs
 
 - https://blogs.nvidia.com/blog/geforce-now-thursday-linux/

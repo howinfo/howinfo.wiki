@@ -2,7 +2,14 @@
 
 [Backdoor](Backdoor)
 
+[Linux](Linux)
+
 [Sandbox](Sandbox)
+
+## Credentials for Linux: Bringing Passkeys to the Linux Desktop
+
+- https://alfioemanuele.io/talks/2026/02/01/fosdem-2026-credentials-for-linux.html
+- https://news.ycombinator.com/item?id=46935931
 
 ## Autonomous cars, drones cheerfully obey prompt injection by road sign
 
