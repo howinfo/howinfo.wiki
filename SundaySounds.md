@@ -6,6 +6,8 @@
 - [FOSS Songs](FOSS-Songs)
 - [Anastacia](Anastacia)
 - [Paige Siegwardt](Paige-Siegwardt)
+- Down with the Nerd Herd by leebase | Suno
+  - https://suno.com/song/2f657c5a-7b2a-4bca-b6e7-e816490cd23b?sh=fgoFEDg5vxUf0Kj2
 - Daughtry
   - Separate Ways: https://www.youtube.com/watch?v=I9iXHAgjXhA
 - Within Temptation
