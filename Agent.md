@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Coding agents have replaced every framework I used
+
+- https://blog.alaindichiappari.dev/p/software-engineering-is-back
+- https://news.ycombinator.com/item?id=46923543
+
 ## What I learned building an opinionated and minimal coding agent
 
 - https://mariozechner.at/posts/2025-11-30-pi-coding-agent/
