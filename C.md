@@ -1,3 +1,8 @@
+## Tiny C Compiler
+
+- https://bellard.org/tcc/
+- https://news.ycombinator.com/item?id=46928435
+
 ## I write games in C (yes, C) (2016)
 
 - https://jonathanwhiting.com/writing/blog/games_in_c/
