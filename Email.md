@@ -1,3 +1,8 @@
+## Eigen: Building a Workspace
+
+- https://reindernijhoff.net/2025/10/eigen-building-a-workspace/
+- https://news.ycombinator.com/item?id=46869353
+
 ## There's a rash of scam spam coming from a real Microsoft address
 
 - https://arstechnica.com/information-technology/2026/01/theres-a-rash-of-scam-spam-coming-from-a-real-microsoft-address/
