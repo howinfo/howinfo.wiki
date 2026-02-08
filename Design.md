@@ -8,6 +8,11 @@
 
 [StyleGuide](StyleGuide)
 
+## Show HN: I spent 4 years building a UI design tool with only the features I use
+
+- https://vecti.com
+- https://news.ycombinator.com/item?id=46917033
+
 ## Color is back, and bold.
 
 - https://www.jasonwillems.com/technology/2025/12/17/Tech-Is-Fun-Again/
