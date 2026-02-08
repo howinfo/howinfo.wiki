@@ -7,6 +7,11 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
     Minimal questions. No irrelevant multistep questions.
 ```
 
+## Microsoft account bugs locked me out of Notepad – Are thin clients ruining PCs?
+
+- https://www.windowscentral.com/microsoft/windows-11/windows-locked-me-out-of-notepad-is-the-thin-client-era-ruining-pcs
+- https://news.ycombinator.com/item?id=46927098
+
 ## Microsoft 365 now tracks you in real time?
 
 - https://ztechtalk.com/microsoft-teams
