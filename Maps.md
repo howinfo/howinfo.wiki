@@ -1,5 +1,10 @@
 [Space](Space)
 
+## 72M Points of Interest
+
+- https://tech.marksblogg.com/overture-places-pois.html
+- https://news.ycombinator.com/item?id=46858042
+
 ## Making geo joins faster with H3 indexes
 
 - https://floedb.ai/blog/how-we-made-geo-joins-400-faster-with-h3-indexes
