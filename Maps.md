@@ -1,5 +1,10 @@
 [Space](Space)
 
+## Making geo joins faster with H3 indexes
+
+- https://floedb.ai/blog/how-we-made-geo-joins-400-faster-with-h3-indexes
+- https://news.ycombinator.com/item?id=46898473
+
 ## Anciente map of Fairyland. Places from nursery rhymes, fairy tales etc.
 
 - https://collections.leventhalmap.org/search/commonwealth:3f463773q
