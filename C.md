@@ -1,3 +1,8 @@
+## SectorC: A C Compiler in 512 bytes (2023)
+
+- https://xorvoid.com/sectorc.html
+- https://news.ycombinator.com/item?id=46925741
+
 ## Why I Always End Up Going Back to C
 
 - https://deplet.ing/why-i-always-end-up-using-c/
