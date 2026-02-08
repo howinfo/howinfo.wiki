@@ -19,6 +19,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## YouTube at Amiga
+
+- https://amigabench.itch.io/boingtube
+- https://www.youtube.com/watch?v=AJ0dgvczZ7w
+
 ## Amiga Desktops Worth Seeing
 
 - https://datagubbe.se/wbshots/
