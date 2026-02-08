@@ -1,5 +1,10 @@
 [X11](X11)
 
+## A11yJSON: A standard to describe the accessibility of the physical world
+
+- https://sozialhelden.github.io/a11yjson/
+- https://news.ycombinator.com/item?id=46869113
+
 ## Bindless Oriented Graphics Programming
 
 - https://alextardif.com/BindlessProgramming.html
