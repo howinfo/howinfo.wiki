@@ -1,3 +1,8 @@
+## Show HN: Look Ma, No Linux: Shell, App Installer, Vi, Cc on ESP32-S3 / BreezyBox
+
+- https://github.com/valdanylchuk/breezydemo
+- https://news.ycombinator.com/item?id=46918429
+
 ## BasiliskII Macintosh 68k Emulator Ported to ESP32-P4 / M5Stack Tab5
 
 - https://github.com/amcchord/M5Tab-Macintosh
