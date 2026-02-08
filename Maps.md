@@ -1,4 +1,11 @@
+[Auto](Auto)
+
 [Space](Space)
+
+## The Waymo World Model
+
+- https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation
+- https://news.ycombinator.com/item?id=46914785
 
 ## 72M Points of Interest
 

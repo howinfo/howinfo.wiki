@@ -1,3 +1,10 @@
+[Maps](Maps)
+
+## The Waymo World Model
+
+- https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation
+- https://news.ycombinator.com/item?id=46914785
+
 ## I Test Drove a Chinese EV. Now I Don't Want to Buy American Cars Anymore
 
 - https://www.wsj.com/tech/personal-tech/chinese-ev-test-drive-xiaomi-su7-c3e59282
