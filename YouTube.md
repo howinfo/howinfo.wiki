@@ -1,3 +1,8 @@
+## YouTube dubbing
+
+- https://www.youtube.com/watch?v=wi8KLx3irxM
+- https://github.com/liuzhao1225/YouDub-webui
+
 ## YouTube blocks background video playback on Brave and other browsers
 
 - https://piunikaweb.com/2026/01/28/youtube-background-play-samsung-internet-brave/
