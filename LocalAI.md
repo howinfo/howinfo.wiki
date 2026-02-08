@@ -1,24 +1,49 @@
-- Waypoint 1.1, a local-first world model for interactive simulation
-  - https://news.ycombinator.com/item?id=46827710
-- I want everything local – Building my offline AI workspace
-  - https://instavm.io/blog/building-my-offline-ai-workspace
-  - https://news.ycombinator.com/item?id=44840013
-- Sourcebot is a self-hosted tool that helps you understand your codebase
-  - https://github.com/sourcebot-dev/sourcebot
-  - https://news.ycombinator.com/item?id=44734891
-- Local AI FOSS web interface
-  - OpenWebUI
-    - https://docs.openwebui.com
-    - Mentioned at https://news.ycombinator.com/item?id=44106059
-- Ask HN: What's Your Useful Local LLM Stack?
-  - https://news.ycombinator.com/item?id=44572043
-- Show HN: Onit – Source-available ChatGPT Desktop with local mode, Claude, Gemini
-  - https://github.com/synth-inc/onit
-  - https://news.ycombinator.com/item?id=42817438
-- SupGen
-  - SupGen is a generative coding AI... except it isn't an AI.
-  - There is no model, there is no pre-training. You just give it some examples, and it gives you a program. It runs locally, in a single-core CPU. Oh, and it can also prove theorems.
-  - Here's a demo, including a brief TT intro. (The synth examples start at the 6 min mark.) https://x.com/VictorTaelin/status/1881392823246729640
-- Run Llama locally with only PyTorch on CPU
-  - https://github.com/anordin95/run-llama-locally
-  - https://news.ycombinator.com/item?id=41773020
+## LM Studio - Local AI on your computer
+
+- https://lmstudio.ai
+- https://www.youtube.com/watch?v=R4E_iibDsE4
+
+## Show HN: LocalGPT – A local-first AI assistant in Rust with persistent memory
+
+- https://github.com/localgpt-app/localgpt
+- https://news.ycombinator.com/item?id=46930391
+
+## Waypoint 1.1, a local-first world model for interactive simulation
+
+- https://news.ycombinator.com/item?id=46827710
+
+## I want everything local – Building my offline AI workspace
+
+- https://instavm.io/blog/building-my-offline-ai-workspace
+- https://news.ycombinator.com/item?id=44840013
+
+## Sourcebot is a self-hosted tool that helps you understand your codebase
+
+- https://github.com/sourcebot-dev/sourcebot
+- https://news.ycombinator.com/item?id=44734891
+
+## OpenWebUI: Local AI FOSS web interface
+
+- https://openwebui.com
+- https://docs.openwebui.com
+- Mentioned at https://news.ycombinator.com/item?id=44106059
+
+## Ask HN: What's Your Useful Local LLM Stack?
+
+- https://news.ycombinator.com/item?id=44572043
+
+## Show HN: Onit – Source-available ChatGPT Desktop with local mode, Claude, Gemini
+
+- https://github.com/synth-inc/onit
+- https://news.ycombinator.com/item?id=42817438
+
+## SupGen
+
+- SupGen is a generative coding AI... except it isn't an AI.
+- There is no model, there is no pre-training. You just give it some examples, and it gives you a program. It runs locally, in a single-core CPU. Oh, and it can also prove theorems.
+- Here's a demo, including a brief TT intro. (The synth examples start at the 6 min mark.) https://x.com/VictorTaelin/status/1881392823246729640
+
+## Run Llama locally with only PyTorch on CPU
+
+- https://github.com/anordin95/run-llama-locally
+- https://news.ycombinator.com/item?id=41773020
