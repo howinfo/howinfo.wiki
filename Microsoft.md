@@ -1,3 +1,36 @@
+## Microsoft Open Source
+
+- Microsoft open-sources LiteBox, a security-focused library OS
+  - https://github.com/microsoft/litebox
+  - https://news.ycombinator.com/item?id=46913793
+- Win11 UI
+  - Microsoft is open sourcing Windows 11's UI framework
+    - https://www.neowin.net/news/microsoft-is-taking-steps-to-open-sourcing-windows-11-user-interface-framework/
+    - https://news.ycombinator.com/item?id=44765600
+- Bringing BASIC back: Microsoft's 6502 BASIC is now Open Source
+  - https://opensource.microsoft.com/blog/2025/09/03/microsoft-open-source-historic-6502-basic/
+  - https://archive.is/ptTdI
+  - https://news.ycombinator.com/item?id=45117406
+- Copilot
+  - https://code.visualstudio.com/blogs/2025/05/19/openSourceAIEditor
+  - https://news.ycombinator.com/item?id=44031344
+- Edit
+  - https://devblogs.microsoft.com/commandline/edit-is-now-open-source/
+  - https://news.ycombinator.com/item?id=44031529
+- Windows Subsystem for Linux
+  - https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/
+  - https://news.ycombinator.com/item?id=44031385
+- 3D Movie Maker
+  - https://github.com/microsoft/Microsoft-3D-Movie-Maker
+  - https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie
+  - https://web.archive.org/web/20220504043113/https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie?s=r
+- MS-DOS
+  - https://github.com/Microsoft/MS-DOS
+- WinFile
+  - https://github.com/Microsoft/winfile
+- GW-Basic
+  -  https://github.com/microsoft/GW-BASIC
+
 ## Dear Microsoft
 
 Please add this option to the beginning of your Win11 iso images for amd64 and arm64:
@@ -70,36 +103,6 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 - https://archive.is/a8RJ1
 - https://news.ycombinator.com/item?id=46192186
 - https://archive.is/8PgAL
-
-## Microsoft Open Source
-
-- Win11 UI
-  - Microsoft is open sourcing Windows 11's UI framework
-    - https://www.neowin.net/news/microsoft-is-taking-steps-to-open-sourcing-windows-11-user-interface-framework/
-    - https://news.ycombinator.com/item?id=44765600
-- Bringing BASIC back: Microsoft's 6502 BASIC is now Open Source
-  - https://opensource.microsoft.com/blog/2025/09/03/microsoft-open-source-historic-6502-basic/
-  - https://archive.is/ptTdI
-  - https://news.ycombinator.com/item?id=45117406
-- Copilot
-  - https://code.visualstudio.com/blogs/2025/05/19/openSourceAIEditor
-  - https://news.ycombinator.com/item?id=44031344
-- Edit
-  - https://devblogs.microsoft.com/commandline/edit-is-now-open-source/
-  - https://news.ycombinator.com/item?id=44031529
-- Windows Subsystem for Linux
-  - https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/
-  - https://news.ycombinator.com/item?id=44031385
-- 3D Movie Maker
-  - https://github.com/microsoft/Microsoft-3D-Movie-Maker
-  - https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie
-  - https://web.archive.org/web/20220504043113/https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie?s=r
-- MS-DOS
-  - https://github.com/Microsoft/MS-DOS
-- WinFile
-  - https://github.com/Microsoft/winfile
-- GW-Basic
-  -  https://github.com/microsoft/GW-BASIC
 
 ## Microsoft can't guarantee data sovereignty – OVHcloud says 'We told you so'
 
