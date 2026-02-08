@@ -1,3 +1,8 @@
+## I spent 5 years in DevOps – Solutions engineering gave me what I was missing
+
+- https://infisical.com/blog/devops-to-solutions-engineering
+- https://news.ycombinator.com/item?id=46915102
+
 ## My homelab without public internet exposure
 
 - https://giuliomagnifico.blog/post/2026-01-02-homelab-stack-lan/
