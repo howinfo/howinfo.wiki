@@ -1,3 +1,5 @@
+[Keyboard](Keyboard)
+
 ## Using the Apple ][+ with the RetroTink-5X
 
 - https://nicole.express/2025/apple-ii-more-like-apple-5x.html
