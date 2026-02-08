@@ -48,3 +48,8 @@
 
 - https://nemanjatrifunovic.substack.com/p/how-much-of-cpms-design-ended-up
 - https://news.ycombinator.com/item?id=46837799
+
+## MS-DOS game copy protection and cracks
+
+- https://www.dosdays.co.uk/topics/game_cracks.php
+- https://news.ycombinator.com/item?id=46926030
