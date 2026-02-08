@@ -1,3 +1,8 @@
+## France's homegrown open source online office suite
+
+- https://github.com/suitenumerique
+- https://news.ycombinator.com/item?id=46923736
+
 ## Microsoft bans LibreOffice developer's account without warning, rejects appeal
 
 - https://www.neowin.net/news/microsoft-bans-libreoffice-developers-account-without-warning-rejects-appeal/
