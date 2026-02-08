@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Monty: A minimal, secure Python interpreter written in Rust for use by AI
+
+- https://github.com/pydantic/monty
+- https://news.ycombinator.com/item?id=46918254
+
 ## Show HN: Sklad – Secure, offline-first snippet manager (Rust, Tauri v2)
 
 - https://github.com/Rench321/sklad

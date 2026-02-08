@@ -1,5 +1,10 @@
 [Rust](Rust)
 
+## Monty: A minimal, secure Python interpreter written in Rust for use by AI
+
+- https://github.com/pydantic/monty
+- https://news.ycombinator.com/item?id=46918254
+
 ## Sandboxing Untrusted Python
 
 - https://gist.github.com/mavdol/2c68acb408686f1e038bf89e5705b28c
