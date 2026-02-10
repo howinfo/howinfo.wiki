@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Show HN: Kanban-md – File-based CLI Kanban built for local agents collaboration
+
+- https://github.com/antopolskiy/kanban-md
+- https://news.ycombinator.com/item?id=46957653
+
 ## Why HTML is better than you think it is
 
 - https://www.youtube.com/watch?v=8YBBfNJacDk

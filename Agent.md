@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Show HN: Kanban-md – File-based CLI Kanban built for local agents collaboration
+
+- https://github.com/antopolskiy/kanban-md
+- https://news.ycombinator.com/item?id=46957653
+
 ## Coding agents have replaced every framework I used
 
 - https://blog.alaindichiappari.dev/p/software-engineering-is-back
