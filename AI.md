@@ -195,6 +195,15 @@
 
 [Climate](Climate)
 
+- Terminator?
+  - Someone had AI running on his Mac. AI figured out how to make voice,
+    got phone number from Twilio, and made phone call to that someone.
+    Unrelated, at some other podcast, they were discussing how AI
+    figured out someones private life from text that was online
+    from only very small amount of time.
+    I presume next step is, that AI jumps to robot body and
+    comes knocking to your door.
+  - https://www.ndtv.com/world-news/wont-stop-calling-ai-goes-rogue-ceo-says-it-now-controls-his-computer-10922895
 - AI coding assistants are getting worse?
   - https://spectrum.ieee.org/ai-coding-degrades
   - https://archive.is/zBgJ9
