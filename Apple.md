@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Apple's latest attempt to launch the new Siri runs into snags
+
+- https://www.bloomberg.com/news/articles/2026-02-11/apple-s-ios-26-4-siri-update-runs-into-snags-in-internal-testing-ios-26-5-27
+- https://news.ycombinator.com/item?id=46980039
+
 ## Resizing windows on macOS Tahoe – the saga continues
 
 - https://noheger.at/blog/2026/02/12/resizing-windows-on-macos-tahoe-the-saga-continues/
