@@ -2,6 +2,11 @@
 
 - [Forever](Forever)
 
+## Synthesizer Cartridge for the Atari 2600
+
+- https://www.qotile.net/synth.html
+- https://news.ycombinator.com/item?id=46935030
+
 ## Atari Means Business with the Mega ST
 
 - https://www.goto10retro.com/p/atari-means-business-with-the-mega
