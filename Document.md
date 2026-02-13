@@ -1,8 +1,15 @@
-Also see: [PDF](PDF)
+[PDF](PDF)
 
-Also see: [Doom](Doom)
+[Doom](Doom)
 
-Also see: [Quake](Quake)
+[Quake](Quake)
+
+[Wasm](Wasm)
+
+## Pandoc in the Browser with WASM
+
+- https://discourse.haskell.org/t/ann-pandoc-3-9-wasm/13659
+- https://news.ycombinator.com/item?id=46987785
 
 ## Launch HN: Reducto Studio (YC W24) – Build accurate document pipelines, fast
 

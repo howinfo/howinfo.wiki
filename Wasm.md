@@ -1,8 +1,15 @@
 [Android](Android)
 
+[Document](Document)
+
 [Erlang](Erlang)
 
 [Elixir](Elixir)
+
+## Pandoc in the Browser with WASM
+
+- https://discourse.haskell.org/t/ann-pandoc-3-9-wasm/13659
+- https://news.ycombinator.com/item?id=46987785
 
 ## Wasmer 7.0
 

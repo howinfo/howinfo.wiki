@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Show HN: AI agents play SimCity through a REST API
+
+- https://hallucinatingsplines.com
+- https://news.ycombinator.com/item?id=46946593
+
 ## Show HN: Kanban-md – File-based CLI Kanban built for local agents collaboration
 
 - https://github.com/antopolskiy/kanban-md

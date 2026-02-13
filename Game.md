@@ -1,3 +1,10 @@
+[Flutter](Flutter)
+
+## Fluorite – A console-grade game engine fully integrated with Flutter
+
+- https://fluorite.game 
+- https://news.ycombinator.com/item?id=46976911
+
 ## Adventure Game Studio: OSS software for creating adventure games
 
 - https://www.adventuregamestudio.co.uk

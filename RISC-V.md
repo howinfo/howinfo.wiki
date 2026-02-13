@@ -4,6 +4,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## RISC-V Vector Primer
+
+- https://github.com/simplex-micro/riscv-vector-primer/blob/main/index.md
+- https://news.ycombinator.com/item?id=46923051
+
 ## RISC-V is coming along quite speedily: Milk-V Titan Mini-ITX 8-core board
 
 - https://www.tomshardware.com/pc-components/cpus/milk-v-titan-mini-ix-board-with-ur-dp1000-processor-shows-risc-v-ecosystem-taking-shape-m-2-ddr4-and-pcie-card-support-form-a-kit-that-you-can-use-out-of-the-box
