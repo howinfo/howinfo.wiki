@@ -1,5 +1,10 @@
 [OneDrive](OneDrive)
 
+## Windows Notepad App Remote Code Execution Vulnerability
+
+- https://www.cve.org/CVERecord?id=CVE-2026-20841
+- https://news.ycombinator.com/item?id=46971516
+
 ## Microsoft forced me to switch to Linux
 
 - https://www.himthe.dev/blog/microsoft-to-linux
