@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## Hologram v0.7.0: Milestone release for Elixir-to-JavaScript porting initiative
+
+- https://hologram.page/blog/porting-initiative-delivers-hologram-v0-7-0
+- https://news.ycombinator.com/item?id=46982943
+
 ## Show HN: Craftplan – Elixir-based micro-ERP for small-scale manufacturers
 
 - https://puemos.github.io/craftplan/
