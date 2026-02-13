@@ -8,6 +8,11 @@
 
 ## Backdoor wars
 
+### Amazon Ring's lost dog ad sparks backlash amid fears of mass surveillance
+
+- https://www.theverge.com/tech/876866/ring-search-party-super-bowl-ad-online-backlash
+- https://news.ycombinator.com/item?id=46978966
+
 ### Ring cancels its partnership with Flock Safety after surveillance backlash
 
 - https://www.theverge.com/news/878447/ring-flock-partnership-canceled
