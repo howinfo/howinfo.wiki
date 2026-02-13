@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Rari – Rust-powered React framework
+
+- https://rari.build
+- https://news.ycombinator.com/item?id=46993596
+
 ## Monty: A minimal, secure Python interpreter written in Rust for use by AI
 
 - https://github.com/pydantic/monty
