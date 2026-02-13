@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Resizing windows on macOS Tahoe – the saga continues
+
+- https://noheger.at/blog/2026/02/12/resizing-windows-on-macos-tahoe-the-saga-continues/
+- https://news.ycombinator.com/item?id=46997008
+
 ## Apple Changes How You Order a Mac
 
 - https://www.macrumors.com/2026/01/31/apple-changes-how-you-order-a-mac/
