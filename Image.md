@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## HDRify: True HDR image viewer, and tool set in pure JavaScript
+
+- https://hdrify.benhouston3d.com/?image=%2Fexamples%2Fmoonless_golf_1k.hdr
+- https://news.ycombinator.com/item?id=46993393
+
 ## Graphical Linear Algebra
 
 - https://graphicallinearalgebra.net
