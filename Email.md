@@ -1,3 +1,8 @@
+## Major European payment processor can't send email to Google Workspace users
+
+- https://atha.io/blog/2026-02-12-viva
+- https://news.ycombinator.com/item?id=46989217
+
 ## Eigen: Building a Workspace
 
 - https://reindernijhoff.net/2025/10/eigen-building-a-workspace/

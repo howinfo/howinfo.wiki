@@ -8,6 +8,11 @@
 
 ## Backdoor wars
 
+### Ring cancels its partnership with Flock Safety after surveillance backlash
+
+- https://www.theverge.com/news/878447/ring-flock-partnership-canceled
+- https://news.ycombinator.com/item?id=46996999
+
 ### The companies helping governments hack citizens' phones (2024)
 
 - https://www.fastcompany.com/91024985/spyware-companies-helping-governments-hack-their-citizens

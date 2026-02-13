@@ -195,6 +195,9 @@
 
 [Climate](Climate)
 
+- An AI agent published a hit piece on me
+  - https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/
+  - https://news.ycombinator.com/item?id=46990729
 - Terminator?
   - Someone had AI running on his Mac. AI figured out how to make voice,
     got phone number from Twilio, and made phone call to that someone.
