@@ -4,6 +4,11 @@
 
 [ChatControl](ChatControl)
 
+## The EU moves to kill infinite scrolling
+
+- https://www.politico.eu/article/tiktok-meta-facebook-instagram-brussels-kill-infinite-scrolling/
+- https://news.ycombinator.com/item?id=47007656
+
 ## EU plan to share data with US border force sparks surveillance fears
 
 - https://www.politico.eu/article/eu-moves-open-up-data-for-us-border-checks-sparking-surveillance-chills/
