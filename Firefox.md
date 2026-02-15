@@ -48,7 +48,7 @@ wget -q https://packages.mozilla.org/apt/repo-signing-key.gpg -O- | sudo tee \
 ```
 If you do not have wget installed, you can install it with:
 ```
-sudo apt-get install wget
+sudo apt-get -y install wget
 ```
 3. The fingerprint should be `35BAA0B33E9EB396F59CA838C0BA5CE6DC6315A3`. You may check it with the following command:
 ```
@@ -75,7 +75,7 @@ https://packages.mozilla.org/apt mozilla main" | sudo tee \
 ```
 6. Update your package list and install the Firefox .deb package:
 ```
-sudo apt-get update && sudo apt-get install firefox-nightly firejail firetools
+sudo apt-get update && sudo apt-get -y install firefox-nightly firejail firetools
 ```
 7. Optionally, search for language pack and install it, for example Finnish, but at 2024-04-22 I did not get changing language working.
 ```
