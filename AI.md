@@ -12,6 +12,17 @@
 
 [Video](Video)
 
+## OpenClaw
+
+- OpenClaw joins OpenAI
+  - https://x.com/sama/status/2023150230905159801
+  - https://news.ycombinator.com/item?id=47027907
+- OpenClaw AI Bot Writes DEI-Style Hit Piece Against "Prejudiced" Human Developer
+  - https://www.youtube.com/watch?v=kaDiylCog0M
+  - https://lunduke.locals.com/post/7687691/openclaw-ai-bot-writes-dei-style-hit-piece-against-prejudiced-human-developer
+- OpenClaw Interview: The Viral AI Agent that Broke the Internet - Peter Steinberger | Lex Fridman Podcast 491
+  - https://www.youtube.com/watch?v=YFjfBk8HI5o
+
 ## Exposed Moltbook Database Let Anyone Take Control of Any AI Agent on the Site
 
 - https://www.404media.co/exposed-moltbook-database-let-anyone-take-control-of-any-ai-agent-on-the-site/
