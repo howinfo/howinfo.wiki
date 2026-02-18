@@ -209,9 +209,10 @@
 
 [Climate](Climate)
 
-- "Token anxiety", a slot machine by any other name
-  - https://jkap.io/token-anxiety-or-a-slot-machine-by-any-other-name/
-  - https://news.ycombinator.com/item?id=47038318
+- AI Gambling Addiction
+  - "Token anxiety", a slot machine by any other name
+    - https://jkap.io/token-anxiety-or-a-slot-machine-by-any-other-name/
+    - https://news.ycombinator.com/item?id=47038318
 - An AI agent published a hit piece on me
   - https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/
   - https://news.ycombinator.com/item?id=46990729
