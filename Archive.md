@@ -1,5 +1,10 @@
 [Climate](Climate)
 
+## Show HN: 6cy – Experimental streaming archive format with per-block codecs
+
+- https://github.com/byte271/6cy
+- https://news.ycombinator.com/item?id=47049743
+
 ## Apple Photos App Corrupts Images 
 
 - https://tenderlovemaking.com/2025/09/17/apple-photos-app-corrupts-images/

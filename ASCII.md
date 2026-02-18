@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Four Column ASCII (2017)
+
+- https://garbagecollected.org/2017/01/31/four-column-ascii/
+- https://news.ycombinator.com/item?id=47022270
+
 ## Rendering the Visible Spectrum
 
 - https://brandonli.net/spectra/doc/
