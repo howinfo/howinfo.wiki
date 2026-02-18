@@ -48,6 +48,11 @@ c) [Chromecast](#chromecast), can be laggy
 
 - https://github.com/xet7/chromebook
 
+#### Distros for many different CPU
+
+- Linux: https://t2linux.com
+- BSD: https://www.netbsd.org
+
 ## Progress Report: Linux 6.19
 
 - https://asahilinux.org/2026/02/progress-report-6-19/
