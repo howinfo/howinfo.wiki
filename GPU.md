@@ -1,3 +1,8 @@
+## Async/Await on the GPU
+
+- https://www.vectorware.com/blog/async-await-on-gpu/
+- https://news.ycombinator.com/item?id=47049628
+
 ## Show HN: Mystral Native – Run JavaScript games natively with WebGPU (no browser)
 
 - https://github.com/mystralengine/mystralnative

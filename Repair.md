@@ -2,6 +2,16 @@
 
 [Robot](Robot)
 
+## Repair at Finland
+
+- https://www.linkedin.com/posts/outilespyy_anna-tavaroille-uusi-el%C3%A4m%C3%A4-tehd%C3%A4%C3%A4n-korjaamisesta-activity-7429796064150310913-sWUO/
+- https://www.korjausaloite.fi
+
+## EU bans the destruction of unsold apparel, clothing, accessories and footwear
+
+- https://environment.ec.europa.eu/news/new-eu-rules-stop-destruction-unsold-clothes-and-shoes-2026-02-09_en
+- https://news.ycombinator.com/item?id=47025378
+
 ## Silicon Valley finally has a big electronics retailer again: Micro Center opens
 
 - https://www.microcenter.com/site/mc-news/article/micro-center-santa-clara-photos.aspx

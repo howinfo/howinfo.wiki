@@ -40,6 +40,11 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
     Minimal questions. No irrelevant multistep questions.
 ```
 
+## Microsoft says bug causes Copilot to summarize confidential emails
+
+- https://www.bleepingcomputer.com/news/microsoft/microsoft-says-bug-causes-copilot-to-summarize-confidential-emails/
+- https://news.ycombinator.com/item?id=47060202
+
 ## Microsoft account bugs locked me out of Notepad – Are thin clients ruining PCs?
 
 - https://www.windowscentral.com/microsoft/windows-11/windows-locked-me-out-of-notepad-is-the-thin-client-era-ruining-pcs

@@ -1,3 +1,8 @@
+## Show HN: AsteroidOS 2.0 – Nobody asked, we shipped anyway
+
+- https://asteroidos.org/news/2-0-release/
+- https://news.ycombinator.com/item?id=47051852
+
 ## Hacking a Casio F-91W digital watch (2023)
 
 - https://medium.com/infosec-watchtower/how-i-hacked-casio-f-91w-digital-watch-892bd519bd15

@@ -4,6 +4,8 @@
 
 [ChatControl](ChatControl)
 
+[Repair](Repair)
+
 ## The EU moves to kill infinite scrolling
 
 - https://www.politico.eu/article/tiktok-meta-facebook-instagram-brussels-kill-infinite-scrolling/
