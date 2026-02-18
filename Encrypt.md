@@ -1,3 +1,8 @@
+## Don't pass on small block ciphers
+
+- https://00f.net/2026/02/10/small-block-ciphers/
+- https://news.ycombinator.com/item?id=47019902
+
 ## Fully homomorphic encryption and the dawn of a private internet
 
 - https://bozmen.io/fhe
