@@ -1,3 +1,8 @@
+## Best Software Developers
+
+- Use C89
+- Their software works at all operating systems and browsers
+
 ## Tiny C Compiler
 
 - https://bellard.org/tcc/
