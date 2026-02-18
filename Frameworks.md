@@ -4,6 +4,11 @@
 
 [Phone](Phone)
 
+## Show HN: Breadboard – A modern HyperCard for building web apps on the canvas
+
+- https://breadboards.io
+- https://news.ycombinator.com/item?id=47039051
+
 ## Changes in htmx 4.0
 
 - https://four.htmx.org/htmx-4/
