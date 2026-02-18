@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Rendering the Visible Spectrum
+
+- https://brandonli.net/spectra/doc/
+- https://news.ycombinator.com/item?id=47012895
+
 ## Terminals should generate the 256-color palette
 
 - https://gist.github.com/jake-stewart/0a8ea46159a7da2c808e5be2177e1783
