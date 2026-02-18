@@ -48,10 +48,24 @@ c) [Chromecast](#chromecast), can be laggy
 
 - https://github.com/xet7/chromebook
 
-#### Distros for many different CPU
+#### Multi-CPU Distros
 
-- Linux: https://t2linux.com
-- BSD: https://www.netbsd.org
+- T2 SDE Linux:
+  - https://t2linux.com
+  - https://github.com/rxrbln/t2sde
+  - T2 SDE at Apple Silicon at some of these videos: https://www.youtube.com/results?search_query=t2+sde+apple+silicon
+- BSD:
+  - https://www.netbsd.org
+
+#### Confusing Apple Silicon T2-Chip community
+
+- https://t2linux.org
+- https://github.com/t2linux
+  - According to Google Gemini, T2-Chip community does work with Asahi project
+- Distros: https://wiki.t2linux.org/distributions/overview/
+  - Confusingly there is distros like Linux Mint that is not for Apple Silicon
+  - Unrelated T2 SDE multi-CPU Linux distro did already exist before this Apple Silicon T2-Chip community
+  - I don't know is this T2-Chip community info up-to-date. YMMV.
 
 ## Progress Report: Linux 6.19
 
