@@ -8,10 +8,19 @@
 
 ## Backdoor wars
 
-### Reddit and Discord users forced to use biometric ID system backed by Palantir
+### Discord
 
-- https://www.openrightsgroup.org/press-releases/roblox-reddit-and-discord-users-compelled-to-use-biometric-id-system-backed-by-palantir-co-founder-peter-thiel/
-- https://news.ycombinator.com/item?id=47062084
+- Reddit and Discord users forced to use biometric ID system backed by Palantir
+  - https://www.openrightsgroup.org/press-releases/roblox-reddit-and-discord-users-compelled-to-use-biometric-id-system-backed-by-palantir-co-founder-peter-thiel/
+  - https://news.ycombinator.com/item?id=47062084
+- Discord Rival Gets Overwhelmed by Exodus of Players Fleeing Age-Verification
+  - https://kotaku.com/discord-alternative-teamspeak-age-verification-check-rivals-2000669693
+  - https://news.ycombinator.com/item?id=47050376
+- Discord customer service data breach leaks user info and scanned photo IDs
+  - https://www.theverge.com/news/792032/discord-customer-service-data-breach-hack
+  - https://archive.is/g3pgp
+  - https://news.ycombinator.com/item?id=45469436
+  - https://archive.is/eJKDv
 
 ### Amazon Ring's lost dog ad sparks backlash amid fears of mass surveillance
 
@@ -34,13 +43,6 @@
 - https://archive.is/UPDmD
 - https://news.ycombinator.com/item?id=45468925
 - https://archive.is/pmsHJ
-
-### Discord customer service data breach leaks user info and scanned photo IDs
-
-- https://www.theverge.com/news/792032/discord-customer-service-data-breach-hack
-- https://archive.is/g3pgp
-- https://news.ycombinator.com/item?id=45469436
-- https://archive.is/eJKDv
 
 ### EU funds are flowing into spyware companies, and politicians are demanding answers
 
