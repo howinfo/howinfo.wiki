@@ -1,3 +1,8 @@
+## Do not apologize for replying late to my email
+
+- https://ploum.net/2026-02-11-do_not_apologize_for_replying_to_my_email.html
+- https://news.ycombinator.com/item?id=46973355
+
 ## Major European payment processor can't send email to Google Workspace users
 
 - https://atha.io/blog/2026-02-12-viva
