@@ -14,13 +14,26 @@ c) [Chromecast](#chromecast), can be laggy
 
 Apple Silicon:
 
-- Asahi Fedora Remix, official distro: https://asahilinux.org
-- Ubuntu: https://ubuntuasahi.org
-- Debian: https://wiki.debian.org/Teams/Bananas
-- OpenBSD: `curl https://tobhe.de/openbsd/install | sh`
-  - https://openbsdonapple.wiki/doku.php?id=apple_silicon:installation
-  - https://ftp.openbsd.org/pub/OpenBSD/snapshots/arm64/INSTALL.arm64
-- NetBSD: https://wiki.netbsd.org/ports/evbarm/apple/
+- To get max internal disk space:
+  - Backup all files from internal drive and iCloud
+  - Logout from Apple ID
+  - Factory Reset: https://support.apple.com/en-us/102664
+  - Optionally login without using Apple ID, if you plan to use Linux only.
+- If your macOS version supports booting from external 1-4 TB SSD that like `Samsung T7 Shield` or `Samsung T9`
+  you can try to install macOS to external disk https://support.apple.com/en-us/101578 and
+  use it for macOS software, while Asahi Linux can only be installed to internal disk.
+  Some macOS versions can boot from external drive, some do not, it has changed many times already, does it work or not.
+- Uninstalling: https://asahilinux.org/docs/sw/partitioning-cheatsheet/
+  - Set Mac to boot to macOS, at macOS Settings
+  - If you mess up partitions, Mac does not boot, so you need another Mac to restore macOS in DFU mode: https://support.apple.com/en-us/108900
+- Distros:
+  - Asahi Fedora Remix, official distro: https://asahilinux.org
+  - Ubuntu: https://ubuntuasahi.org
+  - Debian: https://wiki.debian.org/Teams/Bananas
+  - OpenBSD: `curl https://tobhe.de/openbsd/install | sh`
+    - https://openbsdonapple.wiki/doku.php?id=apple_silicon:installation
+    - https://ftp.openbsd.org/pub/OpenBSD/snapshots/arm64/INSTALL.arm64
+  - NetBSD: https://wiki.netbsd.org/ports/evbarm/apple/
 
 Intel Mac:
 
