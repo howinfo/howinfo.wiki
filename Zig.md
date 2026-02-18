@@ -1,3 +1,8 @@
+## Minimal x86 Kernel Zig
+
+- https://github.com/lopespm/zig-minimal-kernel-x86
+- https://news.ycombinator.com/item?id=47055262
+
 ## Windows: Prefer the Native API over Win32
 
 - https://codeberg.org/ziglang/zig/issues/31131
