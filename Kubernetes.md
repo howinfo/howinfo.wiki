@@ -1,3 +1,8 @@
+## Kubernetes Failure Stories
+
+- https://k8s.af
+- https://news.ycombinator.com/item?id=47060015
+
 ## Helm local code execution via a malicious chart
 
 - https://github.com/helm/helm/security/advisories/GHSA-557j-xg8c-q2mm
