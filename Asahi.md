@@ -12,7 +12,7 @@ c) [Chromecast](#chromecast), can be laggy
 
 ## Distros
 
-Apple Silicon:
+#### Apple Silicon
 
 - Internal disk, to get max internal disk space, because Asahi can only be installed to internal disk:
   - Backup all files from internal drive and iCloud
@@ -35,7 +35,7 @@ Apple Silicon:
     - https://ftp.openbsd.org/pub/OpenBSD/snapshots/arm64/INSTALL.arm64
   - NetBSD: https://wiki.netbsd.org/ports/evbarm/apple/
 
-Intel Mac:
+#### Intel Mac and Intel/AMD PC
 
 - Linux Mint, recommended: https://linuxmint.com
   1. When booting, hold down Option (⌥) -key or Alt, to select boot from USB
@@ -43,6 +43,10 @@ Intel Mac:
   3. After install, connect to Internet via USB cable to Smartphone, and install WLAN driver
      from Driver Manager: https://linuxmint-installation-guide.readthedocs.io/en/latest/drivers.html
 - Ubuntu, Kubuntu
+
+#### Chromebook
+
+- https://github.com/xet7/chromebook
 
 ## Progress Report: Linux 6.19
 
