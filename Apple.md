@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## A deep dive into Apple's .car file format
+
+- https://dbg.re/posts/car-file-format/
+- https://news.ycombinator.com/item?id=47014002
+
 ## Sub-Millisecond RAG on Apple Silicon. No Server. No API. One File
 
 - https://github.com/christopherkarani/Wax
