@@ -26,6 +26,11 @@
 - OpenClaw Interview: The Viral AI Agent that Broke the Internet - Peter Steinberger | Lex Fridman Podcast 491
   - https://www.youtube.com/watch?v=YFjfBk8HI5o
 
+## Show HN: Trust Protocols for Anthropic/OpenAI/Gemini
+
+- https://www.mnemom.ai
+- https://news.ycombinator.com/item?id=47062824
+
 ## Exposed Moltbook Database Let Anyone Take Control of Any AI Agent on the Site
 
 - https://www.404media.co/exposed-moltbook-database-let-anyone-take-control-of-any-ai-agent-on-the-site/
