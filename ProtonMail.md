@@ -1,3 +1,15 @@
+[Email](Email)
+
+[SelfHosting](SelfHosting)
+
+## 2026-02-18 Problems with sending email from ProtonMail
+
+When sending email from ProtonMail to some companies,
+they reveice email as attachment and unable to open email.
+That is why I have changed to use Google Workplace,
+so that companies can receive email I send.
+I use PGP keys saved from ProtonMail to open encrypted email.
+
 ## Proton is moving most of its physical infrastructure out of Switzerland
 
 - https://old.reddit.com/r/ProtonMail/comments/1m8n3yv/proton_is_moving_most_of_its_physical/

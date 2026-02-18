@@ -1,3 +1,7 @@
+[ProtonMail](ProtonMail)
+
+[SelfHosting](SelfHosting)
+
 ## Do not apologize for replying late to my email
 
 - https://ploum.net/2026-02-11-do_not_apologize_for_replying_to_my_email.html
