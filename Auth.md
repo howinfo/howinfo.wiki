@@ -1,5 +1,10 @@
 [CloudFlare](CloudFlare)
 
+## Native FreeBSD Kerberos/LDAP with FreeIPA/IDM
+
+- https://vermaden.wordpress.com/2026/02/18/native-freebsd-kerberos-ldap-with-freeipa-idm/
+- https://news.ycombinator.com/item?id=47059520
+
 ## Show HN: Moribito – A TUI for LDAP Viewing/Queries
 
 - https://github.com/ericschmar/moribito
