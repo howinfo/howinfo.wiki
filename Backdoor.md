@@ -8,6 +8,11 @@
 
 ## Backdoor wars
 
+### Reddit and Discord users forced to use biometric ID system backed by Palantir
+
+- https://www.openrightsgroup.org/press-releases/roblox-reddit-and-discord-users-compelled-to-use-biometric-id-system-backed-by-palantir-co-founder-peter-thiel/
+- https://news.ycombinator.com/item?id=47062084
+
 ### Amazon Ring's lost dog ad sparks backlash amid fears of mass surveillance
 
 - https://www.theverge.com/tech/876866/ring-search-party-super-bowl-ad-online-backlash
