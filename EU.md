@@ -6,6 +6,11 @@
 
 [Repair](Repair)
 
+## France dumps Zoom and Teams as Europe seeks digital autonomy from the US
+
+- https://apnews.com/article/europe-digital-sovereignty-big-tech-9f5388b68a0648514cebc8d92f682060
+- https://news.ycombinator.com/item?id=46873294
+
 ## The EU moves to kill infinite scrolling
 
 - https://www.politico.eu/article/tiktok-meta-facebook-instagram-brussels-kill-infinite-scrolling/
