@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## I converted 2D conventional flight tracking into 3D
+
+- https://aeris.edbn.me/?city=SFO
+- https://news.ycombinator.com/item?id=47048004
+
 ## The Waymo World Model
 
 - https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation
