@@ -14,6 +14,9 @@
 
 ## OpenClaw
 
+- HackMyClaw
+  - https://hackmyclaw.com
+  - https://news.ycombinator.com/item?id=47049573
 - OpenClaw joins OpenAI
   - https://x.com/sama/status/2023150230905159801
   - https://news.ycombinator.com/item?id=47027907
