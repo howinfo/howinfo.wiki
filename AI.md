@@ -14,6 +14,8 @@
 
 ## OpenClaw
 
+- Anthropic BANS OpenClaw. It's OVER! What AI models to use instead of Claude.
+  - https://www.youtube.com/watch?v=OEOiERQKKEQ
 - OpenClaw Interview: The Viral AI Agent that Broke the Internet - Peter Steinberger | Lex Fridman Podcast 491
   - https://www.youtube.com/watch?v=YFjfBk8HI5o
 - OpenClaw joins OpenAI
