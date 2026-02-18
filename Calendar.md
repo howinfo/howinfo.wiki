@@ -1,5 +1,10 @@
 [Time](Time)
 
+## Show HN: Free printable micro-habit tracker inspired by Atomic Habits
+
+- https://atomichabits-calendar.com
+- https://news.ycombinator.com/item?id=47057956
+
 ## JMAP for Calendars, Contacts and Files Now in Stalwart
 
 - https://stalw.art/blog/jmap-collaboration/
