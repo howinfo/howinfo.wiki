@@ -1,5 +1,10 @@
 # Asahi Linux
 
+## Progress Report: Linux 6.19
+
+- https://asahilinux.org/2026/02/progress-report-6-19/
+- https://news.ycombinator.com/item?id=47059275
+
 ## Fedora Asahi Remix is now working on Apple M3
 
 - https://bsky.app/profile/did:plc:okydh7e54e2nok65kjxdklvd/post/3mdd55paffk2o
