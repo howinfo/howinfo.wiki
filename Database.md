@@ -263,6 +263,9 @@
 
 ## PostgreSQL
 
+- Show HN: Pg-typesafe – Strongly typed queries for PostgreSQL and TypeScript
+  - https://github.com/n-e/pg-typesafe
+  - https://news.ycombinator.com/item?id=47050872
 - PgX – Debug Postgres performance in the context of your application code
   - https://docs.base14.io/blog/introducing-pgx/
   - https://archive.is/fujku

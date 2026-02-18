@@ -25,6 +25,8 @@
   - Discord Rival Gets Overwhelmed by Exodus of Players Fleeing Age-Verification
     - https://kotaku.com/discord-alternative-teamspeak-age-verification-check-rivals-2000669693
     - https://news.ycombinator.com/item?id=47050376
+- Louis Rossmann: An unpopular Discord video
+  - https://www.youtube.com/watch?v=XtfjIO4FSiE
 
 ### Amazon Ring's lost dog ad sparks backlash amid fears of mass surveillance
 
