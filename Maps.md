@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## Labyrinth Locator
+
+- https://labyrinthlocator.org
+- https://news.ycombinator.com/item?id=47007331
+
 ## I converted 2D conventional flight tracking into 3D
 
 - https://aeris.edbn.me/?city=SFO
