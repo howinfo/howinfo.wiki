@@ -2,9 +2,11 @@
 
 ## M1 Air: Options for External Display
 
-a) Upcoming DisplayPort Alt Mode, can be compiled to be tested
-  - https://asahilinux.org/2026/02/progress-report-6-19/
-  - https://news.ycombinator.com/item?id=47059275
+a) Upcoming DisplayPort Alt Mode, can be [compiled](https://asahilinux.org/2026/02/progress-report-6-19/), [Hacker News](https://news.ycombinator.com/item?id=47059275)
+
+b) [DisplayLink EVDI](#2025-10-30-displaylink-evdi-external-display-for-asahi-at-m1-and-m2)
+
+c) Chromecast, can be laggy
 
 ## Progress Report: Linux 6.19
 
