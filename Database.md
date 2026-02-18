@@ -152,6 +152,9 @@
 
 ## DuckDB
 
+- A DuckDB-based metabase alternative
+  - https://github.com/taleshape-com/shaper
+  - https://news.ycombinator.com/item?id=47057879
 - Sirius is a GPU-native SQL engine.
   - It plugs into existing databases such as DuckDB via the standard Substrait query format,
     requiring no query rewrites or major system changes.
