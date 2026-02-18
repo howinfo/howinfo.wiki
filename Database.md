@@ -375,6 +375,9 @@ Schickling
 
 ## SQLite
 
+- Hamming Distance for Hybrid Search in SQLite
+  - https://notnotp.com/notes/hamming-distance-for-hybrid-search-in-sqlite/
+  - https://news.ycombinator.com/item?id=47021711
 - Many small queries are efficient in SQLite
   - https://sqlite.org/np1queryprob.html
   - https://news.ycombinator.com/item?id=46564268
