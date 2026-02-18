@@ -24,6 +24,14 @@
 - https://github.com/fuseoppl/isocd-win
 - https://news.ycombinator.com/item?id=47054857
 
+## Omi: New Version Control
+
+I was thinking about porting Fossil SCM to Amiga, FreeDOS etc, but instead I created simpler version control with some scripts. CLI uses commands like SQLite and CURL, so for “omi push” it would upload text and files to server, using HTTP(S) FORM, POST, upload field etc. There is username, password, 2FA and language at users.txt for login. Server is like GitHub, so it has API for uploading/downloading changes, and web UI.
+
+https://github.com/wekan/omi
+
+https://lunduke.locals.com/post/7681638/versioncontrol-amiga-freedos-omi-new-version-control-i-was-thinking-about-porting-fossil
+
 ## YouTube at Amiga
 
 - https://amigabench.itch.io/boingtube
