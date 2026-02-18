@@ -19,6 +19,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Create bootable ISO image files which are compatible with the Amiga CD32
+
+- https://github.com/fuseoppl/isocd-win
+- https://news.ycombinator.com/item?id=47054857
+
 ## YouTube at Amiga
 
 - https://amigabench.itch.io/boingtube
