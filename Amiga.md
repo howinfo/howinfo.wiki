@@ -14,10 +14,14 @@
 - [X] Rexx code info
 - [ ] Programming languages
   - [ ] Version control:
+     - [X] Omi: New Version Control
+       - https://github.com/wekan/omi
+       - I was thinking about porting Fossil SCM to Amiga, FreeDOS etc, but instead I created simpler version control with some scripts. CLI uses commands like SQLite and CURL, so for “omi push” it would upload text and files to server, using HTTP(S) FORM, POST, upload field etc. There is username, password, 2FA and language at users.txt for login. Server is like GitHub, so it has API for uploading/downloading changes, and web UI.
+       - https://lunduke.locals.com/post/7681638/versioncontrol-amiga-freedos-omi-new-version-control-i-was-thinking-about-porting-fossil
      - Maybe try is it possible to get Git working. See [Version](Version)
      - [ ] [Fossil](Fossil) Week
-     - [ ] Convert all code repos to Fossil SCM SQLite files, and use with Amiga SQLite
-     - [ ] Modify Fossil SCM SQLite database to work at Amiga
+       - [ ] Convert all code repos to Fossil SCM SQLite files, and use with Amiga SQLite
+       - [ ] Modify Fossil SCM SQLite database to work at Amiga
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
@@ -25,14 +29,6 @@
 
 - https://github.com/fuseoppl/isocd-win
 - https://news.ycombinator.com/item?id=47054857
-
-## Omi: New Version Control
-
-I was thinking about porting Fossil SCM to Amiga, FreeDOS etc, but instead I created simpler version control with some scripts. CLI uses commands like SQLite and CURL, so for “omi push” it would upload text and files to server, using HTTP(S) FORM, POST, upload field etc. There is username, password, 2FA and language at users.txt for login. Server is like GitHub, so it has API for uploading/downloading changes, and web UI.
-
-https://github.com/wekan/omi
-
-https://lunduke.locals.com/post/7681638/versioncontrol-amiga-freedos-omi-new-version-control-i-was-thinking-about-porting-fossil
 
 ## YouTube at Amiga
 
