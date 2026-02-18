@@ -31,6 +31,9 @@
 
 ## AVX
 
+- AVX2 is slower than SSE2-4.x under Windows ARM emulation
+  - https://blogs.remobjects.com/2026/02/17/nerdsniped-windows-arm-emulation-performance/
+  - https://news.ycombinator.com/item?id=47061062
 - Beating Google's kernelCTF PoW using AVX512
   - https://anemato.de/blog/kctf-vdf
   - https://news.ycombinator.com/item?id=44137715
