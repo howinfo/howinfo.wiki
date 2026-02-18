@@ -1,5 +1,11 @@
 [SVG](SVG)
 
+## Terminals should generate the 256-color palette
+
+- https://gist.github.com/jake-stewart/0a8ea46159a7da2c808e5be2177e1783
+- https://github.com/jake-stewart/color256/
+- https://news.ycombinator.com/item?id=47057824
+
 ## Show HN: Auto-Layouting ASCII Diagrams
 
 - https://github.com/switz/box-of-rain
