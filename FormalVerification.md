@@ -1,3 +1,8 @@
+## Show HN: Formally verified FPGA watchdog for AM broadcast in unmanned tunnels
+
+- https://github.com/Park07/amradio
+- https://news.ycombinator.com/item?id=47061742
+
 ## My first verified imperative program
 
 - https://markushimmel.de/blog/my-first-verified-imperative-program/

@@ -1,3 +1,8 @@
+## Windows: Prefer the Native API over Win32
+
+- https://codeberg.org/ziglang/zig/issues/31131
+- https://news.ycombinator.com/item?id=47013324
+
 ## How I turned Zig into my favorite language to write network programs in
 
 - https://lalinsky.com/2025/10/26/zio-async-io-for-zig.html
