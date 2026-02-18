@@ -1,5 +1,7 @@
 [AmigaSSH](AmigaSSH)
 
+[Version](Version)
+
 ## Amiga Week Forever
 
 - https://forum.lunduke.com/t/amigaweek-forever-in-progress/156/1
