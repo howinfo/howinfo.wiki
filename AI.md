@@ -284,6 +284,9 @@
   - OpenAI is not concentrating to solve real problems:
     - https://www.youtube.com/watch?v=55Z4cg5Fyu4
 - Slow
+  - Thousands of CEOs just admitted AI had no impact on employment or productivity
+    - https://fortune.com/2026/02/17/ai-productivity-paradox-ceo-study-robert-solow-information-technology-age/
+    - https://news.ycombinator.com/item?id=47055979
   - There is an AI code review bubble
     - https://www.greptile.com/blog/ai-code-review-bubble
     - https://news.ycombinator.com/item?id=46766961
