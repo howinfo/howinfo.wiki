@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Sub-Millisecond RAG on Apple Silicon. No Server. No API. One File
+
+- https://github.com/christopherkarani/Wax
+- https://news.ycombinator.com/item?id=47048731
+
 ## Apple's latest attempt to launch the new Siri runs into snags
 
 - https://www.bloomberg.com/news/articles/2026-02-11/apple-s-ios-26-4-siri-update-runs-into-snags-in-internal-testing-ios-26-5-27
