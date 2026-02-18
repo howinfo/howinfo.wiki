@@ -1,9 +1,16 @@
 # Asahi Linux
 
+## M1 Air: Options for External Display
+
+a) Upcoming DisplayPort Alt Mode, can be compiled to be tested
+  - https://asahilinux.org/2026/02/progress-report-6-19/
+  - https://news.ycombinator.com/item?id=47059275
+
 ## Progress Report: Linux 6.19
 
 - https://asahilinux.org/2026/02/progress-report-6-19/
 - https://news.ycombinator.com/item?id=47059275
+- Upcoming DisplayPort Alt Mode
 
 ## Fedora Asahi Remix is now working on Apple M3
 
@@ -17,7 +24,7 @@
 - https://news.ycombinator.com/item?id=46464426
 - https://lunduke.locals.com/post/7567290/asahilinux-talk-asahi-linux-porting-linux-to-apple-silicon-https-media-ccc-de-v-39c3-a
 
-## 2025-10-30 DisplayLink: External Display for Asahi at M1 and M2
+## 2025-10-30 DisplayLink EVDI: External Display for Asahi at M1 and M2
 
 - Driver
   - https://github.com/displaylink-rpm/displaylink-rpm/releases
