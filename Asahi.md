@@ -25,6 +25,10 @@ Apple Silicon:
 Intel Mac:
 
 - Linux Mint, recommended: https://linuxmint.com
+  1. When booting, hold down Option (⌥) -key or Alt, to select boot from USB
+  2. When booted from USB to Linux Mint desktop, connect to Internet via USB cable to Smartphone
+  3. After install, connect to Internet via USB cable to Smartphone, and install WLAN driver
+     from Driver Manager: https://linuxmint-installation-guide.readthedocs.io/en/latest/drivers.html
 - Ubuntu, Kubuntu
 
 ## Progress Report: Linux 6.19
