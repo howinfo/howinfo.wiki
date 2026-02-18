@@ -2,11 +2,30 @@
 
 ## M1 Air: Options for External Display
 
+Note: Some Apple Silicon Mac models already work with external display, see https://asahilinux.org/fedora/#device-support
+
 a) Upcoming DisplayPort Alt Mode, can be [compiled](https://asahilinux.org/2026/02/progress-report-6-19/), [Hacker News](https://news.ycombinator.com/item?id=47059275)
 
-b) [DisplayLink EVDI](#2025-10-30-displaylink-evdi-external-display-for-asahi-at-m1-and-m2)
+b) [DisplayLink EVDI](#displaylink-evdi)
 
-c) Chromecast, can be laggy
+c) [Chromecast](#chromecast), can be laggy
+
+## Distros
+
+Apple Silicon:
+
+- Asahi Fedora Remix, official distro: https://asahilinux.org
+- Ubuntu: https://ubuntuasahi.org
+- Debian: https://wiki.debian.org/Teams/Bananas
+- OpenBSD: `curl https://tobhe.de/openbsd/install | sh`
+  - https://openbsdonapple.wiki/doku.php?id=apple_silicon:installation
+  - https://ftp.openbsd.org/pub/OpenBSD/snapshots/arm64/INSTALL.arm64
+- NetBSD: https://wiki.netbsd.org/ports/evbarm/apple/
+
+Intel Mac:
+
+- Linux Mint, recommended: https://linuxmint.com
+- Ubuntu, Kubuntu
 
 ## Progress Report: Linux 6.19
 
@@ -26,8 +45,9 @@ c) Chromecast, can be laggy
 - https://news.ycombinator.com/item?id=46464426
 - https://lunduke.locals.com/post/7567290/asahilinux-talk-asahi-linux-porting-linux-to-apple-silicon-https-media-ccc-de-v-39c3-a
 
-## 2025-10-30 DisplayLink EVDI: External Display for Asahi at M1 and M2
+## DisplayLink EVDI
 
+- 2025-10-30 DisplayLink EVDI: External Display for Asahi at M1 and M2
 - Driver
   - https://github.com/displaylink-rpm/displaylink-rpm/releases
   - https://github.com/DisplayLink/evdi
