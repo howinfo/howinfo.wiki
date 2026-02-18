@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Show HN: Auto-Layouting ASCII Diagrams
+
+- https://github.com/switz/box-of-rain
+- https://news.ycombinator.com/item?id=47018675
+
 ## Mermaid ASCII: Render Mermaid diagrams in your terminal
 
 - https://github.com/lukilabs/beautiful-mermaid
