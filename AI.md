@@ -26,6 +26,11 @@
 - OpenClaw Interview: The Viral AI Agent that Broke the Internet - Peter Steinberger | Lex Fridman Podcast 491
   - https://www.youtube.com/watch?v=YFjfBk8HI5o
 
+## Fastest Front End Tooling for Humans and AI
+
+- https://cpojer.net/posts/fastest-frontend-tooling
+- https://news.ycombinator.com/item?id=47060052
+
 ## Show HN: Trust Protocols for Anthropic/OpenAI/Gemini
 
 - https://www.mnemom.ai
