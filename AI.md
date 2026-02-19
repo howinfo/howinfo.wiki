@@ -18,6 +18,8 @@
   - https://www.youtube.com/watch?v=OEOiERQKKEQ
 - OpenClaw Interview: The Viral AI Agent that Broke the Internet - Peter Steinberger | Lex Fridman Podcast 491
   - https://www.youtube.com/watch?v=YFjfBk8HI5o
+- TBPN: Full Interview: Clawdbot’s Peter Steinberger Makes First Public Appearance Since Launch
+  - https://www.youtube.com/watch?v=qyjTpzIAEkA
 - OpenClaw joins OpenAI
   - https://x.com/sama/status/2023150230905159801
   - https://news.ycombinator.com/item?id=47027907
