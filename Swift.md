@@ -8,6 +8,11 @@
 
 [Haskell](Haskell)
 
+## Show HN: A native macOS client for Hacker News, built with SwiftUI
+
+- https://github.com/IronsideXXVI/Hacker-News
+- https://news.ycombinator.com/item?id=47088166
+
 ## SwiftUI Agent Skill: Build Better Views with AI
 
 - https://www.avanderlee.com/ai-development/swiftui-agent-skill-build-better-views-with-ai/
