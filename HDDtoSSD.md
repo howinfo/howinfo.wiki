@@ -2,6 +2,10 @@
 
 SSD is 10x faster than HDD. NVME is usually faster than SSD.
 
+Spinning magnetic disk, can be noisy: Floppy Disk, HDD Hard Disk.
+
+Flash Storage, is silent: USB Stick, Compact Flash, SSD, NVME.
+
 If it is possible to add more RAM to your computer, that also helps.
 
 [Some most used operating systems listed here](Asahi#Distros).
