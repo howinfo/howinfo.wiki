@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## F-Droid: Keep Android Open
+
+- https://f-droid.org/2026/02/20/twif.html
+- https://news.ycombinator.com/item?id=47091419
+
 ## Nvidia's 10-year effort to make the Shield TV the most updated Android device
 
 - https://arstechnica.com/gadgets/2026/01/inside-nvidias-10-year-effort-to-make-the-shield-tv-the-most-updated-android-device-ever/
