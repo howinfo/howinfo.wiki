@@ -27,25 +27,25 @@ Music
 
 Software
 
+- [AI](AI) - [MCP](MCP) - [Agent](Agent)
+- [Backdoor](Backdoor) - [Security](Security)
+- [Deleted](Deleted) / [Corruption](Corruption) / [Locked](Locked) - [Archive](Archive)
 - [Future](Future) of Design development In Progress
 - [Forever](Forever) Weeks In Progress
-- [ASCII](ASCII)
+- [ASCII](ASCII) - [Amiga](Amiga) - [C64](C64) - [Retro](Retro)
 - [SelfHosting](SelfHosting)
-- [3D](3D)
+- [3D](3D) - [CAD](CAD) - [Image](Image)
 - [Accessibility](Accessibility)
-- [AI](AI)
-- [Awesome](Awesome)
-- [Coding](Coding)
-- [Backdoor](Backdoor)
-- [Frameworks](Frameworks) Web Frameworks
+- [Awesome](Awesome) - [Coding](Coding)
+- [Haxe](Haxe) - [C](C) - [Javascript](Javascript) - [Wasm](Wasm) - [Zig](Zig) - [Rust](Rust)
+- Web [Frameworks](Frameworks) - [Browser](Browser) - [Complexity](Complexity)
 - [OS](OS) Operating Systems
-- [Security](Security)
 - [Qemu](Qemu)
 - [XLibre](XLibre)
 
 Hardware
 
-- [CPU](CPU) and GPU
+- [CPU](CPU) - [GPU](GPU)
 - [ARMvsRISCV](ARMvsRISCV)
 - [SBC](SBC) Single Board computers like Raspberry Pi
 - [Phone](Phone)
