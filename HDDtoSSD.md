@@ -1,4 +1,4 @@
-## Computer: HDD to SSD
+## Make Computer Faster: Change noisy HDD to 10x faster silent SSD
 
 SSD is 10x faster than HDD. NVME is usually faster than SSD.
 
