@@ -13,7 +13,7 @@ Device | Image
 2.5" SATA SSD | <img src="https://howinfo.github.io/disk/sata-ssd25.jpeg" width="200" height="auto" alt="Image of 2.5 SATA SSD" />
 2.5" IDE HDD  | <img src="https://howinfo.github.io/disk/ide-hdd25.jpeg"  width="200" height="auto" alt="Image of 2.5 IDE HDD" />
 2.5" IDE SSD  | <img src="https://howinfo.github.io/disk/ide-ssd25.jpeg"  width="200" height="auto" alt="Image of 2.5 IDE SSD" />
-3.5" IDE HDD  | <img src="https://howinfo.github.io/disk/ide-hdd35.jpeg"  width="200" height="auto" alt="Image of 3.5 IDE HDD" />
+3.5" IDE HDD, usually at Desktop computer  | <img src="https://howinfo.github.io/disk/ide-hdd35.jpeg"  width="200" height="auto" alt="Image of 3.5 IDE HDD" />
 NVME | <img src="https://howinfo.github.io/disk/nvme.jpeg"  width="200" height="auto" alt="Image of NVME" />
 SD to microSD adapter, and microSD | <img src="https://howinfo.github.io/disk/microsd.jpeg"  width="200" height="auto" alt="Image of SD to microSD adapter and microSD" />
 USB to SATA adapter | <img src="https://howinfo.github.io/disk/usb-sata-adapter.jpeg" width="200" height="auto" alt="Image of USB to SATA adapter" />
