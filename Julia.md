@@ -1,3 +1,10 @@
+[GPU](GPU)
+
+## Show HN: A physically-based GPU ray tracer written in Julia
+
+- https://makie.org/website/blogposts/raytracing/
+- https://news.ycombinator.com/item?id=47072444
+
 ## Lindenmayer.jl: Defining recursive patterns in Julia
 
 - https://cormullion.github.io/Lindenmayer.jl/stable/
