@@ -2,6 +2,10 @@
 
 SSD is 10x faster than HDD. NVME is usually faster than SSD.
 
+If it is possible to add more RAM to your computer, that also helps.
+
+[Some most used operating systems listed here](Asahi#Distros).
+
 HDD and SSD storage size is for example 20 - 2000 GB, that is 0.02 TB - 2 TB.
 Smallest SSD usually is about 100 GB.
 
