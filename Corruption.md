@@ -1,4 +1,13 @@
-2024-08-05: Added info.
+[Deleted](Deleted) - [Locked](Locked)
+
+# Corruption Club
+
+## Apple Photos App Corrupts Images 
+
+- https://tenderlovemaking.com/2025/09/17/apple-photos-app-corrupts-images/
+- https://archive.is/oIIKe
+- https://news.ycombinator.com/item?id=45274277
+- https://archive.is/urzES
 
 ## M1 macOS Disk Corruption
 
@@ -19,11 +28,9 @@ Maybe:
 
 Mac corrupted my Betterbird local folders, those do not exist anymore. So I need to restore older backup, and figure out differences, using Linux.
 
-## Windows
+## File corruption, when trying to watch for changes at filesystem
 
-Windows Defender deleted Nim programming language, that I downloaded.
-
-When trying to run Go language based server at Windows, Windows locked server files and directories, so I could not access them anymore. Also had some problems with file corruption, when trying to watch for changes at filesystem. Windows filesystem is slow, Linux filesystems are much faster.
+Happened with Go programming language.
 
 ## SQL databases
 
@@ -57,15 +64,3 @@ https://www.youtube.com/@tigerbeetledb
 ProtonMail has a lot of encryption features, but also related bugs. Encryption is only useful, if disk/RAM/network does not get corrupted. Otherwise, it's easier to lose all encrypted data, because of corruption.
 
 https://github.com/howinfo/howinfo/wiki/ProtonMail
-
-## EU
-
-- 2024-08-24: France:
-  - https://reclaimthenet.org/telegram-founder-pavel-durov-arrest-france
-- 2024-06-20: EU Council has withdrawn the vote on Chat Control
-  - https://stackdiary.com/eu-council-has-withdrawn-the-vote-on-chat-control/
-  - https://news.ycombinator.com/item?id=40736771
-  - https://lunduke.locals.com/post/5772586/eu-chatcontrol-eu-council-has-withdrawn-the-vote-on-chat-control-so-this-time-its-a-no
-- 2024-03-05: EU court rules that privacy in communications is a fundamental right
-  - https://www.eff.org/deeplinks/2024/03/european-court-human-rights-confirms-undermining-encryption-violates-fundamental
-  - https://lunduke.locals.com/post/5356429/eu-court-rules-that-privacy-in-communications-is-a-fundamental-right-what-does-this-mean-for-popula

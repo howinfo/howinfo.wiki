@@ -6,6 +6,18 @@
 
 [Repair](Repair)
 
+## EU
+
+- 2024-08-24: France:
+  - https://reclaimthenet.org/telegram-founder-pavel-durov-arrest-france
+- 2024-06-20: EU Council has withdrawn the vote on Chat Control
+  - https://stackdiary.com/eu-council-has-withdrawn-the-vote-on-chat-control/
+  - https://news.ycombinator.com/item?id=40736771
+  - https://lunduke.locals.com/post/5772586/eu-chatcontrol-eu-council-has-withdrawn-the-vote-on-chat-control-so-this-time-its-a-no
+- 2024-03-05: EU court rules that privacy in communications is a fundamental right
+  - https://www.eff.org/deeplinks/2024/03/european-court-human-rights-confirms-undermining-encryption-violates-fundamental
+  - https://lunduke.locals.com/post/5356429/eu-court-rules-that-privacy-in-communications-is-a-fundamental-right-what-does-this-mean-for-popula
+
 ## France dumps Zoom and Teams as Europe seeks digital autonomy from the US
 
 - https://apnews.com/article/europe-digital-sovereignty-big-tech-9f5388b68a0648514cebc8d92f682060

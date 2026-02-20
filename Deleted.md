@@ -1,32 +1,26 @@
-[AI](AI)
+[Corruption](Corruption) - [Locked](Locked)
 
-[Apple](Apple)
+[AI](AI) - [Apple](Apple) - [Archive](Arhive) - [Kanban](Kanban)
 
-[Archive](Arhive)
-
-[Kanban](Kanban)
-
-# Summary: Delete Club Members
+# Summary: Delete Club
 
 - Apple:
   - Photos: Apple Photos App Corrupts Images
   - Happened to me:
     - Email: macOS corrupted my Betterbird emails
     - Upgrading macOS at Intel Mac corrupted all local MySQL databases
+- Microsoft:
+  - Windows Defender deleted Nim programming language, that I downloaded 
 - Notes: Notion deleted work, Obsidian sync created new empty file that replaced old data causing data loss
 - Drive: Google Drive deleted work
 - AI: Claude, Cursor, GPT 5.3 Codex, Google Antigravity
 - Media: Twitch limiting uploads to 100 hours, deleting the rest starting April 19th
 - Forum: Forum with 2.6M posts being deleted due to UK Online Safety Act
 
-# Photos
+## Windows Defender deleted Nim programming language, that I downloaded 
 
-## Apple Photos App Corrupts Images 
-
-- https://tenderlovemaking.com/2025/09/17/apple-photos-app-corrupts-images/
-- https://archive.is/oIIKe
-- https://news.ycombinator.com/item?id=45274277
-- https://archive.is/urzES
+When trying to run Go language based server at Windows,
+Windows locked server files and directories, so I could not access them anymore.
 
 # Notes and Drive
 
