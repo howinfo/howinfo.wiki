@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## Bridging Elixir and Python with Oban
+
+- https://oban.pro/articles/bridging-with-oban
+- https://news.ycombinator.com/item?id=47072539
+
 ## Hologram v0.7.0: Milestone release for Elixir-to-JavaScript porting initiative
 
 - https://hologram.page/blog/porting-initiative-delivers-hologram-v0-7-0
