@@ -214,13 +214,17 @@ b) CMD.EXE or PowerShell: `wmic csproduct get name`
 
 ## YouTube videos, how to change HDD to SSD at your computer model
 
-Search YouTube for your model:
+Search YouTube for your specific computer model.
 
-1. How to open bottom of computer safely
-2. How to remove screws from bottom of the laptop and HDD
-3. When computer is open, it is useful to carefully remove dust from fans etc with dust blower or vacuum cleaner
-4. Take away HDD, change to SSD
-5. Add back screws
+Usually, steps are:
+
+1. Remove power wall cable.
+2. Open bottom of computer safely, without breaking it.
+2. Remove battery, so that you would not get electric shock.
+2. Remove screws from bottom of your computer and HDD.
+3. When computer is open, it is useful to carefully remove dust from fans etc with dust blower or vacuum cleaner.
+4. Take away HDD, change to SSD.
+5. Add back screws of SSD and computer, etc.
 
 Example videos of changing HDD to SSD:
 
