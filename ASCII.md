@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## A terminal weather app with ASCII animations driven by real-time weather data
+
+- https://github.com/Veirt/weathr
+- https://news.ycombinator.com/item?id=47076659
+
 ## Four Column ASCII (2017)
 
 - https://garbagecollected.org/2017/01/31/four-column-ascii/
