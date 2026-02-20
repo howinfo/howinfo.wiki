@@ -104,8 +104,8 @@ nano .zshrc
 ```
 3. Add there this. (noglob option make possible that there is no no need to add escape backslash before `?` in YouTube URL)
 ```
-alias yd="noglob  /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson"
-alias yd2="noglob /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --cookies-from-browser chrome"
+alias yd="noglob  /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github"
+alias yd2="noglob /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github --cookies-from-browser chrome"
 ```
 
 4. Save and Exith with Ctrl-o Enter Ctrl-x
@@ -133,12 +133,12 @@ pip3 install yt-dlp[curl-cffi] --upgrade --user --break-system-packages
 
 Add to .bashrc:
 ```
-alias yd="yt-dlp -f 'bv+ba/b'  --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson"
-alias yd2="yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --cookies-from-browser chrome"
+alias yd="yt-dlp -f 'bv+ba/b'  --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github"
+alias yd2="yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github --cookies-from-browser chrome"
 ```
 Subtitle options at .bashrc or .zshrc:
 ```
-alias yd2="~/.local/bin/yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --embed-subs"
+alias yd2="~/.local/bin/yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --embed-subs --remote-components ejs:github"
 ```
 If you need to keep separate subtitle files, prevent deleting them by adding option `-k` to end of above command. Having subtitle file is useful when translating subtitle textfiles, and loading subtitle file to Windows Media Player, because Windows Media player can repeat song with subtitles. VLC loses subtitle selection when repeating song.
 
