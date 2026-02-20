@@ -4,6 +4,8 @@
 MIT license:
 
 - https://github.com/kornelski/dupe-krill
+- https://github.com/rsalmei/refine
+- https://github.com/gblach/reflicate
 
 Other license:
 
@@ -11,6 +13,7 @@ Other license:
 - https://github.com/Morrolan/ddupe LGPL-3.0
 - https://github.com/imrraaj/dedupe GLWTS
 - https://github.com/AtlasPilotPuppy/dedup License not found
+- https://github.com/localghost/dedup Apache 2.0
 
 ## Watchfiles: Simple, modern and fast file watching for Python, written in Rust
 
