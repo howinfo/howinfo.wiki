@@ -12,6 +12,30 @@
 
 [Video](Video)
 
+## The path to ubiquitous AI (17k tokens/sec)
+
+- https://taalas.com/the-path-to-ubiquitous-ai/
+- https://news.ycombinator.com/item?id=47086181
+- Summary from https://news.ycombinator.com/item?id=47086634
+  - 15k tok/sec on 8B dense 3bit quant (llama 3.1) 
+  - probably no KV cache
+  - 880mm^2 die, TSMC 6nm, 53B transistors
+  - presumably 200W per chip
+  - 20x cheaper to produce
+  - 10x less energy per token for inference
+  - max context size: flexible
+  - mid-sized thinking model upcoming this spring on same hardware
+  - next hardware supposed to be FP4 
+  - a frontier LLM planned within twelve months
+
+This is all from their website, I am not affiliated.
+
+Certainly interesting for very low latency applications which need < 10k tokens context. If they deliver in spring, they will likely be flooded with VC money.
+
+Not exactly a competitor for Nvidia but probably for 5-10% of the market.
+
+With a bit of googleing and asking various AIs, the cost for 1mm^2 of 6nm wafer is ~$0.20. So 1B parameters need about $20 of die. The larger the die size, the lower the yield. Also no info how well the speed scales with the model size.
+
 ## OpenClaw
 
 - Anthropic BANS OpenClaw. It's OVER! What AI models to use instead of Claude.
@@ -67,6 +91,26 @@
 
 - https://cpojer.net/posts/fastest-frontend-tooling
 - https://news.ycombinator.com/item?id=47060052
+
+## New Mac Homebrew packages
+
+2026-02-20:
+
+```
+==> Auto-updated Homebrew!
+==> Updated Homebrew from 45db1ce2eb to 8d63dbac60.
+Updated 2 taps (homebrew/core and homebrew/cask).
+==> New Formulae
+bitwuzla: SMT solver for bit-vectors, floating-points, arrays and uninterpreted functions
+claude-agent-acp: Use Claude Code from any ACP client such as Zed!
+datadog-static-analyzer: Static analysis tool for code quality and security
+fracturedjson: JSON formatter that produces highly readable but fairly compact output
+picoclaw: Ultra-efficient personal AI assistant in Go
+zeroclaw: Rust-first autonomous agent runtime
+==> New Casks
+claude-island: Dynamic Island-style notifications for Claude Code CLI sessions
+donut: Anti-detect web browser
+```
 
 ## Show HN: Trust Protocols for Anthropic/OpenAI/Gemini
 
