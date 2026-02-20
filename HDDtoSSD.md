@@ -152,12 +152,12 @@ rsync -aur --progress /media/mint/sourcedir /media/mint/destinationdir
 
 sync
 ```
-If there is need delete files from source so that it fits to destionation,
-delete from source, and this sync to delete also from destionation:
+If there is need delete files from source so that it fits to destination,
+delete from source, and then sync like this to also delete from destination:
 ```
 sudo su
 
-rsync -aur --progress /media/mint/sourcedir /media/mint/destinationdir
+rsync -aur --progress --delete /media/mint/sourcedir /media/mint/destinationdir
 
 sync
 ```
