@@ -1,6 +1,17 @@
 [Apple](Apple)
 
+[AI](AI)
+
+[Agent](Agent)
+
+[MCP](MCP)
+
 [Haskell](Haskell)
+
+## SwiftUI Agent Skill: Build Better Views with AI
+
+- https://www.avanderlee.com/ai-development/swiftui-agent-skill-build-better-views-with-ai/
+- https://news.ycombinator.com/item?id=47086170
 
 ## Swift in the Browser with ElementaryUI (Swift FOSDEM 2026 Talk)
 

@@ -1,3 +1,8 @@
+## Lindenmayer.jl: Defining recursive patterns in Julia
+
+- https://cormullion.github.io/Lindenmayer.jl/stable/
+- https://news.ycombinator.com/item?id=47035698
+
 ## Solving First Order Differential Equations with Julia
 
 - https://ritog.github.io/posts/1st-order-DE-julia/1st_order_DE_julia.html
