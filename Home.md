@@ -45,6 +45,7 @@ Software
 
 Hardware
 
+- [Make Computer Faster: Change noisy HDD to 10x faster silent SSD](HDDtoSSD)
 - [CPU](CPU) - [GPU](GPU)
 - [ARMvsRISCV](ARMvsRISCV)
 - [SBC](SBC) Single Board computers like Raspberry Pi
