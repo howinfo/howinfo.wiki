@@ -1,3 +1,8 @@
+## PayPal discloses data breach that exposed user info for 6 months
+
+- https://www.bleepingcomputer.com/news/security/paypal-discloses-data-breach-exposing-users-personal-information/
+- https://news.ycombinator.com/item?id=47087719
+
 ## PayPal bans Linux users with a GPU name containing the string "Apple M1"
 
 - https://vt.social/@lina/115568401302718163
