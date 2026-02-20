@@ -5,10 +5,10 @@ SSD is 10x faster than HDD. NVME is usually faster than SSD.
 HDD and SSD storage size is for example 20 - 2000 GB, that is 0.02 TB - 2 TB.
 Smallest SSD usually is about 100 GB.
 
-## Disk and adapter types
+## Disk types
 
-Some disk types only work at some specific computers, not all.
-For more details, you can search Wikipedia/Web/YouTube, or ask Google Gemini AI https://gemini.google.com .
+Some disk types only work at some specific computers, or not all.
+You can search for more info from Wikipedia, Web Search, YouTube, Google Gemini AI https://gemini.google.com , etc.
 
 Disk | Image
 ------- | -------
@@ -20,6 +20,10 @@ Disk | Image
 NVME | <img src="https://howinfo.github.io/disk/nvme.jpeg"  width="200" height="auto" alt="Image of NVME" />
 Compact Flash | <img src="https://howinfo.github.io/disk/cf.jpeg" width="200" height="auto" alt="Image of Compact Flash" />
 
+There are more disk types, you can search what is available and where.
+
+## Adapter types
+
 Adapter | Image
 ------- | -------
 USB to SATA HDD/SSD adapter | <img src="https://howinfo.github.io/disk/usb-sata-adapter.jpeg" width="200" height="auto" alt="Image of USB to SATA adapter" />
@@ -29,6 +33,8 @@ USB to SATA HDD/SSD adapter | <img src="https://howinfo.github.io/disk/usb-sata-
 3.5" IDE to microSD adapter | <img src="https://howinfo.github.io/disk/ide35-microsd-adapter.jpg" width="200" height="auto" alt="Image of 3.5 IDE to microSD adapter" />
 SD to microSD adapter | <img src="https://howinfo.github.io/disk/microsd.jpeg" width="200" height="auto" alt="Image of SD to microSD adapter" />
 Compact Flash to microSD adapter | <img src="https://howinfo.github.io/disk/cf-microsd.png" width="200" height="auto" alt="Image of Compact Flash to microSD adapter" />
+
+There are more adapter types, you can search what is available and where.
 
 ## Copying bootable operating system disk to file
 
