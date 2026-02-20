@@ -10,7 +10,7 @@ Smallest SSD usually is about 100 GB.
 Some disk types only work at some specific computers, not all.
 For more details, you can search Wikipedia/Web/YouTube, or ask Google Gemini AI https://gemini.google.com .
 
-Device | Image
+Disk | Image
 ------- | -------
 2.5" SATA HDD | <img src="https://howinfo.github.io/disk/sata-hdd25.jpeg" width="200" height="auto" alt="Image of 2.5 SATA HDD" />
 2.5" SATA SSD | <img src="https://howinfo.github.io/disk/sata-ssd25.jpeg" width="200" height="auto" alt="Image of 2.5 SATA SSD" />
@@ -18,9 +18,14 @@ Device | Image
 2.5" IDE SSD  | <img src="https://howinfo.github.io/disk/ide-ssd25.jpeg"  width="200" height="auto" alt="Image of 2.5 IDE SSD" />
 3.5" IDE HDD, usually at Desktop computer  | <img src="https://howinfo.github.io/disk/ide-hdd35.jpeg"  width="200" height="auto" alt="Image of 3.5 IDE HDD" />
 NVME | <img src="https://howinfo.github.io/disk/nvme.jpeg"  width="200" height="auto" alt="Image of NVME" />
-SD to microSD adapter, and microSD | <img src="https://howinfo.github.io/disk/microsd.jpeg"  width="200" height="auto" alt="Image of SD to microSD adapter and microSD" />
-USB to SATA adapter | <img src="https://howinfo.github.io/disk/usb-sata-adapter.jpeg" width="200" height="auto" alt="Image of USB to SATA adapter" />
 Compact Flash | <img src="https://howinfo.github.io/disk/cf.jpeg" width="200" height="auto" alt="Image of Compact Flash" />
+
+Adapter | Image
+------- | -------
+USB to SATA HDD/SSD adapter | <img src="https://howinfo.github.io/disk/usb-sata-adapter.jpeg" width="200" height="auto" alt="Image of USB to SATA adapter" />
+2.5 IDE to microSD adapter | <img src="https://howinfo.github.io/disk/ide25-microsd-adapter.jpeg" width="200" height="auto" alt="Image of Compact Flash to 2.5 IDE adapter" />
+2.5 IDE to Compact Flash adapter | <img src="https://howinfo.github.io/disk/cf-ide25-adapter.jpg" width="200" height="auto" alt="Image of Compact Flash to 2.5 IDE adapter" />
+SD to microSD adapter | <img src="https://howinfo.github.io/disk/microsd.jpeg"  width="200" height="auto" alt="Image of SD to microSD adapter and microSD" />
 Compact Flash to microSD adapter | <img src="https://howinfo.github.io/disk/cf-microsd.png" width="200" height="auto" alt="Image of Compact Flash to microSD" />
 
 ## Copying bootable operating system disk to file
