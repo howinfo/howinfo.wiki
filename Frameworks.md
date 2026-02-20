@@ -4,6 +4,11 @@
 
 [Phone](Phone)
 
+## Web Components: The Framework-Free Renaissance
+
+- https://www.caimito.net/en/blog/2026/02/17/web-components-the-framework-free-renaissance.html
+- https://news.ycombinator.com/item?id=47085370
+
 ## Show HN: Breadboard – A modern HyperCard for building web apps on the canvas
 
 - https://breadboards.io

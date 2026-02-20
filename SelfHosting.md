@@ -1,3 +1,8 @@
+## An ARM Homelab Server, or a Minisforum MS-R1 Review
+
+- https://sour.coffee/2026/02/20/an-arm-homelab-server-or-a-minisforum-ms-r1-review/
+- https://news.ycombinator.com/item?id=47082548
+
 ## I spent 5 years in DevOps – Solutions engineering gave me what I was missing
 
 - https://infisical.com/blog/devops-to-solutions-engineering
