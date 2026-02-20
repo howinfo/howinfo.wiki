@@ -389,6 +389,9 @@ Schickling
 
 ## SQLite
 
+- Show HN: Micasa – track your house from the terminal
+  - https://micasa.dev
+  - https://news.ycombinator.com/item?id=47075124
 - Hamming Distance for Hybrid Search in SQLite
   - https://notnotp.com/notes/hamming-distance-for-hybrid-search-in-sqlite/
   - https://news.ycombinator.com/item?id=47021711
