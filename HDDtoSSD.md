@@ -7,6 +7,9 @@ Smallest SSD usually is about 100 GB.
 
 ## Disk and adapter types
 
+Some disk types only work at some specific computers, not all.
+For more details, you can search Wikipedia/Web/YouTube, or ask Google Gemini AI https://gemini.google.com .
+
 Device | Image
 ------- | -------
 2.5" SATA HDD | <img src="https://howinfo.github.io/disk/sata-hdd25.jpeg" width="200" height="auto" alt="Image of 2.5 SATA HDD" />
@@ -17,6 +20,8 @@ Device | Image
 NVME | <img src="https://howinfo.github.io/disk/nvme.jpeg"  width="200" height="auto" alt="Image of NVME" />
 SD to microSD adapter, and microSD | <img src="https://howinfo.github.io/disk/microsd.jpeg"  width="200" height="auto" alt="Image of SD to microSD adapter and microSD" />
 USB to SATA adapter | <img src="https://howinfo.github.io/disk/usb-sata-adapter.jpeg" width="200" height="auto" alt="Image of USB to SATA adapter" />
+Compact Flash | <img src="https://howinfo.github.io/disk/cf.jpeg" width="200" height="auto" alt="Image of Compact Flash" />
+Compact Flash to microSD adapter | <img src="https://howinfo.github.io/disk/cf-microsd.png" width="200" height="auto" alt="Image of Compact Flash to microSD" />
 
 ## Copying bootable operating system disk to file
 
