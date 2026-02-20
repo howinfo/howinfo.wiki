@@ -1,0 +1,86 @@
+[AI](AI)
+
+[Apple](Apple)
+
+[Archive](Arhive)
+
+[Kanban](Kanban)
+
+# Summary: Delete Club Members
+
+- Apple:
+  - Photos: Apple Photos App Corrupts Images
+  - Happened to me:
+    - Email: macOS corrupted my Betterbird emails
+    - Upgrading macOS at Intel Mac corrupted all local MySQL databases
+- Notes: Notion deleted work, Obsidian sync created new empty file that replaced old data causing data loss
+- Drive: Google Drive deleted work
+- AI: Claude, Cursor, GPT 5.3 Codex, Google Antigravity
+- Media: Twitch limiting uploads to 100 hours, deleting the rest starting April 19th
+- Forum: Forum with 2.6M posts being deleted due to UK Online Safety Act
+
+# Photos
+
+## Apple Photos App Corrupts Images 
+
+- https://tenderlovemaking.com/2025/09/17/apple-photos-app-corrupts-images/
+- https://archive.is/oIIKe
+- https://news.ycombinator.com/item?id=45274277
+- https://archive.is/urzES
+
+# Notes and Drive
+
+## Obsidian
+
+- When syncing, Obsidian created new empty file, that replaced old file,
+  causing data loss: https://www.youtube.com/watch?v=Nd_v_3CcVno&t=284
+
+## Notion and Google Drive Deleted My Work. Why I'm Moving Away From the Cloud
+
+- https://www.youtube.com/watch?v=5XiUcwqOx44
+
+# AI
+
+## Cursor
+
+- https://news.ycombinator.com/item?id=43298275
+
+## GPT 5.3 Codex
+
+- 2026-02-20 GPT 5.3 Codex wiped my F: drive with a single character escaping bug
+  - https://old.reddit.com/r/vibecoding/comments/1r96647/gpt_53_codex_wiped_my_entire_f_drive_with_a/
+  - https://news.ycombinator.com/item?id=47085041
+
+
+## Google Antigravity
+
+- 2025-11-27 Google Antigravity just deleted the contents of whole drive
+  - https://old.reddit.com/r/google_antigravity/comments/1p82or6/google_antigravity_just_deleted_the_contents_of/
+  - https://archive.is/ABZSI
+  - https://news.ycombinator.com/item?id=46103532
+  - https://archive.is/wip/N6tg8
+
+## Claude AI
+
+- Claude AI Tried to Nuke My Home Directory
+  - https://old.reddit.com/r/ClaudeAI/comments/1jfidvb/claude_tried_to_nuke_my_home/
+  - https://news.ycombinator.com/item?id=43427236
+- 2025-12-15 Claude CLI deleted my home directory Wiped my whole Mac
+  - https://old.reddit.com/r/ClaudeAI/comments/1pgxckk/claude_cli_deleted_my_entire_home_directory_wiped/
+  - https://archive.is/Yff9u
+  - https://news.ycombinator.com/item?id=46268222
+  - https://archive.is/rwnMu
+
+# Media
+
+## Twitch limiting uploads to 100 hours, deleting the rest starting April 19th
+
+- https://twitter.com/twitchsupport/status/1892277199497043994
+- https://news.ycombinator.com/item?id=43109669
+
+# Forum
+
+## Forum with 2.6M posts being deleted due to UK Online Safety Act
+
+- https://forums.hexus.net/hexus-news/426608-looks-like-end-hexus-forums.html
+- https://news.ycombinator.com/item?id=43138960
