@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Show HN: Mini-Diarium - An encrypted, local, cross-platform journaling app
+
+- https://github.com/fjrevoredo/mini-diarium
+- https://news.ycombinator.com/item?id=47072863
+
 ## Show HN: Kanban-md – File-based CLI Kanban built for local agents collaboration
 
 - https://github.com/antopolskiy/kanban-md
