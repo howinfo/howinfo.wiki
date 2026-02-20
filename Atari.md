@@ -2,6 +2,11 @@
 
 - [Forever](Forever)
 
+## A word processor from 1990s for Atari ST/TOS is still supported by enthusiasts
+
+- https://tempus-word.de/en/index
+- https://news.ycombinator.com/item?id=47038578
+
 ## Synthesizer Cartridge for the Atari 2600
 
 - https://www.qotile.net/synth.html
