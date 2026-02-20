@@ -1,6 +1,6 @@
 ## Make Computer Faster: Change noisy HDD to 10x faster silent SSD
 
-SSD is 10x faster than HDD. NVME is usually faster than SSD.
+HDD => 10x faster SSD => 10x faster NVME
 
 Spinning magnetic disk, can be noisy: Floppy Disk, HDD Hard Disk.
 
