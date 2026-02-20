@@ -322,6 +322,9 @@ donut: Anti-detect web browser
   - https://news.ycombinator.com/item?id=46542036
   - https://archive.is/ELXRI
 - Deletes data
+  - 2026-02-20 GPT 5.3 Codex wiped my F: drive with a single character escaping bug
+    - https://old.reddit.com/r/vibecoding/comments/1r96647/gpt_53_codex_wiped_my_entire_f_drive_with_a/
+    - https://news.ycombinator.com/item?id=47085041
   - 2025-12-15 Claude CLI deleted my home directory Wiped my whole Mac
     - https://old.reddit.com/r/ClaudeAI/comments/1pgxckk/claude_cli_deleted_my_entire_home_directory_wiped/
     - https://archive.is/Yff9u
