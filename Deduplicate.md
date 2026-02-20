@@ -1,15 +1,23 @@
 
 ## Rust based high performance deduplicate
 
-MIT license:
-
+MIT or BSD license:
 - https://github.com/kornelski/dupe-krill
 - https://github.com/rsalmei/refine
 - https://github.com/gblach/reflicate
 - https://github.com/sreedevk/deduplicator
+- https://github.com/jRimbault/yadf
+- https://github.com/VersBinarii/deedoo
+- https://github.com/Dexus0/file_cleaner Zig
+- https://github.com/BaseMax/go-smart-deduper Go
+
+Topics:
+- https://github.com/topics/file-deduplication
+
+Discovery:
+- https://github.com/dotfurther/OpenDiscoverPlatformCaseStudy
 
 Other license:
-
 - [Heaper](Heaper) Commercial
 - https://github.com/Morrolan/ddupe LGPL-3.0
 - https://github.com/imrraaj/dedupe GLWTS
@@ -17,6 +25,13 @@ Other license:
 - https://github.com/localghost/dedup Apache 2.0
 - https://github.com/qarmin/czkawka Many licenses
 - https://github.com/google-research/deduplicate-text-datasets Apache 2.0
+- https://github.com/thushan/smash Apache 2.0, Go
+- https://github.com/dwin/goDeduplicate Go
+- https://github.com/dotfurther/OpenDiscoverSDK .NET, license not found
+- https://github.com/levitation-opensource/DuplicateFileFinder C#
+- https://github.com/sph-mn/sdupes C
+- https://github.com/koro666/dedupe C
+- https://github.com/gitzain/clonezapper Python
 
 ## Watchfiles: Simple, modern and fast file watching for Python, written in Rust
 
