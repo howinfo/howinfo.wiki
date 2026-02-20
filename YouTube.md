@@ -94,7 +94,9 @@ GitHub page at https://github.com/aclap-dev/video-downloadhelper
 
 1. Install vlc and yt-dlp. Deno is needed to solve YouTube download challenges.
 ```
-brew install vlc yt-dlp ffmpeg deno
+brew install vlc ffmpeg deno
+
+pip3 install yt-dlp[curl-cffi] --upgrade --user --break-system-packages
 ```
 2. Edit .zshrc:
 ```
@@ -102,11 +104,9 @@ nano .zshrc
 ```
 3. Add there this. (noglob option make possible that there is no no need to add escape backslash before `?` in YouTube URL)
 ```
-#alias yd="noglob /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --embed-subs"
 alias yd="noglob  /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson"
-alias yd2="noglob /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --cookies-from-browser brave"
+alias yd2="noglob /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --cookies-from-browser chrome"
 ```
-If you need to keep separate subtitle files, prevent deleting them by adding option `-k` to end of above command. Having subtitle file is useful when translating subtitle textfiles, and loading subtitle file to Windows Media Player, because Windows Media player can repeat song with subtitles. VLC loses subtitle selection when repeating song.
 
 4. Save and Exith with Ctrl-o Enter Ctrl-x
 
@@ -121,34 +121,24 @@ vlc "filename.webm"
 
 Deno is needed to solve YouTube download challenges.
 ```
-sudo apt-get -y install vlc yt-dlp ffmpeg
+sudo apt-get -y install vlc ffmpeg python3-pip
 curl -fsSL https://deno.land/install.sh | sh
-```
-Add to .bashrc:
-```
-#alias yd="yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --embed-subs"
-alias yd="yt-dlp -f 'bv+ba/b'  --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson"
-alias yd2="yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --cookies-from-browser brave"
-```
-If you need to keep separate subtitle files, prevent deleting them by adding option `-k` to end of above command. Having subtitle file is useful when translating subtitle textfiles, and loading subtitle file to Windows Media Player, because Windows Media player can repeat song with subtitles. VLC loses subtitle selection when repeating song.
-
-## Old Debian or Ubuntu based Linux
-
-```
-sudo apt-get -y install vlc python3-pip ffmpeg
-
 pip3 install pip --upgrade --user
-
-pip3 install yt-dlp
+pip3 install yt-dlp[curl-cffi] --user --break-system-packages
 ```
 Upgrading:
 ```
-pip3 install yt-dlp --upgrade --user
+pip3 install yt-dlp[curl-cffi] --upgrade --user --break-system-packages
 ```
 
 Add to .bashrc:
 ```
-alias yd="~/.local/bin/yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --embed-subs"
+alias yd="yt-dlp -f 'bv+ba/b'  --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson"
+alias yd2="yt-dlp -f 'bv+ba/b' --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --cookies-from-browser chrome"
+```
+Subtitle options at .bashrc or .zshrc:
+```
+alias yd2="~/.local/bin/yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --embed-subs"
 ```
 If you need to keep separate subtitle files, prevent deleting them by adding option `-k` to end of above command. Having subtitle file is useful when translating subtitle textfiles, and loading subtitle file to Windows Media Player, because Windows Media player can repeat song with subtitles. VLC loses subtitle selection when repeating song.
 
