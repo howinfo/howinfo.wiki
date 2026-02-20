@@ -23,11 +23,12 @@ Compact Flash | <img src="https://howinfo.github.io/disk/cf.jpeg" width="200" he
 Adapter | Image
 ------- | -------
 USB to SATA HDD/SSD adapter | <img src="https://howinfo.github.io/disk/usb-sata-adapter.jpeg" width="200" height="auto" alt="Image of USB to SATA adapter" />
-2.5" IDE to microSD adapter | <img src="https://howinfo.github.io/disk/ide25-microsd-adapter.jpeg" width="200" height="auto" alt="Image of Compact Flash to 2.5 IDE adapter" />
-2.5" IDE to Compact Flash adapter | <img src="https://howinfo.github.io/disk/cf-ide25-adapter.jpg" width="200" height="auto" alt="Image of Compact Flash to 2.5 IDE adapter" />
-3.5" IDE to 2.5" SATA adapter | <img src="https://howinfo.github.io/disk/ide35-sata25-adapter.jpg" width="200" height="auto" alt="Image of USB to SATA adapter" />
-SD to microSD adapter | <img src="https://howinfo.github.io/disk/microsd.jpeg" width="200" height="auto" alt="Image of SD to microSD adapter and microSD" />
-Compact Flash to microSD adapter | <img src="https://howinfo.github.io/disk/cf-microsd.png" width="200" height="auto" alt="Image of Compact Flash to microSD" />
+2.5" IDE to microSD adapter | <img src="https://howinfo.github.io/disk/ide25-microsd-adapter.jpeg" width="200" height="auto" alt="Image of 2.5 IDE to microSD adapter" />
+2.5" IDE to Compact Flash adapter | <img src="https://howinfo.github.io/disk/cf-ide25-adapter.jpg" width="200" height="auto" alt="Image of 2.5 IDE to Compact Flash adapter" />
+3.5" IDE to 2.5" SATA adapter | <img src="https://howinfo.github.io/disk/ide35-sata25-adapter.jpg" width="200" height="auto" alt="Image of 3.5 IDE to 2.5 SATA adapter" />
+3.5" IDE to microSD adapter | <img src="https://howinfo.github.io/disk/ide35-microsd-adapter.jpg" width="200" height="auto" alt="Image of 3.5 IDE to microSD adapter" />
+SD to microSD adapter | <img src="https://howinfo.github.io/disk/microsd.jpeg" width="200" height="auto" alt="Image of SD to microSD adapter" />
+Compact Flash to microSD adapter | <img src="https://howinfo.github.io/disk/cf-microsd.png" width="200" height="auto" alt="Image of Compact Flash to microSD adapter" />
 
 ## Copying bootable operating system disk to file
 
