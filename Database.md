@@ -8,6 +8,11 @@
 
 [Turso](Turso)
 
+## Zero downtime migrations at petabyte scale (2024)
+
+- https://planetscale.com/blog/zero-downtime-migrations-at-petabyte-scale
+- https://news.ycombinator.com/item?id=47037781
+
 ## Data Processing Benchmark Featuring Rust, Go, Swift, Zig, Julia etc.
 
 - https://github.com/zupat/related_post_gen

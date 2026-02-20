@@ -1,5 +1,10 @@
 [Architecture](Architecture)
 
+## Sizing chaos
+
+- https://pudding.cool/2026/02/womens-sizing/
+- https://news.ycombinator.com/item?id=47066552
+
 ## Programming Deflation
 
 - https://tidyfirst.substack.com/p/programming-deflation
