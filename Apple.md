@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Reading the undocumented MEMS accelerometer on Apple Silicon MacBooks via iokit
+
+- https://github.com/olvvier/apple-silicon-accelerometer
+- https://news.ycombinator.com/item?id=47084000
+
 ## A deep dive into Apple's .car file format
 
 - https://dbg.re/posts/car-file-format/
