@@ -1,3 +1,8 @@
+## Lessons learned from `oapi-codegen`'s time in the GitHub Secure Open Source Fund
+
+- https://www.jvt.me/posts/2026/02/17/oapi-codegen-github-secure/
+- https://news.ycombinator.com/item?id=47056516
+
 ## The Missing GitHub Status Page
 
 - https://mrshu.github.io/github-statuses/
