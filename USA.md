@@ -1,3 +1,8 @@
+## US plans online portal to bypass content bans in Europe and elsewhere
+
+- https://www.reuters.com/world/us-plans-online-portal-bypass-content-bans-europe-elsewhere-2026-02-18/
+- https://news.ycombinator.com/item?id=47067270
+
 ## White House Scraps 'Burdensome' Software Security Rules
 
 - https://www.securityweek.com/white-house-scraps-burdensome-software-security-rules/
