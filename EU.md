@@ -1,5 +1,7 @@
 [Android](Android)
 
+[Battery](Battery)
+
 [EU age verification app](EU-age-verification-app)
 
 [ChatControl](ChatControl)

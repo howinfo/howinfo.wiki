@@ -1,3 +1,10 @@
+[EU](EU)
+
+## EU mandates replaceable batteries by 2027 (2023)
+
+- https://environment.ec.europa.eu/news/new-law-more-sustainable-circular-and-safe-batteries-enters-force-2023-08-17_en
+- https://news.ycombinator.com/item?id=47098687
+
 ## You are being misled about renewable energy technology
 
 - https://www.youtube.com/watch?v=KtQ9nt2ZeGM
