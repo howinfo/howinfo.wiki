@@ -618,6 +618,9 @@ donut: Anti-detect web browser
 
 ## Managers
 
+- Amazon blames human employees for an AI coding agent's mistake
+  - https://www.theverge.com/ai-artificial-intelligence/882005/amazon-blames-human-employees-for-an-ai-coding-agents-mistake
+  - https://news.ycombinator.com/item?id=47105637
 - AI Makes Bad Managers
   - https://staysaasy.com/management/2025/05/26/AI-management.html
   - https://news.ycombinator.com/item?id=44099341

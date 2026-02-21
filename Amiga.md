@@ -25,6 +25,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Ace is a complete BASIC compiler for the Amiga computer platform
+
+- https://github.com/mdbergmann/ACEBasic
+- https://news.ycombinator.com/item?id=47104155
+
 ## Interview of Creator of Monkey Island
 
 - https://www.youtube.com/watch?v=2l_Hv7KHe2I
