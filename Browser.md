@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## CERN rebuilt the original browser from 1989 (2019)
+
+- https://worldwideweb.cern.ch
+- https://news.ycombinator.com/item?id=47095429
+
 ## Show HN: I built a small browser engine from scratch in C++
 
 - https://github.com/beginner-jhj/mini_browser
