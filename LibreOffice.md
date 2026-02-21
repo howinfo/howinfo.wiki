@@ -1,3 +1,8 @@
+## LibreOffice blasts OnlyOffice for working with Microsoft to lock users in
+
+- https://www.neowin.net/news/libreoffice-blasts-fake-open-source-onlyoffice-for-working-with-microsoft-to-lock-users-in/
+- https://news.ycombinator.com/item?id=47098828
+
 ## Use Microsoft Office Shortcuts in Libre Office
 
 - https://github.com/Zaki101Aslam/MS-office-shortcuts-for-Libre-Office
