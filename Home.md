@@ -16,6 +16,10 @@ git clone https://github.com/howinfo/howinfo.github.io.git
 
 ## Topics
 
+Battery
+
+- [Donut Labs All-Solid-State Battery from Finland](iDonutBelieve)
+
 General
 
 - [Climate](Climate)
