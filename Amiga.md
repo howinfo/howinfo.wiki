@@ -25,6 +25,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Interview of Creator of Monkey Island
+
+- https://www.youtube.com/watch?v=2l_Hv7KHe2I
+
 ## Create bootable ISO image files which are compatible with the Amiga CD32
 
 - https://github.com/fuseoppl/isocd-win
