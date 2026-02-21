@@ -2,6 +2,11 @@
 
 [Linux](Linux)
 
+## Password managers less secure than promised
+
+- https://ethz.ch/en/news-and-events/eth-news/news/2026/02/password-managers-less-secure-than-promised.html
+- https://news.ycombinator.com/item?id=47105052
+
 ## Credentials for Linux: Bringing Passkeys to the Linux Desktop
 
 - https://alfioemanuele.io/talks/2026/02/01/fosdem-2026-credentials-for-linux.html

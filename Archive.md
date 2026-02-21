@@ -1,5 +1,10 @@
 [Climate](Climate)
 
+## Microsoft team creates data-storage system that lasts for millennia
+
+- https://www.nature.com/articles/d41586-026-00502-2
+- https://news.ycombinator.com/item?id=47065729
+
 ## Show HN: 6cy – Experimental streaming archive format with per-block codecs
 
 - https://github.com/byte271/6cy

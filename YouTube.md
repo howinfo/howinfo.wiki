@@ -128,6 +128,10 @@ pip3 install yt-dlp[curl-cffi] --user --break-system-packages
 ```
 Upgrading:
 ```
+yt-dlp --rm-cache-dir
+
+deno upgrade
+
 pip3 install yt-dlp[curl-cffi] --upgrade --user --break-system-packages
 ```
 

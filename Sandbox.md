@@ -1,3 +1,8 @@
+## macOS's Little-Known Command-Line Sandboxing Tool (2025)
+
+- https://igorstechnoclub.com/sandbox-exec/
+- https://news.ycombinator.com/item?id=47101200
+
 ## A quick look at unprivileged sandboxing
 
 - https://www.uninformativ.de/blog/postings/2025-07-13/0/POSTING-en.html
