@@ -18,7 +18,7 @@ git clone https://github.com/howinfo/howinfo.github.io.git
 
 Battery
 
-- [Donut Labs All-Solid-State Battery from Finland](iDonutBelieve)
+- [Donut Lab All-Solid-State Battery from Finland](iDonutBelieve)
 
 General
 
