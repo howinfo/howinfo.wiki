@@ -1,5 +1,6 @@
 # Donut Labs All-Solid-State Battery from Finland
 
 - https://www.donutlab.com/battery/
+- https://www.linkedin.com/company/donutlabofficial/
 - Video series: https://idonutbelieve.com
   - Part 1: Introducing: "I Donut Believe" https://www.youtube.com/watch?v=uiOma6v_EZY
