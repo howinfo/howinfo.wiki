@@ -1,4 +1,4 @@
-# Donut Labs All-Solid-State Battery from Finland
+# Donut Lab All-Solid-State Battery from Finland
 
 - https://www.donutlab.com/battery/
 - https://www.linkedin.com/company/donutlabofficial/
