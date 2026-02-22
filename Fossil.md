@@ -59,7 +59,7 @@ ls /*/*/*/tcl*
 brew install tcl-tk
 ```
 
-## Issues download with Git-Bug
+## Issues download from GitHub with Git-Bug
 
 1. Install newest Go from https://go.dev/dl and install https://go.dev/doc/install
 
@@ -86,7 +86,15 @@ git-bug bridge new wekan
 git-bug bridge pull wekan
 ```
 
-## Git to Fossil
+## Issues push from Git-Bug to GitLab
+
+```
+git remote add gitlab git@gitlab.com:wekan/wekan
+
+git bug push gitlab
+```
+
+## Git repo to Fossil repo
 
 Re-encoding is needed because fossil complained about character sets, that are not UTF-8.
 ```
