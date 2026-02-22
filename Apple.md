@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## 27-year-old Apple iBooks can connect to Wi-Fi and download official updates
+
+- https://old.reddit.com/r/MacOS/comments/1r8900z/macos_which_officially_supports_27_year_old/
+- https://news.ycombinator.com/item?id=47066241
+
 ## Reading the undocumented MEMS accelerometer on Apple Silicon MacBooks via iokit
 
 - https://github.com/olvvier/apple-silicon-accelerometer
