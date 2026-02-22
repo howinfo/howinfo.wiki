@@ -89,12 +89,20 @@ git-bug bridge pull wekan
 ## Issues push from Git-Bug to GitLab
 
 ```
-git-bug bridge new gitlab
+# You can generate a new token by visiting https://gitlab.com/-/user_settings/personal_access_tokens.
+# Choose 'Create personal access token' and set the necessary access scope for your repository.
+# scope: api, read_repository, write_repository
+
+git config git-bug.bridge.gitlab.url "https://gitlab.com/"
+git config git-bug.bridge.gitlab.project "wekan/wekan"
+git config git-bug.bridge.gitlab.login "xet7"
+git config git-bug.bridge.gitlab.token "glpat-__________"
 
 git remote add gitlab git@gitlab.com:wekan/wekan
 
 git bug push gitlab
 ```
+I will test later does this work...
 
 ## Git repo to Fossil repo
 

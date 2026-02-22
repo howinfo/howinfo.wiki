@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## Microsoft 365 Endpoint Map
+
+- https://hponka.github.io/ms365map/
+- https://www.linkedin.com/posts/hartoponka_laitoin-microsoft-365n-vaatimat-p%C3%A4%C3%A4tepisteet-activity-7431271611925860352-C8RZ/
+
 ## Labyrinth Locator
 
 - https://labyrinthlocator.org
