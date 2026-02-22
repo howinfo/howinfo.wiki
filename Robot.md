@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Man accidentally gains control of 7k robot vacuums
+
+- https://www.popsci.com/technology/robot-vacuum-army/
+- https://news.ycombinator.com/item?id=47111400
+
 ## Experimental surgery performed by AI-driven surgical robot
 
 - https://arstechnica.com/science/2025/07/experimental-surgery-performed-by-ai-driven-surgical-robot/
