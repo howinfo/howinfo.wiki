@@ -89,6 +89,8 @@ git-bug bridge pull wekan
 ## Issues push from Git-Bug to GitLab
 
 ```
+git-bug bridge new gitlab
+
 git remote add gitlab git@gitlab.com:wekan/wekan
 
 git bug push gitlab
