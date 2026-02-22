@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Apple researchers develop on-device AI agent that interacts with apps for you
+
+- https://9to5mac.com/2026/02/20/apple-researchers-develop-on-device-ai-agent-that-interacts-with-apps-for-you/
+- https://news.ycombinator.com/item?id=47106866
+
 ## 27-year-old Apple iBooks can connect to Wi-Fi and download official updates
 
 - https://old.reddit.com/r/MacOS/comments/1r8900z/macos_which_officially_supports_27_year_old/
