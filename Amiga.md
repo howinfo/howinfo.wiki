@@ -64,6 +64,7 @@ floppy_drive_0_sounds = 0
 sound_output = alsa
 sound_frequency = 44100
 sound_volume = 100
+low_latency_audio = 1
 hard_drive_0 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/AGS_Drive.hdf
 hard_drive_1 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/Workbench.hdf
 hard_drive_2 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/Work.hdf
