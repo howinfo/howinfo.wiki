@@ -84,6 +84,7 @@ Run:
 ```
 ./start-amiga.sh
 ```
+<img src="https://howinfo.github.io/amiga/ags-fsuae.png" width="100%" height="auto" alt="AGS running at FS-UAE" />
 
 ## Ace is a complete BASIC compiler for the Amiga computer platform
 
