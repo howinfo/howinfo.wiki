@@ -25,6 +25,66 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Using FS-UAE to run AGS at Linux
+
+- https://www.amigagameselector.co.uk
+- AGS_UAE_v30
+
+start-amiga.sh:
+```
+sudo apt-get install -y fs-uae linux-tools-common linux-tools-$(uname -r)
+sudo cpupower frequency-set -g performance
+mkdir -p /home/username/SHARED/SaveGames
+fs-uae amiga.conf
+sudo cpupower frequency-set -g powersave
+```
+amiga.conf:
+```
+amiga_model = A1200
+kickstart_file = /home/username/AGS_UAE_v30/WinUAE/ROMs/AmigaForever/amiga-os-310-a1200.rom 
+fast_memory = 8
+cpu = 68040
+fpu = 68040
+z3_mapping = 32bit
+jit_compiler = 0
+bsdsocket_library = 1
+window_width = 1280
+window_height = 960
+keep_aspect = 1
+uaegfx_card = 1
+rtg_memory = 16
+zorro_iii_memory = 64
+expansion_rom_0 = /home/username/AGS_UAE_v30/WinUAE/ROMs/Expansion/picasso_iv_flash.rom
+floppy_drive_0_volume = 0
+floppy_drive_1_volume = 0
+floppy_drive_2_volume = 0
+floppy_drive_3_volume = 0
+floppy_drive_0_sounds = 0
+#sound_output = none/sdl1/alsa/osa
+sound_output = alsa
+sound_frequency = 44100
+sound_volume = 100
+hard_drive_0 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/AGS_Drive.hdf
+hard_drive_1 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/Workbench.hdf
+hard_drive_2 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/Work.hdf
+hard_drive_3 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/Media.hdf
+hard_drive_4 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/Music.hdf
+hard_drive_5 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/Emulators.hdf
+hard_drive_6 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/Premium.hdf
+hard_drive_7 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/WHD_Demos.hdf
+hard_drive_8 = /home/username/AGS_UAE_v30/WinUAE/AGS_UAE/WHD_Games.hdf
+hard_drive_9 = /home/username/SHARED
+hard_drive_9_label = SHARED
+```
+Set as executeable:
+```
+chmod +x start-amiga.sh
+```
+Run:
+```
+./start-amiga.sh
+```
+
 ## Ace is a complete BASIC compiler for the Amiga computer platform
 
 - https://github.com/mdbergmann/ACEBasic
