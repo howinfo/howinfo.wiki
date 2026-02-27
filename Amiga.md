@@ -27,6 +27,8 @@
 
 ## Using FS-UAE to run AGS at Linux
 
+<img src="https://howinfo.github.io/amiga/ags-fsuae.png" width="100%" height="auto" alt="AGS running at FS-UAE" />
+
 - https://www.amigagameselector.co.uk
 - AGS_UAE_v30
 
@@ -85,7 +87,6 @@ Run:
 ```
 ./start-amiga.sh
 ```
-<img src="https://howinfo.github.io/amiga/ags-fsuae.png" width="100%" height="auto" alt="AGS running at FS-UAE" />
 
 ## Ace is a complete BASIC compiler for the Amiga computer platform
 
