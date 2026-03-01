@@ -1,3 +1,8 @@
+## Robust and efficient quantum-safe HTTPS
+
+- https://security.googleblog.com/2026/02/cultivating-robust-and-efficient.html
+- https://news.ycombinator.com/item?id=47183396
+
 ## You can't test if quantum uses complex numbers
 
 - https://algassert.com/post/2501
