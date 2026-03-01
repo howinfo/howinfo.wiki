@@ -300,6 +300,9 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- AI Safety Farce
+  - https://seanpedersen.github.io/posts/ai-safety-farce/
+  - https://news.ycombinator.com/item?id=47193476
 - AI Gambling Addiction
   - "Token anxiety", a slot machine by any other name
     - https://jkap.io/token-anxiety-or-a-slot-machine-by-any-other-name/
