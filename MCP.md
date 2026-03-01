@@ -10,6 +10,11 @@
 
 # MCP
 
+## MCP server that reduces Claude Code context consumption by 98%
+
+- https://mksg.lu/blog/context-mode
+- https://news.ycombinator.com/item?id=47193064
+
 ## Show HN: Ghidra MCP Server – 110 tools for AI-assisted reverse engineering 
 
 - https://github.com/bethington/ghidra-mcp
