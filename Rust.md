@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Woxi: Wolfram Mathematica Reimplementation in Rust
+
+- https://github.com/ad-si/Woxi
+- https://news.ycombinator.com/item?id=47155526
+
 ## Rari – Rust-powered React framework
 
 - https://rari.build
