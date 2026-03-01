@@ -9,6 +9,11 @@
 - https://f-droid.org/2026/02/20/twif.html
 - https://news.ycombinator.com/item?id=47091419
 
+## Samsung Galaxy update removes Android recovery menu tools, including sideloading
+
+- https://9to5google.com/2026/02/27/samsung-galaxy-update-android-recovery-menu-removed/
+- https://news.ycombinator.com/item?id=47202808
+
 ## Nvidia's 10-year effort to make the Shield TV the most updated Android device
 
 - https://arstechnica.com/gadgets/2026/01/inside-nvidias-10-year-effort-to-make-the-shield-tv-the-most-updated-android-device-ever/
