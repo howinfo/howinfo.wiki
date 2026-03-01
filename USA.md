@@ -1,3 +1,12 @@
+## War
+
+- The United States and Israel have launched a major attack on Iran
+  - https://www.cnn.com/2026/02/28/middleeast/israel-attack-iran-intl-hnk
+  - https://news.ycombinator.com/item?id=47191232
+- OpenAI agrees with Dept. of War to deploy models in their classified network 
+  - https://twitter.com/sama/status/2027578652477821175
+  - https://news.ycombinator.com/item?id=47189650
+
 ## US plans online portal to bypass content bans in Europe and elsewhere
 
 - https://www.reuters.com/world/us-plans-online-portal-bypass-content-bans-europe-elsewhere-2026-02-18/
