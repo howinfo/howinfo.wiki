@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## Microgpt
+
+- http://karpathy.github.io/2026/02/12/microgpt/
+- https://news.ycombinator.com/item?id=47202708
+
 ## The path to ubiquitous AI (17k tokens/sec)
 
 - https://taalas.com/the-path-to-ubiquitous-ai/
