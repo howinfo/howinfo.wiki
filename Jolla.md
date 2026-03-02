@@ -15,7 +15,7 @@
 
 Source: https://www.sttinfo.fi/tiedote/71847489/eurooppalaisen-puhelimen-maailmanensi-ilta?publisherId=69817166&lang=fi
 
-2.3.2026 14:00:00 EET | Johnny L | Press release
+2026-03-02 14:00:00 EET | Johnny L | Press release
 
 Jolla Phone brings European mobile technology back to the smartphone market. The new Jolla Phone has already been pre-ordered over 10,000 units and its world premiere is today at the MWC trade fair in Barcelona, ​​Spain.
 
