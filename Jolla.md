@@ -13,7 +13,7 @@
 
 # Jolla returns with new phone model – mobile phones assembled in Salo Finland
 
-https://www.sttinfo.fi/tiedote/71847489/eurooppalaisen-puhelimen-maailmanensi-ilta?publisherId=69817166&lang=fi
+Source: https://www.sttinfo.fi/tiedote/71847489/eurooppalaisen-puhelimen-maailmanensi-ilta?publisherId=69817166&lang=fi
 
 2.3.2026 14:00:00 EET | Johnny L | Press release
 
