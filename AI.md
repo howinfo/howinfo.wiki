@@ -456,6 +456,9 @@ donut: Anti-detect web browser
     - https://threadreaderapp.com/thread/1929017755136561402.html
     - https://news.ycombinator.com/item?id=44157131
 - Money
+  - You are going to get priced out of the best AI coding tools
+    - https://newsletter.danielpaleka.com/p/you-are-going-to-get-priced-out-of
+    - https://news.ycombinator.com/item?id=47236218
   - Nobody can understand is the big tech AI money loop actually moving money to some direction or is it just hype and big numbers generation:
     - https://archive.is/CbMRu
     - https://www.bloomberg.com/news/features/2025-10-07/openai-s-nvidia-amd-deals-boost-1-trillion-ai-boom-with-circular-deals
