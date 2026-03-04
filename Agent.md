@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Parallel coding agents with tmux and Markdown specs
+
+- https://schipper.ai/posts/parallel-coding-agents/
+- https://news.ycombinator.com/item?id=47218318
+
 ## Show HN: AI agents play SimCity through a REST API
 
 - https://hallucinatingsplines.com

@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Show HN: I built a sub-500ms latency voice agent from scratch
+
+- https://www.ntik.me/posts/voice-agent
+- https://news.ycombinator.com/item?id=47224295
+
 ## GitHub – BenjaminPoilve/minichord: A pocket-sized musical instrument
 
 - https://github.com/BenjaminPoilve/minichord
