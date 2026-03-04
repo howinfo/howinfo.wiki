@@ -1,3 +1,8 @@
+## Physicists developing a quantum computer that’s entirely open source
+
+- https://physics.aps.org/articles/v19/24
+- https://news.ycombinator.com/item?id=47225726
+
 ## Robust and efficient quantum-safe HTTPS
 
 - https://security.googleblog.com/2026/02/cultivating-robust-and-efficient.html
