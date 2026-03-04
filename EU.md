@@ -20,6 +20,11 @@
   - https://www.eff.org/deeplinks/2024/03/european-court-human-rights-confirms-undermining-encryption-violates-fundamental
   - https://lunduke.locals.com/post/5356429/eu-court-rules-that-privacy-in-communications-is-a-fundamental-right-what-does-this-mean-for-popula
 
+## Show HN: Open-Source Article 12 Logging Infrastructure for the EU AI Act
+
+- https://systima.ai/blog/open-source-article-12-audit-logging
+- https://news.ycombinator.com/item?id=47230438
+
 ## France dumps Zoom and Teams as Europe seeks digital autonomy from the US
 
 - https://apnews.com/article/europe-digital-sovereignty-big-tech-9f5388b68a0648514cebc8d92f682060
