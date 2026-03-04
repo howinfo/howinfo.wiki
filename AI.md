@@ -61,6 +61,9 @@ With a bit of googleing and asking various AIs, the cost for 1mm^2 of 6nm wafer 
 - HackMyClaw
   - https://hackmyclaw.com
   - https://news.ycombinator.com/item?id=47049573
+- Zclaw – The 888 KiB Assistant
+  - https://zclaw.dev
+  - https://news.ycombinator.com/item?id=47188401
 - Related
   - Rob Braxman Tech: OpenClaw: Are AI Agents Useful? Wait for the Shocking Answer!
     - https://www.youtube.com/watch?v=CreaIkyZAd4
