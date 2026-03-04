@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Rust zero-cost abstractions vs. SIMD
+
+- https://turbopuffer.com/blog/zero-cost
+- https://news.ycombinator.com/item?id=47237720
+
 ## Show HN: Rust compiler in PHP emitting x86-64 executables
 
 - https://github.com/mrconter1/rustc-php

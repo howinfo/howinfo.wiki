@@ -1,3 +1,8 @@
+## Show HN: Effective Git
+
+- https://github.com/nolasoft/okgit
+- https://news.ycombinator.com/item?id=47205090
+
 ## Breaking Git with a carriage return and cloning RCE
 
 - https://dgl.cx/2025/07/git-clone-submodule-cve-2025-48384

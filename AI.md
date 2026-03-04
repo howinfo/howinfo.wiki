@@ -305,6 +305,10 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- Copyright
+  - AI-generated art can’t be copyrighted after Supreme Court declines review
+    - https://www.theverge.com/policy/887678/supreme-court-ai-art-copyright
+    - https://news.ycombinator.com/item?id=47232289
 - AI Safety Farce
   - https://seanpedersen.github.io/posts/ai-safety-farce/
   - https://news.ycombinator.com/item?id=47193476

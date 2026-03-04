@@ -9,59 +9,71 @@
   - https://github.com/c3d/db48x/commit/7819972b641ac808d46c54d3f5d1df70d706d286
   - https://news.ycombinator.com/item?id=47181753
 
-## A new California law says all operating systems need to have age verification
+## States and Countries
 
-- https://www.pcgamer.com/software/operating-systems/a-new-california-law-says-all-operating-systems-including-linux-need-to-have-some-form-of-age-verification-at-account-setup/
-- https://news.ycombinator.com/item?id=47181208
+- Arizona
+  - Arizona Bill Requires Age Verification for All Apps
+    - https://reclaimthenet.org/arizona-bill-would-require-id-checks-to-use-a-weather-app
+    - https://news.ycombinator.com/item?id=47063724
+- California
+  - A new California law says all operating systems need to have age verification
+    - https://www.pcgamer.com/software/operating-systems/a-new-california-law-says-all-operating-systems-including-linux-need-to-have-some-form-of-age-verification-at-account-setup/
+    - https://news.ycombinator.com/item?id=47181208
+  - California Wants To Go After Linux Now... It's Bad...
+    - https://www.youtube.com/watch?v=Mj5_fUaNi9c
+    - https://lunduke.locals.com/post/7725787/california-age-verification-california-wants-to-go-after-linux-now-its-bad-https
 
-## California Wants To Go After Linux Now... It's Bad...
+## Big Tech
 
-- https://www.youtube.com/watch?v=Mj5_fUaNi9c
-- https://lunduke.locals.com/post/7725787/california-age-verification-california-wants-to-go-after-linux-now-its-bad-https
+- Apple And Google Are Doing Global Age Verification
+  - https://www.youtube.com/watch?v=hLUcA0Tnpew
+  - https://lunduke.locals.com/post/7725102/age-verification-apple-and-google-are-doing-global-age-verification-based-on-your-credit-c
+- Apple
+  - Apple rolls out age-verification tools worldwide
+    - https://techcrunch.com/2026/02/24/apple-rolls-out-age-verification-tools-worldwide-to-comply-with-growing-web-of-child-safety-laws/
+    - https://news.ycombinator.com/item?id=47159751
+  - Apple Rolls Out Age Verification to UK iPhone Users Under Online Safety Act
+    - https://reclaimthenet.org/apple-rolls-out-age-verification-to-uk-iphone-users-under-online-safety-act
+    - https://news.ycombinator.com/item?id=47159751
+  - Apple brings age verification to UK users in iOS 26.4 beta
+    - https://www.theverge.com/tech/884306/apple-age-verification-uk-users-ios-26-4-beta
+    - https://news.ycombinator.com/item?id=47159588
+- Reddit
+  - Reddit Fined $19 Million USD by UK for "Not Checking the Age of Users"
+    - https://www.youtube.com/watch?v=jolYUMLGT20
+    - https://lunduke.locals.com/post/7722046/reddit-fined-19-million-usd-by-uk-for-not-checking-the-age-of-users
+- Discord
+  - Discord: Getting Global Age Assurance Right: What We Got Wrong and What's Changing
+    - https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing
+    - https://news.ycombinator.com/item?id=47140502
 
-## Apple And Google Are Doing Global Age Verification
+## FOSS
 
-- https://www.youtube.com/watch?v=hLUcA0Tnpew
-- https://lunduke.locals.com/post/7725102/age-verification-apple-and-google-are-doing-global-age-verification-based-on-your-credit-c
-- Apple rolls out age-verification tools worldwide
-  - https://techcrunch.com/2026/02/24/apple-rolls-out-age-verification-tools-worldwide-to-comply-with-growing-web-of-child-safety-laws/
-  - https://news.ycombinator.com/item?id=47159751
-- Apple Rolls Out Age Verification to UK iPhone Users Under Online Safety Act
-  - https://reclaimthenet.org/apple-rolls-out-age-verification-to-uk-iphone-users-under-online-safety-act
-  - https://news.ycombinator.com/item?id=47159751
-- Apple brings age verification to UK users in iOS 26.4 beta
-  - https://www.theverge.com/tech/884306/apple-age-verification-uk-users-ios-26-4-beta
-  - https://news.ycombinator.com/item?id=47159588
+- California's Digital Age Assurance Act, and FOSS
+  - https://runxiyu.org/comp/ab1043/
+  - https://news.ycombinator.com/item?id=47242725
+- Privacy-preserving age and identity verification via anonymous credentials
+  - https://blog.cryptographyengineering.com/2026/03/02/anonymous-credentials-an-illustrated-primer/
+  - https://news.ycombinator.com/item?id=47229953
+- Ubuntu
+  - Ubuntu is planning to comply with Age Verification law
+    - https://old.reddit.com/r/linux/comments/1rk2th7/ubuntu_is_planning_to_comply_with_age/
+    - https://news.ycombinator.com/item?id=47246910
 
-## Reddit Fined $19 Million USD by UK for "Not Checking the Age of Users"
+## Trap
 
-- https://www.youtube.com/watch?v=jolYUMLGT20
-- https://lunduke.locals.com/post/7722046/reddit-fined-19-million-usd-by-uk-for-not-checking-the-age-of-users
+- The Age Verification Trap: Verifying age undermines everyone's data protection
+  - https://spectrum.ieee.org/age-verification
+  - https://news.ycombinator.com/item?id=47122715
 
-## Discord: Getting Global Age Assurance Right: What We Got Wrong and What's Changing
+## Surveillance
 
-- https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing
-- https://news.ycombinator.com/item?id=47140502
-
-## The Age Verification Trap: Verifying age undermines everyone's data protection
-
-- https://spectrum.ieee.org/age-verification
-- https://news.ycombinator.com/item?id=47122715
-
-## Arizona Bill Requires Age Verification for All Apps
-
-- https://reclaimthenet.org/arizona-bill-would-require-id-checks-to-use-a-weather-app
-- https://news.ycombinator.com/item?id=47063724
-
-## Hackers Expose the Surveillance Stack Hiding Inside "Age Verification"
-
-- https://www.techdirt.com/2026/02/25/hackers-expose-the-massive-surveillance-stack-hiding-inside-your-age-verification-check/
-- https://news.ycombinator.com/item?id=47203207
-
-## Hackers Expose Age-Verification Software Powering Surveillance Web
-
-- https://www.therage.co/persona-age-verification/
-- https://news.ycombinator.com/item?id=47106547
+- Hackers Expose the Surveillance Stack Hiding Inside "Age Verification"
+  - https://www.techdirt.com/2026/02/25/hackers-expose-the-massive-surveillance-stack-hiding-inside-your-age-verification-check/
+  - https://news.ycombinator.com/item?id=47203207
+- Hackers Expose Age-Verification Software Powering Surveillance Web
+  - https://www.therage.co/persona-age-verification/
+  - https://news.ycombinator.com/item?id=47106547
 
 Three hacktivists tried to find a workaround to Discord’s age-verification software. Instead, they found its frontend exposed to the open internet.
 

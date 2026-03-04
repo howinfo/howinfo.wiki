@@ -1,5 +1,8 @@
 ## Law
 
+- India's top court angry after junior judge cites fake AI-generated orders
+  - https://www.bbc.com/news/articles/c178zzw780xo
+  - https://news.ycombinator.com/item?id=47231261
 - Penguin Random House underscores copyright protection in AI rebuff
   - https://www.thebookseller.com/news/penguin-random-house-underscores-copyright-protection-in-ai-rebuff
   - https://news.ycombinator.com/item?id=41885380
