@@ -3,6 +3,11 @@
 - Use C89
 - Their software works at all operating systems and browsers
 
+## Why Objective-C
+
+- https://inessential.com/2026/02/27/why-objective-c.html
+- https://news.ycombinator.com/item?id=47194630
+
 ## Tiny C Compiler
 
 - https://bellard.org/tcc/
