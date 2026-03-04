@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Show HN: Rust compiler in PHP emitting x86-64 executables
+
+- https://github.com/mrconter1/rustc-php
+- https://news.ycombinator.com/item?id=47205650
+
 ## Woxi: Wolfram Mathematica Reimplementation in Rust
 
 - https://github.com/ad-si/Woxi
