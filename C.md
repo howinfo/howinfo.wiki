@@ -3,6 +3,11 @@
 - Use C89
 - Their software works at all operating systems and browsers
 
+## Why does C have the best file API
+
+- https://maurycyz.com/misc/c_files/
+- https://news.ycombinator.com/item?id=47209788
+
 ## Why Objective-C
 
 - https://inessential.com/2026/02/27/why-objective-c.html
