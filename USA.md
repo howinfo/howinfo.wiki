@@ -1,10 +1,11 @@
-## War
+## War: USA+Israel+Ukraine vs Iran+Russia
 
+- China is not participating to war
+- Russia helps Iran to strike to USA targets
+  - https://www.mtvuutiset.fi/artikkeli/wp-venaja-auttaa-irania-iskemaan-amerikkalaiskohteisiin-tuhoisa-muutos-hyokkayksissa/9306414
 - US asked Ukraine for help fighting Iranian drones, Zelensky says
   - https://www.bbc.com/news/articles/cr5llg0e9g9o
   - https://news.ycombinator.com/item?id=47265291
-- Russia helps Iran to strike to USA targets
-  - https://www.mtvuutiset.fi/artikkeli/wp-venaja-auttaa-irania-iskemaan-amerikkalaiskohteisiin-tuhoisa-muutos-hyokkayksissa/9306414
 - The United States and Israel have launched a major attack on Iran
   - https://www.cnn.com/2026/02/28/middleeast/israel-attack-iran-intl-hnk
   - https://news.ycombinator.com/item?id=47191232
