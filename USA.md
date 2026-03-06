@@ -9,7 +9,7 @@
   - https://www.mtvuutiset.fi/artikkeli/laaja-tutkinta-venaja-sabotoinut-lentorahtia-ympari-eurooppaa/9306386
 - Russia worried about Finland nuclear missile plans: Threat to Russia
   - https://www.mtvuutiset.fi/artikkeli/duumasta-alahdys-suomelle-emme-voi-sietaa-rajoillamme/9306056
-- Russian students assemble Iranian drones for war: "Parents are proud"
+- As part of studies, Russian students assemble Iranian drones for war: "Parents are proud"
   - https://www.mtvuutiset.fi/artikkeli/venalaisopiskelijat-kokoavat-iranilaisdrooneja-sotaan-vanhemmat-ovat-ylpeita/9305752
 - Ukraine has new kill target: every month kill many 10k of Russians
   - https://www.mtvuutiset.fi/artikkeli/ukrainalla-uusi-tappotavoite-kymmenia-tuhansia-venalaisia-joka-kuukausi/9285152
