@@ -3,6 +3,8 @@
 - China is not participating to war
 - Russia helps Iran to strike to USA targets
   - https://www.mtvuutiset.fi/artikkeli/wp-venaja-auttaa-irania-iskemaan-amerikkalaiskohteisiin-tuhoisa-muutos-hyokkayksissa/9306414
+- Russia has sabotaged Europe Air Mail by causing fires
+  - https://www.mtvuutiset.fi/artikkeli/laaja-tutkinta-venaja-sabotoinut-lentorahtia-ympari-eurooppaa/9306386
 - US asked Ukraine for help fighting Iranian drones, Zelensky says
   - https://www.bbc.com/news/articles/cr5llg0e9g9o
   - https://news.ycombinator.com/item?id=47265291
