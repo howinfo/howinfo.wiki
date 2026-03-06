@@ -1,5 +1,7 @@
 ## War: USA+Israel+Ukraine vs Iran+Russia
 
+- USA allows Russia to sell oil to India
+  - https://www.mtvuutiset.fi/artikkeli/yhdysvallat-antoi-venajalle-oljyluvan/9306372
 - China is not participating to war
 - Russia helps Iran to strike to USA targets
   - https://www.mtvuutiset.fi/artikkeli/wp-venaja-auttaa-irania-iskemaan-amerikkalaiskohteisiin-tuhoisa-muutos-hyokkayksissa/9306414
