@@ -2,6 +2,11 @@
 
 [SelfHosting](SelfHosting)
 
+## Emails to Outlook.com rejected due to a fault or overzealous blocking rules
+
+- https://www.theregister.com/2026/03/04/users_fume_at_outlookcom_email/
+- https://news.ycombinator.com/item?id=47246044
+
 ## Do not apologize for replying late to my email
 
 - https://ploum.net/2026-02-11-do_not_apologize_for_replying_to_my_email.html
