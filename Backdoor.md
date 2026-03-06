@@ -8,6 +8,11 @@
 
 ## Backdoor wars
 
+### Court finds Fourth Amendment doesn’t support broad search of protesters’ devices
+
+- https://www.eff.org/deeplinks/2026/02/victory-tenth-circuit-finds-fourth-amendment-doesnt-support-broad-search-0
+- https://news.ycombinator.com/item?id=47181391
+
 ### Discord
 
 - Reddit and Discord users forced to use biometric ID system backed by Palantir
