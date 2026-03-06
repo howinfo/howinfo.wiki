@@ -2,6 +2,11 @@
 
 [SelfHosting](SelfHosting)
 
+## Proton Mail Helped FBI Unmask Anonymous 'Stop Cop City' Protester
+
+- https://www.404media.co/proton-mail-helped-fbi-unmask-anonymous-stop-cop-city-protestor/
+- https://news.ycombinator.com/item?id=47267628
+
 ## 2026-02-18 Problems with sending email from ProtonMail
 
 When sending email from ProtonMail to some companies,
