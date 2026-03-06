@@ -7,6 +7,8 @@
   - https://www.mtvuutiset.fi/artikkeli/wp-venaja-auttaa-irania-iskemaan-amerikkalaiskohteisiin-tuhoisa-muutos-hyokkayksissa/9306414
 - Russia has sabotaged Europe Air Mail by causing fires
   - https://www.mtvuutiset.fi/artikkeli/laaja-tutkinta-venaja-sabotoinut-lentorahtia-ympari-eurooppaa/9306386
+- Russia worried about Finland nuclear missile plans: Threat to Russia
+  - https://www.mtvuutiset.fi/artikkeli/duumasta-alahdys-suomelle-emme-voi-sietaa-rajoillamme/9306056
 - Ukraine has new kill target: every month kill many 10k of Russians
   - https://www.mtvuutiset.fi/artikkeli/ukrainalla-uusi-tappotavoite-kymmenia-tuhansia-venalaisia-joka-kuukausi/9285152
 - US asked Ukraine for help fighting Iranian drones, Zelensky says
