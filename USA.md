@@ -1,5 +1,8 @@
 ## War: USA+Israel+Ukraine vs Iran+Russia
 
+- Mikko Hyppönen: Tech and conflicts, drones at Ukraine
+  - https://www.youtube.com/watch?v=l-WtdLSCtFo
+  - https://www.youtube.com/watch?v=zcu0gaXYgoQ
 - USA allows Russia to sell oil to India
   - https://www.mtvuutiset.fi/artikkeli/yhdysvallat-antoi-venajalle-oljyluvan/9306372
 - China is not participating to war
