@@ -25,6 +25,17 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## AI for Amiga
+
+- Claude
+  - https://github.com/murinsel/AmigaAI
+  - https://theoasisbbs.com/amigaai-for-amigaos-brings-claude-to-classic-amiga-systems/
+- ChatGPT
+  - https://github.com/sacredbanana/AmigaGPT
+- Text to Image
+  - https://blog.alb42.de/2025/08/29/amidream-0-3/
+  - https://blog.alb42.de/programs/#amidream
+
 ## Using FS-UAE to run AGS at Linux
 
 <img src="https://howinfo.github.io/amiga/ags-fsuae.png" width="100%" height="auto" alt="AGS running at FS-UAE" />
