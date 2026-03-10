@@ -1,5 +1,10 @@
 # Asahi Linux
 
+## ALS (Ambient Light Sensor) working on M2 MacBook Air
+
+— [Calibration extraction & auto-brightness](https://github.com/AsahiLinux/docs/issues/248)
+- https://news.ycombinator.com/item?id=47302621
+
 ## M1 Air: Options for External Display
 
 Note: Some Apple Silicon Mac models already work with external display, see https://asahilinux.org/fedora/#device-support
