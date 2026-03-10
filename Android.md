@@ -8,6 +8,9 @@
 
 - https://f-droid.org/2026/02/20/twif.html
 - https://news.ycombinator.com/item?id=47091419
+- Why Brave is opposing Google's Android developer registry
+  - https://brave.com/blog/keep-android-open/
+  - https://news.ycombinator.com/item?id=47288304
 
 ## Samsung Galaxy update removes Android recovery menu tools, including sideloading
 
