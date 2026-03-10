@@ -3,6 +3,9 @@
   - https://archive.is/o1mA7
   - https://news.ycombinator.com/item?id=45266215
   - https://archive.is/g7O6a
+- Uploading Pirated Books via BitTorrent Qualifies as Fair Use, Meta Argues
+  - https://torrentfreak.com/uploading-pirated-books-via-bittorrent-qualifies-as-fair-use-meta/
+  - https://news.ycombinator.com/item?id=47285960
 - Meta Pirated Over 200 TB of Copyrighted Works
   - https://www.youtube.com/shorts/Jk4E7mvHIfs
 - Meta might be secretly scanning your phone's camera roll
