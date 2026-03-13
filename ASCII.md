@@ -1,5 +1,11 @@
 [SVG](SVG)
 
+## TUI Studio
+
+- https://tui.studio
+- https://github.com/jalonsogo/tui-studio
+- https://news.ycombinator.com/item?id=47362613
+
 ## A terminal weather app with ASCII animations driven by real-time weather data
 
 - https://github.com/Veirt/weathr
