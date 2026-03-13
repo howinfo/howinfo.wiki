@@ -308,6 +308,9 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- Shall I implement it? No
+  - https://gist.github.com/bretonium/291f4388e2de89a43b25c135b44e41f0
+  - https://news.ycombinator.com/item?id=47357042
 - Copyright
   - AI-generated art can’t be copyrighted after Supreme Court declines review
     - https://www.theverge.com/policy/887678/supreme-court-ai-art-copyright
