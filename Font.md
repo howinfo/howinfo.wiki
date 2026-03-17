@@ -1,3 +1,8 @@
+## Font Smuggler – Copy hidden brand fonts into Google Docs
+
+- https://brianmoore.com/fontsmuggler/
+- https://news.ycombinator.com/item?id=47366616
+
 ## How to self-host a web font from Google Fonts
 
 - https://blog.velocifyer.com/Posts/3,0,0,2025-8-13,+how+to+self+host+a+font+from+google+fonts.html
