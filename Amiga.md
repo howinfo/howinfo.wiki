@@ -25,6 +25,13 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## AmiBerry now has JIT for macOS
+
+- Now has JIT (Just In Time) that makes AmiBerry faster at macOS
+- Optimized Amiga Emulator for Linux, macOS, Windows, Android, FreeBSD and Haiku
+- https://www.youtube.com/watch?v=wkCXFss9VDs
+- https://amiberry.com
+
 ## AI for Amiga
 
 - Claude
