@@ -1,3 +1,8 @@
+## Java 26 is here, and with it a solid foundation for the future
+
+- https://hanno.codes/2026/03/17/java-26-is-here/
+- https://news.ycombinator.com/item?id=47416548
+
 ## Giving up upstream-ing my patches and feel free to pick them up
 
 - https://mail.openjdk.org/pipermail/hotspot-dev/2026-January/118080.html
