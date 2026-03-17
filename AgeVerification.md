@@ -33,6 +33,9 @@
   - https://www.youtube.com/watch?v=a1q8OFEBt0Y
   - https://www.gov.br/anpd/pt-br/assuntos/noticias/em-acao-de-monitoramento-do-eca-digital-a-anpd-estende-o-prazo-para-que-empresas-prestem-informacoes-sobre-implementacao-das-novas-regras
   - https://lunduke.locals.com/post/7775553/brazils-age-verification-law-is-in-effect-ubuntu-being-monitored-for-compliance
+- 'The Secret Agent': Exploring a Vibrant, yet Violent Brazil (2025)
+  - https://theasc.com/articles/the-secret-agent-cinematography
+  - https://news.ycombinator.com/item?id=47414440
 
 ## California
 
