@@ -12,6 +12,11 @@
 
 [Video](Video)
 
+## Bezier: A Decade of Slug
+
+- https://terathon.com/blog/decade-slug.html
+- https://news.ycombinator.com/item?id=47416736
+
 ## HDRify: True HDR image viewer, and tool set in pure JavaScript
 
 - https://hdrify.benhouston3d.com/?image=%2Fexamples%2Fmoonless_golf_1k.hdr
