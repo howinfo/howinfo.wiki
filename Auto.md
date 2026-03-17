@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Honda is killing its EVs
+
+- https://techcrunch.com/2026/03/14/honda-is-killing-its-evs-and-any-chance-of-competing-in-the-future/
+- https://news.ycombinator.com/item?id=47387268
+
 ## The Waymo World Model
 
 - https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation
