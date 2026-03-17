@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## The Neo cannot scale with macOS behind on the basics
+
+- https://blog.apotenza.com/the-neo-cannot-scale-with-macos-behind-on-the-basics
+- https://news.ycombinator.com/item?id=47413255
+
 ## Apple researchers develop on-device AI agent that interacts with apps for you
 
 - https://9to5mac.com/2026/02/20/apple-researchers-develop-on-device-ai-agent-that-interacts-with-apps-for-you/

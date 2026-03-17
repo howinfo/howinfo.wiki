@@ -8,6 +8,11 @@
 
 [Swift](Swift)
 
+## Show HN: Oxyde – Pydantic-native async ORM with a Rust core
+
+- https://github.com/mr-fatalyst/oxyde
+- https://news.ycombinator.com/item?id=47364260
+
 ## Show HN: Horizon – GPU-accelerated infinite-canvas terminal in Rust
 
 - https://github.com/peters/horizon
