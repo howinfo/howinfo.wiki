@@ -1,4 +1,12 @@
+[AgeVerification](AgeVerification)
+
 [Security](Security)
+
+## OpenSUSE Kalpa
+
+- OpenSUSE Kalpa using Plasma Desktop Environment from KDE Project
+- https://kalpadesktop.org
+- https://news.ycombinator.com/item?id=47412726
 
 ## Credentials for Linux: Bringing Passkeys to the Linux Desktop
 
