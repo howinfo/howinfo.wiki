@@ -43,6 +43,12 @@
   - https://www.youtube.com/watch?v=Mj5_fUaNi9c
   - https://lunduke.locals.com/post/7725787/california-age-verification-california-wants-to-go-after-linux-now-its-bad-https
 
+## Illinois
+
+- Illinois Introducing Operating System Account Age Bill
+  - https://www.ilga.gov/Legislation/BillStatus?DocTypeID=HB&DocNum=5511
+  - https://news.ycombinator.com/item?id=47416131
+
 ## Apple and Google
 
 - Apple And Google Are Doing Global Age Verification
