@@ -1,5 +1,10 @@
 [Rust](Rust)
 
+## Python 3.15's JIT is now back on track
+
+- https://fidget-spinner.github.io/posts/jit-on-track.html
+- https://news.ycombinator.com/item?id=47416486
+
 ## Monty: A minimal, secure Python interpreter written in Rust for use by AI
 
 - https://github.com/pydantic/monty
