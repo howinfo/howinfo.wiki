@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Reverse-engineering Viktor and making it open source
+
+- https://matijacniacki.com/blog/openviktor
+- https://news.ycombinator.com/item?id=47409885
+
 ## Get Shit Done: A Meta-Prompting, Context Engineering and Spec-Driven Dev System
 
 - https://github.com/gsd-build/get-shit-done
