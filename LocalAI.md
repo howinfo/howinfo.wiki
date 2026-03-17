@@ -1,3 +1,17 @@
+## Unsloth Studio
+
+- https://unsloth.ai/docs/new/studio
+- https://news.ycombinator.com/item?id=47414032
+- An open-source, no-code web UI for training, running and exporting open models in one unified local interface.
+- Run GGUF and safetensor models locally on Mac, Windows, Linux.
+- Train 500+ models 2x faster with 70% less VRAM (no accuracy loss)
+- Run and train text, vision, TTS audio, embedding models
+- MacOS and CPU work for Chat GGUF inference. MLX training coming soon.
+- No dataset needed. Auto-create datasets from PDF, CSV, JSON, DOCX, TXT files.
+- Export or save your model to GGUF, 16-bit safetensor etc.
+- Self-healing tool calling / web search + code execution
+- Auto inference parameter tuning and edit chat templates.
+
 ## LM Studio - Local AI on your computer
 
 - https://lmstudio.ai
