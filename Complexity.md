@@ -5,6 +5,11 @@
 - https://andrewmurphy.io/blog/if-you-thought-the-speed-of-writing-code-was-your-problem-you-have-bigger-problems
 - https://news.ycombinator.com/item?id=47415919
 
+## Every layer of review makes you 10x slower 
+
+- https://apenwarr.ca/log/20260316
+- https://news.ycombinator.com/item?id=47408205
+
 ## Sizing chaos
 
 - https://pudding.cool/2026/02/womens-sizing/
