@@ -1,3 +1,8 @@
+## It Took Me 30 Years to Solve This VFX Problem – Green Screen Problem
+
+- https://www.youtube.com/watch?v=3Ploi723hg4
+- https://news.ycombinator.com/item?id=47368425
+
 ## Show HN: VAM Seek – 2D video navigation grid, 15KB, zero server load
 
 - https://github.com/unhaya/vam-seek
