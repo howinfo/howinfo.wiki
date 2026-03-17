@@ -1,3 +1,6 @@
+- Meta, TikTok let harmful content rise after evidence outrage drove engagement
+  - https://www.bbc.com/news/articles/cqj9kgxqjwjo
+  - https://news.ycombinator.com/item?id=47417814
 - Meta RayBan AR glasses shows Lumus waveguide structures in leaked video
   - https://kguttag.com/2025/09/16/meta-rayban-ar-glasses-shows-lumus-waveguide-structures-in-leaked-video/
   - https://archive.is/o1mA7
