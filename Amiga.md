@@ -28,6 +28,7 @@
 ## AmiBerry now has JIT for macOS
 
 - Now has JIT (Just In Time) that makes AmiBerry faster at macOS
+- JIT: https://en.wikipedia.org/wiki/Just-in-time_compilation
 - Optimized Amiga Emulator for Linux, macOS, Windows, Android, FreeBSD and Haiku
 - https://www.youtube.com/watch?v=wkCXFss9VDs
 - https://amiberry.com
