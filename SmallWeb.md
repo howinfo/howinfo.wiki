@@ -2,13 +2,14 @@
 
 [Search](Search)
 
-## Kagi Small Web
-
-- https://kagi.com/smallweb/
-- https://news.ycombinator.com/item?id=47410542
-
 ## Small Web
 
+- The “small web” is bigger than you might think
+  - https://kevinboone.me/small_web_is_big.html
+  - https://news.ycombinator.com/item?id=47401879
+- Kagi Small Web
+  - https://kagi.com/smallweb/
+  - https://news.ycombinator.com/item?id=47410542
 - A small web July
   - https://smallcypress.bearblog.dev/a-small-web-july/
   - https://news.ycombinator.com/item?id=44665984
