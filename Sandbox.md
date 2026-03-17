@@ -1,3 +1,13 @@
+## Node.js needs a virtual file system
+
+- https://blog.platformatic.dev/why-nodejs-needs-a-virtual-file-system
+- https://news.ycombinator.com/item?id=47413195
+
+## Edge.js: Run Node apps inside a WebAssembly sandbox
+
+- https://wasmer.io/posts/edgejs-safe-nodejs-using-wasm-sandbox
+- https://news.ycombinator.com/item?id=47416081
+
 ## macOS's Little-Known Command-Line Sandboxing Tool (2025)
 
 - https://igorstechnoclub.com/sandbox-exec/

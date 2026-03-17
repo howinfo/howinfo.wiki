@@ -1,5 +1,10 @@
 [Flutter](Flutter)
 
+## Microsoft's 'unhackable' Xbox One has been hacked by 'Bliss'
+
+- https://www.tomshardware.com/video-games/console-gaming/microsofts-unhackable-xbox-one-has-been-hacked-by-bliss-the-2013-console-finally-fell-to-voltage-glitching-allowing-the-loading-of-unsigned-code-at-every-level
+- https://news.ycombinator.com/item?id=47413876
+
 ## Fluorite – A console-grade game engine fully integrated with Flutter
 
 - https://fluorite.game 

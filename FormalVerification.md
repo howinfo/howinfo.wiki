@@ -1,3 +1,8 @@
+## Toward automated verification of unreviewed AI-generated code
+
+- https://peterlavigne.com/writing/verifying-ai-generated-code
+- https://news.ycombinator.com/item?id=47397367
+
 ## Leanstral: Open-source agent for trustworthy coding and formal proof engineering
 
 - https://mistral.ai/news/leanstral

@@ -2,6 +2,11 @@
 
 [Search](Search)
 
+## Kagi Small Web
+
+- https://kagi.com/smallweb/
+- https://news.ycombinator.com/item?id=47410542
+
 ## Small Web
 
 - A small web July
