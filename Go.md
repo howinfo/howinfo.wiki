@@ -2,6 +2,11 @@
 
 [Cache](Cache)
 
+## Show HN: Antfly: Distributed, Multimodal Search and Memory and Graphs in Go
+
+- https://github.com/antflydb/antfly
+- https://news.ycombinator.com/item?id=47414291
+
 ## FyneDesk: A full desktop environment for Linux written in Go
 
 - https://github.com/FyshOS/fynedesk
