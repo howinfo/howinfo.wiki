@@ -1,3 +1,8 @@
+## Kagi Translate now supports LinkedIn Speak as an output language
+
+- https://translate.kagi.com/?from=en&to=LinkedIn+speak
+- https://news.ycombinator.com/item?id=47408703
+
 ## How to Write Compelling Release Announcements
 
 - https://refactoringenglish.com/chapters/release-announcements/
