@@ -1,5 +1,10 @@
 [Architecture](Architecture)
 
+## If you thought code writing speed was your problem you have bigger problems
+
+- https://andrewmurphy.io/blog/if-you-thought-the-speed-of-writing-code-was-your-problem-you-have-bigger-problems
+- https://news.ycombinator.com/item?id=47415919
+
 ## Sizing chaos
 
 - https://pudding.cool/2026/02/womens-sizing/

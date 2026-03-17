@@ -27,6 +27,13 @@
   - https://reclaimthenet.org/arizona-bill-would-require-id-checks-to-use-a-weather-app
   - https://news.ycombinator.com/item?id=47063724
 
+## Brazil
+
+- Brazil's Age Verification Law is in Effect, Ubuntu Being Monitored for Compliance
+  - https://www.youtube.com/watch?v=a1q8OFEBt0Y
+  - https://www.gov.br/anpd/pt-br/assuntos/noticias/em-acao-de-monitoramento-do-eca-digital-a-anpd-estende-o-prazo-para-que-empresas-prestem-informacoes-sobre-implementacao-das-novas-regras
+  - https://lunduke.locals.com/post/7775553/brazils-age-verification-law-is-in-effect-ubuntu-being-monitored-for-compliance
+
 ## California
 
 - A new California law says all operating systems need to have age verification
