@@ -1,3 +1,8 @@
+## Leanstral: Open-source agent for trustworthy coding and formal proof engineering
+
+- https://mistral.ai/news/leanstral
+- https://news.ycombinator.com/item?id=47404796
+
 ## Show HN: Formally verified FPGA watchdog for AM broadcast in unmanned tunnels
 
 - https://github.com/Park07/amradio

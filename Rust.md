@@ -8,6 +8,16 @@
 
 [Swift](Swift)
 
+## Show HN: Horizon – GPU-accelerated infinite-canvas terminal in Rust
+
+- https://github.com/peters/horizon
+- https://news.ycombinator.com/item?id=47416227
+
+## Torturing Rustc by Emulating HKTs
+
+- https://www.harudagondi.space/blog/torturing-rustc-by-emulating-hkts/
+- https://news.ycombinator.com/item?id=47374197
+
 ## Rust zero-cost abstractions vs. SIMD
 
 - https://turbopuffer.com/blog/zero-cost
