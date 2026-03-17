@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Get Shit Done: A Meta-Prompting, Context Engineering and Spec-Driven Dev System
+
+- https://github.com/gsd-build/get-shit-done
+- https://news.ycombinator.com/item?id=47417804
+
 ## Show HN: Agent Action Protocol (AAP) – MCP got us started, but is insufficient
 
 - https://github.com/agentactionprotocol/aap/
