@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Nightingale – open-source karaoke app that works with any song on your computer
+
+- https://nightingale.cafe
+- https://news.ycombinator.com/item?id=47422942
+
 ## Show HN: I built a sub-500ms latency voice agent from scratch
 
 - https://www.ntik.me/posts/voice-agent
