@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Android: Balancing Openness and Choice with Safety
+
+- https://android-developers.googleblog.com/2026/03/android-developer-verification.html
+- https://news.ycombinator.com/item?id=47442690
+
 ## F-Droid: Keep Android Open
 
 - https://f-droid.org/2026/02/20/twif.html
