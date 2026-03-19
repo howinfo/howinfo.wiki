@@ -1,3 +1,6 @@
+- Meta will shut down VR Horizon Worlds access June 15
+  - https://www.engadget.com/ar-vr/meta-will-shut-down-vr-horizon-worlds-access-in-june-222028919.html
+  - https://news.ycombinator.com/item?id=47427214
 - Meta, TikTok let harmful content rise after evidence outrage drove engagement
   - https://www.bbc.com/news/articles/cqj9kgxqjwjo
   - https://news.ycombinator.com/item?id=47417814
