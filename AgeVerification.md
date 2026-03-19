@@ -1,6 +1,7 @@
 ## Does It Age Verify?
 
 - https://github.com/BryanLunduke/DoesItAgeVerify
+- How distros are responding: https://agelesslinux.org/distros.html
 - Systemd Adds Age Verification & r/Linux Censors Age Verification Posts
   - https://lunduke.locals.com/post/7781853/systemd-adds-age-verification-r-linux-censors-age-verification-posts
 - The Linux Age Rebellion Has Begun
