@@ -4,6 +4,10 @@
 
 [Phone](Phone)
 
+## Your Framework May Not Matter
+
+- https://cemrehancavdar.com/2026/02/19/your-framework-may-not-matter/
+
 ## Web Components: The Framework-Free Renaissance
 
 - https://www.caimito.net/en/blog/2026/02/17/web-components-the-framework-free-renaissance.html
