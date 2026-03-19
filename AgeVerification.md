@@ -1,4 +1,12 @@
-## Operating Systems that exclude California/Colorado due to age verification
+## Does It Age Verify?
+
+- https://github.com/BryanLunduke/DoesItAgeVerify
+- Systemd Adds Age Verification & r/Linux Censors Age Verification Posts
+  - https://lunduke.locals.com/post/7781853/systemd-adds-age-verification-r-linux-censors-age-verification-posts
+- The Linux Age Rebellion Has Begun
+  - https://rumble.com/v77ajh8-the-linux-age-rebellion-has-begun.html
+
+## Some of the Operating Systems that exclude California/Colorado due to age verification
 
 - MidnightBSD
   - https://www.youtube.com/watch?v=4qu5-tXVSGw
