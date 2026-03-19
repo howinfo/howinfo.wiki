@@ -2,6 +2,11 @@
 
 [Security](Security)
 
+## NsCDE: Modern and functional CDE desktop based on FVWM
+
+- https://github.com/NsCDE/NsCDE
+- https://lunduke.locals.com/post/7781505/i-know-this-has-been-brought-up-a-few-times-in-the-past-few-years-but-i-just-wanna-mention-it-anoth
+
 ## OpenSUSE Kalpa
 
 - OpenSUSE Kalpa using Plasma Desktop Environment from KDE Project
