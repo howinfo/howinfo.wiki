@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## macOS 26 breaks custom DNS settings including .internal
+
+- https://gist.github.com/adamamyl/81b78eced40feae50eae7c4f3bec1f5a
+- https://news.ycombinator.com/item?id=47442690
+
 ## The Neo cannot scale with macOS behind on the basics
 
 - https://blog.apotenza.com/the-neo-cannot-scale-with-macos-behind-on-the-basics
