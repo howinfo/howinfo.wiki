@@ -270,6 +270,10 @@
 
 ## PostgreSQL
 
+- TigerFS – A Filesystem Backed by PostgreSQL
+  - https://github.com/timescale/tigerfs
+  - https://tigerfs.io
+  - https://news.ycombinator.com/item?id=47430604
 - Show HN: Pg-typesafe – Strongly typed queries for PostgreSQL and TypeScript
   - https://github.com/n-e/pg-typesafe
   - https://news.ycombinator.com/item?id=47050872
