@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Google details new 24-hour process to sideload unverified Android apps
+
+- https://arstechnica.com/gadgets/2026/03/google-details-new-24-hour-process-to-sideload-unverified-android-apps/
+- https://news.ycombinator.com/item?id=47442690
+
 ## Android: Balancing Openness and Choice with Safety
 
 - https://android-developers.googleblog.com/2026/03/android-developer-verification.html
