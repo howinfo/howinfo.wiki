@@ -1,4 +1,8 @@
 [Architecture](Architecture)
+## Be intentional about how AI changes your codebase
+
+- https://aicode.swerdlow.dev/
+- https://news.ycombinator.com/item?id=47446373
 
 ## If you thought code writing speed was your problem you have bigger problems
 
