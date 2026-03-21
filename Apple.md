@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Hundreds of Millions of iPhones Can Be Hacked With a New Tool Found in the Wild
+
+- https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
+- https://news.ycombinator.com/item?id=47426246
+
 ## macOS 26 breaks custom DNS settings including .internal
 
 - https://gist.github.com/adamamyl/81b78eced40feae50eae7c4f3bec1f5a
