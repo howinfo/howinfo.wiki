@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Scaling Karpathy's Autoresearch: What Happens When the Agent Gets a GPU Cluster
+
+- https://blog.skypilot.co/scaling-autoresearch/
+- https://news.ycombinator.com/item?id=47442435
+
 ## Reverse-engineering Viktor and making it open source
 
 - https://matijacniacki.com/blog/openviktor
