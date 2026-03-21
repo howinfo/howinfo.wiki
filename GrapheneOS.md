@@ -1,3 +1,8 @@
+## GrapheneOS: Duress Pin/Password
+
+- https://grapheneos.org/features
+- https://news.ycombinator.com/item?id=47445931
+
 ## Graphene OS: a security-enhanced Android build
 
 - https://lwn.net/SubscriberLink/1030004/898017c7953c0946/
