@@ -1,5 +1,8 @@
 ## War: USA+Israel+Ukraine vs Iran+Russia
 
+- Iran war energy shock sparks global push to reduce fossil fuel dependence
+  - https://www.reuters.com/business/energy/iran-war-energy-shock-sparks-global-push-reduce-fossil-fuel-dependence-2026-03-18/
+  - https://news.ycombinator.com/item?id=47437516
 - How the Iran war threatens global food supply
   - https://www.npr.org/2026/03/20/nx-s1-5750812/how-the-iran-war-threatens-global-food-supply
   - https://news.ycombinator.com/item?id=47462061
