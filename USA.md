@@ -1,5 +1,8 @@
 ## War: USA+Israel+Ukraine vs Iran+Russia
 
+- Pentagon to adopt Palantir AI as core US Military system
+  - https://www.reuters.com/technology/pentagon-adopt-palantir-ai-as-core-us-military-system-memo-says-2026-03-20/
+  - https://news.ycombinator.com/item?id=47462491
 - Mikko Hyppönen: Tech and conflicts, drones at Ukraine
   - https://www.youtube.com/watch?v=l-WtdLSCtFo
   - https://www.youtube.com/watch?v=zcu0gaXYgoQ
