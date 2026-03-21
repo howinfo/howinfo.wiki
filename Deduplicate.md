@@ -1,3 +1,4 @@
+[Rust](Rust)
 
 ## Rust based high performance deduplicate
 
@@ -19,6 +20,7 @@ Discovery:
 
 Other license:
 - [Heaper](Heaper) Commercial
+- https://github.com/borgbase/vykar GPL-3.0 Encrypted Backup
 - https://github.com/Morrolan/ddupe LGPL-3.0
 - https://github.com/imrraaj/dedupe GLWTS
 - https://github.com/AtlasPilotPuppy/dedup License not found
