@@ -1,3 +1,8 @@
+## Ramtrack.eu – RAM Price Intelligence
+
+- https://ramtrack.eu
+- https://news.ycombinator.com/item?id=47438342
+
 ## SanDisk laughs all the way to the bank as memory price hike drives $3B revenue
 
 - https://www.neowin.net/news/sandisk-laughs-to-the-bank-as-memory-price-hike-drives-3b-revenue-in-q2-2026/
