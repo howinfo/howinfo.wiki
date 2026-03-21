@@ -1,3 +1,8 @@
+## MacBook M5 Pro and Qwen3.5 = Local AI Security System
+
+- https://www.sharpai.org/benchmark/
+- https://news.ycombinator.com/item?id=47457107
+
 ## Unsloth Studio
 
 - https://unsloth.ai/docs/new/studio
