@@ -1,3 +1,8 @@
+## I turned Markdown into a protocol for generative UI
+
+- https://fabian-kuebler.com/posts/markdown-agentic-ui/
+- https://news.ycombinator.com/item?id=47439300
+
 ## Show HN: Mmdr – 1000x faster Mermaid rendering in pure Rust (no browser)
 
 - https://github.com/1jehuang/mermaid-rs-renderer/blob/master/README.md
