@@ -1,3 +1,12 @@
+[C](C)
+
+[Rust](Rust)
+
+## RustCC: Bringing Rust-Style Safety to C++17 via Policy Enforcement
+
+- https://github.com/yunquleonliu/RustCC-Profiler/blob/main/Rust_Cpp_Manifesto.md
+- https://news.ycombinator.com/item?id=47459804
+
 ## Memory-safety exploits account for 70 percent of vulnerabilities
 
 - https://spectrum.ieee.org/ai-code-rust-great-refactor

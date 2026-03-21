@@ -1,7 +1,14 @@
+[MemorySafety](MemorySafety)
+
 ## Best Software Developers
 
 - Use C89
 - Their software works at all operating systems and browsers
+
+## RustCC: Bringing Rust-Style Safety to C++17 via Policy Enforcement
+
+- https://github.com/yunquleonliu/RustCC-Profiler/blob/main/Rust_Cpp_Manifesto.md
+- https://news.ycombinator.com/item?id=47459804
 
 ## Why does C have the best file API
 
