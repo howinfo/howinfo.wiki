@@ -4,6 +4,9 @@
 - How distros are responding: https://agelesslinux.org/distros.html
 - Systemd Adds Age Verification & r/Linux Censors Age Verification Posts
   - https://lunduke.locals.com/post/7781853/systemd-adds-age-verification-r-linux-censors-age-verification-posts
+- Liberated Systemd
+  - https://github.com/jeffrey-sardina/systemd
+  - https://news.ycombinator.com/item?id=47464978
 - The Linux Age Rebellion Has Begun
   - https://rumble.com/v77ajh8-the-linux-age-rebellion-has-begun.html
 
