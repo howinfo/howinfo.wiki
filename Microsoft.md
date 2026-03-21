@@ -4,6 +4,9 @@
   - https://github.com/microsoft/litebox
   - https://news.ycombinator.com/item?id=46913793
 - Win11 UI
+  - Windows 11's Start menu was built using React – now switching to native WinUI
+    - https://www.windowscentral.com/microsoft/windows-11/windows-11-major-improvements-announced-movable-taskbar-less-ads-reduced-copilot-better-performance-2026
+    - https://news.ycombinator.com/item?id=47463884
   - Microsoft is open sourcing Windows 11's UI framework
     - https://www.neowin.net/news/microsoft-is-taking-steps-to-open-sourcing-windows-11-user-interface-framework/
     - https://news.ycombinator.com/item?id=44765600
