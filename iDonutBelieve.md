@@ -13,3 +13,12 @@
 
 - https://electrek.co/2026/03/17/solid-state-ev-batteries-with-800-miles-range-become-reality/
 - https://news.ycombinator.com/item?id=47417376
+
+## BYD
+
+- How BYD Got EV Chargers to Work Almost as Fast as Gas Pumps
+  - https://www.wired.com/story/how-byds-ev-charger-got-even-faster-and-it-might-not-matter-as-much-as-you-think/
+  - https://news.ycombinator.com/item?id=47466294
+- BYD is seeing a flood of new EV buyers
+  - https://electrek.co/2026/03/20/byd-ev-demand-surges-drivers-ditch-gas-amid-rising-oil-prices/
+  - https://news.ycombinator.com/item?id=47458549

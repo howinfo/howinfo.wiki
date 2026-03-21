@@ -1,5 +1,8 @@
 ## War: USA+Israel+Ukraine vs Iran+Russia
 
+- How the Iran war threatens global food supply
+  - https://www.npr.org/2026/03/20/nx-s1-5750812/how-the-iran-war-threatens-global-food-supply
+  - https://news.ycombinator.com/item?id=47462061
 - Pentagon to adopt Palantir AI as core US Military system
   - https://www.reuters.com/technology/pentagon-adopt-palantir-ai-as-core-us-military-system-memo-says-2026-03-20/
   - https://news.ycombinator.com/item?id=47462491
