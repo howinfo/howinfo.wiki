@@ -9,6 +9,9 @@
   - https://news.ycombinator.com/item?id=47464978
 - The Linux Age Rebellion Has Begun
   - https://rumble.com/v77ajh8-the-linux-age-rebellion-has-begun.html
+- GrapheneOS refuses to comply with new age verification laws for operating system
+  - https://www.tomshardware.com/software/operating-systems/grapheneos-refuses-to-comply-with-age-verification-laws
+  - https://news.ycombinator.com/item?id=47479183
 
 ## Some of the Operating Systems that exclude California/Colorado due to age verification
 
