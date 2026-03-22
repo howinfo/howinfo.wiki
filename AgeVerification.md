@@ -12,6 +12,8 @@
 - GrapheneOS refuses to comply with new age verification laws for operating system
   - https://www.tomshardware.com/software/operating-systems/grapheneos-refuses-to-comply-with-age-verification-laws
   - https://news.ycombinator.com/item?id=47479183
+- ExplainingComputers: Linux Age Verification: FOSS in the Brave New World
+  - https://www.youtube.com/watch?v=ud7NEaHKP-k
 
 ## Some of the Operating Systems that exclude California/Colorado due to age verification
 
