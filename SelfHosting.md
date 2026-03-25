@@ -1,3 +1,9 @@
+[DNS](DNS)
+
+[Email](Email)
+
+[LocalAI](LocalAI)
+
 ## An ARM Homelab Server, or a Minisforum MS-R1 Review
 
 - https://sour.coffee/2026/02/20/an-arm-homelab-server-or-a-minisforum-ms-r1-review/

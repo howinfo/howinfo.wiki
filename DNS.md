@@ -1,3 +1,10 @@
+[SelfHosting](SelfHosting)
+
+## You can run a DNS server (2025)
+
+- https://simonsafar.com/2025/running_dns/
+- https://news.ycombinator.com/item?id=47453738
+
 ## Show HN: 4B+ DNS Records Dataset
 
 - https://www.merklemap.com/dns-records-database
