@@ -1,3 +1,10 @@
+[Email](Email)
+
+## Show HN: Email.md – Markdown to responsive, email-safe HTML
+
+- https://www.emailmd.dev
+- https://news.ycombinator.com/item?id=47505144
+
 ## I turned Markdown into a protocol for generative UI
 
 - https://fabian-kuebler.com/posts/markdown-agentic-ui/
