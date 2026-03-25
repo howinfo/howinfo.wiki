@@ -1,3 +1,6 @@
+- Jury finds Meta liable in case over child sexual exploitation on its platforms
+  - https://www.cnn.com/2026/03/24/tech/meta-new-mexico-trial-jury-deliberation
+  - https://news.ycombinator.com/item?id=47509984
 - Meta will shut down VR Horizon Worlds access June 15
   - https://www.engadget.com/ar-vr/meta-will-shut-down-vr-horizon-worlds-access-in-june-222028919.html
   - https://news.ycombinator.com/item?id=47427214
