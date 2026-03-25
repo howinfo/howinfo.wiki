@@ -12,6 +12,9 @@
 
 ## Airlines
 
+- Airport wait times are longest in TSA history, agency says
+  - https://www.usatoday.com/story/news/nation/2026/03/25/tsa-line-airport-wait-times-highest-in-history/89314232007/
+  - https://news.ycombinator.com/item?id=47521949
 - Personal aviation is about to get interesting (2023)
   - https://www.elidourado.com/p/personal-aviation
   - https://news.ycombinator.com/item?id=44697590
