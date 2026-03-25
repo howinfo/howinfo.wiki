@@ -1,3 +1,8 @@
+## Show HN: I took back Video.js after 16 years and we rewrote it to be 88% smaller
+
+- https://videojs.org/blog/videojs-v10-beta-hello-world-again
+- https://news.ycombinator.com/item?id=47506713
+
 ## It Took Me 30 Years to Solve This VFX Problem – Green Screen Problem
 
 - https://www.youtube.com/watch?v=3Ploi723hg4
