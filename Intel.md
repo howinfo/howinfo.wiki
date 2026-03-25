@@ -1,3 +1,8 @@
+## Intel Device Modeling Language for virtual platforms
+
+- https://github.com/intel/device-modeling-language
+- https://news.ycombinator.com/item?id=47465197
+
 ## Intel CEO Letter to Employees
 
 - https://morethanmoore.substack.com/p/intel-ceo-letter-to-employees
