@@ -8,6 +8,11 @@
 
 [Haskell](Haskell)
 
+## Building a coding agent in Swift from scratch
+
+- https://github.com/ivan-magda/swift-claude-code
+- https://news.ycombinator.com/item?id=47515605
+
 ## Show HN: A native macOS client for Hacker News, built with SwiftUI
 
 - https://github.com/IronsideXXVI/Hacker-News
