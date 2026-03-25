@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Show HN: ProofShot – Give AI coding agents eyes to verify the UI they build
+
+- https://github.com/AmElmo/proofshot
+- https://news.ycombinator.com/item?id=47499672
+
 ## Scaling Karpathy's Autoresearch: What Happens When the Agent Gets a GPU Cluster
 
 - https://blog.skypilot.co/scaling-autoresearch/

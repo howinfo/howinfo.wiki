@@ -1,5 +1,10 @@
 [SelfHosting](SelfHosting)
 
+## Secure Domain Name System (DNS) Deployment 2026 Guide
+
+- https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-81r3.pdf
+- https://news.ycombinator.com/item?id=47501511
+
 ## You can run a DNS server (2025)
 
 - https://simonsafar.com/2025/running_dns/

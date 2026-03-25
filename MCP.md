@@ -8,7 +8,10 @@
 
 [MPC](MPC)
 
-# MCP
+## Welcome to FastMCP
+
+- https://gofastmcp.com/getting-started/welcome
+- https://news.ycombinator.com/item?id=47508149
 
 ## MCP server that reduces Claude Code context consumption by 98%
 
