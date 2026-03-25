@@ -1,3 +1,6 @@
+- Meta Lays Off 700 Employees, While Rewarding Top Executives
+  - https://www.nytimes.com/2026/03/25/technology/meta-lays-off-700-employees-while-rewarding-top-executives.html
+  - https://news.ycombinator.com/item?id=47522129
 - Jury finds Meta liable in case over child sexual exploitation on its platforms
   - https://www.cnn.com/2026/03/24/tech/meta-new-mexico-trial-jury-deliberation
   - https://news.ycombinator.com/item?id=47509984
