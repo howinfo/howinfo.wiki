@@ -1,5 +1,10 @@
 [Rust](Rust)
 
+## Why I forked httpx
+
+- https://tildeweb.nl/~michiel/httpxyz.html
+- https://news.ycombinator.com/item?id=47514603
+
 ## Tell HN: Litellm 1.82.7 and 1.82.8 on PyPI are compromised
 
 - https://github.com/BerriAI/litellm/issues/24512
