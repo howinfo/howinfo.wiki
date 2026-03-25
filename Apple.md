@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Apple Business
+
+- https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/
+- https://news.ycombinator.com/item?id=47504112
+
 ## Hundreds of Millions of iPhones Can Be Hacked With a New Tool Found in the Wild
 
 - https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
