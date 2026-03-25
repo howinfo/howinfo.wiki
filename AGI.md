@@ -1,3 +1,10 @@
+[CPU](CPU)
+
+## ARC-AGI-3
+
+- https://arcprize.org/arc-agi/3
+- https://news.ycombinator.com/item?id=47521150
+
 ## A definition of AGI
 
 - https://arxiv.org/abs/2510.18212

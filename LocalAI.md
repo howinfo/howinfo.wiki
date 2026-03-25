@@ -1,3 +1,8 @@
+## Ensu – Ente’s Local LLM app
+
+- https://ente.com/blog/ensu/
+- https://news.ycombinator.com/item?id=47516650
+
 ## MacBook M5 Pro and Qwen3.5 = Local AI Security System
 
 - https://www.sharpai.org/benchmark/
