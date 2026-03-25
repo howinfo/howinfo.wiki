@@ -1,5 +1,10 @@
 [Rust](Rust)
 
+## Tell HN: Litellm 1.82.7 and 1.82.8 on PyPI are compromised
+
+- https://github.com/BerriAI/litellm/issues/24512
+- https://news.ycombinator.com/item?id=47501426
+
 ## Python 3.15's JIT is now back on track
 
 - https://fidget-spinner.github.io/posts/jit-on-track.html
