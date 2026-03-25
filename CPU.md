@@ -1,3 +1,8 @@
+## Arm AGI CPU
+
+- https://newsroom.arm.com/blog/introducing-arm-agi-cpu
+- https://news.ycombinator.com/item?id=47506251
+
 ## Optimizing ClickHouse for Intel's 280 core processors
 
 - https://clickhouse.com/blog/optimizing-clickhouse-intel-high-core-count-cpu
