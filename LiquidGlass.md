@@ -1,5 +1,10 @@
 # Design
 
+## Apple Just Lost Me
+
+- https://andregarzia.com/2026/03/apple-just-lost-me.html
+- https://news.ycombinator.com/item?id=47517701
+
 ## Fluid Glass
 
 - https://chiuhans111.github.io/fluidglass/
