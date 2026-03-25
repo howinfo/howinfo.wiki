@@ -2,6 +2,11 @@
 
 [Security](Security)
 
+## curl > /dev/sda: How I made a Linux distro that runs wget | dd
+
+- https://astrid.tech/2026/03/24/0/curl-to-dev-sda/
+- https://news.ycombinator.com/item?id=47500522
+
 ## NsCDE: Modern and functional CDE desktop based on FVWM
 
 - https://github.com/NsCDE/NsCDE
