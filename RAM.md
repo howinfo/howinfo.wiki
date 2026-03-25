@@ -1,3 +1,8 @@
+## Debunking Zswap and Zram Myths
+
+- https://chrisdown.name/2026/03/24/zswap-vs-zram-when-to-use-what.html
+- https://news.ycombinator.com/item?id=47500746
+
 ## Ramtrack.eu – RAM Price Intelligence
 
 - https://ramtrack.eu
