@@ -1,6 +1,12 @@
 [3D](3D)
 
+[AGI](AGI)
+
 [Audio](Audio)
+
+[CPU](CPU)
+
+[GPU](GPU)
 
 [Grok](Grok)
 
@@ -11,6 +17,11 @@
 [LocalAI](LocalAI)
 
 [Video](Video)
+
+## TurboQuant: Redefining AI efficiency with extreme compression
+
+- https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/
+- https://news.ycombinator.com/item?id=47513475
 
 ## Microgpt
 
