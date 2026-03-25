@@ -18,6 +18,11 @@
 
 [Video](Video)
 
+## Show HN: AI Roundtable – Let 200 models debate your question
+
+- https://opper.ai/ai-roundtable/
+- https://news.ycombinator.com/item?id=47507666
+
 ## TurboQuant: Redefining AI efficiency with extreme compression
 
 - https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/
