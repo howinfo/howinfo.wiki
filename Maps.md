@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## Show HN: I built a site that maps the web from a bounty hunter's perspective
+
+- https://www.neobotnet.com
+- https://news.ycombinator.com/item?id=47493567
+
 ## Microsoft 365 Endpoint Map
 
 - https://hponka.github.io/ms365map/
