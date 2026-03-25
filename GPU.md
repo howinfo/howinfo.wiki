@@ -1,5 +1,10 @@
 [Julia](Julia)
 
+## Fun with CSF firmware (RK3588 GPU firmware)
+
+- https://icecream95.gitlab.io/fun-with-csf-firmware.html
+- https://news.ycombinator.com/item?id=47472286
+
 ## Async/Await on the GPU
 
 - https://www.vectorware.com/blog/async-await-on-gpu/
