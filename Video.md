@@ -1,3 +1,8 @@
+## Show HN: Gemini can now natively embed video, so I built sub-second video search
+
+- https://github.com/ssrajadh/sentrysearch
+- https://news.ycombinator.com/item?id=47503617
+
 ## Show HN: I took back Video.js after 16 years and we rewrote it to be 88% smaller
 
 - https://videojs.org/blog/videojs-v10-beta-hello-world-again
