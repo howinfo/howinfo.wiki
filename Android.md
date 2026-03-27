@@ -4,6 +4,10 @@
 
 [WASM](WASM)
 
+## A new era for choice and openness
+
+- https://android-developers.googleblog.com/2026/03/a-new-era-for-choice-and-openness.html
+
 ## Google details new 24-hour process to sideload unverified Android apps
 
 - https://arstechnica.com/gadgets/2026/03/google-details-new-24-hour-process-to-sideload-unverified-android-apps/
