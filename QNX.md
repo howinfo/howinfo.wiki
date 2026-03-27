@@ -1,3 +1,8 @@
+## QRV Operating System: QNX on RISC-V
+
+- https://r-tty.blogspot.com/2026/03/qrv-operating-system-first-publication.html
+- https://news.ycombinator.com/item?id=47484295
+
 ## QNX Self-Hosted Developer Desktop
 
 - https://devblog.qnx.com/qnx-self-hosted-developer-desktop-initial-release/
