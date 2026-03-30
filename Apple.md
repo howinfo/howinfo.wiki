@@ -8,6 +8,18 @@
 
 [Rust](Rust)
 
+## Update
+
+Homebrew
+```
+brew upgrade
+```
+MacPorts
+```
+yes | sudo port selfupdate
+yes | sudo port upgrade outdated
+```
+
 ## Apple Business
 
 - https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/
