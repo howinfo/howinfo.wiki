@@ -47,6 +47,11 @@ Local Password Manager
 brew install keepassxc
 ```
 
+## Turning a MacBook into a Touchscreen with $1 of Hardware
+
+- https://anishathalye.com/macbook-touchscreen/
+- https://news.ycombinator.com/item?id=47578572
+
 ## My MacBook keyboard is broken and it's insanely expensive to fix
 
 - https://tobiasberg.net/posts/my-macbook-keyboard-is-broken-and-its-insanely-expensive-to-fix/
