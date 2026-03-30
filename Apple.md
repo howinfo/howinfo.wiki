@@ -20,6 +20,33 @@ yes | sudo port selfupdate
 yes | sudo port upgrade outdated
 ```
 
+## macOS Software
+
+Homebrew GUI
+
+```
+brew install applite
+```
+Terminal, where split window to many terminals, like Linux Terminator or Konsole
+```
+brew install ghostty
+```
+IRC, install with MacPorts, start with command: hexchat
+```
+yes | sudo port install hexchat
+
+```
+Video player
+```
+brew install iina
+
+brew install vlc
+```
+Local Password Manager
+```
+brew install keepassxc
+```
+
 ## Apple Business
 
 - https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/
