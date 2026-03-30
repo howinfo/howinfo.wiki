@@ -1,8 +1,15 @@
+[GitHub](GitHub)
+
 [MangoPi](MangoPi)
 
 [LicheePi4A](LicheePi4A)
 
 [LicheeConsole4A](LicheeConsole4A)
+
+## The RISE RISC-V Runners: free, native RISC-V CI on GitHub
+
+- https://riseproject.dev/2026/03/24/announcing-the-rise-risc-v-runners-free-native-risc-v-ci-on-github/
+- https://news.ycombinator.com/item?id=47531576
 
 ## RISC-V Vector Primer
 

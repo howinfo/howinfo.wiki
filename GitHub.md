@@ -1,3 +1,10 @@
+[RISC-V](RISC-V)
+
+## The RISE RISC-V Runners: free, native RISC-V CI on GitHub
+
+- https://riseproject.dev/2026/03/24/announcing-the-rise-risc-v-runners-free-native-risc-v-ci-on-github/
+- https://news.ycombinator.com/item?id=47531576
+
 ## OpenAI is developing alternative to Microsoft's GitHub
 
 - https://www.reuters.com/business/openai-is-developing-alternative-microsofts-github-information-reports-2026-03-03/
