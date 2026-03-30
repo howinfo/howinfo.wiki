@@ -47,6 +47,11 @@ Local Password Manager
 brew install keepassxc
 ```
 
+## My MacBook keyboard is broken and it's insanely expensive to fix
+
+- https://tobiasberg.net/posts/my-macbook-keyboard-is-broken-and-its-insanely-expensive-to-fix/
+- https://news.ycombinator.com/item?id=47566143
+
 ## Apple Business
 
 - https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/
