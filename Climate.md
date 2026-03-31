@@ -6,6 +6,11 @@
 
 [Weather](Weather)
 
+## Observations from carbon dioxide monitoring
+
+- https://grieve-smith.com/ftn/2026/03/nine-observations-from-carbon-dioxide-monitoring/
+- https://news.ycombinator.com/item?id=47542142
+
 ## Svalbard winter warming is reaching melting point
 
 - https://www.nature.com/articles/s41467-025-60926-8
