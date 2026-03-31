@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## I went down a rabbit hole on who owns every power tool brand
+
+- https://old.reddit.com/r/Tools/comments/1s4jjs8/i_went_down_a_rabbit_hole_on_who_owns_every_power/
+- https://news.ycombinator.com/item?id=47582322
+
 ## Show HN: EU Leadership – Live API data site comparing Europe to the world
 
 - https://ajh.ovh
