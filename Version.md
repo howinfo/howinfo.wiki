@@ -10,6 +10,11 @@ https://github.com/wekan/omi
 
 https://lunduke.locals.com/post/7681638/versioncontrol-amiga-freedos-omi-new-version-control-i-was-thinking-about-porting-fossil
 
+## More on Version Control
+
+- https://bramcohen.com/p/more-on-version-control
+- https://news.ycombinator.com/item?id=47566332
+
 ## Jjui – A Nice TUI for Jujutsu
 
 - https://github.com/idursun/jjui
