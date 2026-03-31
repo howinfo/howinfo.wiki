@@ -4,6 +4,11 @@
 
 [LocalAI](LocalAI)
 
+## Jami – free/libre, end-to-end encrypted, and private communication software
+
+- https://jami.net
+- https://news.ycombinator.com/item?id=47592113
+
 ## Ministack (Replacement for LocalStack)
 
 - https://ministack.org
