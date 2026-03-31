@@ -1,3 +1,8 @@
+## Show HN: Loreline, narrative language transpiled via Haxe: C++/C#/JS/Java/Py/Lua
+
+- https://loreline.app/en/docs/technical-overview/
+- https://news.ycombinator.com/item?id=47555035
+
 ## Ceramic: A cross-platform and open-source 2D framework in Haxe
 
 - https://ceramic-engine.com
