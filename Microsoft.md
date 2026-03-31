@@ -1,3 +1,8 @@
+## People inside Microsoft are fighting to drop mandatory Microsoft Account
+
+- https://www.windowscentral.com/microsoft/windows-11/people-inside-microsoft-are-fighting-to-drop-windows-11s-mandatory-microsoft-account-requirements-during-setup
+- https://news.ycombinator.com/item?id=47542695
+
 ## Microsoft Open Source
 
 - Microsoft open-sources LiteBox, a security-focused library OS
