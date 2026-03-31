@@ -333,6 +333,9 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- Claude Code users hitting usage limits 'way faster than expected'
+  - https://www.theregister.com/2026/03/31/anthropic_claude_code_limits/
+  - https://news.ycombinator.com/item?id=47586176
 - Shall I implement it? No
   - https://gist.github.com/bretonium/291f4388e2de89a43b25c135b44e41f0
   - https://news.ycombinator.com/item?id=47357042
