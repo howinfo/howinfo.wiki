@@ -1,3 +1,8 @@
+## Quantum frontiers may be closer than they appear
+
+- https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/
+- https://news.ycombinator.com/item?id=47564930
+
 ## Securing Elliptic Curve Cryptocurrencies Against Quantum Vulnerabilities
 
 - https://quantumai.google/static/site-assets/downloads/cryptocurrency-whitepaper.pdf
