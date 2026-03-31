@@ -52,6 +52,11 @@ brew install keepassxc
 - https://anishathalye.com/macbook-touchscreen/
 - https://news.ycombinator.com/item?id=47578572
 
+## Run virtualized iOS with Private Cloud Compute drivers
+
+- https://github.com/wh1te4ever/super-tart-vphone-writeup
+- https://news.ycombinator.com/item?id=47582952
+
 ## Cherri – programming language that compiles to an Apple Shortcut
 
 - https://github.com/electrikmilk/cherri
