@@ -1,5 +1,10 @@
 [RISC-V](RISC-V)
 
+## GitHub backs down, kills Copilot pull-request ads after backlash
+
+- https://www.theregister.com/2026/03/30/github_copilot_ads_pull_requests/
+- https://news.ycombinator.com/item?id=47582984
+
 ## The RISE RISC-V Runners: free, native RISC-V CI on GitHub
 
 - https://riseproject.dev/2026/03/24/announcing-the-rise-risc-v-runners-free-native-risc-v-ci-on-github/
