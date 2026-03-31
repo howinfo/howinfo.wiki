@@ -18,6 +18,11 @@
 
 [Video](Video)
 
+## Ollama is now powered by MLX on Apple Silicon in preview
+
+- https://ollama.com/blog/mlx
+- https://news.ycombinator.com/item?id=47582482
+
 ## Show HN: AI Roundtable – Let 200 models debate your question
 
 - https://opper.ai/ai-roundtable/
