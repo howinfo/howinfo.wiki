@@ -1,5 +1,10 @@
 [Rust](Rust)
 
+## Telnyx package compromised on PyPI
+
+- https://telnyx.com/resources/telnyx-python-sdk-supply-chain-security-notice-march-2026
+- https://news.ycombinator.com/item?id=47540388
+
 ## Why I forked httpx
 
 - https://tildeweb.nl/~michiel/httpxyz.html
