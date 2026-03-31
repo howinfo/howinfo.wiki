@@ -23,6 +23,10 @@
 - https://ollama.com/blog/mlx
 - https://news.ycombinator.com/item?id=47582482
 
+## Mammouth AI
+
+- https://mammouth.ai
+
 ## Show HN: AI Roundtable – Let 200 models debate your question
 
 - https://opper.ai/ai-roundtable/
