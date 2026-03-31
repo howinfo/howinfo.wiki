@@ -8,6 +8,11 @@
 
 ## Backdoor wars
 
+### I decompiled the White House's new app
+
+- https://thereallo.dev/blog/decompiling-the-white-house-app
+- https://news.ycombinator.com/item?id=47555556
+
 ### Fedware: Government apps that spy harder than the apps they ban
 
 - https://www.sambent.com/the-white-house-app-has-huawei-spyware-and-an-ice-tip-line/
