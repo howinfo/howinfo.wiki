@@ -4,6 +4,11 @@
 
 [LocalAI](LocalAI)
 
+## Ministack (Replacement for LocalStack)
+
+- https://ministack.org
+- https://news.ycombinator.com/item?id=47593285
+
 ## An ARM Homelab Server, or a Minisforum MS-R1 Review
 
 - https://sour.coffee/2026/02/20/an-arm-homelab-server-or-a-minisforum-ms-r1-review/
