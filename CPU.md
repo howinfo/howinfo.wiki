@@ -99,6 +99,9 @@
 
 ## AMD
 
+- AMD's Ryzen 9 9950X3D2 Dual Edition crams 208MB of cache into a single chip
+  - https://arstechnica.com/gadgets/2026/03/amds-ryzen-9-9950x3d2-dual-edition-crams-208mb-of-cache-into-a-single-chip/
+  - https://news.ycombinator.com/item?id=47550878
 - AMD identifies Transient Scheduler Attacks affecting data-centre, consumer CPUs
   - https://www.amd.com/en/resources/product-security/bulletin/amd-sb-7029.html
   - https://news.ycombinator.com/item?id=44533783
