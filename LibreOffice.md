@@ -1,3 +1,8 @@
+## Euro-Office Wants to Replace Google Docs and Microsoft Office
+
+- https://www.howtogeek.com/this-new-open-source-web-editor-wants-to-replace-google-docs-and-microsoft-office/
+- https://news.ycombinator.com/item?id=47574083
+
 ## LibreOffice blasts OnlyOffice for working with Microsoft to lock users in
 
 - https://www.neowin.net/news/libreoffice-blasts-fake-open-source-onlyoffice-for-working-with-microsoft-to-lock-users-in/
