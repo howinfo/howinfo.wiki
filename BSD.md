@@ -341,6 +341,9 @@ cat /proc/meminfo
 - https://www.openbsd.org/76.html
 - https://news.ycombinator.com/item?id=41768497
 - https://www.undeadly.org/cgi?action=article;sid=20240924105732
+- OpenBSD on Motorola 88000 Processors
+  - http://miod.online.fr/software/openbsd/stories/m88k1.html
+  - https://news.ycombinator.com/item?id=47543186
 
 Installing OpenBSD:
 - https://www.tumfatig.net/2024/openbsd-workstation-for-the-people/
