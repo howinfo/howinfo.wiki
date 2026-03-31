@@ -52,6 +52,11 @@ brew install keepassxc
 - https://anishathalye.com/macbook-touchscreen/
 - https://news.ycombinator.com/item?id=47578572
 
+## Cherri – programming language that compiles to an Apple Shortcut
+
+- https://github.com/electrikmilk/cherri
+- https://news.ycombinator.com/item?id=47549824
+
 ## My MacBook keyboard is broken and it's insanely expensive to fix
 
 - https://tobiasberg.net/posts/my-macbook-keyboard-is-broken-and-its-insanely-expensive-to-fix/
