@@ -1,3 +1,8 @@
+## Securing Elliptic Curve Cryptocurrencies Against Quantum Vulnerabilities
+
+- https://quantumai.google/static/site-assets/downloads/cryptocurrency-whitepaper.pdf
+- https://news.ycombinator.com/item?id=47582930
+
 ## Physicists developing a quantum computer that’s entirely open source
 
 - https://physics.aps.org/articles/v19/24
