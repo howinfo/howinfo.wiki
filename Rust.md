@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## AyaFlow: A high-performance, eBPF-based network traffic analyzer written in Rust
+
+- https://github.com/DavidHavoc/ayaFlow
+- https://news.ycombinator.com/item?id=47563978
+
 ## Show HN: Oxyde – Pydantic-native async ORM with a Rust core
 
 - https://github.com/mr-fatalyst/oxyde
