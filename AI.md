@@ -333,6 +333,9 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- AI overly affirms users asking for personal advice
+  - https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research
+  - https://news.ycombinator.com/item?id=47554773
 - Claude Code users hitting usage limits 'way faster than expected'
   - https://www.theregister.com/2026/03/31/anthropic_claude_code_limits/
   - https://news.ycombinator.com/item?id=47586176
