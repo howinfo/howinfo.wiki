@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## 30 Years Ago, Robots Learned to Walk Without Falling
+
+- https://spectrum.ieee.org/honda-p2-robot-ieee-milestone
+- https://news.ycombinator.com/item?id=47561470
+
 ## Man accidentally gains control of 7k robot vacuums
 
 - https://www.popsci.com/technology/robot-vacuum-army/
