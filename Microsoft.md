@@ -43,10 +43,35 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
     Minimal questions. No irrelevant multistep questions.
 ```
 
-## Microsoft says bug causes Copilot to summarize confidential emails
+## Copilot
 
-- https://www.bleepingcomputer.com/news/microsoft/microsoft-says-bug-causes-copilot-to-summarize-confidential-emails/
-- https://news.ycombinator.com/item?id=47060202
+- Microsoft: Copilot is for entertainment purposes only
+  - https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse
+  - https://news.ycombinator.com/item?id=47587866
+- Microsoft says bug causes Copilot to summarize confidential emails
+  - https://www.bleepingcomputer.com/news/microsoft/microsoft-says-bug-causes-copilot-to-summarize-confidential-emails/
+  - https://news.ycombinator.com/item?id=47060202
+- Microsoft Office renamed to "Microsoft 365 Copilot app"
+  - https://www.office.com
+  - https://archive.is/UUurj
+  - https://news.ycombinator.com/item?id=46496465
+  - https://archive.is/F7Czh
+  - https://news.ycombinator.com/item?id=46514648
+  - https://archive.is/CTaQ4
+- Microsoft Scales Back AI Goals Because Almost Nobody Is Using Copilot
+  - https://www.extremetech.com/computing/microsoft-scales-back-ai-goals-because-almost-nobody-is-using-copilot
+  - https://archive.is/HIjg9
+  - https://news.ycombinator.com/item?id=46220108
+  - https://archive.is/CaWry
+- Copilot broke audit logs, but Microsoft won't tell customers 
+  - https://archive.is/PRTRA
+  - https://news.ycombinator.com/item?id=44957454
+- How we rooted Copilot
+  - https://research.eye.security/how-we-rooted-copilot/
+  - https://news.ycombinator.com/item?id=44695098
+- EchoLeak – 0-Click AI Vulnerability Enabling Data Exfiltration from 365 Copilot
+  - https://www.aim.security/lp/aim-labs-echoleak-blogpost
+  - https://news.ycombinator.com/item?id=44250774
 
 ## Microsoft account bugs locked me out of Notepad – Are thin clients ruining PCs?
 
@@ -62,15 +87,6 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 
 - https://www.theverge.com/tech/865689/microsoft-claude-code-anthropic-partnership-notepad
 - https://news.ycombinator.com/item?id=46854999
-
-## Microsoft Office renamed to "Microsoft 365 Copilot app"
-
-- https://www.office.com
-- https://archive.is/UUurj
-- https://news.ycombinator.com/item?id=46496465
-- https://archive.is/F7Czh
-- https://news.ycombinator.com/item?id=46514648
-- https://archive.is/CTaQ4
 
 ## "Microslop" trends on social media
 
@@ -90,13 +106,6 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 
 - https://www.youtube.com/watch?v=jgCOnpTdAsE
 - https://snscratchpad.com/posts/looking-ahead-2026/
-
-## Microsoft Scales Back AI Goals Because Almost Nobody Is Using Copilot
-
-- https://www.extremetech.com/computing/microsoft-scales-back-ai-goals-because-almost-nobody-is-using-copilot
-- https://archive.is/HIjg9
-- https://news.ycombinator.com/item?id=46220108
-- https://archive.is/CaWry
 
 ## Microsoft has a problem: lack of demand for its AI products
 
@@ -124,16 +133,6 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 - https://www.disconnect.blog/p/ive-had-it-with-microsoft
 - https://news.ycombinator.com/item?id=44683683
 
-## Copilot broke audit logs, but Microsoft won't tell customers 
-
-- https://archive.is/PRTRA
-- https://news.ycombinator.com/item?id=44957454
-
-## How we rooted Copilot
-
-- https://research.eye.security/how-we-rooted-copilot/
-- https://news.ycombinator.com/item?id=44695098
-
 ## Global hack on Microsoft Sharepoint hits U.S., state agencies, researchers say
 
 - https://archive.ph/Ym2jZ
@@ -143,11 +142,6 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 
 - https://www.cnet.com/tech/microsoft-will-delete-your-passwords-in-one-month-do-this-asap/
 - https://news.ycombinator.com/item?id=44426985
-
-## EchoLeak – 0-Click AI Vulnerability Enabling Data Exfiltration from 365 Copilot
-
-- https://www.aim.security/lp/aim-labs-echoleak-blogpost
-- https://news.ycombinator.com/item?id=44250774
 
 ## Microsoft wants a version of USB-C that "just works" consistently across all PCs
 
