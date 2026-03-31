@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Go hard on agents, not on your filesystem
+
+- https://jai.scs.stanford.edu/
+- https://news.ycombinator.com/item?id=47550282
+
 ## Show HN: ProofShot – Give AI coding agents eyes to verify the UI they build
 
 - https://github.com/AmElmo/proofshot
