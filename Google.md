@@ -1,5 +1,10 @@
 [Email](Email)
 
+## Google's insecure-by-default API keys and 30h billing lag cost my startup $15k
+
+- https://old.reddit.com/r/googlecloud/comments/1s7v5x9/how_googles_insecurebydefault_api_keys_and_a/
+- https://news.ycombinator.com/item?id=47578599
+
 ## Lessons from 14 years at Google
 
 - https://addyosmani.com/blog/21-lessons/
