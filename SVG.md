@@ -2,6 +2,11 @@
 
 [Doom](Doom)
 
+## I use Excalidraw to manage my diagrams for my blog
+
+- https://blog.lysk.tech/excalidraw-frame-export/
+- https://news.ycombinator.com/item?id=47571376
+
 ## SVG.js v3.2
 
 - https://svgjs.dev/docs/3.2/
