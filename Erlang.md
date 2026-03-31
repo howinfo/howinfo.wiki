@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Show HN: Crazierl – An Erlang Operating System
+
+- https://crazierl.org/demo/
+- https://news.ycombinator.com/item?id=47567049
+
 ## Show HN: QuickBEAM – run JavaScript as supervised Erlang/OTP processes
 
 - https://github.com/elixir-volt/quickbeam
