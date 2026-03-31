@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## A second Starlink satellite exploded in orbit
+
+- https://twitter.com/LeoLabs_Space/status/2038680177408880719
+- https://news.ycombinator.com/item?id=47579182
+
 ## Show HN: Rocket Launch and Orbit Simulator
 
 - https://www.donutthejedi.com
