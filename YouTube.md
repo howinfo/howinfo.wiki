@@ -1,3 +1,7 @@
+## Tell HN: Chrome says "suspicious download" when trying to download yt-dlp
+
+- https://news.ycombinator.com/item?id=47588658
+
 ## YouTube dubbing
 
 - https://www.youtube.com/watch?v=wi8KLx3irxM
