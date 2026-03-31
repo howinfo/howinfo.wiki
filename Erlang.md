@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Show HN: QuickBEAM – run JavaScript as supervised Erlang/OTP processes
+
+- https://github.com/elixir-volt/quickbeam
+- https://news.ycombinator.com/item?id=47558094
+
 ## Tidewave Web: in-browser coding agent for Rails and Phoenix
 
 - https://tidewave.ai/blog/tidewave-web-phoenix-rails
