@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## Show HN: EU Leadership – Live API data site comparing Europe to the world
+
+- https://ajh.ovh
+- https://news.ycombinator.com/item?id=47592392
+
 ## Show HN: I built a site that maps the web from a bounty hunter's perspective
 
 - https://www.neobotnet.com
