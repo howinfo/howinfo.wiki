@@ -1,3 +1,8 @@
+## Axios compromised on NPM – Malicious versions drop remote access trojan
+
+- https://www.stepsecurity.io/blog/axios-compromised-on-npm-malicious-versions-drop-remote-access-trojan
+- https://news.ycombinator.com/item?id=47582220
+
 ## How Cloudflare's client-side security made the NPM supply chain attack non-event
 
 - https://blog.cloudflare.com/how-cloudflares-client-side-security-made-the-npm-supply-chain-attack-a-non/
