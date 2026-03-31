@@ -1,5 +1,8 @@
 ## War: USA+Israel+Ukraine vs Iran+Russia
 
+- Palantir in Focus Regarding Alleged US Attack on School in Iran
+  - https://www.heise.de/en/news/Alleged-US-attack-on-school-in-Iran-Palantir-system-in-focus-11229159.html
+  - https://news.ycombinator.com/item?id=47591471
 - Iran war energy shock sparks global push to reduce fossil fuel dependence
   - https://www.reuters.com/business/energy/iran-war-energy-shock-sparks-global-push-reduce-fossil-fuel-dependence-2026-03-18/
   - https://news.ycombinator.com/item?id=47437516
