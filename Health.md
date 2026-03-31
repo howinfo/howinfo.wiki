@@ -587,4 +587,7 @@
   - https://www.feelingbuggy.com/p/predicting-weight-loss-with-machine
   - https://news.ycombinator.com/item?id=41889010
 
+## Full network of clitoral nerves mapped out for first time
 
+- https://www.theguardian.com/society/2026/mar/29/full-network-clitoral-nerves-mapped-out-first-time-women-pelvic-surgery
+- https://news.ycombinator.com/item?id=47564245
