@@ -8,6 +8,11 @@
 
 ## Backdoor wars
 
+### Fedware: Government apps that spy harder than the apps they ban
+
+- https://www.sambent.com/the-white-house-app-has-huawei-spyware-and-an-ice-tip-line/
+- https://news.ycombinator.com/item?id=47577761
+
 ### Court finds Fourth Amendment doesn’t support broad search of protesters’ devices
 
 - https://www.eff.org/deeplinks/2026/02/victory-tenth-circuit-finds-fourth-amendment-doesnt-support-broad-search-0
