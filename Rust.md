@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## Rust's next-generation trait solver
+
+- https://lwn.net/SubscriberLink/1063124/81483612b1c8a493/
+- https://news.ycombinator.com/item?id=47581614
+
 ## AyaFlow: A high-performance, eBPF-based network traffic analyzer written in Rust
 
 - https://github.com/DavidHavoc/ayaFlow
