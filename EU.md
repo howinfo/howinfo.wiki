@@ -8,6 +8,11 @@
 
 [Repair](Repair)
 
+## Top Brussels official urges Europeans to work from home and drive less
+
+- https://www.politico.eu/article/europeans-urged-to-work-from-home-and-drive-less-as-eu-warns-of-long-crisis/
+- https://news.ycombinator.com/item?id=47591686
+
 ## EU
 
 - 2024-08-24: France:
