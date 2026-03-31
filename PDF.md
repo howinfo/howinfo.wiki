@@ -4,7 +4,12 @@ Also see: [Doom](Doom)
 
 Also see: [Quake](Quake)
 
-##  PDF
+## Show HN: BreezePDF – Free, in-browser PDF editor
+
+- https://breezepdf.com/?v=3
+- https://news.ycombinator.com/item?id=47563103
+
+## PDF
 
 - Dark Mode
   - Show HN: pdfdark.com – view pdf's in "dark mode" all on client
