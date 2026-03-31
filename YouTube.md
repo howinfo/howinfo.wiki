@@ -1,3 +1,8 @@
+## YouTube deliberately sought 'viewer addiction,' killed safety tools: court docs
+
+- https://nypost.com/2026/03/30/business/youtube-staffers-deliberately-aimed-for-viewer-addiction-killed-safety-tools-for-kids-court-docs/
+- https://news.ycombinator.com/item?id=47588520
+
 ## Tell HN: Chrome says "suspicious download" when trying to download yt-dlp
 
 - https://news.ycombinator.com/item?id=47588658
