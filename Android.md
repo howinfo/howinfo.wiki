@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Android Developer Verification
+
+- https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html
+- https://news.ycombinator.com/item?id=47580297
+
 ## A new era for choice and openness
 
 - https://android-developers.googleblog.com/2026/03/a-new-era-for-choice-and-openness.html
