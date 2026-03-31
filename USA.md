@@ -1,5 +1,8 @@
 ## War: USA+Israel+Ukraine vs Iran+Russia
 
+- Iran-linked hackers breach FBI director's personal email
+  - https://www.reuters.com/world/us/iran-linked-hackers-claim-breach-of-fbi-directors-personal-email-doj-official-2026-03-27/
+  - https://news.ycombinator.com/item?id=47543167
 - Palantir in Focus Regarding Alleged US Attack on School in Iran
   - https://www.heise.de/en/news/Alleged-US-attack-on-school-in-Iran-Palantir-system-in-focus-11229159.html
   - https://news.ycombinator.com/item?id=47591471
