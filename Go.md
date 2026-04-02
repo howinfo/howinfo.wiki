@@ -2,6 +2,11 @@
 
 [Cache](Cache)
 
+## Tracing Goroutines in Realtime with eBPF
+
+- https://sazak.io/articles/tracing-goroutines-in-realtime-with-ebpf-2026-03-31
+- https://news.ycombinator.com/item?id=47613272
+
 ## Show HN: Antfly: Distributed, Multimodal Search and Memory and Graphs in Go
 
 - https://github.com/antflydb/antfly
