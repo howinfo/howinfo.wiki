@@ -1,3 +1,8 @@
+## DRAM pricing is killing the hobbyist SBC market
+
+- https://www.jeffgeerling.com/blog/2026/dram-pricing-is-killing-the-hobbyist-sbc-market/
+- https://news.ycombinator.com/item?id=47606840
+
 ## Debunking Zswap and Zram Myths
 
 - https://chrisdown.name/2026/03/24/zswap-vs-zram-when-to-use-what.html
