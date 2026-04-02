@@ -1,3 +1,8 @@
+## Show HN: Git bayesect – Bayesian Git bisection for non-deterministic bugs
+
+- https://github.com/hauntsaninja/git_bayesect
+- https://news.ycombinator.com/item?id=47557921
+
 ## Show HN: Effective Git
 
 - https://github.com/nolasoft/okgit
