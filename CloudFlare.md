@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## EmDash – A spiritual successor to WordPress that solves plugin security
+
+- https://blog.cloudflare.com/emdash-wordpress/
+- https://news.ycombinator.com/item?id=47602832
+
 ## Show HN: OpenWorkers – Self-hosted Cloudflare workers in Rust
 
 - https://openworkers.com/introducing-openworkers
