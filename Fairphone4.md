@@ -6,6 +6,11 @@
 - In English: https://en.wikipedia.org/wiki/Fairphone_4
 - Suomeksi: https://fi.wikipedia.org/wiki/Fairphone
 
+## SAMTIME Video Review
+
+- Ubuntu Touch https://www.youtube.com/watch?v=CeuvLg6_f-E
+- postmarketOS https://www.youtube.com/watch?v=ZsJqJ7NQSPg
+
 ## Status
 
 I'm very happy with Fairphone 4, I have 2 of those, each running different OS. Fairphone 4 is available at local computer shop. There are many different operating system alternatives that already exists and works. Ubuntu Touch has working mobile Internet, has Waydroid for LineageOS apps to run at top of Ubuntu Touch, etc. LineageOS with Android 14, postmarketOS with Gnome/KDE/Phosh etc.
