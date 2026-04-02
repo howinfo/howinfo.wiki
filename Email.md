@@ -4,6 +4,11 @@
 
 [SelfHosting](SelfHosting)
 
+## Email obfuscation: What works in 2026?
+
+- https://spencermortensen.com/articles/email-obfuscation/
+- https://news.ycombinator.com/item?id=47609694
+
 ## Emails to Outlook.com rejected due to a fault or overzealous blocking rules
 
 - https://www.theregister.com/2026/03/04/users_fume_at_outlookcom_email/
