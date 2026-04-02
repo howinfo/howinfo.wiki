@@ -11,6 +11,11 @@
   - [ ] ReactOS, In Progress
   - [ ] Lazarus
 
+## ReactOS Shows Improved Stability and 64-Bit Support at Chemnitz Linux Days 2026
+
+- https://old.reddit.com/r/reactos/comments/1sa26yu/back_from_chemnitz_linux_days_2026/
+- https://news.ycombinator.com/item?id=47613156
+
 ## ReactOS Starts 2026 with a Major Step Toward Windows NT6 Compatibility
 
 - https://www.phoronix.com/news/ReactOS-Starts-2026
