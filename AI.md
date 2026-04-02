@@ -18,6 +18,11 @@
 
 [Video](Video)
 
+## Lemonade by AMD: a fast and open source local LLM server using GPU and NPU
+
+- https://lemonade-server.ai
+- https://news.ycombinator.com/item?id=47612724
+
 ## Ollama is now powered by MLX on Apple Silicon in preview
 
 - https://ollama.com/blog/mlx
