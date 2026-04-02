@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## Show HN: I built a DNS resolver from scratch in Rust – no DNS libraries
+
+- https://github.com/razvandimescu/numa
+- https://news.ycombinator.com/item?id=47612321
+
 ## Rust's next-generation trait solver
 
 - https://lwn.net/SubscriberLink/1063124/81483612b1c8a493/
