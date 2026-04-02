@@ -16,6 +16,28 @@
 - https://old.reddit.com/r/reactos/comments/1sa26yu/back_from_chemnitz_linux_days_2026/
 - https://news.ycombinator.com/item?id=47613156
 
+### Back from Chemnitz Linux Days 2026
+
+Hello to our dear followers.
+
+I came back from Chemnitz today and want to show you some pictures of our booth at the Linux Days 2026 and our apartment and some more stuff.
+
+https://photos.app.goo.gl/1LrSoM4qNecdmpqh6
+
+I will write a Blog post about it tomorrow, but here for you some first impressions.
+
+- We showed not just the 64 Bit port running on real hardware, but also the improvements in stability.
+- I had to reinstall ROS ZERO times on my devices over the two days we were there. Of course it BSODed a few times, but a simple reboot later I was able to continue.
+- We had hardware accelerated GFX on two of the four notebooks we had there. Sound was active on two, too. LAN was active on ALL four of them. All with the official drivers for the devices coming from the support pages of the manufacturers.
+- We showed games running this year and they ran better than I expected.
+- We had quite some work to do there. I myself talked to 36 people over the two days and the others had many discussions, too. Some of these discussions were coming from very interested people with interesting questions and best wishes for our improvements and steady progress.
+- Libre Office was next to us and we just HAD TO show it running on ROS. Not the newest one, but a 5.x version was running super fine.
+- Catering was super good for the supporting team and all sponsors and booth maintainers :D
+- The whole event is worth a visit every year. SO if you live around there, come by next year ^^ (Well, two of our booth maintainers came from USA just to help there and for the Hackfest afterwards)
+- The days after CLT were used for a little Hackfest, just like we did last year. It's still up and running right now. I had to leave early due to personal reasons, but the rest still is there and hacks around.
+
+This is it for now. More and more details will follow.
+
 ## ReactOS Starts 2026 with a Major Step Toward Windows NT6 Compatibility
 
 - https://www.phoronix.com/news/ReactOS-Starts-2026
