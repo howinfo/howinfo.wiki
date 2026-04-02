@@ -2,6 +2,8 @@
 
 [Privacy](Privacy)
 
+[LinkedIn](LinkedIn)
+
 [Security](Security)
 
 [Sideloading](Sideloading)
