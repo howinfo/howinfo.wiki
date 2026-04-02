@@ -2,6 +2,11 @@
 
 [Security](Security)
 
+## Ubuntu Mate Leader Stepping Down, Seeking New Contributors
+
+- https://www.phoronix.com/news/Ubuntu-MATE-Needs-Leader
+- https://news.ycombinator.com/item?id=47612883
+
 ## curl > /dev/sda: How I made a Linux distro that runs wget | dd
 
 - https://astrid.tech/2026/03/24/0/curl-to-dev-sda/
