@@ -1,3 +1,8 @@
+## Quantum computing bombshells that are not April Fools
+
+- https://scottaaronson.blog/?p=9665
+- https://news.ycombinator.com/item?id=47608495
+
 ## Quantum frontiers may be closer than they appear
 
 - https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/
