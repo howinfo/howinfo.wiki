@@ -52,6 +52,16 @@ brew install keepassxc
 - https://anishathalye.com/macbook-touchscreen/
 - https://news.ycombinator.com/item?id=47578572
 
+## April 2026 TLDR Setup for Ollama and Gemma 4 26B on a Mac mini
+
+- https://gist.github.com/greenstevester/fc49b4e60a4fef9effc79066c1033ae5
+- https://news.ycombinator.com/item?id=47624731
+
+## Show HN: Apfel – The free AI already on your Mac
+
+- https://apfel.franzai.com
+- https://news.ycombinator.com/item?id=47624645
+
 ## Run virtualized iOS with Private Cloud Compute drivers
 
 - https://github.com/wh1te4ever/super-tart-vphone-writeup

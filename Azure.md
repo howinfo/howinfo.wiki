@@ -1,5 +1,10 @@
 Note: These links about Azure are from news about opinions of someone else. These are not opinions of maintainer of this news wiki.
 
+## Decisions that eroded trust in Azure – by a former Azure Core engineer
+
+- https://isolveproblems.substack.com/p/how-microsoft-vaporized-a-trillion
+- https://news.ycombinator.com/item?id=47616242
+
 ## Obtaining Global Admin in Every Entra ID Tenant
 
 - https://dirkjanm.io/obtaining-global-admin-in-every-entra-id-tenant-with-actor-tokens/

@@ -1,3 +1,8 @@
+## What we learned building 100 API integrations with OpenCode
+
+- https://nango.dev/blog/learned-building-200-api-integrations-with-opencode/
+- https://news.ycombinator.com/item?id=47579818
+
 ## Ensu – Ente’s Local LLM app
 
 - https://ente.com/blog/ensu/
