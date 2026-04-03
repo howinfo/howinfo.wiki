@@ -1,5 +1,7 @@
 [Julia](Julia)
 
+[Rowhammer](Rowhammer)
+
 ## Fun with CSF firmware (RK3588 GPU firmware)
 
 - https://icecream95.gitlab.io/fun-with-csf-firmware.html
