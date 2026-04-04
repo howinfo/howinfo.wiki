@@ -1,3 +1,8 @@
+## Show HN: TinyOS – A minimalist RTOS for Cortex-M written in C
+
+- https://github.com/cmc-labo/tinyos-rtos
+- https://news.ycombinator.com/item?id=47632750
+
 ## RTEMS: Open-source real time operating system
 
 - https://www.rtems.org
