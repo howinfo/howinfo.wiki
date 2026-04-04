@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Show HN: ctx – an Agentic Development Environment (ADE)
+
+- https://ctx.rs
+- https://news.ycombinator.com/item?id=47626598
+
 ## Go hard on agents, not on your filesystem
 
 - https://jai.scs.stanford.edu/
