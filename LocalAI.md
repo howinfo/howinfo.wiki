@@ -1,3 +1,13 @@
+## Show HN: I tested 15 free AI models at building real software on a $25/year VPS
+
+- https://georgelarson.me/writing/2026-04-03-25-dollar-ai-lab/
+- https://news.ycombinator.com/item?id=47617217
+
+## Things I Think I Think... Preferring Local OSS LLMs
+
+- https://blogs.newardassociates.com/blog/2026/titit-local-ai.html
+- https://news.ycombinator.com/item?id=47610245
+
 ## What we learned building 100 API integrations with OpenCode
 
 - https://nango.dev/blog/learned-building-200-api-integrations-with-opencode/
