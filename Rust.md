@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## rpg: A modern psql-compatible Postgres terminal and TUI written in Rust
+
+- https://github.com/NikolayS/rpg
+- https://news.ycombinator.com/item?id=47620939
+
 ## Show HN: I built a DNS resolver from scratch in Rust – no DNS libraries
 
 - https://github.com/razvandimescu/numa

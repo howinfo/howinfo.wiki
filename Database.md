@@ -395,6 +395,9 @@ Schickling
 
 ## SQLite
 
+- Modern SQLite: Features You Didn't Know It Had
+  - https://slicker.me/sqlite/features.htm
+  - https://news.ycombinator.com/item?id=47616704
 - SQLite: Query Result Formatting in the CLI
   - https://www.sqlite.org/climode.html
   - https://news.ycombinator.com/item?id=47306517
