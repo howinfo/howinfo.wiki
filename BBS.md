@@ -1,3 +1,8 @@
+## ENiGMA½ BBS Software
+
+- https://github.com/NuSkooler/enigma-bbs/
+- https://news.ycombinator.com/item?id=47633734
+
 ## Commodore 64 Helps Revive the BBS Days
 
 - https://hackaday.com/2026/01/25/commodore-64-helps-revive-the-bbs-days/
