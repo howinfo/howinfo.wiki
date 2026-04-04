@@ -6,6 +6,8 @@
 
 [Claude](Claude)
 
+[Cursor](Cursor)
+
 [CPU](CPU)
 
 [GPU](GPU)
