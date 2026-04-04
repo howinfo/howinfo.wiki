@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Audit Claude Platform Activity with the Compliance API
+
+- https://claude.com/blog/claude-platform-compliance-api
+- https://news.ycombinator.com/item?id=47628083
+
 ## Claude AI finds Vim, Emacs RCE bugs that trigger on file open
 
 - https://www.bleepingcomputer.com/news/security/claude-ai-finds-vim-emacs-rce-bugs-that-trigger-on-file-open/
