@@ -1,5 +1,14 @@
 [AI](AI)
 
+## GitHub has DMCA'd nearly all forks of the official Claude-code repo
+
+- https://github.com/anthropics/claude-code/forks
+- https://news.ycombinator.com/item?id=47594936
+
+## Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw
+
+- https://news.ycombinator.com/item?id=47633396
+
 ## Audit Claude Platform Activity with the Compliance API
 
 - https://claude.com/blog/claude-platform-compliance-api
