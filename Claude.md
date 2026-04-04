@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Claude Code Found a Linux Vulnerability Hidden for 23 Years
+
+- https://mtlynch.io/claude-code-found-linux-vulnerability/
+- https://news.ycombinator.com/item?id=47633855
+
 ## GitHub has DMCA'd nearly all forks of the official Claude-code repo
 
 - https://github.com/anthropics/claude-code/forks
