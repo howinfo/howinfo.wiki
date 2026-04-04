@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Claude AI finds Vim, Emacs RCE bugs that trigger on file open
+
+- https://www.bleepingcomputer.com/news/security/claude-ai-finds-vim-emacs-rce-bugs-that-trigger-on-file-open/
+- https://news.ycombinator.com/item?id=47632805
+
 ## Third-party Claude harnesses will now draw from extra usage
 
 - https://news.ycombinator.com/item?id=47633464

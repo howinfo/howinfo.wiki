@@ -4,6 +4,7 @@
 - [Linux Laptop](Linux-Laptop)
 - [NovaCustomLaptop](NovaCustomLaptop)
 - [Qubes](Qubes)
+- [Laptop6502](Laptop6502)
 
 ## I made a mechanical laptop
 
