@@ -1,3 +1,8 @@
+## Reporting potholes with an ESP32, LoRA, and AI
+
+- https://thingswemake.com/pothole-in-one/
+- https://news.ycombinator.com/item?id=47620039
+
 ## Show HN: Look Ma, No Linux: Shell, App Installer, Vi, Cc on ESP32-S3 / BreezyBox
 
 - https://github.com/valdanylchuk/breezydemo
