@@ -5,6 +5,11 @@
 - Use C89
 - Their software works at all operating systems and browsers
 
+## C89cc.sh – standalone C89/ELF64 compiler in pure portable shell
+
+- https://gist.github.com/alganet/2b89c4368f8d23d033961d8a3deb5c19
+- https://news.ycombinator.com/item?id=47598413
+
 ## RustCC: Bringing Rust-Style Safety to C++17 via Policy Enforcement
 
 - https://github.com/yunquleonliu/RustCC-Profiler/blob/main/Rust_Cpp_Manifesto.md
