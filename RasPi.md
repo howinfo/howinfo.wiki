@@ -1,3 +1,8 @@
+## Build your own Dial-up ISP with a Raspberry Pi
+
+- https://www.jeffgeerling.com/blog/2026/build-your-own-dial-up-isp-with-a-raspberry-pi/
+- https://news.ycombinator.com/item?id=47627527
+
 ## Raspberry Pi and mini PC home lab prices hit parity as DRAM costs skyrocket
 
 - https://www.tomshardware.com/raspberry-pi/raspberry-pi-and-mini-pc-home-lab-prices-hit-parity-as-dram-costs-skyrocket-price-hikes-force-hobbyists-to-weigh-up-performance-versus-power-consumption
