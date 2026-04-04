@@ -1,0 +1,73 @@
+[AI](AI)
+
+## 2025-12-15 Claude CLI deleted my home directory Wiped my whole Mac
+
+- https://old.reddit.com/r/ClaudeAI/comments/1pgxckk/claude_cli_deleted_my_entire_home_directory_wiped/
+- https://archive.is/Yff9u
+- https://news.ycombinator.com/item?id=46268222
+- https://archive.is/rwnMu
+
+## Theo: It's not just you (Claude did get dumber)
+
+- https://www.youtube.com/watch?v=Px2ksfuAowo
+
+## Extra usage credit for Claude to celebrate usage bundles launch (Pro, Max, Team)
+
+- https://support.claude.com/en/articles/14246053-extra-usage-credit-for-pro-max-and-team-plans
+- https://news.ycombinator.com/item?id=47633676
+
+## Claude Code users hitting usage limits 'way faster than expected'
+
+- https://www.theregister.com/2026/03/31/anthropic_claude_code_limits/
+- https://news.ycombinator.com/item?id=47586176
+
+## Show HN: Frame – Managing projects, tasks, and context for Claude Code
+
+- https://news.ycombinator.com/item?id=46802977
+- https://github.com/kaanozhan/Frame
+
+## If you have a Claude account, they're going to train on your data moving forward
+
+- https://old.reddit.com/r/LocalLLaMA/comments/1n2ubjx/if_you_have_a_claude_personal_account_they_are/
+- https://archive.is/TGJwz
+- https://news.ycombinator.com/item?id=45062738
+
+##  AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms
+
+- https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
+- https://news.ycombinator.com/item?id=43985489
+
+## I verified DeepMind's AlphaEvolve matrix multiplication breakthrough with Claude
+
+- https://github.com/PhialsBasement/AlphaEvolve-MatrixMul-Verification
+- https://news.ycombinator.com/item?id=44014661
+
+## Show HN: Onit – Source-available ChatGPT Desktop with local mode, Claude, Gemini
+
+- https://github.com/synth-inc/onit
+- https://news.ycombinator.com/item?id=42817438
+
+## The Trackers and SDKs in ChatGPT, Claude, Grok and Perplexity
+
+- https://jamesoclaire.com/2025/05/31/the-trackers-and-sdks-in-chatgpt-claude-grok-and-perplexity/
+- https://news.ycombinator.com/item?id=44142839
+
+## The Claude Code Divide: Those Who Know vs. Those Who Don't
+
+- https://old.reddit.com/r/ClaudeAI/comments/1lquetd/the_claude_code_divide_those_who_know_vs_those/
+- https://news.ycombinator.com/item?id=44458019
+
+## Build and Host AI-Powered Apps with Claude – No Deployment Needed
+
+- https://www.anthropic.com/news/claude-powered-artifacts
+- https://news.ycombinator.com/item?id=44379673
+
+## Claude Code does our releases now
+
+- https://www.aluxian.com/claude-code-does-our-releases-now/
+- https://news.ycombinator.com/item?id=44093675
+
+## How Does Claude 4 Think? – Sholto Douglas and Trenton Bricken
+
+- https://www.dwarkesh.com/p/sholto-trenton-2
+- https://news.ycombinator.com/item?id=44070324

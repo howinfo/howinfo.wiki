@@ -4,6 +4,8 @@
 
 [Audio](Audio)
 
+[Claude](Claude)
+
 [CPU](CPU)
 
 [GPU](GPU)
@@ -159,11 +161,6 @@ donut: Anti-detect web browser
 
 - https://www.404media.co/exposed-moltbook-database-let-anyone-take-control-of-any-ai-agent-on-the-site/
 - https://news.ycombinator.com/item?id=46842229
-
-## Show HN: Frame – Managing projects, tasks, and context for Claude Code
-
-- https://news.ycombinator.com/item?id=46802977
-- https://github.com/kaanozhan/Frame
 
 ## Microsoft Copilot AI Comes to LG TVs, and Can't Be Deleted
 
@@ -341,9 +338,6 @@ donut: Anti-detect web browser
 - AI overly affirms users asking for personal advice
   - https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research
   - https://news.ycombinator.com/item?id=47554773
-- Claude Code users hitting usage limits 'way faster than expected'
-  - https://www.theregister.com/2026/03/31/anthropic_claude_code_limits/
-  - https://news.ycombinator.com/item?id=47586176
 - Shall I implement it? No
   - https://gist.github.com/bretonium/291f4388e2de89a43b25c135b44e41f0
   - https://news.ycombinator.com/item?id=47357042
@@ -777,42 +771,18 @@ donut: Anti-detect web browser
 - Ask HN: Building LLM apps? How are you handling user context?
   - https://news.ycombinator.com/item?id=44097699
 
-## Claude
+## AlphaEvolve
 
-- If you have a Claude account, they're going to train on your data moving forward
-  - https://old.reddit.com/r/LocalLLaMA/comments/1n2ubjx/if_you_have_a_claude_personal_account_they_are/
-  - https://archive.is/TGJwz
-  - https://news.ycombinator.com/item?id=45062738
 - AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms
   - https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
   - https://news.ycombinator.com/item?id=43985489
 - I verified DeepMind's AlphaEvolve matrix multiplication breakthrough with Claude
   - https://github.com/PhialsBasement/AlphaEvolve-MatrixMul-Verification
   - https://news.ycombinator.com/item?id=44014661
-- Show HN: Onit – Source-available ChatGPT Desktop with local mode, Claude, Gemini
-  - https://github.com/synth-inc/onit
-  - https://news.ycombinator.com/item?id=42817438
-- The Trackers and SDKs in ChatGPT, Claude, Grok and Perplexity
-  - https://jamesoclaire.com/2025/05/31/the-trackers-and-sdks-in-chatgpt-claude-grok-and-perplexity/
-  - https://news.ycombinator.com/item?id=44142839
-- The Claude Code Divide: Those Who Know vs. Those Who Don't
-  - https://old.reddit.com/r/ClaudeAI/comments/1lquetd/the_claude_code_divide_those_who_know_vs_those/
-  - https://news.ycombinator.com/item?id=44458019
-- Build and Host AI-Powered Apps with Claude – No Deployment Needed
-  - https://www.anthropic.com/news/claude-powered-artifacts
-  - https://news.ycombinator.com/item?id=44379673
-- Claude Code does our releases now
-  - https://www.aluxian.com/claude-code-does-our-releases-now/
-  - https://news.ycombinator.com/item?id=44093675
-- How Does Claude 4 Think? – Sholto Douglas and Trenton Bricken
-  - https://www.dwarkesh.com/p/sholto-trenton-2
-  - https://news.ycombinator.com/item?id=44070324
-
-## Show HN: Open-Source AlphaEvolve Clone Using GPT-4.1 and Genetic Programming
-
-- https://saipraneeth.in/ml/building-evolve
-- https://github.com/think-a-tron/evolve
-- https://news.ycombinator.com/item?id=44028640
+- Show HN: Open-Source AlphaEvolve Clone Using GPT-4.1 and Genetic Programming
+  - https://saipraneeth.in/ml/building-evolve
+  - https://github.com/think-a-tron/evolve
+  - https://news.ycombinator.com/item?id=44028640
 
 ## Show HN: Cogitator – A Python Toolkit for Chain-of-Thought Prompting 
 
