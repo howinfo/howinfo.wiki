@@ -1,5 +1,10 @@
 [Email](Email)
 
+## Why are we still using Markdown?
+
+- https://bgslabs.org/blog/why-are-we-using-markdown/
+- https://news.ycombinator.com/item?id=47629903
+
 ## Show HN: Email.md – Markdown to responsive, email-safe HTML
 
 - https://www.emailmd.dev
