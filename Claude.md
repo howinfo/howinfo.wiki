@@ -1,5 +1,10 @@
 [AI](AI)
 
+## I Gave an Claude Its Own Radio Station – It Won't Stop Broadcasting (It's Fine)
+
+- https://www.khaledeltokhy.com/claude-show
+- https://news.ycombinator.com/item?id=47632763
+
 ## 2025-12-15 Claude CLI deleted my home directory Wiped my whole Mac
 
 - https://old.reddit.com/r/ClaudeAI/comments/1pgxckk/claude_cli_deleted_my_entire_home_directory_wiped/

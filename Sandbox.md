@@ -1,3 +1,8 @@
+## Sandbox Strategy Game for AI
+
+- https://villagewars.xyz
+- https://news.ycombinator.com/item?id=47632901
+
 ## Node.js needs a virtual file system
 
 - https://blog.platformatic.dev/why-nodejs-needs-a-virtual-file-system
