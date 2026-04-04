@@ -2,6 +2,13 @@
 
 [Cache](Cache)
 
+[Wasm](Wasm)
+
+## Go on Embedded Systems and WebAssembly
+
+- https://tinygo.org
+- https://news.ycombinator.com/item?id=47629116
+
 ## Tracing Goroutines in Realtime with eBPF
 
 - https://sazak.io/articles/tracing-goroutines-in-realtime-with-ebpf-2026-03-31

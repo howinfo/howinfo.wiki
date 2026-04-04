@@ -6,6 +6,8 @@
 
 [Elixir](Elixir)
 
+[Go](Go)
+
 ## Pandoc in the Browser with WASM
 
 - https://discourse.haskell.org/t/ann-pandoc-3-9-wasm/13659
