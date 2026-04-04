@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Run Linux containers on Android, no root required
+
+- https://github.com/ExTV/Podroid
+- https://news.ycombinator.com/item?id=47633131
+
 ## Android Developer Verification
 
 - https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html

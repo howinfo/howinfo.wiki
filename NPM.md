@@ -1,3 +1,8 @@
+## Post Mortem: axios NPM supply chain compromise
+
+- https://github.com/axios/axios/issues/10636
+- https://news.ycombinator.com/item?id=47621792
+
 ## The Axios supply chain attack used individually targeted social engineering
 
 - https://simonwillison.net/2026/Apr/3/supply-chain-social-engineering/
