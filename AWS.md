@@ -1,3 +1,8 @@
+## Iran strikes leave Amazon availability zones "hard down" in Bahrain and Dubai
+
+- https://www.bigtechnology.com/p/iran-strikes-leave-amazon-availability
+- https://news.ycombinator.com/item?id=47632503
+
 ## AWS Adds support for nested virtualization
 
 - https://github.com/aws/aws-sdk-go-v2/commit/3dca5e45d5ad05460b93410087833cbaa624754e
