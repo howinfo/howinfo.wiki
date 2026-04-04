@@ -1,3 +1,5 @@
+[ESP32](ESP32)
+
 [GitHub](GitHub)
 
 [MangoPi](MangoPi)
@@ -5,6 +7,11 @@
 [LicheePi4A](LicheePi4A)
 
 [LicheeConsole4A](LicheeConsole4A)
+
+## ESP32-S31: Dual-Core RISC-V SoC with Wi-Fi 6, Bluetooth 5.4, and Advanced HMI
+
+- https://www.espressif.com/en/news/ESP32_S31_Release
+- https://news.ycombinator.com/item?id=47561678
 
 ## The RISE RISC-V Runners: free, native RISC-V CI on GitHub
 
