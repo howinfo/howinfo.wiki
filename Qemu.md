@@ -1,5 +1,10 @@
 [VirtualBox](VirtualBox)
 
+## Big-Endian Testing with QEMU
+
+- https://www.hanshq.net/big-endian-qemu.html
+- https://news.ycombinator.com/item?id=47626462
+
 ## Quickemu: Quickly create and run optimised Windows, macOS and Linux VMs
 
 - https://github.com/quickemu-project/quickemu
