@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Qwen3.6-Plus: Towards real world agents
+
+- https://qwen.ai/blog?id=qwen3.6
+- https://news.ycombinator.com/item?id=47615002
+
 ## Show HN: ctx – an Agentic Development Environment (ADE)
 
 - https://ctx.rs
