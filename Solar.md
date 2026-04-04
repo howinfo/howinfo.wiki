@@ -1,3 +1,8 @@
+## Renewables reached nearly 50% of global electricity capacity last year
+
+- https://www.theregister.com/2026/04/01/renewables_generated_nearly_half_global_power/
+- https://news.ycombinator.com/item?id=47615756
+
 ## Solar and batteries can power the world
 
 - https://nworbmot.org/blog/solar-battery-world.html
