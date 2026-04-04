@@ -1,3 +1,8 @@
+## Firm boosts H.264 streaming license fees from $100k up to staggering $4.5M
+
+- https://www.tomshardware.com/service-providers/streaming/h264-streaming-license-fees-jump-from-100000-to-4-5-million
+- https://news.ycombinator.com/item?id=47630109
+
 ## Show HN: Gemini can now natively embed video, so I built sub-second video search
 
 - https://github.com/ssrajadh/sentrysearch
