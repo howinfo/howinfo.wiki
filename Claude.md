@@ -1,5 +1,9 @@
 [AI](AI)
 
+## Third-party Claude harnesses will now draw from extra usage
+
+- https://news.ycombinator.com/item?id=47633464
+
 ## I Gave an Claude Its Own Radio Station – It Won't Stop Broadcasting (It's Fine)
 
 - https://www.khaledeltokhy.com/claude-show
