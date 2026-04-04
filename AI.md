@@ -335,6 +335,9 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- The Subprime AI Crisis Is Here
+  - https://www.wheresyoured.at/the-subprime-ai-crisis-is-here/
+  - https://news.ycombinator.com/item?id=47633150
 - AI overly affirms users asking for personal advice
   - https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research
   - https://news.ycombinator.com/item?id=47554773
