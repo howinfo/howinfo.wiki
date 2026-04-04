@@ -423,6 +423,9 @@ donut: Anti-detect web browser
     - https://www.statepress.com/article/2025/05/opinion-misinformation-rabbit-hole-saving
     - https://news.ycombinator.com/item?id=44033933
 - Stupid
+  - "Cognitive surrender" leads AI users to abandon logical thinking, research finds
+    - https://arstechnica.com/ai/2026/04/research-finds-ai-users-scarily-willing-to-surrender-their-cognition-to-llms/
+    - https://news.ycombinator.com/item?id=47632504
   - AI is making you dumber
     - https://www.youtube.com/watch?v=G-cdVurdoeA
   - Theo: It's not just you (Claude did get dumber)
