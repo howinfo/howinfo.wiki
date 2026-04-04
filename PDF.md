@@ -4,6 +4,11 @@ Also see: [Doom](Doom)
 
 Also see: [Quake](Quake)
 
+## Linux Running in a PDF (2025)
+
+- https://linux.doompdf.dev/linux.pdf
+- https://news.ycombinator.com/item?id=47582792
+
 ## Show HN: BreezePDF – Free, in-browser PDF editor
 
 - https://breezepdf.com/?v=3
