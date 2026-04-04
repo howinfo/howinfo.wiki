@@ -1,3 +1,8 @@
+## The Axios supply chain attack used individually targeted social engineering
+
+- https://simonwillison.net/2026/Apr/3/supply-chain-social-engineering/
+- https://news.ycombinator.com/item?id=47627419
+
 ## Axios compromised on NPM – Malicious versions drop remote access trojan
 
 - https://www.stepsecurity.io/blog/axios-compromised-on-npm-malicious-versions-drop-remote-access-trojan
