@@ -1,3 +1,8 @@
+## Solar and batteries can power the world
+
+- https://nworbmot.org/blog/solar-battery-world.html
+- https://news.ycombinator.com/item?id=47627061
+
 ## Solar panels on land used for biofuels could power all cars and trucks electric
 
 - https://ourworldindata.org/biofuel-land-solar-electric-vehicles
