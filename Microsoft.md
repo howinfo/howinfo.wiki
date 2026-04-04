@@ -50,6 +50,9 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 
 ## Copilot
 
+- How many products does Microsoft have named Copilot? I mapped every one
+  - https://teybannerman.com/strategy/2026/03/31/how-many-microsoft-copilot-are-there.html
+  - https://news.ycombinator.com/item?id=47642569
 - Microsoft: Copilot is for entertainment purposes only
   - https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse
   - https://news.ycombinator.com/item?id=47587866
