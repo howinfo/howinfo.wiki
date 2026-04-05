@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Running Gemma 4 locally with LM Studio's new headless CLI and Claude Code
+
+- https://ai.georgeliu.com/p/running-google-gemma-4-locally-with
+- https://news.ycombinator.com/item?id=47651540
+
 ## Caveman: Why use many token when few token do trick
 
 - 🪨 why use many token when few token do trick — Claude Code skill that cuts 75% of tokens by talking like caveman

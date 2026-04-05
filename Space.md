@@ -1,5 +1,11 @@
 [Maps](Maps)
 
+## Artemis
+
+- Artemis II crew see first glimpse of far side of Moon
+  - https://www.bbc.com/news/videos/ce3d5gkd2geo
+  - https://news.ycombinator.com/item?id=47649721
+
 ## A second Starlink satellite exploded in orbit
 
 - https://twitter.com/LeoLabs_Space/status/2038680177408880719

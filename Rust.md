@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## A tail-call interpreter in (nightly) Rust
+
+- https://www.mattkeeter.com/blog/2026-04-05-tailcall/
+- https://news.ycombinator.com/item?id=47650312
+
 ## Lisette a little language inspired by Rust that compiles to Go
 
 - https://lisette.run

@@ -24,6 +24,11 @@
 
 [Video](Video)
 
+## Eight years of wanting, three months of building with AI
+
+- https://lalitm.com/post/building-syntaqlite-ai/
+- https://news.ycombinator.com/item?id=47648828
+
 ## Lemonade by AMD: a fast and open source local LLM server using GPU and NPU
 
 - https://lemonade-server.ai
