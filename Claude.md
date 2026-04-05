@@ -1,5 +1,11 @@
 [AI](AI)
 
+## Caveman: Why use many token when few token do trick
+
+- 🪨 why use many token when few token do trick — Claude Code skill that cuts 75% of tokens by talking like caveman
+- https://github.com/JuliusBrussee/caveman
+- https://news.ycombinator.com/item?id=47647455
+
 ## Getting Claude to QA its own work
 
 - https://www.skyvern.com/blog/getting-claude-to-qa-its-own-work/
