@@ -52,6 +52,11 @@ brew install keepassxc
 - https://anishathalye.com/macbook-touchscreen/
 - https://news.ycombinator.com/item?id=47578572
 
+## Apple approves driver that lets Nvidia eGPUs work with Arm Macs
+
+- https://www.theverge.com/tech/907003/apple-approves-driver-that-lets-nvidia-egpus-work-with-arm-macs
+- https://news.ycombinator.com/item?id=47640380
+
 ## April 2026 TLDR Setup for Ollama and Gemma 4 26B on a Mac mini
 
 - https://gist.github.com/greenstevester/fc49b4e60a4fef9effc79066c1033ae5
