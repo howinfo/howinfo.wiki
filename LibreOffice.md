@@ -1,3 +1,8 @@
+## LibreOffice – Let's put an end to the speculation
+
+- https://blog.documentfoundation.org/blog/2026/04/05/lets-put-an-end-to-the-speculation/
+- https://news.ycombinator.com/item?id=47652324
+
 ## Euro-Office Wants to Replace Google Docs and Microsoft Office
 
 - https://www.howtogeek.com/this-new-open-source-web-editor-wants-to-replace-google-docs-and-microsoft-office/
