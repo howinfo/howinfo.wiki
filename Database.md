@@ -270,6 +270,9 @@
 
 ## PostgreSQL
 
+- AWS engineer reports PostgreSQL perf halved by Linux 7.0, fix may not be easy
+  - https://www.phoronix.com/news/Linux-7.0-AWS-PostgreSQL-Drop
+  - https://news.ycombinator.com/item?id=47644864
 - TigerFS – A Filesystem Backed by PostgreSQL
   - https://github.com/timescale/tigerfs
   - https://tigerfs.io
