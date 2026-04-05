@@ -12,6 +12,8 @@
 
 [Video](Video)
 
+[WebGL](WebGL)
+
 ## Bezier: A Decade of Slug
 
 - https://terathon.com/blog/decade-slug.html
