@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Getting Claude to QA its own work
+
+- https://www.skyvern.com/blog/getting-claude-to-qa-its-own-work/
+- https://news.ycombinator.com/item?id=47629382
+
 ## Claude Code Found a Linux Vulnerability Hidden for 23 Years
 
 - https://mtlynch.io/claude-code-found-linux-vulnerability/
