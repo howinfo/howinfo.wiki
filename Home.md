@@ -32,6 +32,7 @@ Music
 Software
 
 - [AgeVerification](AgeVerification)
+- [eIDAS](eIDAS)
 - [AI](AI) - [MCP](MCP) - [Agent](Agent)
 - [Backdoor](Backdoor) - [Security](Security)
 - [Deleted](Deleted) / [Corruption](Corruption) / [Locked](Locked) - [Archive](Archive)
