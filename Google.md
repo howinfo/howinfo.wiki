@@ -1,5 +1,10 @@
 [Email](Email)
 
+## Sad Story of My Google Workspace Account Suspension
+
+- https://zencapital.substack.com/p/sad-story-of-my-google-workspace
+- https://news.ycombinator.com/item?id=47648404
+
 ## Google's insecure-by-default API keys and 30h billing lag cost my startup $15k
 
 - https://old.reddit.com/r/googlecloud/comments/1s7v5x9/how_googles_insecurebydefault_api_keys_and_a/
