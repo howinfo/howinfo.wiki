@@ -1,3 +1,8 @@
+## Demonstrating Real Time AV2 Decoding on Consumer Laptops
+
+- http://aomedia.org/blog%20posts/Demonstrating-Real-Time-AV2-Decoding-on-Consumer-Laptops/
+- https://news.ycombinator.com/item?id=47645305
+
 ## Firm boosts H.264 streaming license fees from $100k up to staggering $4.5M
 
 - https://www.tomshardware.com/service-providers/streaming/h264-streaming-license-fees-jump-from-100000-to-4-5-million

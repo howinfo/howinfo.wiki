@@ -52,6 +52,11 @@ brew install keepassxc
 - https://anishathalye.com/macbook-touchscreen/
 - https://news.ycombinator.com/item?id=47578572
 
+## Ruckus: Racket for iOS
+
+- https://ruckus.defn.io
+- https://news.ycombinator.com/item?id=47614532
+
 ## Apple approves driver that lets Nvidia eGPUs work with Arm Macs
 
 - https://www.theverge.com/tech/907003/apple-approves-driver-that-lets-nvidia-egpus-work-with-arm-macs

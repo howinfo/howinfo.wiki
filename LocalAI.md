@@ -1,3 +1,8 @@
+## Show HN: sllm – Split a GPU node with other developers, unlimited tokens
+
+- https://sllm.cloud
+- https://news.ycombinator.com/item?id=47639779
+
 ## Show HN: I tested 15 free AI models at building real software on a $25/year VPS
 
 - https://georgelarson.me/writing/2026-04-03-25-dollar-ai-lab/

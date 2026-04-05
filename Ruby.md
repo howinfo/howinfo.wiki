@@ -1,5 +1,10 @@
 [Erlang](Erlang)
 
+## Rubysyn: Clarifying Ruby's Syntax and Semantics
+
+- https://github.com/squadette/rubysyn/blob/master/README.md
+- https://news.ycombinator.com/item?id=47598835
+
 ## Ruby Array Pack Bleed
 
 - https://nastystereo.com/security/ruby-pack.html

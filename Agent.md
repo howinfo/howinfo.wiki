@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Components of a Coding Agent
+
+- https://magazine.sebastianraschka.com/p/components-of-a-coding-agent
+- https://news.ycombinator.com/item?id=47638810
+
 ## Qwen3.6-Plus: Towards real world agents
 
 - https://qwen.ai/blog?id=qwen3.6

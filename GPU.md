@@ -2,6 +2,16 @@
 
 [Rowhammer](Rowhammer)
 
+## Show HN: A game where you build a GPU
+
+- https://jaso1024.com/mvidia/
+- https://news.ycombinator.com/item?id=47640728
+
+## Zml-smi: universal monitoring tool for GPUs, TPUs and NPUs
+
+- https://zml.ai/posts/zml-smi/
+- https://news.ycombinator.com/item?id=47587089
+
 ## Fun with CSF firmware (RK3588 GPU firmware)
 
 - https://icecream95.gitlab.io/fun-with-csf-firmware.html

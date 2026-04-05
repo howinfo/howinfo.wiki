@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## Lisette a little language inspired by Rust that compiles to Go
+
+- https://lisette.run
+- https://news.ycombinator.com/item?id=47646843
+
 ## rpg: A modern psql-compatible Postgres terminal and TUI written in Rust
 
 - https://github.com/NikolayS/rpg
