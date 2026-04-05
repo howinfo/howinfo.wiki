@@ -14,6 +14,11 @@
 
 [WebGL](WebGL)
 
+## OpenScreen is an open-source alternative to Screen Studio
+
+- https://github.com/siddharthvaddem/openscreen
+- https://news.ycombinator.com/item?id=47595695
+
 ## Bezier: A Decade of Slug
 
 - https://terathon.com/blog/decade-slug.html
