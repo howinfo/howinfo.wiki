@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Show HN: Contrapunk – Real-time counterpoint harmony from guitar input
+
+- https://contrapunk.com
+- https://news.ycombinator.com/item?id=47645025
+
 ## Nightingale – open-source karaoke app that works with any song on your computer
 
 - https://nightingale.cafe
