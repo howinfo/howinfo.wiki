@@ -52,6 +52,11 @@ brew install keepassxc
 - https://anishathalye.com/macbook-touchscreen/
 - https://news.ycombinator.com/item?id=47578572
 
+## Gemma 4 on iPhone
+
+- https://apps.apple.com/nl/app/google-ai-edge-gallery/id6749645337
+- https://news.ycombinator.com/item?id=47652561
+
 ## Ruckus: Racket for iOS
 
 - https://ruckus.defn.io
