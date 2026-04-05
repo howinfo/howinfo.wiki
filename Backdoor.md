@@ -295,6 +295,9 @@
       - https://archive.is/M0ZTw
     - https://news.ycombinator.com/item?id=43501973
 - UK
+  - UK intelligence censored report on global warming and homeland security
+    - https://theoryofchange1.substack.com/p/from-global-warming-to-homeland-security
+    - https://news.ycombinator.com/item?id=47653816
   - UK Orders Ofcom to Explore Encryption Backdoors
     - https://reclaimthenet.org/uk-orders-ofcom-to-explore-encryption-backdoors
     - https://archive.is/KwSjF
