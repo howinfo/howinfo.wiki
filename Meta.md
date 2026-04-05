@@ -1,64 +1,108 @@
-- Meta Lays Off 700 Employees, While Rewarding Top Executives
-  - https://www.nytimes.com/2026/03/25/technology/meta-lays-off-700-employees-while-rewarding-top-executives.html
-  - https://news.ycombinator.com/item?id=47522129
-- Jury finds Meta liable in case over child sexual exploitation on its platforms
-  - https://www.cnn.com/2026/03/24/tech/meta-new-mexico-trial-jury-deliberation
-  - https://news.ycombinator.com/item?id=47509984
-- Meta will shut down VR Horizon Worlds access June 15
-  - https://www.engadget.com/ar-vr/meta-will-shut-down-vr-horizon-worlds-access-in-june-222028919.html
-  - https://news.ycombinator.com/item?id=47427214
-- Meta, TikTok let harmful content rise after evidence outrage drove engagement
-  - https://www.bbc.com/news/articles/cqj9kgxqjwjo
-  - https://news.ycombinator.com/item?id=47417814
-- Meta RayBan AR glasses shows Lumus waveguide structures in leaked video
-  - https://kguttag.com/2025/09/16/meta-rayban-ar-glasses-shows-lumus-waveguide-structures-in-leaked-video/
-  - https://archive.is/o1mA7
-  - https://news.ycombinator.com/item?id=45266215
-  - https://archive.is/g7O6a
-- Uploading Pirated Books via BitTorrent Qualifies as Fair Use, Meta Argues
-  - https://torrentfreak.com/uploading-pirated-books-via-bittorrent-qualifies-as-fair-use-meta/
-  - https://news.ycombinator.com/item?id=47285960
-- Meta Pirated Over 200 TB of Copyrighted Works
-  - https://www.youtube.com/shorts/Jk4E7mvHIfs
-- Meta might be secretly scanning your phone's camera roll
-  - https://www.zdnet.com/article/meta-might-be-secretly-scanning-your-phones-camera-roll-how-to-check-and-turn-it-off/
-  - https://archive.is/i8ZQu
-  - https://news.ycombinator.com/item?id=45062910
-- Meta violated privacy law, jury says in menstrual data fight
-  - https://www.courthousenews.com/meta-violated-privacy-law-jury-says-in-menstrual-data-fight/
-  - https://news.ycombinator.com/item?id=44763949
-- Meta Unveils Wristband for Controlling Computers with Hand Gestures
-  - https://www.nytimes.com/2025/07/23/science/meta-computer-wristband-reardon.html
-  - https://news.ycombinator.com/item?id=44662280
-- Zuckerberg says Meta will build a data center the size of Manhattan in AI push
-  - https://www.theguardian.com/technology/2025/jul/16/zuckerberg-meta-data-center-ai-manhattan
-  - https://news.ycombinator.com/item?id=44585248
-- Meta Superintelligence – Leadership Compute, Talent, and Data
-  - https://semianalysis.com/2025/07/11/meta-superintelligence-leadership-compute-talent-and-data/
-  - https://news.ycombinator.com/item?id=44543011
-- German court rules Meta tracking technology violates European privacy laws
-  - https://therecord.media/german-court-meta-tracking-tech
-  - https://news.ycombinator.com/item?id=44517424
-- [SmartGlasses](SmartGlasses)
-- Meta and Yandex are de-anonymizing Android users' web browsing identifiers
-  - https://arstechnica.com/security/2025/06/headline-to-come/
-  - https://news.ycombinator.com/item?id=44169115
-- Facebook announces that all videos on its platform will soon be shared as reels
-  - https://techcrunch.com/2025/06/17/facebook-announces-that-all-videos-on-its-platform-will-soon-be-shared-as-reels/
-  - https://news.ycombinator.com/item?id=44302893
-- Meta pauses mobile port tracking tech on Android after researchers cry foul
-  - https://www.theregister.com/2025/06/03/meta_pauses_android_tracking_tech
-  - https://news.ycombinator.com/item?id=44175940
-  - Covert web-to-app tracking via localhost on Android
-  - https://localmess.github.io
-  - https://news.ycombinator.com/item?id=44169115
-  - https://news.ycombinator.com/item?id=44288252
-- Show HN: Update to my meta glasses API "Hey Meta send a message to ChatGPT"
-  - https://github.com/dcrebbin/meta-vision-api
-  - https://news.ycombinator.com/item?id=44217502
-- "Localhost tracking" explained. It could cost Meta €32B
-  - https://www.zeropartydata.es/p/localhost-tracking-explained-it-could
-  - https://news.ycombinator.com/item?id=44235467
-- Meta: Shut down your invasive AI Discover feed
-  - https://www.mozillafoundation.org/en/campaigns/meta-shut-down-your-invasive-ai-discover-feed-now/
-  - https://news.ycombinator.com/item?id=44201872
+[SmartGlasses](SmartGlasses)
+
+
+## Author of "Careless People" banned from saying anything negative about Meta
+
+- https://www.thetimes.com/uk/technology-uk/article/sarah-wynn-williams-careless-people-meta-nrffdfpmf
+- https://news.ycombinator.com/item?id=47639524
+
+## Meta Lays Off 700 Employees, While Rewarding Top Executives
+
+- https://www.nytimes.com/2026/03/25/technology/meta-lays-off-700-employees-while-rewarding-top-executives.html
+- https://news.ycombinator.com/item?id=47522129
+
+## Jury finds Meta liable in case over child sexual exploitation on its platforms
+
+- https://www.cnn.com/2026/03/24/tech/meta-new-mexico-trial-jury-deliberation
+- https://news.ycombinator.com/item?id=47509984
+
+## Meta will shut down VR Horizon Worlds access June 15
+
+- https://www.engadget.com/ar-vr/meta-will-shut-down-vr-horizon-worlds-access-in-june-222028919.html
+- https://news.ycombinator.com/item?id=47427214
+
+## Meta, TikTok let harmful content rise after evidence outrage drove engagement
+
+- https://www.bbc.com/news/articles/cqj9kgxqjwjo
+- https://news.ycombinator.com/item?id=47417814
+
+## Meta RayBan AR glasses shows Lumus waveguide structures in leaked video
+
+- https://kguttag.com/2025/09/16/meta-rayban-ar-glasses-shows-lumus-waveguide-structures-in-leaked-video/
+- https://archive.is/o1mA7
+- https://news.ycombinator.com/item?id=45266215
+- https://archive.is/g7O6a
+
+## Uploading Pirated Books via BitTorrent Qualifies as Fair Use, Meta Argues
+
+- https://torrentfreak.com/uploading-pirated-books-via-bittorrent-qualifies-as-fair-use-meta/
+- https://news.ycombinator.com/item?id=47285960
+
+## Meta Pirated Over 200 TB of Copyrighted Works
+
+- https://www.youtube.com/shorts/Jk4E7mvHIfs
+
+## Meta might be secretly scanning your phone's camera roll
+
+- https://www.zdnet.com/article/meta-might-be-secretly-scanning-your-phones-camera-roll-how-to-check-and-turn-it-off/
+- https://archive.is/i8ZQu
+- https://news.ycombinator.com/item?id=45062910
+
+## Meta violated privacy law, jury says in menstrual data fight
+
+- https://www.courthousenews.com/meta-violated-privacy-law-jury-says-in-menstrual-data-fight/
+- https://news.ycombinator.com/item?id=44763949
+
+## Meta Unveils Wristband for Controlling Computers with Hand Gestures
+
+- https://www.nytimes.com/2025/07/23/science/meta-computer-wristband-reardon.html
+- https://news.ycombinator.com/item?id=44662280
+
+## Zuckerberg says Meta will build a data center the size of Manhattan in AI push
+
+- https://www.theguardian.com/technology/2025/jul/16/zuckerberg-meta-data-center-ai-manhattan
+- https://news.ycombinator.com/item?id=44585248
+
+## Meta Superintelligence – Leadership Compute, Talent, and Data
+
+- https://semianalysis.com/2025/07/11/meta-superintelligence-leadership-compute-talent-and-data/
+- https://news.ycombinator.com/item?id=44543011
+
+## German court rules Meta tracking technology violates European privacy laws
+
+- https://therecord.media/german-court-meta-tracking-tech
+- https://news.ycombinator.com/item?id=44517424
+
+## Meta and Yandex are de-anonymizing Android users' web browsing identifiers
+
+- https://arstechnica.com/security/2025/06/headline-to-come/
+- https://news.ycombinator.com/item?id=44169115
+
+## Facebook announces that all videos on its platform will soon be shared as reels
+
+- https://techcrunch.com/2025/06/17/facebook-announces-that-all-videos-on-its-platform-will-soon-be-shared-as-reels/
+- https://news.ycombinator.com/item?id=44302893
+
+## Meta pauses mobile port tracking tech on Android after researchers cry foul
+
+- https://www.theregister.com/2025/06/03/meta_pauses_android_tracking_tech
+- https://news.ycombinator.com/item?id=44175940
+- Covert web-to-app tracking via localhost on Android
+- https://localmess.github.io
+- https://news.ycombinator.com/item?id=44169115
+- https://news.ycombinator.com/item?id=44288252
+
+## Show HN: Update to my meta glasses API "Hey Meta send a message to ChatGPT"
+
+- https://github.com/dcrebbin/meta-vision-api
+- https://news.ycombinator.com/item?id=44217502
+
+## "Localhost tracking" explained. It could cost Meta €32B
+
+- https://www.zeropartydata.es/p/localhost-tracking-explained-it-could
+- https://news.ycombinator.com/item?id=44235467
+
+## Meta: Shut down your invasive AI Discover feed
+
+- https://www.mozillafoundation.org/en/campaigns/meta-shut-down-your-invasive-ai-discover-feed-now/
+- https://news.ycombinator.com/item?id=44201872
