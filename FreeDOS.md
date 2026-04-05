@@ -17,6 +17,11 @@ Also see: [Browsers](Browsers)
 - Download: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/test/
 - Previous RC1 news: https://sourceforge.net/p/freedos/news/2025/01/freedos-124-release-candidate-1/
 
+## SPF/PC v4 for MS-DOS, FREEDOS, x86
+
+- https://github.com/moshix/SPFPC
+- https://news.ycombinator.com/item?id=47649917
+
 ## How to run a DOS-based web server
 
 - https://lunduke.locals.com/post/5022504/how-to-run-a-dos-based-web-server-seriously
