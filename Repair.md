@@ -2,6 +2,11 @@
 
 [Robot](Robot)
 
+## Right to repair: Why the US military can't fix much of its own equipment
+
+- https://taskandpurpose.com/tech-tactics/us-military-right-to-repair/
+- https://news.ycombinator.com/item?id=47648529
+
 ## Repair at Finland
 
 - https://www.linkedin.com/posts/outilespyy_anna-tavaroille-uusi-el%C3%A4m%C3%A4-tehd%C3%A4%C3%A4n-korjaamisesta-activity-7429796064150310913-sWUO/
