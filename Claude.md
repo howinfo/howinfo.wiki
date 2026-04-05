@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Nanocode: The best Claude Code that $200 can buy in pure JAX on TPUs
+
+- https://github.com/salmanmohammadi/nanocode/discussions/1
+- https://news.ycombinator.com/item?id=47649742
+
 ## Running Gemma 4 locally with LM Studio's new headless CLI and Claude Code
 
 - https://ai.georgeliu.com/p/running-google-gemma-4-locally-with
