@@ -1,3 +1,8 @@
+## Scientists observe an immune signaling complex forming inside cells
+
+- https://news.stanford.edu/stories/2026/03/immune-response-inside-cells-inflammation-research
+- https://news.ycombinator.com/item?id=47641464
+
 ## AI Cuts MRI Scan Time from 23 to 9 Minutes at Amsterdam Cancer Center
 
 - https://nltimes.nl/2026/04/05/ai-cuts-mri-scan-time-23-9-minutes-amsterdam-cancer-center
