@@ -8,6 +8,11 @@
 
 [Go](Go)
 
+## Show HN: TurboQuant-WASM – Google's vector quantization in the browser
+
+- https://github.com/teamchong/turboquant-wasm
+- https://news.ycombinator.com/item?id=47639567
+
 ## Pandoc in the Browser with WASM
 
 - https://discourse.haskell.org/t/ann-pandoc-3-9-wasm/13659
