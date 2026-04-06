@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Introduction to Computer Music (2009)
+
+- https://composerprogrammer.com/introductiontocomputermusic.pdf
+- https://news.ycombinator.com/item?id=47645432
+
 ## Show HN: Contrapunk – Real-time counterpoint harmony from guitar input
 
 - https://contrapunk.com

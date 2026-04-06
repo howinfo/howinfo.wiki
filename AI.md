@@ -24,6 +24,11 @@
 
 [Video](Video)
 
+## Qwen-3.6-Plus is the first model to break 1T tokens processed in a day
+
+- https://twitter.com/openrouter/status/2040239467865489874
+- https://news.ycombinator.com/item?id=47653975
+
 ## Eight years of wanting, three months of building with AI
 
 - https://lalitm.com/post/building-syntaqlite-ai/
