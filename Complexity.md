@@ -1,4 +1,10 @@
 [Architecture](Architecture)
+
+## Advice to young people, the lies I tell myself (2024)
+
+- https://jxnl.co/writing/2024/06/01/advice-to-young-people/
+- https://news.ycombinator.com/item?id=47644566
+
 ## Be intentional about how AI changes your codebase
 
 - https://aicode.swerdlow.dev/

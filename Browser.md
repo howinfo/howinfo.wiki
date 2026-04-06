@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## What if the browser built the UI for you?
+
+- https://jonno.nz/posts/what-if-your-browser-built-the-ui-for-you/
+- https://news.ycombinator.com/item?id=47646065
+
 ## CERN rebuilt the original browser from 1989 (2019)
 
 - https://worldwideweb.cern.ch
