@@ -1,5 +1,10 @@
 [Architecture](Architecture)
 
+## Category Theory Illustrated – Types
+
+- https://abuseofnotation.github.io/category-theory-illustrated/06_type/
+- https://news.ycombinator.com/item?id=47624804
+
 ## Advice to young people, the lies I tell myself (2024)
 
 - https://jxnl.co/writing/2024/06/01/advice-to-young-people/
