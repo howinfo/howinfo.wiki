@@ -1,3 +1,8 @@
+## AI Cuts MRI Scan Time from 23 to 9 Minutes at Amsterdam Cancer Center
+
+- https://nltimes.nl/2026/04/05/ai-cuts-mri-scan-time-23-9-minutes-amsterdam-cancer-center
+- https://news.ycombinator.com/item?id=47652887
+
 ## Self Sanitizing Door Handle
 
 - https://www.jamesdysonaward.org/en-US/2019/project/self-sanitizing-door-handle/
