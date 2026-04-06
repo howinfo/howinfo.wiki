@@ -1,3 +1,8 @@
+## Iranian missile blitz takes down AWS data centers in Bahrain and Dubai
+
+- https://www.tomshardware.com/tech-industry/iranian-missile-blitz-takes-down-aws-data-centers-in-bahrain-and-dubai-amazon-declares-hard-down-status-for-multiple-zones
+- https://news.ycombinator.com/item?id=47641788
+
 ## Iran strikes leave Amazon availability zones "hard down" in Bahrain and Dubai
 
 - https://www.bigtechnology.com/p/iran-strikes-leave-amazon-availability
