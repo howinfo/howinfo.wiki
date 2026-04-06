@@ -62,6 +62,11 @@ brew install keepassxc
 - https://ruckus.defn.io
 - https://news.ycombinator.com/item?id=47614532
 
+## Apple at 50: My journey to the Mac – anderegg.ca
+
+- https://anderegg.ca/2026/04/01/apple-at-50-my-journey-to-the-mac
+- https://news.ycombinator.com/item?id=47653493
+
 ## I Built a Reproducible Mac Setup with Nix
 
 - https://kunchenguid.substack.com/p/how-i-built-a-reproducible-mac-setup
