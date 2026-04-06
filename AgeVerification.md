@@ -75,6 +75,9 @@
 
 ## Apple and Google
 
+- Apple continues to roll out age verification around the world
+  - https://9to5mac.com/2026/03/31/apple-continues-to-roll-out-age-verification-around-the-world-more-uk-methods/
+  - https://news.ycombinator.com/item?id=47652943
 - Apple And Google Are Doing Global Age Verification
   - https://www.youtube.com/watch?v=hLUcA0Tnpew
   - https://lunduke.locals.com/post/7725102/age-verification-apple-and-google-are-doing-global-age-verification-based-on-your-credit-c
