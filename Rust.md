@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## Shared mutable state in Rust (2022)
+
+- https://draft.ryhl.io/blog/shared-mutable-state/
+- https://news.ycombinator.com/item?id=47608040
+
 ## A tail-call interpreter in (nightly) Rust
 
 - https://www.mattkeeter.com/blog/2026-04-05-tailcall/

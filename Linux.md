@@ -2,6 +2,11 @@
 
 [Security](Security)
 
+## Linux 7.1 Expected to Begin Removing I486 CPU Support
+
+- https://www.phoronix.com/news/Linux-7.1-Phasing-Out-i486
+- https://news.ycombinator.com/item?id=47654154
+
 ## Ubuntu Mate Leader Stepping Down, Seeking New Contributors
 
 - https://www.phoronix.com/news/Ubuntu-MATE-Needs-Leader

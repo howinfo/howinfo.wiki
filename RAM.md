@@ -1,3 +1,8 @@
+## Samsung Raises DRAM Prices Another ~30% for Q2 2026
+
+- https://old.reddit.com/user/BuySellRam/comments/1sd9z9k/samsung_raises_dram_prices_another_30_for_q2_2026/
+- https://news.ycombinator.com/item?id=47652290
+
 ## DRAM pricing is killing the hobbyist SBC market
 
 - https://www.jeffgeerling.com/blog/2026/dram-pricing-is-killing-the-hobbyist-sbc-market/

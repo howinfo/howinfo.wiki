@@ -6,6 +6,8 @@
 
 [Claude](Claude)
 
+[Codex](Codex)
+
 [Cursor](Cursor)
 
 [CPU](CPU)

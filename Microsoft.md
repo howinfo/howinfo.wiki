@@ -3,6 +3,11 @@
 - https://www.windowscentral.com/microsoft/windows-11/people-inside-microsoft-are-fighting-to-drop-windows-11s-mandatory-microsoft-account-requirements-during-setup
 - https://news.ycombinator.com/item?id=47542695
 
+## Microsoft Publisher will no longer be supported after October 2026
+
+- https://support.microsoft.com/en-us/office/microsoft-publisher-will-no-longer-be-supported-after-october-2026-ee6302a2-4bc7-4841-babf-8e9be3acbfd7
+- https://news.ycombinator.com/item?id=47653990
+
 ## Microsoft Open Source
 
 - Microsoft open-sources LiteBox, a security-focused library OS

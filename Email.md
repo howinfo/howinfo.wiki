@@ -1,8 +1,15 @@
+[BrowserStack](BrowserStack)
+
 [Markdown](Markdown)
 
 [ProtonMail](ProtonMail)
 
 [SelfHosting](SelfHosting)
+
+## Someone at BrowserStack is leaking users' email addresses
+
+- https://shkspr.mobi/blog/2026/04/someone-at-browserstack-is-leaking-users-email-address/
+- https://news.ycombinator.com/item?id=47649117
 
 ## Email obfuscation: What works in 2026?
 

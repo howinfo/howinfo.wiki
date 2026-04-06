@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## Satellite firm Planet Labs to indefinitely withold Iran war imagery
+
+- https://www.reuters.com/business/media-telecom/satellite-firm-planet-labs-indefinitely-withhold-iran-war-images-2026-04-05/
+- https://news.ycombinator.com/item?id=47653036
+
 ## I went down a rabbit hole on who owns every power tool brand
 
 - https://old.reddit.com/r/Tools/comments/1s4jjs8/i_went_down_a_rabbit_hole_on_who_owns_every_power/

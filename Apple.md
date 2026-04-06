@@ -62,6 +62,11 @@ brew install keepassxc
 - https://ruckus.defn.io
 - https://news.ycombinator.com/item?id=47614532
 
+## I Built a Reproducible Mac Setup with Nix
+
+- https://kunchenguid.substack.com/p/how-i-built-a-reproducible-mac-setup
+- https://news.ycombinator.com/item?id=47654359
+
 ## Apple approves driver that lets Nvidia eGPUs work with Arm Macs
 
 - https://www.theverge.com/tech/907003/apple-approves-driver-that-lets-nvidia-egpus-work-with-arm-macs
