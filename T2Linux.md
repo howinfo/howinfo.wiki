@@ -1,6 +1,6 @@
 ## T2 Linux Distro website
 
-- https://t2sde.org
+- https://t2linux.com
 
 ## T2 Progress
 
