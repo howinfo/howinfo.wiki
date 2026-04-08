@@ -7,15 +7,14 @@ Also see: [Browsers](Browsers)
 - https://forum.lunduke.com/t/freedos-1-4-rc2-is-out-lets-try-it/194
 - https://forum.lunduke.com/t/got-any-cool-dos-tricks/503
 - [Forever](Forever)
-- [X] FreeDOS 1.4 RC2 Internet with Dillo works at VirtualBox 7.1
+- [X] FreeDOS 1.4 Internet with Dillo works at VirtualBox 7.1
 - [X] FreeDOS 1.3 Internet with Dillo works at VirtualBox 7.0
 - [ ] SSH info
 - [ ] Try DOS webserver https://lunduke.substack.com/p/how-to-run-a-dos-based-web-server
 
-## FreeDOS 1.4 RC2
+## FreeDOS 1.4
 
-- Download: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/test/
-- Previous RC1 news: https://sourceforge.net/p/freedos/news/2025/01/freedos-124-release-candidate-1/
+- Download: https://www.freedos.org
 
 ## SPF/PC v4 for MS-DOS, FREEDOS, x86
 
@@ -35,11 +34,13 @@ http://freedos.org/download/
 
 Requirements from http://wiki.freedos.org/wiki/index.php/Main_Page
 
-"FreeDOS should run on any standard PC, although for better performance you may want an Intel ‘386 or better processor, 2MB or more memory, and 40MB disk space. "
+"FreeDOS should run on any standard PC, although for better performance
+you may want an Intel ‘386 or better processor, 2MB or more memory, and 40MB disk space. "
 
 FreeDOS has some GUI like OzoneGUI and OpenGEM.
 
-When installing to VirtualBox, set harddisk .vdi growable max size to 4000 MB / 4 GB, because LiveCD + BonusCD could take nearly 2 GB total disk space.
+When installing to VirtualBox, set harddisk .vdi growable max size to 4000 MB / 4 GB,
+because LiveCD + BonusCD could take nearly 2 GB total disk space.
 
 1. Install from LiveCD
 2. Boot from harddisk
