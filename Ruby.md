@@ -1,5 +1,29 @@
 [Erlang](Erlang)
 
+## But what about Ruby on Rails? Why is that not more popular?
+
+It depends on who you ask that from:
+
+- Your framework may not matter: https://cemrehancavdar.com/2026/02/19/your-framework-may-not-matter/
+
+- RoR Developer: I already use RoR, it works.
+
+- PHP Developer: It does not run at cheapest PHP hosting.
+
+- JavaScript Developer: There is switching cost between using many programming
+  languages of huge RoR Stack, that is Ruby/Javascript/Go/Erlang/Java,
+  https://github.com/wekan/wizzy/blob/main/install.sh
+
+- Meteor Developer: I already use Meteor, it works.
+
+- Cosmopolitan Redbean Developer of https://redbean.dev and https://luaonbeans.org : RoR is not Cross-Platform enough
+
+- Go Developer: Installing and building RoR is too slow
+
+- FreePascal Developer: RoR does not run at Amiga
+
+- Cobol on Wheelchair Developer: It's not Cobol, and it does not run at my Wheelchair https://github.com/howinfo/howinfo/wiki/Frameworks#cobol
+
 ## Rubysyn: Clarifying Ruby's Syntax and Semantics
 
 - https://github.com/squadette/rubysyn/blob/master/README.md
