@@ -2,6 +2,10 @@
 
 [Space](Space)
 
+## Show HN: I built a satellite forensic engine to detect fraud in Carbon Markets
+
+- https://news.ycombinator.com/item?id=46629213
+
 ## Satellite firm Planet Labs to indefinitely withold Iran war imagery
 
 - https://www.reuters.com/business/media-telecom/satellite-firm-planet-labs-indefinitely-withhold-iran-war-images-2026-04-05/

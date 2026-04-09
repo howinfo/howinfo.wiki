@@ -4,6 +4,10 @@
 
 [LocalAI](LocalAI)
 
+## Ask HN: Self-hosted AD/Entra ID alternative that works with Windows and Linux?
+
+- https://news.ycombinator.com/item?id=46310562
+
 ## Jami – free/libre, end-to-end encrypted, and private communication software
 
 - https://jami.net

@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## Show HN: RustyBoard – The largest collection of active Rust jobs and analytics
+
+- https://rustyboard.com
+- https://news.ycombinator.com/item?id=46777056
+
 ## Shared mutable state in Rust (2022)
 
 - https://draft.ryhl.io/blog/shared-mutable-state/

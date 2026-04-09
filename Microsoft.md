@@ -1,3 +1,22 @@
+## Microsoft Accounts Locked
+
+- Veracrypt project update
+  - https://sourceforge.net/p/veracrypt/discussion/general/thread/9620d7a4b3/
+  - https://news.ycombinator.com/item?id=47686549
+- WireGuard VPN developer's Microsoft account locked
+  - https://twitter.com/EdgeSecurity/status/2041872931576299888
+  - https://news.ycombinator.com/item?id=47697479
+- Tell HN: Microsoft has locked out a bunch of 3rd party Windows driver developers
+  - https://news.ycombinator.com/item?id=47598929
+- Microsoft Locked My Account – I Lost 30 Years of Photos and Work
+  - https://old.reddit.com/r/pcmasterrace/comments/1ldef4p/microsoft_locked_my_account_i_lost_30_years_of/
+  - https://news.ycombinator.com/item?id=44297652
+- Microsoft account bugs locked me out of Notepad – Are thin clients ruining PCs?
+  - https://www.windowscentral.com/microsoft/windows-11/windows-locked-me-out-of-notepad-is-the-thin-client-era-ruining-pcs
+  - https://news.ycombinator.com/item?id=46927098
+- Microsoft won't let me pay a $24 bill, blocking thousands in Azure spending
+  - https://news.ycombinator.com/item?id=46124930
+
 ## People inside Microsoft are fighting to drop mandatory Microsoft Account
 
 - https://www.windowscentral.com/microsoft/windows-11/people-inside-microsoft-are-fighting-to-drop-windows-11s-mandatory-microsoft-account-requirements-during-setup
