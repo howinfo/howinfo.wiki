@@ -3,6 +3,8 @@
 - Veracrypt project update
   - https://sourceforge.net/p/veracrypt/discussion/general/thread/9620d7a4b3/
   - https://news.ycombinator.com/item?id=47686549
+  - https://www.404media.co/microsoft-abruptly-terminates-veracrypt-account-halting-windows-updates/
+  - https://news.ycombinator.com/item?id=47690977
 - WireGuard VPN developer's Microsoft account locked
   - https://twitter.com/EdgeSecurity/status/2041872931576299888
   - https://news.ycombinator.com/item?id=47697479

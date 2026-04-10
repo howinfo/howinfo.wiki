@@ -6,11 +6,16 @@
 
 - https://obdev.at/products/littlesnitch-linux/
 - https://news.ycombinator.com/item?id=47697870
+- Little Snitch comes to Linux, but the core logic is closed source
+  - https://the.unknown-universe.co.uk/privacy-security/little-snitch-linux/
+  - https://news.ycombinator.com/item?id=47705834
 
 ## Linux 7.1 Expected to Begin Removing I486 CPU Support
 
 - https://www.phoronix.com/news/Linux-7.1-Phasing-Out-i486
 - https://news.ycombinator.com/item?id=47654154
+- This is only for Linus Torvalds Linux.
+- [T2Linux](T2Linux) supports all CPUs.
 
 ## Ubuntu Mate Leader Stepping Down, Seeking New Contributors
 

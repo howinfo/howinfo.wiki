@@ -1,5 +1,10 @@
 [AI](AI)
 
+## I've been waiting over a month for Anthropic to respond to my billing issue
+
+- https://nickvecchioni.github.io/thoughts/2026/04/08/anthropic-support-doesnt-exist/
+- https://news.ycombinator.com/item?id=47693679
+
 ## The Vercel plugin on Claude Code wants to read your prompts
 
 - https://akshaychugh.xyz/writings/png/vercel-plugin-telemetry
