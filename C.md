@@ -5,6 +5,11 @@
 - Use C89
 - Their software works at all operating systems and browsers
 
+## Show HN: Linear RNN/Reservoir hybrid generative model, one C file (no deps.)
+
+- https://raw.githubusercontent.com/bggb7781-collab/lrnnsmdds/refs/heads/main/lrnnsmdds
+- https://news.ycombinator.com/item?id=47710713
+
 ## Show HN: I built a Cargo-like build tool for C/C++
 
 - https://github.com/randerson112/craft

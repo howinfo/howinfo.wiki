@@ -297,6 +297,14 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- Project Glasswing: Securing critical software for the AI era
+  - https://www.anthropic.com/glasswing
+  - TLDR: It's an ad for private expensive AI that only Big Tech is allowed to use, so Anthropic gets more money
+  - So future is updating all Internet connected devices every day many times
+  - https://news.ycombinator.com/item?id=47679121
+- Study found that young adults have grown less hopeful and more angry about AI
+  - https://www.nytimes.com/2026/04/09/style/gen-z-ai-gallup-study.html
+  - https://news.ycombinator.com/item?id=47704443
 - The Subprime AI Crisis Is Here
   - https://www.wheresyoured.at/the-subprime-ai-crisis-is-here/
   - https://news.ycombinator.com/item?id=47633150
