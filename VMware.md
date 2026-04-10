@@ -1,3 +1,8 @@
+## "Negative" views of Broadcom driving VMware migrations, rival says
+
+- https://arstechnica.com/information-technology/2026/04/nutanix-claims-it-has-poached-30000-vmware-customers/
+- https://news.ycombinator.com/item?id=47718694
+
 ## Broadcom to discontinue free Bitnami Helm charts
 
 - https://github.com/bitnami/charts/issues/35164
