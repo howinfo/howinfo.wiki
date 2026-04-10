@@ -2,6 +2,11 @@
 
 [Security](Security)
 
+## LittleSnitch for Linux
+
+- https://obdev.at/products/littlesnitch-linux/
+- https://news.ycombinator.com/item?id=47697870
+
 ## Linux 7.1 Expected to Begin Removing I486 CPU Support
 
 - https://www.phoronix.com/news/Linux-7.1-Phasing-Out-i486
