@@ -5,6 +5,11 @@
 - Use C89
 - Their software works at all operating systems and browsers
 
+## A complete GPT language model in ~600 lines of C#, zero dependencies
+
+- https://github.com/milanm/AutoGrad-Engine
+- https://news.ycombinator.com/item?id=47704687
+
 ## Show HN: Linear RNN/Reservoir hybrid generative model, one C file (no deps.)
 
 - https://raw.githubusercontent.com/bggb7781-collab/lrnnsmdds/refs/heads/main/lrnnsmdds
