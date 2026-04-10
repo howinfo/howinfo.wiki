@@ -23,6 +23,11 @@
   - https://news.ycombinator.com/item?id=46466364
   - https://archive.is/VABFn
 
+## Teardown of unreleased LG Rollable shows why rollable phones aren't a thing
+
+- https://arstechnica.com/gadgets/2026/04/teardown-of-unreleased-lg-rollable-shows-why-rollable-phones-arent-a-thing/
+- https://news.ycombinator.com/item?id=47676561
+
 ## 2025-09-20 Ask HN: What is the actual state of Linux phones?
 
 - https://news.ycombinator.com/item?id=45303924

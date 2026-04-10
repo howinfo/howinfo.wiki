@@ -8,6 +8,11 @@
 
 [Haskell](Haskell)
 
+## Expanding Swift's IDE Support
+
+- https://swift.org/blog/expanding-swift-ide-support/
+- https://news.ycombinator.com/item?id=47694983
+
 ## Building a coding agent in Swift from scratch
 
 - https://github.com/ivan-magda/swift-claude-code
