@@ -10,6 +10,11 @@
 - https://old.reddit.com/r/googlecloud/comments/1s7v5x9/how_googles_insecurebydefault_api_keys_and_a/
 - https://news.ycombinator.com/item?id=47578599
 
+## Google's AI Overviews spew false answers per hour, bombshell study reveals
+
+- https://nypost.com/2026/04/09/business/googles-ai-overviews-spew-out-millions-of-false-answers-per-hour-bombshell-study/
+- https://news.ycombinator.com/item?id=47712771
+
 ## Lessons from 14 years at Google
 
 - https://addyosmani.com/blog/21-lessons/
