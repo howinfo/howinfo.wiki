@@ -1,3 +1,8 @@
+## YouTube locked my accounts and I can't cancel my subscription
+
+- https://pocketables.com/2026/04/ai-music-corporate-control-and-the-creator-who-cant-even-leave.html
+- https://news.ycombinator.com/item?id=47713839
+
 ## YouTube deliberately sought 'viewer addiction,' killed safety tools: court docs
 
 - https://nypost.com/2026/03/30/business/youtube-staffers-deliberately-aimed-for-viewer-addiction-killed-safety-tools-for-kids-court-docs/
