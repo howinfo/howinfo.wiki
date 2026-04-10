@@ -344,6 +344,9 @@ cat /proc/meminfo
 - OpenBSD on Motorola 88000 Processors
   - http://miod.online.fr/software/openbsd/stories/m88k1.html
   - https://news.ycombinator.com/item?id=47543186
+- Vibe-Coded Ext4 for OpenBSD
+  - https://lwn.net/Articles/1064541/
+  - https://news.ycombinator.com/item?id=47711960
 
 Installing OpenBSD:
 - https://www.tumfatig.net/2024/openbsd-workstation-for-the-people/
