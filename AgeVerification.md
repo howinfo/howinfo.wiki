@@ -75,6 +75,9 @@
 
 ## Apple and Google
 
+- New iPhone age and identity checks restrict internet freedom in the UK
+  - https://bigbrotherwatch.org.uk/blog/apples-new-iphone-update-is-restricting-internet-freedom-in-the-uk/
+  - https://news.ycombinator.com/item?id=47712222
 - Apple continues to roll out age verification around the world
   - https://9to5mac.com/2026/03/31/apple-continues-to-roll-out-age-verification-around-the-world-more-uk-methods/
   - https://news.ycombinator.com/item?id=47652943

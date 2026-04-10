@@ -67,6 +67,11 @@ brew install keepassxc
 - https://anderegg.ca/2026/04/01/apple-at-50-my-journey-to-the-mac
 - https://news.ycombinator.com/item?id=47653493
 
+## I ported Mac OS X to the Nintendo Wii
+
+- https://bryankeller.github.io/2026/04/08/porting-mac-os-x-nintendo-wii.html
+- https://news.ycombinator.com/item?id=47691730
+
 ## I Built a Reproducible Mac Setup with Nix
 
 - https://kunchenguid.substack.com/p/how-i-built-a-reproducible-mac-setup

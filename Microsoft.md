@@ -17,6 +17,11 @@
 - Microsoft won't let me pay a $24 bill, blocking thousands in Azure spending
   - https://news.ycombinator.com/item?id=46124930
 
+## Microsoft is employing dark patterns to goad users into paying for storage?
+
+- https://lzon.ca/posts/other/microsoft-user-abuse/
+- https://news.ycombinator.com/item?id=47710149
+
 ## People inside Microsoft are fighting to drop mandatory Microsoft Account
 
 - https://www.windowscentral.com/microsoft/windows-11/people-inside-microsoft-are-fighting-to-drop-windows-11s-mandatory-microsoft-account-requirements-during-setup

@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## Show HN: Rust based eBook library for Python, with MIT license
+
+- https://github.com/arc53/fast-ebook
+- https://news.ycombinator.com/item?id=47710835
+
 ## Show HN: RustyBoard – The largest collection of active Rust jobs and analytics
 
 - https://rustyboard.com

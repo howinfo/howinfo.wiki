@@ -6,6 +6,11 @@
 - [Qubes](Qubes)
 - [Laptop6502](Laptop6502)
 
+## Top laptops to use with FreeBSD
+
+- https://freebsdfoundation.github.io/freebsd-laptop-testing/
+- https://news.ycombinator.com/item?id=47701148
+
 ## I made a mechanical laptop
 
 - https://www.youtube.com/watch?v=kGHAUogFsYY
