@@ -5,6 +5,11 @@
 - https://dwyer.co.za/static/claude-mixes-up-who-said-what-and-thats-not-ok.html
 - https://news.ycombinator.com/item?id=47701233
 
+## Reallocating $100/Month Claude Code Spend to Zed and OpenRouter
+
+- https://braw.dev/blog/2026-04-06-reallocating-100-month-claude-spend/
+- https://news.ycombinator.com/item?id=47700972
+
 ## A case study in testing with 100+ Claude agents in parallel
 
 - https://imbue.com/product/mngr_part_2/
