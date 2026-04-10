@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Claude mixes up who said what
+
+- https://dwyer.co.za/static/claude-mixes-up-who-said-what-and-thats-not-ok.html
+- https://news.ycombinator.com/item?id=47701233
+
 ## A case study in testing with 100+ Claude agents in parallel
 
 - https://imbue.com/product/mngr_part_2/
