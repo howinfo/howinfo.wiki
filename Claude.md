@@ -1,5 +1,10 @@
 [AI](AI)
 
+## The Vercel plugin on Claude Code wants to read your prompts
+
+- https://akshaychugh.xyz/writings/png/vercel-plugin-telemetry
+- https://news.ycombinator.com/item?id=47704881
+
 ## Claude mixes up who said what
 
 - https://dwyer.co.za/static/claude-mixes-up-who-said-what-and-thats-not-ok.html
