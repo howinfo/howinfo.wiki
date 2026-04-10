@@ -10,6 +10,11 @@
 
 [Turso](Turso)
 
+## Your File System Is Already A Graph Database
+
+- https://rumproarious.com/2026/04/04/your-file-system-is-already-a-graph-database/
+- https://news.ycombinator.com/item?id=47656518
+
 ## Zero downtime migrations at petabyte scale (2024)
 
 - https://planetscale.com/blog/zero-downtime-migrations-at-petabyte-scale
