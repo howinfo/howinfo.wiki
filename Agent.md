@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Clean code in the age of coding agents
+
+- https://www.yanist.com/clean-code-in-the-age-of-coding-agents/
+- https://news.ycombinator.com/item?id=47704285
+
 ## Components of a Coding Agent
 
 - https://magazine.sebastianraschka.com/p/components-of-a-coding-agent
