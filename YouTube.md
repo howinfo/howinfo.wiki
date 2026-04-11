@@ -1,3 +1,7 @@
+## YouTube showing 90 second non-skippable ads
+
+- https://www.youtube.com/watch?v=pbqM8c9vTyE
+
 ## YouTube locked my accounts and I can't cancel my subscription
 
 - https://pocketables.com/2026/04/ai-music-corporate-control-and-the-creator-who-cant-even-leave.html
