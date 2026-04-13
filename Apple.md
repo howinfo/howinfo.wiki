@@ -46,6 +46,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Running YOLO26 Natively on Apple Silicon with MLX
+
+- https://www.webai.com/blog/running-yolo26-natively-on-apple-silicon-with-mlx
+- https://blog.roboflow.com/yolo26/
+- https://news.ycombinator.com/item?id=45670744
 
 ## Turning a MacBook into a Touchscreen with $1 of Hardware
 
