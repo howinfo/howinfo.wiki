@@ -1,3 +1,8 @@
+## Someone Bought 30 WordPress Plugins and Planted a Backdoor in All of Them
+
+- https://anchor.host/someone-bought-30-wordpress-plugins-and-planted-a-backdoor-in-all-of-them/
+- https://news.ycombinator.com/item?id=47755629
+
 ## Show HN: A WordPress plugin that rewrites image URLs for near-zero-cost delivery
 
 - https://wordpress.org/plugins/bandwidth-saver/
