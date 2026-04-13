@@ -86,6 +86,9 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 
 ## Copilot
 
+- Microsoft isn't removing Copilot from Windows 11, it's just renaming it
+  - https://www.neowin.net/opinions/microsoft-isnt-removing-copilot-from-windows-11-its-just-renaming-it/
+  - https://news.ycombinator.com/item?id=47751936
 - How many products does Microsoft have named Copilot? I mapped every one
   - https://teybannerman.com/strategy/2026/03/31/how-many-microsoft-copilot-are-there.html
   - https://news.ycombinator.com/item?id=47642569
