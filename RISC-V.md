@@ -8,6 +8,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## Tracking down a 25% Regression on LLVM RISC-V
+
+- https://blog.kaving.me/blog/tracking-down-a-25-regression-on-llvm-risc-v/
+- https://news.ycombinator.com/item?id=47743728
+
 ## ESP32-S31: Dual-Core RISC-V SoC with Wi-Fi 6, Bluetooth 5.4, and Advanced HMI
 
 - https://www.espressif.com/en/news/ESP32_S31_Release

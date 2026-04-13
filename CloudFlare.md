@@ -4,6 +4,11 @@
 
 [Sandbox](Sandbox)
 
+## Building a CLI for All of Cloudflare
+
+- https://blog.cloudflare.com/cf-cli-local-explorer/
+- https://news.ycombinator.com/item?id=47753689
+
 ## EmDash – A spiritual successor to WordPress that solves plugin security
 
 - https://blog.cloudflare.com/emdash-wordpress/
