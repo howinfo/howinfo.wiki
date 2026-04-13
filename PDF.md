@@ -4,6 +4,21 @@ Also see: [Doom](Doom)
 
 Also see: [Quake](Quake)
 
+## Show HN: Mdpdf a 2k line C CLI to convert Markdown to tiny PDFs
+
+- https://github.com/schicho/mdpdf
+- https://news.ycombinator.com/item?id=47705802
+
+## Show HN: Md-pdf-md – Bidirectional Markdown<>PDF with local AI vision
+
+- https://www.npmjs.com/package/md-pdf-md
+- https://news.ycombinator.com/item?id=41774621
+
+## MuPDF WASM Viewer Demo
+
+- https://mupdf.com/wasm/demo/index.html?file=../../docs/mupdf_explored.pdf
+- https://news.ycombinator.com/item?id=40096113
+
 ## Linux Running in a PDF (2025)
 
 - https://linux.doompdf.dev/linux.pdf
