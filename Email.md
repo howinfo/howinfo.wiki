@@ -6,6 +6,11 @@
 
 [SelfHosting](SelfHosting)
 
+## We have a 99% email reputation, but Gmail disagrees
+
+- https://blogfontawesome.wpcomstaging.com/we-have-a-99-email-reputation-gmail-disagrees/
+- https://news.ycombinator.com/item?id=47738978
+
 ## Someone at BrowserStack is leaking users' email addresses
 
 - https://shkspr.mobi/blog/2026/04/someone-at-browserstack-is-leaking-users-email-address/
