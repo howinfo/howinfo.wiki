@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Android now stops you sharing your location in photos
+
+- https://shkspr.mobi/blog/2026/04/android-now-stops-you-sharing-your-location-in-photos/
+- https://news.ycombinator.com/item?id=47750669
+
 ## Run Linux containers on Android, no root required
 
 - https://github.com/ExTV/Podroid
