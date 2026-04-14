@@ -164,6 +164,9 @@
 
 ## DuckDB
 
+- Distributed DuckDB Instance
+  - https://github.com/citguru/openduck
+  - https://news.ycombinator.com/item?id=47761997
 - A DuckDB-based metabase alternative
   - https://github.com/taleshape-com/shaper
   - https://news.ycombinator.com/item?id=47057879
