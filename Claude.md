@@ -1,5 +1,15 @@
 [AI](AI)
 
+## Show HN: Connect a Discord channel with Claude Code agents running in tmux
+
+- https://github.com/potomak/claude-discord-bridge
+- https://news.ycombinator.com/item?id=47474174
+
+## Show HN: Claude Code skills for network engineering and homelabs
+
+- https://github.com/arsallls/claude-network-skills
+- https://news.ycombinator.com/item?id=47756639
+
 ## I've been waiting over a month for Anthropic to respond to my billing issue
 
 - https://nickvecchioni.github.io/thoughts/2026/04/08/anthropic-support-doesnt-exist/

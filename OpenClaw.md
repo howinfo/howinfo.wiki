@@ -1,3 +1,16 @@
+[RasPi](RasPi)
+
+## Show HN: CongaLine – Self-hosted isolated AI agent fleet (OpenClaw, Hermes)
+
+- https://github.com/cruxdigital-llc/congaline
+- https://news.ycombinator.com/item?id=47696273
+
+## Show HN: FireClaw – Open-source proxy defending AI agents from prompt injection
+
+- https://github.com/raiph-ai/fireclaw
+- https://news.ycombinator.com/item?id=47414911
+- https://fireclaw.app
+
 ## HackMyClaw
 
 - https://hackmyclaw.com

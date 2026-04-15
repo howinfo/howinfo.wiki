@@ -1,3 +1,117 @@
+[AI](AI)
+
+[OpenClaw](OpenClaw)
+
+## Experience AI Impact report 2026
+
+- https://static.raspberrypi.org/files/about/Experience_AI_Impact_report_2026.pdf
+- https://news.ycombinator.com/item?id=47777800
+
+## Gorgeous DIY camera looks straight out of Severance
+
+- https://www.dpreview.com/articles/9055612016/saturnix-diy-camera-alien-sci-fi-raspberry-pi
+- https://news.ycombinator.com/item?id=47570049
+
+## Award-winning bird recognition device
+
+- https://www.raspberrypi.com/news/award-winning-bird-recognition-device/
+- https://news.ycombinator.com/item?id=47488286
+
+## Show HN: Using RasPi and Qwen 2.5 VL to find out when birds visit my balcony
+
+- https://akshay326.com/bird-feeder/
+- https://news.ycombinator.com/item?id=47642979
+
+## Raspberry Pi as an isolated AI coding server
+
+- https://blog.jgc.org/2026/04/raspberry-pi-as-isolated-ai-coding.html
+- https://news.ycombinator.com/item?id=47765472
+
+## Remote Updates on Raspberry Pi Connect
+
+- https://www.raspberrypi.com/news/new-remote-updates-on-raspberry-pi-connect/
+- https://news.ycombinator.com/item?id=47457897
+
+## Build a NAS Using FreeBSD on a Raspberry Pi
+
+- https://freebsdfoundation.org/blog/build-a-nas-using-freebsd-on-a-raspberry-pi/
+- https://news.ycombinator.com/item?id=47419380
+
+## A Raspberry Pi 5 Kernel Survival Guide
+
+- https://www.eddieoz.com/the-nvme-ghost-in-the-machine-a-raspberry-pi-5-kernel-survival-guide/
+- https://news.ycombinator.com/item?id=47548736
+
+## Raspberry Pi Projects That Anyone Can Do
+
+- https://www.ifixit.com/News/116276/raspberry-pi-projects-that-anyone-can-do
+- https://news.ycombinator.com/item?id=47433362
+
+## Raspberry Pi Pico chess timer
+
+- https://www.raspberrypi.com/news/pico-chess-timer/
+- https://news.ycombinator.com/item?id=47576808
+
+## Book Launch: Building Embedded Systems with Raspberry Pi, Linux and ELBE
+
+- https://kdpbook.link/for/3982834406
+- https://news.ycombinator.com/item?id=47396353
+
+## HookProbe – Open-source AI IDs that runs on a $75 Raspberry Pi
+
+- https://github.com/hookprobe/hookprobe
+- https://news.ycombinator.com/item?id=47707457
+
+## OpenTarget Core: Laser Shooting Platform for Raspberry Pi Using OpenCV
+
+- https://github.com/JSK-Project/OpenTarget-Core
+- https://news.ycombinator.com/item?id=47498642
+
+## The 3-Day Starter Plan for Raspberry Pi Beginners
+
+- https://raspberrytips.com/beginner-starter-plan/
+- https://news.ycombinator.com/item?id=47412552
+
+## Show HN: Three new Kitten TTS models – smallest less than 25MB
+
+- https://github.com/KittenML/KittenTTS
+- https://news.ycombinator.com/item?id=47441546
+
+## PiCore - Raspberry Pi Port of Tiny Core Linux
+
+- http://tinycorelinux.net/5.x/armv6/releases/README
+- https://news.ycombinator.com/item?id=47784244
+
+## Show HN: Oberon System 3 runs natively on Raspberry Pi 3 (with ready SD card)
+
+- https://github.com/rochus-keller/OberonSystem3Native/releases
+- https://news.ycombinator.com/item?id=47739174
+
+## Velxio 2.0 – Emulate Arduino, ESP32, and Raspberry Pi 3 in the Browser
+
+- https://github.com/davidmonterocrespo24/velxio
+- https://news.ycombinator.com/item?id=47548013
+
+## Using FireWire on a Raspberry Pi
+
+- https://www.jeffgeerling.com/blog/2026/firewire-on-a-raspberry-pi/
+- https://news.ycombinator.com/item?id=47509902
+
+## Bring Back MiniDV with This Raspberry Pi FireWire Hat
+
+- https://www.jeffgeerling.com/blog/2026/minidv-with-raspberry-pi-firewire-hat/
+- https://news.ycombinator.com/item?id=47558101
+
+## A 3GB Raspberry Pi 4 for $83.75, and more memory-driven price increases
+
+- https://www.raspberrypi.com/news/a-new-3gb-raspberry-pi-4-for-83-75-and-more-memory-driven-price-increases/
+- https://news.ycombinator.com/item?id=47599119
+
+## Struggling to heat your home? How about 500 Raspberry Pi units? (2025)
+
+- https://www.theregister.com/2025/10/03/thermify_heathub_raspberry_pi/
+- https://news.ycombinator.com/item?id=47750522
+
 ## Build your own Dial-up ISP with a Raspberry Pi
 
 - https://www.jeffgeerling.com/blog/2026/build-your-own-dial-up-isp-with-a-raspberry-pi/

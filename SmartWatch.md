@@ -1,3 +1,10 @@
+[RasPi](RasPi)
+
+## Show HN: Ticking Away, a Dark Side of the Moon Watchface Written in Zig
+
+- https://clebert.github.io/ticking-away/
+- https://news.ycombinator.com/item?id=47562349
+
 ## Show HN: AsteroidOS 2.0 – Nobody asked, we shipped anyway
 
 - https://asteroidos.org/news/2-0-release/
