@@ -4,6 +4,11 @@
 
 [CSS](CSS)
 
+## We ran Doom on a 40 year old printer controller (Agfa Compugraphic 9000PS)
+
+- https://www.youtube.com/watch?v=cltnlks2-uU
+- https://news.ycombinator.com/item?id=47732623
+
 ## Doom at Django
 
 - Doom in Django: testing the limits of LiveView at 600.000 divs/segundo
