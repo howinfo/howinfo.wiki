@@ -4,6 +4,11 @@
 
 [LocalAI](LocalAI)
 
+## Show HN: Fakecloud – Free, open-source AWS emulator
+
+- https://github.com/faiscadev/fakecloud
+- https://news.ycombinator.com/item?id=47782696
+
 ## Ask HN: Self-hosted AD/Entra ID alternative that works with Windows and Linux?
 
 - https://news.ycombinator.com/item?id=46310562
