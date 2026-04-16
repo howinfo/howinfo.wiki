@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Show HN: Paseo – Open-source coding agent interface (desktop, mobile, CLI)
+
+- https://github.com/getpaseo/paseo
+- https://news.ycombinator.com/item?id=47530027
+
 ## Clean code in the age of coding agents
 
 - https://www.yanist.com/clean-code-in-the-age-of-coding-agents/

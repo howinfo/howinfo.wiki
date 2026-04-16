@@ -1,5 +1,17 @@
 [AI](AI)
 
+[CLI](CLI)
+
+## Improving personal tax filing with Claude CLI and Obsidian
+
+- https://www.mrafayaleem.com/blog/improving-personal-tax-filing-with-claude-obsidian
+- https://news.ycombinator.com/item?id=47557058
+
+## Cook: A simple CLI for orchestrating Claude Code
+
+- https://rjcorwin.github.io/cook/
+- https://news.ycombinator.com/item?id=47434024
+
 ## Show HN: Connect a Discord channel with Claude Code agents running in tmux
 
 - https://github.com/potomak/claude-discord-bridge
