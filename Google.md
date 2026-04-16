@@ -1,5 +1,10 @@
 [Email](Email)
 
+## Google broke its promise to me – now ICE has my data
+
+- https://www.eff.org/deeplinks/2026/04/google-broke-its-promise-me-now-ice-has-my-data
+- https://news.ycombinator.com/item?id=47782570
+
 ## Sad Story of My Google Workspace Account Suspension
 
 - https://zencapital.substack.com/p/sad-story-of-my-google-workspace
