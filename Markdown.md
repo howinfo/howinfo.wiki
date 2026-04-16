@@ -1,5 +1,16 @@
 [Email](Email)
 
+[ASCII](ASCII)
+
+[Frameworks](Frameworks)
+
+[Rust](Rust)
+
+## Pretty Fish: A better mermaid diagram editor
+
+- https://pretty.fish
+- https://news.ycombinator.com/item?id=47708627
+
 ## Why are we still using Markdown?
 
 - https://bgslabs.org/blog/why-are-we-using-markdown/
