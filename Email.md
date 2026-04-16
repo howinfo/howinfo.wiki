@@ -6,6 +6,11 @@
 
 [SelfHosting](SelfHosting)
 
+## Cloudflare Email Service: now in public beta. Ready for your agents
+
+- https://blog.cloudflare.com/email-for-agents/
+- https://news.ycombinator.com/item?id=47792593
+
 ## We have a 99% email reputation, but Gmail disagrees
 
 - https://blogfontawesome.wpcomstaging.com/we-have-a-99-email-reputation-gmail-disagrees/
