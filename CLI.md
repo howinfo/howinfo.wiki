@@ -15,6 +15,11 @@
 - https://twitter.com/Tiny_Fish/status/2040256448572334579
 - https://news.ycombinator.com/item?id=47635091
 
+## Android CLI: Build Android apps 3x faster using any agent
+
+- https://android-developers.googleblog.com/2026/04/build-android-apps-3x-faster-using-any-agent.html
+- https://news.ycombinator.com/item?id=47797665
+
 ## Show HN: India Trade CLI
 
 - https://github.com/hopit-ai/india-trade-cli
