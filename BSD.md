@@ -446,6 +446,39 @@ c) Normal user:
 ```
 usermod -G audio $USER
 ```
+If still no sound, check ownership of /dev/audio:
+```
+ls -l /dev/audio* /dev/mixer* /dev/sound*
+```
+It should look like this:
+```
+crw-rw----  1 root  audio  ... /dev/audio0
+```
+But if it looks like this:
+```
+crw-r-----
+```
+Add rw rights like this:
+```
+su
+
+chmod g+rw /dev/audio* /dev/mixer* /dev/sound*
+```
+If rights are reset to default after reboot,
+and there is /dev/MAKEDEV.conf, you can edit
+it to make sure rights are set at boot.
+
+Usually it's anyway enough to check, who owns
+devices. If owner is not `audio` group,
+you can change it:
+```
+chown root:audio /dev/audio* /dev/mixer* /dev/sound*
+```
+You can check can user access audio without root
+by using audioplay command:
+```
+audioplay something.wav
+```
 
 ### NetBSD Firefox
 ```
