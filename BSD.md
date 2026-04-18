@@ -342,7 +342,11 @@ If some path is missing, and using bash, add it to `~/.bashrc` (for sh, to `.shr
 ```
 export PATH=$PATH:/usr/pkg/gnu/bin:/usr/pkg/bin
 ```
-Install KDE, that has some year and date, like `kde_20240828`
+Lightweight: Install XFCE
+```
+pkgin install xfce4 xfce4-extras
+```
+Heavyweight, takes a lot of disk space: Install KDE, that has some year and date, like `kde_20240828`
 ```
 ./search.sh kde | grep meta
 
