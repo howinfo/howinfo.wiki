@@ -243,6 +243,14 @@ sudo reboot
 
 https://netbsd.org
 
+- Passwords needs to be at least 7 characters long, install fails setting shorter password
+- Install from .iso and install packages from CDROM, because CDN does not work, below is changing to packages mirror
+- When installing, configure network, etc, but do not run "install" to update packages from not-working CDN, it gets stuck
+- Add xdm, ssh, etc. If you have network connection, add ntpdate to set correct date.
+- Add user account
+- Use default partitions
+- By default, vi is installed. Nano is not, it can be installed later.
+
 1. Edit file: `nano update.sh`
 2. Save and Exit: Ctrl-o Enter Ctrl-x Enter
 3. Change to executeable: `chmod +x *.sh`
