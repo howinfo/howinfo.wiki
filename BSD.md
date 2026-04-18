@@ -366,14 +366,16 @@ startx
 Heavyweight, takes a lot of disk space: Install KDE, that has some year and date, like `kde_20240828`
 
 Also requires dbus.
-```
-./search.sh kde | grep meta
 
-./install.sh kde....
+Search for KDE version available, and install it:
+```
+pkgin search kde | grep meta
+
+pkgin install kde-20240828
 ```
 Install Firefox:
 ```
-./install.sh firefox firefox-l10n
+pkgin install firefox firefox-l10n
 ```
 NetBSD version of `git` command has certificate errors. To be able to clone git repos, with Firefox download working `git` command from https://cosmo.zip/pub/cosmos/zip/git.zip , unzip, and add those files to `~/bin` . This is part of cross-platform cosmos https://justine.lol/cosmo3/
 
