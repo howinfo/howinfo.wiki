@@ -250,15 +250,18 @@ https://netbsd.org
 
 Package management: https://www.netbsd.org/docs/pkgsrc/using.html
 
-Before these, change to root:
+Before these, change to root, and change to some working package mirror:
 ```
 su
 
 export PKG_PATH="http://ftp.fr.netbsd.org/pub/pkgsrc/packages/NetBSD/amd64/10.1/All/"
 
+# Check it's correct
 echo $PKG_PATH
 
 pkg_add pkgin
+
+echo "http://ftp.fr.netbsd.org/pub/pkgsrc/packages/NetBSD/amd64/10.1/All/" > /usr/pkg/etc/pkgin/repositories.conf
 ```
 ./update.sh
 ```
