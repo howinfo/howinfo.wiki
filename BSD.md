@@ -342,6 +342,9 @@ If some path is missing, and using bash, add it to `~/.bashrc` (for sh, to `.shr
 ```
 export PATH=$PATH:/usr/pkg/gnu/bin:/usr/pkg/bin
 ```
+After successfull install finally, at VirtualBox, I made Linked Clone of NetBSD to share original disk space,
+so that I can try installing lightweight XFCE or heavyweight KDE at different Linked Clone VMs.
+
 Lightweight: Install XFCE
 ```
 pkgin install xfce4 xfce4-extras
