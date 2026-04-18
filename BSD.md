@@ -243,6 +243,8 @@ sudo reboot
 
 https://netbsd.org
 
+### NetBSD Install Tips
+
 - Passwords needs to be at least 7 characters long, install fails setting shorter password
 - Install from .iso and install packages from CDROM, because CDN does not work, below is changing to packages mirror
 - When installing, configure network, etc, but do not run "install" to update packages from not-working CDN, it gets stuck
@@ -251,10 +253,14 @@ https://netbsd.org
 - Use default partitions
 - By default, vi is installed. Nano is not, it can be installed later.
 
+### NetBSD Editing with nano
+
 1. Edit file: `nano update.sh`
 2. Save and Exit: Ctrl-o Enter Ctrl-x Enter
 3. Change to executeable: `chmod +x *.sh`
 4. Update: `./update.sh`
+
+### NetBSD Package Management
 
 Package management: https://www.netbsd.org/docs/pkgsrc/using.html
 
@@ -286,33 +292,47 @@ pkgin install nano git firefox firefox-l10n findutils bash tcl tk
 ```
 uname -a
 ```
-Upgrading release, rarely needed:
+### NetBSD: Upgrading release, rarely needed
 
 `./release-upgrade.sh 10.1` after `./install.sh sysupgrade` https://www.netbsd.org/docs/guide/en/chap-upgrading.html
 ```
 sysupgrade auto https://cdn.NetBSD.org/pub/NetBSD/NetBSD-$1/amd64
 ```
+### NetBSD Search Script
+
 ./search.sh
 ```
 pkgin search "$@"
 ```
+### NetBSD Install Script
+
 ./install.sh
 ```
 pkgin install "$@"
 ```
+### NetBSD Uninstall Script
+
 ./uninstall.sh
 ```
 pkg_delete "$@"
 ```
+
+### NetBSD Shutdown Script
+
 ./shutdown.sh
 ```
 /sbin/shutdown -p now
 ```
+
+### NetBSD Reboot Script
+
 ./reboot.sh
 ```
 /sbin/reboot now
 ```
-Installing locate
+### NetBSD Installing locate for finding files
+
+Here, it is optional to install nano or bash, if you would like to use them:
 ```
 pkgin install findutils nano bash
 updatedb
@@ -334,6 +354,8 @@ chpass username
 ```
 After changing default shells and saving, reboot.
 
+### NetBSD Path
+
 Showing current paths:
 ```
 echo $PATH
@@ -345,7 +367,9 @@ export PATH=$PATH:/usr/pkg/gnu/bin:/usr/pkg/bin
 After successfull install finally, at VirtualBox, I made Linked Clone of NetBSD to share original disk space,
 so that I can try installing lightweight XFCE or heavyweight KDE at different Linked Clone VMs.
 
-Lightweight: Install XFCE
+### NetBSD Install XFCE
+
+This is lightweight, uses small amount of disk space.
 ```
 su
 
@@ -363,11 +387,14 @@ echo "exec startxfce4" > ~/.xinitrc
 
 startx
 ```
-Heavyweight, takes a lot of disk space: Install KDE, that has some year and date, like `kde_20240828`
 
-Also requires dbus.
+### NetBSD Install KDE
 
-Search for KDE version available, and install it:
+This is heavyweight, takes a lot of disk space, CPU and RAM.
+
+This also requires dbus.
+
+(Optional, search for KDE version available)
 ```
 pkgin search kde | grep meta
 # pkgin install kde-20240828
@@ -397,15 +424,34 @@ Make startx working:
 echo "exec ck-launch-session startplasma-x11" > ~/.xinitrc
 ```
 If you need sound, install `pulseaudio` or `pipewire`
-and check your user belongs to required groups.
+```
+pkgin install pulseaudio
+# Or:
+pkgin install pipewire
+```
+Check your user belongs to required audio etc groups, adding your username here:
 
-Install Firefox:
+Admin:
+```
+usermod -G wheel,audio,operator $USER
+```
+Normal user:
+```
+usermod -G audio $USER
+```
+
+### NetBSD Firefox
 ```
 pkgin install firefox firefox-l10n
 ```
+
+### NetBSD git and ssh
+
 NetBSD version of `git` command has certificate errors. To be able to clone git repos, with Firefox download working `git` command from https://cosmo.zip/pub/cosmos/zip/git.zip , unzip, and add those files to `~/bin` . This is part of cross-platform cosmos https://justine.lol/cosmo3/
 
 Also add your ssh keys to `~.ssh`
+
+### NetBSD Free RAM
 
 free.sh , showing amount of free RAM:
 ```
