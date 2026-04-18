@@ -287,7 +287,8 @@ pkgin upgrade
 ```
 Install some packages:
 ```
-pkgin install nano git firefox firefox-l10n findutils tcl tk
+pkgin install nano git firefox firefox-l10n \
+  findutils tcl tk zip unzip p7zip curl wget
 ```
 ./release-info.sh
 ```
