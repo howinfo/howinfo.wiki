@@ -2,6 +2,12 @@
 
 [CLI](CLI)
 
+## gstack
+
+- Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA 
+- https://github.com/garrytan/gstack
+- https://www.youtube.com/watch?v=Rzi7oFTzjac
+
 ## Improving personal tax filing with Claude CLI and Obsidian
 
 - https://www.mrafayaleem.com/blog/improving-personal-tax-filing-with-claude-obsidian
