@@ -275,11 +275,17 @@ echo "http://ftp.fr.netbsd.org/pub/pkgsrc/packages/NetBSD/amd64/10.1/All/" > /us
 ```
 pkgin upgrade
 ```
+Install some packages:
+```
+pkgin install nano git firefox firefox-l10n findutils bash
+```
 ./release-info.sh
 ```
 uname -a
 ```
-`./release-upgrade.sh 9.3` after `./install.sh sysupgrade` https://www.netbsd.org/docs/guide/en/chap-upgrading.html
+Upgrading release, rarely needed:
+```
+`./release-upgrade.sh 10.1` after `./install.sh sysupgrade` https://www.netbsd.org/docs/guide/en/chap-upgrading.html
 ```
 sysupgrade auto https://cdn.NetBSD.org/pub/NetBSD/NetBSD-$1/amd64
 ```
@@ -341,7 +347,7 @@ Install KDE, that has some year and date, like `kde_20240828`
 ```
 Install Firefox:
 ```
-./install.sh firefox
+./install.sh firefox firefox-l10n
 ```
 NetBSD version of `git` command has certificate errors. To be able to clone git repos, with Firefox download working `git` command from https://cosmo.zip/pub/cosmos/zip/git.zip , unzip, and add those files to `~/bin` . This is part of cross-platform cosmos https://justine.lol/cosmo3/
 
