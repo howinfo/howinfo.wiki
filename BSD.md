@@ -390,6 +390,8 @@ startx
 
 ### NetBSD Install KDE
 
+NOTE: This does not work yet. Trying to fix.
+
 This is heavyweight, takes a lot of disk space, CPU and RAM.
 
 This also requires dbus.
@@ -398,27 +400,46 @@ Search for KDE version available and install it:
 ```
 pkgin search kde | grep meta
 
-pkgin install kde-20240828
+pkgin install kde-20240828 slim
+```
+
+
+Add comment out at /etc/rc.conf:
+```
+#xdm=YES
 ```
 Add to /etc/rc.conf:
 ```
 rpcbind=YES
 dbus=YES
 hal=YES
-sddm=YES
+slim=YES
 ```
 Check that these are at /etc/fstab:
 ```
 procfs  /proc      procfs  rw,linux      0 0
 ptyfs   /dev/pts   ptyfs   rw            0 0
 ```
+Setup dbus:
+```
+cp /usr/pkg/share/examples/rc.d/dbus /etc/rc.d/
+
+echo "dbus=YES" >> /etc/rc.conf
+
+/etc/rc.d/dbus start
+```
 Change to normal non-root user:
 ```
 exit
 ```
-Make startx working:
+This startx is not working, screen flashes, VirtualBox is setup to
+graphics acceleration and 256 MB GPU RAM, or try VBoxVGA or VMSVGA:
 ```
 echo "exec ck-launch-session startplasma-x11" > ~/.xinitrc
+```
+Trying this instead at start.sh:
+```
+startx /usr/pkg/bin/startplasma-x11
 ```
 
 ### NetBSD Audio
