@@ -253,6 +253,12 @@ Package management: https://www.netbsd.org/docs/pkgsrc/using.html
 Before these, change to root:
 ```
 su
+
+export PKG_PATH="http://ftp.fr.netbsd.org/pub/pkgsrc/packages/NetBSD/amd64/10.1/All/"
+
+echo $PKG_PATH
+
+pkg_add pkgin
 ```
 ./update.sh
 ```
