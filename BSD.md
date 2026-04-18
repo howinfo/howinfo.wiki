@@ -394,14 +394,11 @@ This is heavyweight, takes a lot of disk space, CPU and RAM.
 
 This also requires dbus.
 
-(Optional, search for KDE version available)
+Search for KDE version available and install it:
 ```
 pkgin search kde | grep meta
-# pkgin install kde-20240828
-```
-Install KDE:
-```
-pkgin install kde plasma-desktop sddm
+
+pkgin install kde-20240828
 ```
 Add to /etc/rc.conf:
 ```
