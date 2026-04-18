@@ -284,7 +284,7 @@ pkgin install nano git firefox firefox-l10n findutils bash tcl tk
 uname -a
 ```
 Upgrading release, rarely needed:
-```
+
 `./release-upgrade.sh 10.1` after `./install.sh sysupgrade` https://www.netbsd.org/docs/guide/en/chap-upgrading.html
 ```
 sysupgrade auto https://cdn.NetBSD.org/pub/NetBSD/NetBSD-$1/amd64
