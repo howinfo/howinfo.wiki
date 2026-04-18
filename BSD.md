@@ -370,9 +370,35 @@ Also requires dbus.
 Search for KDE version available, and install it:
 ```
 pkgin search kde | grep meta
-
-pkgin install kde-20240828
+# pkgin install kde-20240828
 ```
+Install KDE:
+```
+pkgin install kde plasma-desktop sddm
+```
+Add to /etc/rc.conf:
+```
+rpcbind=YES
+dbus=YES
+hal=YES
+sddm=YES
+```
+Check that these are at /etc/fstab:
+```
+procfs  /proc      procfs  rw,linux      0 0
+ptyfs   /dev/pts   ptyfs   rw            0 0
+```
+Change to normal non-root user:
+```
+exit
+```
+Make startx working:
+```
+echo "exec ck-launch-session startplasma-x11" > ~/.xinitrc
+```
+If you need sound, install `pulseaudio` or `pipewire`
+and check your user belongs to required groups.
+
 Install Firefox:
 ```
 pkgin install firefox firefox-l10n
