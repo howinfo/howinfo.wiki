@@ -345,12 +345,28 @@ File locations:
 /usr/pkg/bin/bash
 /usr/pkg/bin/nano
 ```
-Changing above bash shell path with nano, for example to bash, for both root and username:
+Changing above bash shell path with nano, for example to bash, for normal user only.
+Not root, keep it using sh.
 ```
 su
-export EDITOR=/usr/pkg/bin/nano
-chpass
-chpass username
+
+pkgin install nano bash
+```
+Check bash path /usr/pkg/bin/bash is here:
+```
+cat /etc/shells
+```
+Exit root to be normal user:
+```
+exit
+```
+Change normal user to bash, and reboot:
+```
+chsh -s /usr/pkg/bin/bash
+```
+Add directory path and colors to .bashrc:
+```
+export PS1="\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ "
 ```
 After changing default shells and saving, reboot.
 
