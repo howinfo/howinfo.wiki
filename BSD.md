@@ -252,6 +252,7 @@ https://netbsd.org
 - Add user account
 - Use default partitions
 - By default, vi is installed. Nano is not, it can be installed later.
+- Use default `sh` shell. Changing it or adding path to prompt is too fragile.
 
 ### NetBSD Editing with nano
 
@@ -286,7 +287,7 @@ pkgin upgrade
 ```
 Install some packages:
 ```
-pkgin install nano git firefox firefox-l10n findutils bash tcl tk
+pkgin install nano git firefox firefox-l10n findutils tcl tk
 ```
 ./release-info.sh
 ```
@@ -334,7 +335,7 @@ pkg_delete "$@"
 
 Here, it is optional to install nano or bash, if you would like to use them:
 ```
-pkgin install findutils nano bash
+pkgin install findutils nano
 updatedb
 locate somefilename
 ```
@@ -342,41 +343,15 @@ File locations:
 ```
 /usr/pkg/gnu/bin/updatedb
 /usr/pkg/gnu/bin/locate
-/usr/pkg/bin/bash
 /usr/pkg/bin/nano
 ```
-Changing above bash shell path with nano, for example to bash, for normal user only.
-Not root, keep it using sh.
-```
-su
-
-pkgin install nano bash
-```
-Check bash path /usr/pkg/bin/bash is here:
-```
-cat /etc/shells
-```
-Exit root to be normal user:
-```
-exit
-```
-Change normal user to bash, and reboot:
-```
-chsh -s /usr/pkg/bin/bash
-```
-Add directory path and colors to .bashrc:
-```
-export PS1="\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ "
-```
-After changing default shells and saving, reboot.
-
 ### NetBSD Path
 
 Showing current paths:
 ```
 echo $PATH
 ```
-If some path is missing, and using bash, add it to `~/.bashrc` (for sh, to `.shrc`)
+If some path is missing, add it to `.shrc`)
 ```
 export PATH=$PATH:/usr/pkg/gnu/bin:/usr/pkg/bin
 ```
@@ -412,6 +387,10 @@ echo "exec startxfce4" > ~/.xinitrc
 
 startx
 ```
+Trying to make automatic login to GUI desktop is too fragile,
+because xdm enabled it does not go XFCE but goes to OpenBox.
+It's better to use CLI to login and then startx.
+
 ### NetBSD XFCE Change Language
 
 Add to /etc/profile, normal user .shrc and .bashrc, and reboot:
@@ -421,9 +400,9 @@ export LC_ALL=fi_FI.UTF-8
 ```
 If it does not work, try changing XFCE desktop keyboard settings etc.
 
-### NetBSD Install KDE
+### NetBSD Install KDE, this does not work
 
-NOTE: This does not work yet. Trying to fix.
+NOTE: This does not work, there is no package plasma-desktop.
 
 This is heavyweight, takes a lot of disk space, CPU and RAM.
 
