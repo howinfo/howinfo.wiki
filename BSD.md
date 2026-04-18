@@ -258,21 +258,24 @@ https://netbsd.org
 
 Package management: https://www.netbsd.org/docs/pkgsrc/using.html
 
-Before these, change to root, and change to some working package mirror:
+https://www.netbsd.org/mirrors/
+
+Before these, change to root, and change to some working package mirror, like this.
+
+Adding package mirror while installing worked for pkgin,
+but after installing it had not saved package mirror,
+and `pkg_add pkgin` falsely said pkgin is not installed
+when `pkgin upgrade` did work anyway.
+
+But I did not find working pkgsrc mirror at 2026-04-18.
+
 ```
 su
 
-export PKG_PATH="http://ftp.fr.netbsd.org/pub/pkgsrc/packages/NetBSD/amd64/10.1/All/"
-
-# Check it's correct
-echo $PKG_PATH
+echo "http://ftp.fr.netbsd.org/pub/pkgsrc/packages/NetBSD/amd64/10.1/All/" > /usr/pkg/etc/pkgin/repositories.conf
 
 pkg_add pkgin
 
-echo "http://ftp.fr.netbsd.org/pub/pkgsrc/packages/NetBSD/amd64/10.1/All/" > /usr/pkg/etc/pkgin/repositories.conf
-```
-./update.sh
-```
 pkgin upgrade
 ```
 Install some packages:
