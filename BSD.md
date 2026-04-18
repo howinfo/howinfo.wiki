@@ -347,9 +347,25 @@ so that I can try installing lightweight XFCE or heavyweight KDE at different Li
 
 Lightweight: Install XFCE
 ```
+su
+
 pkgin install xfce4 xfce4-extras
+
+cp /usr/pkg/share/examples/rc.d/dbus /etc/rc.d/
+
+echo "dbus=YES" >> /etc/rc.conf
+
+/etc/rc.d/dbus start
+
+exit
+
+echo "exec startxfce4" > ~/.xinitrc
+
+startx
 ```
 Heavyweight, takes a lot of disk space: Install KDE, that has some year and date, like `kde_20240828`
+
+Also requires dbus.
 ```
 ./search.sh kde | grep meta
 
