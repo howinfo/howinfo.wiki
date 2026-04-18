@@ -370,15 +370,24 @@ so that I can try installing lightweight XFCE or heavyweight KDE at different Li
 ### NetBSD Install XFCE
 
 This is lightweight, uses small amount of disk space.
+
+VirtualBox Display Settings:
+- Video Memory: 128 MB
+- Graphics Controller: VMSVGA
 ```
 su
 
 pkgin install xfce4 xfce4-extras
 
 cp /usr/pkg/share/examples/rc.d/dbus /etc/rc.d/
-
-echo "dbus=YES" >> /etc/rc.conf
-
+```
+Check that at /etc/rc.conf is:
+```
+#xdm=YES
+dbus=YES
+```
+Then:
+```
 /etc/rc.d/dbus start
 
 exit
