@@ -423,6 +423,9 @@ Make startx working:
 ```
 echo "exec ck-launch-session startplasma-x11" > ~/.xinitrc
 ```
+
+### NetBSD Audio
+
 If you need sound, install `pulseaudio` or `pipewire`
 ```
 pkgin install pulseaudio
@@ -431,11 +434,15 @@ pkgin install pipewire
 ```
 Check your user belongs to required audio etc groups, adding your username here:
 
-Admin:
+a) Admin:
 ```
 usermod -G wheel,audio,operator $USER
 ```
-Normal user:
+b) Admin, if you install at bare metal and need GPU hardware acceleration (DRM/DRI):
+```
+usermod -G wheel,audio,operator,video $USER
+```
+c) Normal user:
 ```
 usermod -G audio $USER
 ```
