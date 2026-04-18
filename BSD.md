@@ -412,6 +412,14 @@ echo "exec startxfce4" > ~/.xinitrc
 
 startx
 ```
+### NetBSD XFCE Change Language
+
+Add to /etc/profile, normal user .shrc and .bashrc, and reboot:
+```
+export LANG=fi_FI.UTF-8
+export LC_ALL=fi_FI.UTF-8
+```
+If it does not work, try changing XFCE desktop keyboard settings etc.
 
 ### NetBSD Install KDE
 
