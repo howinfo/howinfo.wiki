@@ -38,7 +38,7 @@
 
 2. Login as root.
 
-3. Give su (or sudo) rights to your normal user, replace $USER here:
+3. Give `su -` rights to your normal user, replace $USER here:
 ```
 pw groupmod wheel -m $USER
 ```
@@ -90,6 +90,18 @@ Change here your normal username to $USER, to add to vboxusers group:
 ```
 pw groupadd vboxusers -M $USER
 ```
+If change language and VirtualBox:
+```
+nano /usr/local/etc/X11/xorg.conf.d/90-keyboard.conf
+```
+There at 90-keyboard.conf add:
+```
+Section "InputClass"
+    Identifier "KeyboardDefaults"
+    MatchIsKeyboard "on"
+    Option "XkbLayout" "fi"
+EndSection
+```
 10. If change language of whole system, also login screen, nano /etc/login.conf ,
 add to default section:
 ```
@@ -115,24 +127,13 @@ export LC_ALL=fi_FI.UTF-8
 export LANGUAGE=fi_FI.UTF-8
 exec startxfce4
 ```
-13. If change language and VirtualBox:
+13. Reboot
 ```
 su -
-nano /usr/local/etc/X11/xorg.conf.d/90-keyboard.conf
-```
-There at 90-keyboard.conf add:
-```
-Section "InputClass"
-    Identifier "KeyboardDefaults"
-    MatchIsKeyboard "on"
-    Option "XkbLayout" "fi"
-EndSection
-```
-14. Reboot
-```
+
 reboot
 ```
-15. If you changed language, it may ask for renamin user directories, like Desktop,
+14. If you changed language, it may ask for renamin user directories, like Desktop,
 Downloads, etc. You can answer "Yes", so you get full translated experience.
 
 ## A critical look at NetBSD’s installer
