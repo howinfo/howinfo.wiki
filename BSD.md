@@ -590,10 +590,6 @@ halt -p
 ```
 reboot
 ```
-Not install KDE, too complex: https://rsadowski.de/posts/2024-01-09-openbsd-kde/
-```
-pkg_add kde kde_plasma kde_plasma_extra
-```
 Godot 4:
 ```
 pkg_add godot4-editor
@@ -602,6 +598,62 @@ Godot 3:
 ```
 pkg_add godot-tools
 ```
+
+### OpenBSD XFCE
+
+Install XFCE packages:
+```
+su
+
+pkg_add xfce xfce-extras consolekit2 polkit-gnome
+```
+D-Bus messaging between desktops:
+```
+rcctl enable messagebus
+
+rcctl start messagebus
+```
+Power management:
+```
+rcctl enable apmd
+
+rcctl start apmd
+```
+Graphical login:
+```
+exit
+
+echo "exec startxfce4" > ~/.xsession
+
+rcctl enable xenodm
+
+rcctl start xenodm
+```
+Add here to $USER your normal username to staff group, for performance:
+```
+su
+
+usermod -G staff $USER
+```
+If you need audio, and there is no audio, add yourself to _audio group:
+```
+usermod -G _audio $USER
+```
+Update GPU firmware:
+```
+fw_update
+```
+Reboot:
+```
+reboot
+```
+
+### OpenBSD KDE: Not tried yet, does it work?
+
+Heavyweight KDE: https://rsadowski.de/posts/2024-01-09-openbsd-kde/
+
+```
+pkg_add kde kde_plasma kde_plasma_extra
 
 ## Pacman
 
