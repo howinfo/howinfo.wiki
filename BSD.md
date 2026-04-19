@@ -34,6 +34,8 @@
 
 ### FreeBSD XFCE
 
+For VirtualBox, also see https://wiki.freebsd.org/VirtualBox
+
 1. Install from CD .iso , display 128 MB VMSVGA with 3D acceleration.
 
 2. Login as root.
