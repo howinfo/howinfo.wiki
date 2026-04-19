@@ -34,7 +34,10 @@
 
 ### FreeBSD XFCE
 
-For VirtualBox, also see https://wiki.freebsd.org/VirtualBox
+For VirtualBox, there is wiki page https://wiki.freebsd.org/VirtualBox
+
+At VirtualBox 7.2, with below info, VirtualBox additions work
+with dynamic resolution change when resizing VirtualBox FreeBSD window.
 
 1. Install from CD .iso , display 128 MB VBoxSVGA, no 3D acceleration (ignore warning).
 
