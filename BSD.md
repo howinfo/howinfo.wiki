@@ -50,7 +50,7 @@ pkg install sudo nano curl wget git zip unzip
 ```
 pkg install drm-kmod
 ```
-6. nano /etc/rc.conf , add there:
+6. nano /etc/rc.conf , add there with sysrc command:
 ```
 # a) Intel
 sysrc kld_list+=i915kms
@@ -88,7 +88,7 @@ EndSection
 ```
 Change here your normal username to $USER, to add to vboxusers group:
 ```
-pw groupmod vboxusers -m $USER
+pw groupadd vboxusers -M $USER
 ```
 10. If change language, check is there language support:
 ```
