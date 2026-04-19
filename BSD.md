@@ -36,7 +36,7 @@
 
 For VirtualBox, also see https://wiki.freebsd.org/VirtualBox
 
-1. Install from CD .iso , display 128 MB VBoxSVGA, nopk 3D acceleration.
+1. Install from CD .iso , display 128 MB VBoxSVGA, no 3D acceleration (ignore warning).
 
 2. Login as root.
 
