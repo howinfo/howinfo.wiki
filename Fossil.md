@@ -21,6 +21,9 @@
 
 ## Docs
 
+- Fossil Debian Packaging
+  - https://fossil.chungy.name/fossil-debian-packaging/index
+  - https://forum.lunduke.com/t/custom-fossil-debian-packaging/4106
 - [Git to Fossil](https://fossil-scm.org/home/doc/trunk/www/gitusers.md)
 - [Fossil to GitHub](https://fossil-scm.org/home/doc/trunk/www/mirrortogithub.md)
 - [Git vs Fossil, how it works](https://fossil-scm.org/home/doc/trunk/www/gitusers.md)
