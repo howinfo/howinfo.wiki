@@ -38,9 +38,11 @@
 
 2. Login as root.
 
-3. Give `su -` rights to your normal user, replace $USER here:
+3. Give `su -` rights to your normal user, and video for desktop rights, replace $USER here:
 ```
 pw groupmod wheel -m $USER
+
+pw groupmod video -m $USER
 ```
 4. Install some packages:
 ```
@@ -50,7 +52,7 @@ pkg install sudo nano curl wget git zip unzip
 ```
 pkg install drm-kmod
 ```
-6. nano /etc/rc.conf , add there with sysrc command:
+6. with sysrc command: (adds to /etc/rc.conf)
 ```
 # a) Intel
 sysrc kld_list+=i915kms
@@ -62,22 +64,31 @@ sysrc kld_list+=amdgpu
 ```
 pkg install xorg xfce slim
 ```
-8. nano /etc/rc.conf , add there:
+8. with sysrc command, add these (adds to /etc/rc.conf):
 ```
 sysrc dbus_enable="YES"
 
 sysrc slim_enable="YES"
 ```
-9. If VirtualBox:
+9. If VirtualBox, search for related additions:
 ```
-pkg install virtualbox-ose-additions
+pkg search virtualbox
 ```
-nano /etc/rc.conf , add there:
+9.1. For VirtualBox 7.2, install these, these also adds vboxusers group:
+```
+pkg install virtualbox-ose-additions-72 \
+virtualbox-ose-72 virtualbox-ose-kmod-72
+```
+9.2. Change here your normal username to $USER, to add to vboxusers group:
+```
+pw groupmod vboxusers -n $USER
+```
+9.3. Add with sysrc command (adds to /etc/rc.conf):
 ```
 sysrc vboxguest_enable="YES"
 sysrc vboxservice_enable="YES"
 ```
-For mouse and keyboard at VirtualBox:
+9.4. For mouse and keyboard at VirtualBox:
 
 nano /usr/local/etc/X11/xorg.conf.d/20-vbox.conf
 ```
@@ -86,11 +97,7 @@ Section "Device"
     Driver     "vboxvideo"
 EndSection
 ```
-Change here your normal username to $USER, to add to vboxusers group:
-```
-pw groupadd vboxusers -M $USER
-```
-If change language and VirtualBox:
+9.5. If change language and VirtualBox:
 ```
 nano /usr/local/etc/X11/xorg.conf.d/90-keyboard.conf
 ```
