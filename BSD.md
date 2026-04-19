@@ -1,9 +1,9 @@
 ## Package management and BSD XFCE install info
 
+- [BSD News](#BSDNews)
 - [OpenBSD](#OpenBSD)
 - [NetBSD](#NetBSD)
 - [FreeBSD](#FreeBSD)
-- [BSD News](#BSDNews)
 - [FreeDOS](FreeDOS)
 - [AlpineLinux](#AlpineLinux)
 - [Ubuntu](#Ubuntu)
@@ -26,28 +26,44 @@
 killall VirtualBox VirtualBoxVM
 ```
 
-## Awesome BSD
+## BSDNews
 
-- https://github.com/DiscoverBSD/awesome-bsd
+- Awesome BSD
+  - https://github.com/DiscoverBSD/awesome-bsd
+- HardenedBDS
+  - HardenedBSD Feature Comparison with OpenBSD, FreeBSD, NetBSD
+    - https://hardenedbsd.org/content/easy-feature-comparison
+    - https://news.ycombinator.com/item?id=42036652
+- EuroBSDcon
+  - EuroBSDcon 2024: Some notes after the conference
+    - https://blog.netbsd.org/tnf/entry/eurobsdcon_2024_in_dublin_ireland
+    - https://news.ycombinator.com/item?id=41769346
+- From Linux to BSD
+  - Switching customers from Linux to BSD because boring is good
+    - https://www.theregister.com/2024/10/08/switching_from_linux_to_bsd/
+    - https://news.ycombinator.com/item?id=41785595
 
 ## OpenBSD
 
+- https://www.openbsd.org
+
 <img src="https://howinfo.github.io/bsd/openbsd-screenshot.png" width="100%" alt="OpenBSD Screenshot" />
 
-- https://www.openbsd.org
-- https://www.openbsd.org/76.html
-- https://news.ycombinator.com/item?id=41768497
-- https://www.undeadly.org/cgi?action=article;sid=20240924105732
-- OpenBSD on Motorola 88000 Processors
-  - http://miod.online.fr/software/openbsd/stories/m88k1.html
-  - https://news.ycombinator.com/item?id=47543186
-- Vibe-Coded Ext4 for OpenBSD
-  - https://lwn.net/Articles/1064541/
-  - https://news.ycombinator.com/item?id=47711960
+- OpenBSD News
+  - https://www.openbsd.org/76.html
+  - https://news.ycombinator.com/item?id=41768497
+  - https://www.undeadly.org/cgi?action=article;sid=20240924105732
+  - OpenBSD on Motorola 88000 Processors
+    - http://miod.online.fr/software/openbsd/stories/m88k1.html
+    - https://news.ycombinator.com/item?id=47543186
+  - Vibe-Coded Ext4 for OpenBSD
+    - https://lwn.net/Articles/1064541/
+    - https://news.ycombinator.com/item?id=47711960
 
 Installing OpenBSD:
-- https://www.tumfatig.net/2024/openbsd-workstation-for-the-people/
+- https://www.youtube.com/watch?v=uTrOIPIx7pY
 - https://www.youtube.com/watch?v=4MMr9mDD2cw
+- https://www.tumfatig.net/2024/openbsd-workstation-for-the-people/
 
 1. Edit file: `nano update.sh`
 2. Save and Exit: Ctrl-o Enter Ctrl-x Enter
@@ -175,6 +191,27 @@ pkg_add kde kde_plasma kde_plasma_extra
 <img src="https://howinfo.github.io/bsd/netbsd-screenshot.png" width="100%" alt="NetBSD Screenshot" />
 
 https://netbsd.org
+
+- NetBSD News
+  - A NetBSD/amd64 guest can now boot in 18ms
+    - https://old.reddit.com/r/BSD/comments/197vfmq/a_netbsdamd64_guest_can_now_boot_in_40ms_details/
+    - https://news.ycombinator.com/item?id=39015036
+  - A critical look at NetBSD’s installer
+    - https://eerielinux.wordpress.com/2025/05/31/installing-bsd-in-2025-part-3-a-critical-look-at-netbsds-installer/
+    - https://news.ycombinator.com/item?id=44176919
+  - 20 years of NetBSD code bloat
+    - http://kristerw.blogspot.com/2016/05/20-years-of-netbsd-code-bloat.html
+    - https://news.ycombinator.com/item?id=44085341
+  - NetBSD 10.x Kernel Math_emulation
+    - https://mezzantrop.wordpress.com/2025/02/04/netbsd-10-x-kernel-math_emulation/
+    - https://news.ycombinator.com/item?id=43950709
+  - NetBSD on a JavaStation
+    - https://fatsquirrel.org/oldfartsalmanac/netbsd-on-a-javastation/
+    - https://news.ycombinator.com/item?id=43262188
+  - Change Linux to NetBSD with SSH only
+    - https://cloudbsd.xyz/
+    - https://news.ycombinator.com/item?id=41041995
+
 
 ### NetBSD Install Tips
 
@@ -349,8 +386,6 @@ pkgin search kde | grep meta
 
 pkgin install kde-20240828 slim
 ```
-
-
 Add comment out at /etc/rc.conf:
 ```
 #xdm=YES
@@ -467,13 +502,22 @@ cat /proc/meminfo
 
 <img src="https://howinfo.github.io/bsd/freebsd-screenshot.png" width="100%" alt="FreeBSD Screenshot" />
 
-- KDE and Hyprland on FreeBSD is becoming a reality
-  - https://social.linux.pizza/@thesaigoneer/115208264535939811
-  - https://archive.is/wip/TU5yP
-  - https://lunduke.locals.com/post/7282557/kde-and-hyprland-on-freebsd-is-becoming-a-reality-https-social-linux-pizza-thesaigoneer-11520826
-- Poudriere Inside FreeBSD VNET Jail
-  - https://vermaden.wordpress.com/2025/07/03/poudriere-inside-freebsd-vnet-jail/
-  - https://news.ycombinator.com/item?id=44450746
+https://freebsd.org
+
+- FreeBSD News
+  - FreeBSD fans rally round zVault upstart
+    - https://www.theregister.com/2025/05/12/second_preview_zvault/
+    - https://news.ycombinator.com/item?id=43978125
+  - A Journey from Linux to FreeBSD
+    - https://freebsdfoundation.org/blog/celebrating-freebsd-day-with-tara-stella-a-journey-from-linux-to-freebsd/
+    - https://news.ycombinator.com/item?id=41818868
+  - KDE and Hyprland on FreeBSD is becoming a reality
+    - https://social.linux.pizza/@thesaigoneer/115208264535939811
+    - https://archive.is/wip/TU5yP
+    - https://lunduke.locals.com/post/7282557/kde-and-hyprland-on-freebsd-is-becoming-a-reality-https-social-linux-pizza-thesaigoneer-11520826
+  - Poudriere Inside FreeBSD VNET Jail
+    - https://vermaden.wordpress.com/2025/07/03/poudriere-inside-freebsd-vnet-jail/
+    - https://news.ycombinator.com/item?id=44450746
 
 ### FreeBSD XFCE
 
@@ -706,48 +750,6 @@ pkgman add-repo "$@"
 # packagename repository-url
 pkgman resolve-dependencies $1 $2
 ```
-
-## BSDNews
-
-- NetBSD
-  - A NetBSD/amd64 guest can now boot in 18ms
-    - https://old.reddit.com/r/BSD/comments/197vfmq/a_netbsdamd64_guest_can_now_boot_in_40ms_details/
-    - https://news.ycombinator.com/item?id=39015036
-  - A critical look at NetBSD’s installer
-    - https://eerielinux.wordpress.com/2025/05/31/installing-bsd-in-2025-part-3-a-critical-look-at-netbsds-installer/
-    - https://news.ycombinator.com/item?id=44176919
-  - 20 years of NetBSD code bloat
-    - http://kristerw.blogspot.com/2016/05/20-years-of-netbsd-code-bloat.html
-    - https://news.ycombinator.com/item?id=44085341
-  - NetBSD 10.x Kernel Math_emulation
-    - https://mezzantrop.wordpress.com/2025/02/04/netbsd-10-x-kernel-math_emulation/
-    - https://news.ycombinator.com/item?id=43950709
-  - NetBSD on a JavaStation
-    - https://fatsquirrel.org/oldfartsalmanac/netbsd-on-a-javastation/
-    - https://news.ycombinator.com/item?id=43262188
-  - Change Linux to NetBSD with SSH only
-    - https://cloudbsd.xyz/
-    - https://news.ycombinator.com/item?id=41041995
-- FreeBSD
-  - FreeBSD fans rally round zVault upstart
-    - https://www.theregister.com/2025/05/12/second_preview_zvault/
-    - https://news.ycombinator.com/item?id=43978125
-  - A Journey from Linux to FreeBSD
-    - https://freebsdfoundation.org/blog/celebrating-freebsd-day-with-tara-stella-a-journey-from-linux-to-freebsd/
-    - https://news.ycombinator.com/item?id=41818868
-- HardenedBDS
-  - HardenedBSD Feature Comparison with OpenBSD, FreeBSD, NetBSD
-    - https://hardenedbsd.org/content/easy-feature-comparison
-    - https://news.ycombinator.com/item?id=42036652
-- EuroBSDcon
-  - EuroBSDcon 2024: Some notes after the conference
-    - https://blog.netbsd.org/tnf/entry/eurobsdcon_2024_in_dublin_ireland
-    - https://news.ycombinator.com/item?id=41769346
-- From Linux to BSD
-  - Switching customers from Linux to BSD because boring is good
-    - https://www.theregister.com/2024/10/08/switching_from_linux_to_bsd/
-    - https://news.ycombinator.com/item?id=41785595
-
 
 ## FreeDOS
 
