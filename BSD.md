@@ -36,7 +36,7 @@
 
 For VirtualBox, also see https://wiki.freebsd.org/VirtualBox
 
-1. Install from CD .iso , display 128 MB VMSVGA with 3D acceleration.
+1. Install from CD .iso , display 128 MB VBoxSVGA, nopk 3D acceleration.
 
 2. Login as root.
 
@@ -78,8 +78,7 @@ pkg search virtualbox
 ```
 9.1. For VirtualBox 7.2, install these, these also adds vboxusers group:
 ```
-pkg install virtualbox-ose-additions-72 \
-virtualbox-ose-72 virtualbox-ose-kmod-72
+pkg install virtualbox-ose-additions-72
 ```
 9.2. Change here your normal username to $USER, to add to vboxusers group:
 ```
