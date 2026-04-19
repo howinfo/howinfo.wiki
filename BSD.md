@@ -24,6 +24,8 @@
 
 ## FreeBSD
 
+<img src="https://howinfo.github.io/bsd/freebsd-screenshot.png" width="100%" alt="FreeBSD Screenshot" />
+
 - KDE and Hyprland on FreeBSD is becoming a reality
   - https://social.linux.pizza/@thesaigoneer/115208264535939811
   - https://archive.is/wip/TU5yP
@@ -406,6 +408,8 @@ sudo reboot
 
 ## NetBSD
 
+<img src="https://howinfo.github.io/bsd/netbsd-screenshot.png" width="100%" alt="NetBSD Screenshot" />
+
 https://netbsd.org
 
 ### NetBSD Install Tips
@@ -696,6 +700,8 @@ cat /proc/meminfo
 ```
 
 ## OpenBSD
+
+<img src="https://howinfo.github.io/bsd/openbsd-screenshot.png" width="100%" alt="OpenBSD Screenshot" />
 
 - https://www.openbsd.org
 - https://www.openbsd.org/76.html
