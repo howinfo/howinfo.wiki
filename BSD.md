@@ -1,4 +1,4 @@
-## Package management for BSD/Linux/FreeDOS/Haiku and BSD XFCE install info
+## Package management and BSD XFCE install info
 
 - [OpenBSD](#OpenBSD)
 - [NetBSD](#NetBSD)
