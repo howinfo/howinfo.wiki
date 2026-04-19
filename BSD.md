@@ -1,12 +1,13 @@
-## Package management for FreeDOS/Linux/BSD
+## Package management for BSD/Linux/FreeDOS/Haiku and BSD XFCE install info
 
-- [AlpineLinux](#AlpineLinux)
+- [OpenBSD](#OpenBSD)
+- [NetBSD](#NetBSD)
+- [FreeBSD](#FreeBSD)
+- [BSD News](#BSDNews)
 - [FreeDOS](FreeDOS)
+- [AlpineLinux](#AlpineLinux)
 - [Ubuntu](#Ubuntu)
 - [Fedora](#Fedora)
-- [FreeBSD](#FreeBSD)
-- [NetBSD](#NetBSD)
-- [OpenBSD](#OpenBSD)
 - [Pacman](#Pacman)
 - [Haiku](#Haiku)
 
@@ -18,392 +19,155 @@
 
 `$2` is 2nd argument
 
-## Awesome BSD
-
-- https://github.com/DiscoverBSD/awesome-bsd
-
-## FreeBSD
-
-<img src="https://howinfo.github.io/bsd/freebsd-screenshot.png" width="100%" alt="FreeBSD Screenshot" />
-
-- KDE and Hyprland on FreeBSD is becoming a reality
-  - https://social.linux.pizza/@thesaigoneer/115208264535939811
-  - https://archive.is/wip/TU5yP
-  - https://lunduke.locals.com/post/7282557/kde-and-hyprland-on-freebsd-is-becoming-a-reality-https-social-linux-pizza-thesaigoneer-11520826
-- Poudriere Inside FreeBSD VNET Jail
-  - https://vermaden.wordpress.com/2025/07/03/poudriere-inside-freebsd-vnet-jail/
-  - https://news.ycombinator.com/item?id=44450746
-
-### FreeBSD XFCE
-
-For VirtualBox, there is wiki page https://wiki.freebsd.org/VirtualBox
-
-At VirtualBox 7.2, with below info, VirtualBox additions work
-with dynamic resolution change when resizing VirtualBox FreeBSD window.
-
-1. Install from CD .iso , display 128 MB VBoxSVGA, no 3D acceleration (ignore warning).
-
-2. Login as root.
-
-3. Give `su -` rights to your normal user, and video for desktop rights, replace $USER here:
-```
-pw groupmod wheel -m $USER
-
-pw groupmod video -m $USER
-```
-4. Install some packages:
-```
-pkg install sudo nano curl wget git zip unzip
-```
-5. If bare metal GPU Intel or AMD:
-```
-pkg install drm-kmod
-```
-6. with sysrc command: (adds to /etc/rc.conf)
-```
-# a) Intel
-sysrc kld_list+=i915kms
-
-# b) AMD
-sysrc kld_list+=amdgpu
-```
-7. Install xorg, xfce and login screen slim:
-```
-pkg install xorg xfce slim
-```
-8. with sysrc command, add these (adds to /etc/rc.conf):
-```
-sysrc dbus_enable="YES"
-
-sysrc slim_enable="YES"
-```
-9. If VirtualBox, search for related additions:
-```
-pkg search virtualbox
-```
-9.1. For VirtualBox 7.2, install these, these also adds vboxusers group:
-```
-pkg install virtualbox-ose-additions-72
-```
-9.2. Change here your normal username to $USER, to add to vboxusers group:
-```
-pw groupmod vboxusers -m $USER
-```
-9.3. Add with sysrc command (adds to /etc/rc.conf):
-```
-sysrc vboxguest_enable="YES"
-sysrc vboxservice_enable="YES"
-```
-9.4. For mouse and keyboard at VirtualBox:
-
-nano /usr/local/etc/X11/xorg.conf.d/20-vbox.conf
-```
-Section "Device"
-    Identifier "Card0"
-    Driver     "vboxvideo"
-EndSection
-```
-9.5. If change language and VirtualBox:
-```
-nano /usr/local/etc/X11/xorg.conf.d/90-keyboard.conf
-```
-There at 90-keyboard.conf add:
-```
-Section "InputClass"
-    Identifier "KeyboardDefaults"
-    MatchIsKeyboard "on"
-    Option "XkbLayout" "fi"
-EndSection
-```
-10. If change language of whole system, also login screen, nano /etc/login.conf ,
-add to default section:
-```
-default:\
-    :lang=fi_FI.UTF-8:\
-    :charset=UTF-8:\
-```
-Update language change to database:
-```
-cap_mkdb /etc/login.conf
-```
-11. Login as normal user
-```
-exit
-
-# login:
-# password: 
-```
-12. nano ~/.xinitrc , add `exec` line. If change language, add those `export` lines too.
-```
-export LANG=fi_FI.UTF-8
-export LC_ALL=fi_FI.UTF-8
-export LANGUAGE=fi_FI.UTF-8
-exec startxfce4
-```
-13. Reboot
-```
-su -
-
-reboot
-```
-14. If you changed language, it may ask for renamin user directories, like Desktop,
-Downloads, etc. You can answer "Yes", so you get full translated experience.
-
-15. At XFCE desktop keyboard settings, change language, if needed.
-
-16. At XFCE desktop terminal, add more software:
-
-Firefox:
-```
-su -
-
-pkg search firefox | more
-
-pkg install firefox
-```
-Lazarus IDE:
-```
-pkg install lazarus-gtk2 fpc-source gdb
-
-# FPC source at directory:
-#   /usr/local/share/fpc-source-3.2.3
-# gdb at directory:
-#   /usr/local/bin/gdb151
-# IDE layout: Modern IDE, Modern Form Editor
-```
-tcl tk 8.6:
-```
-pkg install tcl86 tk86
-
-# search where it is
-pkg info -l tk86 | grep bin/
-
-/usr/local/bin/wish8.6 something.tcl
-
-# make wish command working:
-ln -s /usr/local/bin/wish8.6 /usr/local/bin/wish
-```
-tcl tk 9.0:
-```
-pkg install tcl90 tk90
-```
-locate:
-```
-pkg install plocate
-
-# This did run:
-updatedb
-# But required to run this:
-/etc/periodic/weekly/310.locate
-
-locate something
-```
-
-## A critical look at NetBSD’s installer
-
-- https://eerielinux.wordpress.com/2025/05/31/installing-bsd-in-2025-part-3-a-critical-look-at-netbsds-installer/
-- https://news.ycombinator.com/item?id=44176919
-
-## 20 years of NetBSD code bloat
-
-- http://kristerw.blogspot.com/2016/05/20-years-of-netbsd-code-bloat.html
-- https://news.ycombinator.com/item?id=44085341
-
-## HardenedBSD Feature Comparison with OpenBSD, FreeBSD, NetBSD
-
-- https://hardenedbsd.org/content/easy-feature-comparison
-- https://news.ycombinator.com/item?id=42036652
-
-## NetBSD 10.x Kernel Math_emulation
-
-- https://mezzantrop.wordpress.com/2025/02/04/netbsd-10-x-kernel-math_emulation/
-- https://news.ycombinator.com/item?id=43950709
-
-## NetBSD on a JavaStation
-
-- https://fatsquirrel.org/oldfartsalmanac/netbsd-on-a-javastation/
-- https://news.ycombinator.com/item?id=43262188
-
-## EuroBSDcon 2024: Some notes after the conference
-
-- https://blog.netbsd.org/tnf/entry/eurobsdcon_2024_in_dublin_ireland
-- https://news.ycombinator.com/item?id=41769346
-
-## From Linux to BSD
-
-- FreeBSD fans rally round zVault upstart
-  - https://www.theregister.com/2025/05/12/second_preview_zvault/
-  - https://news.ycombinator.com/item?id=43978125
-- Switching customers from Linux to BSD because boring is good
-  - https://www.theregister.com/2024/10/08/switching_from_linux_to_bsd/
-  - https://news.ycombinator.com/item?id=41785595
-- A Journey from Linux to FreeBSD
-  - https://freebsdfoundation.org/blog/celebrating-freebsd-day-with-tara-stella-a-journey-from-linux-to-freebsd/
-  - https://news.ycombinator.com/item?id=41818868
-
-## Change Linux to NetBSD with SSH only
-
-- https://cloudbsd.xyz/
-- https://news.ycombinator.com/item?id=41041995
-
-## A NetBSD/amd64 guest can now boot in 18ms
-
-- https://old.reddit.com/r/BSD/comments/197vfmq/a_netbsdamd64_guest_can_now_boot_in_40ms_details/
-- https://news.ycombinator.com/item?id=39015036
-
-## Deb
-
-- https://people.debian.org/~nthykier/blog/2023/a-new-debian-package-helper-debputy.html
-- https://news.ycombinator.com/item?id=39173031
-
 ## Killing VirtualBox that is stuck
 
 ./killvm.sh
 ```
 killall VirtualBox VirtualBoxVM
 ```
-## AlpineLinux
 
-./update.sh
-```
-apk upgrade
-```
-./install.sh
-```
-apk add "$@"
-```
-./uninstall.sh
-```
-apk del "$@"
-```
-./dev.sh (compiler packages, like "sudo apt install build-essential")
-```
-apk add alpine-sdk
-```
+## Awesome BSD
 
-## FreeDOS
+- https://github.com/DiscoverBSD/awesome-bsd
 
-- [FreeDOS](FreeDOS)
+## OpenBSD
 
-## Ubuntu
+<img src="https://howinfo.github.io/bsd/openbsd-screenshot.png" width="100%" alt="OpenBSD Screenshot" />
 
-https://ubuntu.com
+- https://www.openbsd.org
+- https://www.openbsd.org/76.html
+- https://news.ycombinator.com/item?id=41768497
+- https://www.undeadly.org/cgi?action=article;sid=20240924105732
+- OpenBSD on Motorola 88000 Processors
+  - http://miod.online.fr/software/openbsd/stories/m88k1.html
+  - https://news.ycombinator.com/item?id=47543186
+- Vibe-Coded Ext4 for OpenBSD
+  - https://lwn.net/Articles/1064541/
+  - https://news.ycombinator.com/item?id=47711960
+
+Installing OpenBSD:
+- https://www.tumfatig.net/2024/openbsd-workstation-for-the-people/
+- https://www.youtube.com/watch?v=4MMr9mDD2cw
 
 1. Edit file: `nano update.sh`
 2. Save and Exit: Ctrl-o Enter Ctrl-x Enter
 3. Change to executeable: `chmod +x *.sh`
 4. Update: `./update.sh`
 
-./more-package-managers.sh
+Package management: https://www.openbsd.org/faq/faq15.html
+
+Before these, change to root:
 ```
-sudo apt -y install flatpak gnome-software-plugin-flatpak
-flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-sudo apt -y install snapd
-sudo reboot
+su
 ```
 ./update.sh
 ```
-sudo apt update
-sudo apt -y dist-upgrade
-sudo snap refresh
-flatpak update
+pkg_add -u
 ```
 ./release-info.sh
 ```
 uname -a
-
-cat /etc/issue
 ```
-./release-upgrade.sh as normal user (not root)
+./release-upgrade.sh as root https://www.openbsd.org/faq/upgrade73.html
 ```
-do-release-upgrade
+sysupgrade
 ```
 ./search.sh
 ```
-sudo apt-cache search "$@"
-```
-./clean.sh
-```
-sudo apt clean
-sudo apt -y autoclean
-sudo apt -y autoremove
+pkg_info -Q "$@"
 ```
 ./install.sh
 ```
-sudo apt -y install "$@"
+pkg_add "$@"
 ```
 ./uninstall.sh
 ```
-sudo apt remove "$@"
-```
-./uninstall-all.sh
-```
-# more dangerous, all configs and data:
-sudo apt --purge remove "$@"
-```
-shutdown.sh
-```
-sudo shutdown --poweroff now
-```
-reboot.sh
-```
-sudo shutdown --reboot now
-```
-
-## Fedora
-
-https://fedoraproject.org
-
-./more-software.sh , change first line -fi to your language. Voikko is Finnish spellchecking, not for other languages.
-```
-sudo dnf install libreoffice-langpack-fi libreoffice-help-fi libreoffice-voikko \
-libreoffice libreoffice-postgresql libreoffice-pdfimport libreoffice-writer2latex \
-libreoffice-writer2xhtml libreoffice-filters \
-lazarus zip unzip p7zip gimp inkscape keepassxc haxe zig \
-gambas3 godot golang virt-manager qemu remmina
-```
-./update.sh
-```
-sudo dnf upgrade --refresh
-```
-./release-info.sh
-```
-cat /etc/fedora-release
-```
-`./release-upgrade.sh 38` after above `./update.sh` and `./reboot.sh` https://docs.fedoraproject.org/en-US/quick-docs/upgrading-fedora-offline/
-```
-sudo dnf install dnf-plugin-system-upgrade
-
-sudo dnf system-upgrade download --releasever="$@"
-```
-./search.sh 
-```
-sudo dnf search "$@"
-```
-./clean.sh
-```
-sudo dnf clean all
-```
-./install.sh
-```
-sudo dnf -y install "$@"
-```
-./uninstall.sh
-```
-sudo dnf remove "$@"
-```
-./uninstall-all.sh
-```
-# more dangerous, all related packages, configs and data:
-sudo dnf erase "$@"
+pkg_delete "$@"
 ```
 ./shutdown.sh
 ```
-sudo shutdown --h now
+halt -p
 ```
 ./reboot.sh
 ```
-sudo reboot
+reboot
+```
+Godot 4:
+```
+pkg_add godot4-editor
+```
+Godot 3:
+```
+pkg_add godot-tools
+```
+
+### OpenBSD XFCE
+
+Install XFCE packages etc
+```
+su
+
+pkg_add xfce xfce-extras consolekit2 polkit-gnome nano git tcl tk wget curl
+```
+D-Bus messaging between desktops:
+```
+rcctl enable messagebus
+
+rcctl start messagebus
+```
+Power management:
+```
+rcctl enable apmd
+
+rcctl start apmd
+```
+Graphical login:
+```
+rcctl enable xenodm
+
+rcctl start xenodm
+```
+Add here to $USER your normal username to staff group, for performance:
+```
+usermod -G staff $USER
+```
+If you need audio, and there is no audio, add yourself to _audio group:
+```
+usermod -G _audio $USER
+```
+Update GPU firmware:
+```
+fw_update
+
+exit
+```
+Graphical login and language, as normal user, edit these
+
+1) nano ~/.profile
+```
+export LANG=fi_FI.UTF-8
+export LC_CTYPE="fi_FI.UTF-8"
+export LC_ALL=""
+```
+2) nano ~/.xsession
+```
+export LANG=fi_FI.UTF-8
+export LC_CTYPE="fi_FI.UTF-8"
+exec startxfce4
+```
+Reboot:
+```
+su
+
+reboot
+```
+
+### OpenBSD KDE: Not tried yet, does it work?
+
+Heavyweight KDE: https://rsadowski.de/posts/2024-01-09-openbsd-kde/
+
+```
+pkg_add kde kde_plasma kde_plasma_extra
 ```
 
 ## NetBSD
@@ -699,144 +463,181 @@ free.sh , showing amount of free RAM:
 cat /proc/meminfo
 ```
 
-## OpenBSD
+## FreeBSD
 
-<img src="https://howinfo.github.io/bsd/openbsd-screenshot.png" width="100%" alt="OpenBSD Screenshot" />
+<img src="https://howinfo.github.io/bsd/freebsd-screenshot.png" width="100%" alt="FreeBSD Screenshot" />
 
-- https://www.openbsd.org
-- https://www.openbsd.org/76.html
-- https://news.ycombinator.com/item?id=41768497
-- https://www.undeadly.org/cgi?action=article;sid=20240924105732
-- OpenBSD on Motorola 88000 Processors
-  - http://miod.online.fr/software/openbsd/stories/m88k1.html
-  - https://news.ycombinator.com/item?id=47543186
-- Vibe-Coded Ext4 for OpenBSD
-  - https://lwn.net/Articles/1064541/
-  - https://news.ycombinator.com/item?id=47711960
+- KDE and Hyprland on FreeBSD is becoming a reality
+  - https://social.linux.pizza/@thesaigoneer/115208264535939811
+  - https://archive.is/wip/TU5yP
+  - https://lunduke.locals.com/post/7282557/kde-and-hyprland-on-freebsd-is-becoming-a-reality-https-social-linux-pizza-thesaigoneer-11520826
+- Poudriere Inside FreeBSD VNET Jail
+  - https://vermaden.wordpress.com/2025/07/03/poudriere-inside-freebsd-vnet-jail/
+  - https://news.ycombinator.com/item?id=44450746
 
-Installing OpenBSD:
-- https://www.tumfatig.net/2024/openbsd-workstation-for-the-people/
-- https://www.youtube.com/watch?v=4MMr9mDD2cw
+### FreeBSD XFCE
 
-1. Edit file: `nano update.sh`
-2. Save and Exit: Ctrl-o Enter Ctrl-x Enter
-3. Change to executeable: `chmod +x *.sh`
-4. Update: `./update.sh`
+For VirtualBox, there is wiki page https://wiki.freebsd.org/VirtualBox
 
-Package management: https://www.openbsd.org/faq/faq15.html
+At VirtualBox 7.2, with below info, VirtualBox additions work
+with dynamic resolution change when resizing VirtualBox FreeBSD window.
 
-Before these, change to root:
-```
-su
-```
-./update.sh
-```
-pkg_add -u
-```
-./release-info.sh
-```
-uname -a
-```
-./release-upgrade.sh as root https://www.openbsd.org/faq/upgrade73.html
-```
-sysupgrade
-```
-./search.sh
-```
-pkg_info -Q "$@"
-```
-./install.sh
-```
-pkg_add "$@"
-```
-./uninstall.sh
-```
-pkg_delete "$@"
-```
-./shutdown.sh
-```
-halt -p
-```
-./reboot.sh
-```
-reboot
-```
-Godot 4:
-```
-pkg_add godot4-editor
-```
-Godot 3:
-```
-pkg_add godot-tools
-```
+1. Install from CD .iso , display 128 MB VBoxSVGA, no 3D acceleration (ignore warning).
 
-### OpenBSD XFCE
+2. Login as root.
 
-Install XFCE packages etc
+3. Give `su -` rights to your normal user, and video for desktop rights, replace $USER here:
 ```
-su
+pw groupmod wheel -m $USER
 
-pkg_add xfce xfce-extras consolekit2 polkit-gnome nano git tcl tk wget curl
+pw groupmod video -m $USER
 ```
-D-Bus messaging between desktops:
+4. Install some packages:
 ```
-rcctl enable messagebus
+pkg install sudo nano curl wget git zip unzip
+```
+5. If bare metal GPU Intel or AMD:
+```
+pkg install drm-kmod
+```
+6. with sysrc command: (adds to /etc/rc.conf)
+```
+# a) Intel
+sysrc kld_list+=i915kms
 
-rcctl start messagebus
+# b) AMD
+sysrc kld_list+=amdgpu
 ```
-Power management:
+7. Install xorg, xfce and login screen slim:
 ```
-rcctl enable apmd
+pkg install xorg xfce slim
+```
+8. with sysrc command, add these (adds to /etc/rc.conf):
+```
+sysrc dbus_enable="YES"
 
-rcctl start apmd
+sysrc slim_enable="YES"
 ```
-Graphical login:
+9. If VirtualBox, search for related additions:
 ```
-rcctl enable xenodm
+pkg search virtualbox
+```
+9.1. For VirtualBox 7.2, install these, these also adds vboxusers group:
+```
+pkg install virtualbox-ose-additions-72
+```
+9.2. Change here your normal username to $USER, to add to vboxusers group:
+```
+pw groupmod vboxusers -m $USER
+```
+9.3. Add with sysrc command (adds to /etc/rc.conf):
+```
+sysrc vboxguest_enable="YES"
+sysrc vboxservice_enable="YES"
+```
+9.4. For mouse and keyboard at VirtualBox:
 
-rcctl start xenodm
+nano /usr/local/etc/X11/xorg.conf.d/20-vbox.conf
 ```
-Add here to $USER your normal username to staff group, for performance:
+Section "Device"
+    Identifier "Card0"
+    Driver     "vboxvideo"
+EndSection
 ```
-usermod -G staff $USER
+9.5. If change language and VirtualBox:
 ```
-If you need audio, and there is no audio, add yourself to _audio group:
+nano /usr/local/etc/X11/xorg.conf.d/90-keyboard.conf
 ```
-usermod -G _audio $USER
+There at 90-keyboard.conf add:
 ```
-Update GPU firmware:
+Section "InputClass"
+    Identifier "KeyboardDefaults"
+    MatchIsKeyboard "on"
+    Option "XkbLayout" "fi"
+EndSection
 ```
-fw_update
-
+10. If change language of whole system, also login screen, nano /etc/login.conf ,
+add to default section:
+```
+default:\
+    :lang=fi_FI.UTF-8:\
+    :charset=UTF-8:\
+```
+Update language change to database:
+```
+cap_mkdb /etc/login.conf
+```
+11. Login as normal user
+```
 exit
-```
-Graphical login and language, as normal user, edit these
 
-1) nano ~/.profile
+# login:
+# password: 
+```
+12. nano ~/.xinitrc , add `exec` line. If change language, add those `export` lines too.
 ```
 export LANG=fi_FI.UTF-8
-export LC_CTYPE="fi_FI.UTF-8"
-export LC_ALL=""
-```
-2) nano ~/.xsession
-```
-export LANG=fi_FI.UTF-8
-export LC_CTYPE="fi_FI.UTF-8"
+export LC_ALL=fi_FI.UTF-8
+export LANGUAGE=fi_FI.UTF-8
 exec startxfce4
 ```
-Reboot:
+13. Reboot
 ```
-su
+su -
 
 reboot
 ```
+14. If you changed language, it may ask for renamin user directories, like Desktop,
+Downloads, etc. You can answer "Yes", so you get full translated experience.
 
-### OpenBSD KDE: Not tried yet, does it work?
+15. At XFCE desktop keyboard settings, change language, if needed.
 
-Heavyweight KDE: https://rsadowski.de/posts/2024-01-09-openbsd-kde/
+16. At XFCE desktop terminal, add more software:
 
+Firefox:
 ```
-pkg_add kde kde_plasma kde_plasma_extra
+su -
+
+pkg search firefox | more
+
+pkg install firefox
+```
+Lazarus IDE:
+```
+pkg install lazarus-gtk2 fpc-source gdb
+
+# FPC source at directory:
+#   /usr/local/share/fpc-source-3.2.3
+# gdb at directory:
+#   /usr/local/bin/gdb151
+# IDE layout: Modern IDE, Modern Form Editor
+```
+tcl tk 8.6:
+```
+pkg install tcl86 tk86
+
+# search where it is
+pkg info -l tk86 | grep bin/
+
+/usr/local/bin/wish8.6 something.tcl
+
+# make wish command working:
+ln -s /usr/local/bin/wish8.6 /usr/local/bin/wish
+```
+tcl tk 9.0:
+```
+pkg install tcl90 tk90
+```
+locate:
+```
+pkg install plocate
+
+# This did run:
+updatedb
+# But required to run this:
+/etc/periodic/weekly/310.locate
+
+locate something
 ```
 
 ## Pacman
@@ -905,3 +706,195 @@ pkgman add-repo "$@"
 # packagename repository-url
 pkgman resolve-dependencies $1 $2
 ```
+
+## BSDNews
+
+- NetBSD
+  - A NetBSD/amd64 guest can now boot in 18ms
+    - https://old.reddit.com/r/BSD/comments/197vfmq/a_netbsdamd64_guest_can_now_boot_in_40ms_details/
+    - https://news.ycombinator.com/item?id=39015036
+  - A critical look at NetBSD’s installer
+    - https://eerielinux.wordpress.com/2025/05/31/installing-bsd-in-2025-part-3-a-critical-look-at-netbsds-installer/
+    - https://news.ycombinator.com/item?id=44176919
+  - 20 years of NetBSD code bloat
+    - http://kristerw.blogspot.com/2016/05/20-years-of-netbsd-code-bloat.html
+    - https://news.ycombinator.com/item?id=44085341
+  - NetBSD 10.x Kernel Math_emulation
+    - https://mezzantrop.wordpress.com/2025/02/04/netbsd-10-x-kernel-math_emulation/
+    - https://news.ycombinator.com/item?id=43950709
+  - NetBSD on a JavaStation
+    - https://fatsquirrel.org/oldfartsalmanac/netbsd-on-a-javastation/
+    - https://news.ycombinator.com/item?id=43262188
+  - Change Linux to NetBSD with SSH only
+    - https://cloudbsd.xyz/
+    - https://news.ycombinator.com/item?id=41041995
+- FreeBSD
+  - FreeBSD fans rally round zVault upstart
+    - https://www.theregister.com/2025/05/12/second_preview_zvault/
+    - https://news.ycombinator.com/item?id=43978125
+  - A Journey from Linux to FreeBSD
+    - https://freebsdfoundation.org/blog/celebrating-freebsd-day-with-tara-stella-a-journey-from-linux-to-freebsd/
+    - https://news.ycombinator.com/item?id=41818868
+- HardenedBDS
+  - HardenedBSD Feature Comparison with OpenBSD, FreeBSD, NetBSD
+    - https://hardenedbsd.org/content/easy-feature-comparison
+    - https://news.ycombinator.com/item?id=42036652
+- EuroBSDcon
+  - EuroBSDcon 2024: Some notes after the conference
+    - https://blog.netbsd.org/tnf/entry/eurobsdcon_2024_in_dublin_ireland
+    - https://news.ycombinator.com/item?id=41769346
+- From Linux to BSD
+  - Switching customers from Linux to BSD because boring is good
+    - https://www.theregister.com/2024/10/08/switching_from_linux_to_bsd/
+    - https://news.ycombinator.com/item?id=41785595
+
+
+## FreeDOS
+
+- [FreeDOS](FreeDOS)
+
+## Debuty
+
+- https://people.debian.org/~nthykier/blog/2023/a-new-debian-package-helper-debputy.html
+- https://news.ycombinator.com/item?id=39173031
+
+## AlpineLinux
+
+./update.sh
+```
+apk upgrade
+```
+./install.sh
+```
+apk add "$@"
+```
+./uninstall.sh
+```
+apk del "$@"
+```
+./dev.sh (compiler packages, like "sudo apt install build-essential")
+```
+apk add alpine-sdk
+```
+
+## Ubuntu
+
+https://ubuntu.com
+
+1. Edit file: `nano update.sh`
+2. Save and Exit: Ctrl-o Enter Ctrl-x Enter
+3. Change to executeable: `chmod +x *.sh`
+4. Update: `./update.sh`
+
+./more-package-managers.sh
+```
+sudo apt -y install flatpak gnome-software-plugin-flatpak
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+sudo apt -y install snapd
+sudo reboot
+```
+./update.sh
+```
+sudo apt update
+sudo apt -y dist-upgrade
+sudo snap refresh
+flatpak update
+```
+./release-info.sh
+```
+uname -a
+
+cat /etc/issue
+```
+./release-upgrade.sh as normal user (not root)
+```
+do-release-upgrade
+```
+./search.sh
+```
+sudo apt-cache search "$@"
+```
+./clean.sh
+```
+sudo apt clean
+sudo apt -y autoclean
+sudo apt -y autoremove
+```
+./install.sh
+```
+sudo apt -y install "$@"
+```
+./uninstall.sh
+```
+sudo apt remove "$@"
+```
+./uninstall-all.sh
+```
+# more dangerous, all configs and data:
+sudo apt --purge remove "$@"
+```
+shutdown.sh
+```
+sudo shutdown --poweroff now
+```
+reboot.sh
+```
+sudo shutdown --reboot now
+```
+
+## Fedora
+
+https://fedoraproject.org
+
+./more-software.sh , change first line -fi to your language. Voikko is Finnish spellchecking, not for other languages.
+```
+sudo dnf install libreoffice-langpack-fi libreoffice-help-fi libreoffice-voikko \
+libreoffice libreoffice-postgresql libreoffice-pdfimport libreoffice-writer2latex \
+libreoffice-writer2xhtml libreoffice-filters \
+lazarus zip unzip p7zip gimp inkscape keepassxc haxe zig \
+gambas3 godot golang virt-manager qemu remmina
+```
+./update.sh
+```
+sudo dnf upgrade --refresh
+```
+./release-info.sh
+```
+cat /etc/fedora-release
+```
+`./release-upgrade.sh 38` after above `./update.sh` and `./reboot.sh` https://docs.fedoraproject.org/en-US/quick-docs/upgrading-fedora-offline/
+```
+sudo dnf install dnf-plugin-system-upgrade
+
+sudo dnf system-upgrade download --releasever="$@"
+```
+./search.sh 
+```
+sudo dnf search "$@"
+```
+./clean.sh
+```
+sudo dnf clean all
+```
+./install.sh
+```
+sudo dnf -y install "$@"
+```
+./uninstall.sh
+```
+sudo dnf remove "$@"
+```
+./uninstall-all.sh
+```
+# more dangerous, all related packages, configs and data:
+sudo dnf erase "$@"
+```
+./shutdown.sh
+```
+sudo shutdown --h now
+```
+./reboot.sh
+```
+sudo reboot
+```
+
