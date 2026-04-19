@@ -601,11 +601,11 @@ pkg_add godot-tools
 
 ### OpenBSD XFCE
 
-Install XFCE packages:
+Install XFCE packages etc
 ```
 su
 
-pkg_add xfce xfce-extras consolekit2 polkit-gnome
+pkg_add xfce xfce-extras consolekit2 polkit-gnome nano git tcl tk wget curl
 ```
 D-Bus messaging between desktops:
 ```
@@ -621,18 +621,12 @@ rcctl start apmd
 ```
 Graphical login:
 ```
-exit
-
-echo "exec startxfce4" > ~/.xsession
-
 rcctl enable xenodm
 
 rcctl start xenodm
 ```
 Add here to $USER your normal username to staff group, for performance:
 ```
-su
-
 usermod -G staff $USER
 ```
 If you need audio, and there is no audio, add yourself to _audio group:
@@ -642,9 +636,27 @@ usermod -G _audio $USER
 Update GPU firmware:
 ```
 fw_update
+
+exit
+```
+Graphical login and language, as normal user, edit these
+
+1) nano ~/.profile
+```
+export LANG=fi_FI.UTF-8
+export LC_CTYPE="fi_FI.UTF-8"
+export LC_ALL=""
+```
+2) nano ~/.xsession
+```
+export LANG=fi_FI.UTF-8
+export LC_CTYPE="fi_FI.UTF-8"
+exec startxfce4
 ```
 Reboot:
 ```
+su
+
 reboot
 ```
 
