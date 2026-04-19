@@ -83,7 +83,7 @@ virtualbox-ose-72 virtualbox-ose-kmod-72
 ```
 9.2. Change here your normal username to $USER, to add to vboxusers group:
 ```
-pw groupmod vboxusers -n $USER
+pw groupmod vboxusers -m $USER
 ```
 9.3. Add with sysrc command (adds to /etc/rc.conf):
 ```
