@@ -32,6 +32,117 @@
   - https://vermaden.wordpress.com/2025/07/03/poudriere-inside-freebsd-vnet-jail/
   - https://news.ycombinator.com/item?id=44450746
 
+### FreeBSD XFCE
+
+1. Install from CD .iso , display 128 MB VMSVGA with 3D acceleration.
+
+2. Login as root.
+
+3. Give su (or sudo) rights to your normal user, replace $USER here:
+```
+pw groupmod wheel -m $USER
+```
+4. Install some packages:
+```
+pkg install sudo nano curl wget git zip unzip
+```
+5. If bare metal GPU Intel or AMD:
+```
+pkg install drm-kmod
+```
+6. nano /etc/rc.conf , add there:
+```
+# a) Intel
+sysrc kld_list+=i915kms
+
+# b) AMD
+sysrc kld_list+=amdgpu
+```
+7. Install xorg, xfce and login screen slim:
+```
+pkg install xorg xfce slim
+```
+8. nano /etc/rc.conf , add there:
+```
+sysrc dbus_enable="YES"
+
+sysrc slim_enable="YES"
+```
+9. If VirtualBox:
+```
+pkg install virtualbox-ose-additions
+```
+nano /etc/rc.conf , add there:
+```
+sysrc vboxguest_enable="YES"
+sysrc vboxservice_enable="YES"
+```
+For mouse and keyboard at VirtualBox:
+
+nano /usr/local/etc/X11/xorg.conf.d/20-vbox.conf
+```
+Section "Device"
+    Identifier "Card0"
+    Driver     "vboxvideo"
+EndSection
+```
+Change here your normal username to $USER, to add to vboxusers group:
+```
+pw groupmod vboxusers -m $USER
+```
+10. If change language, check is there language support:
+```
+locale -a grep fi_FI
+```
+11. If change language of whole system, also login screen, nano /etc/login.conf ,
+add to default section:
+```
+default:\
+    :lang=fi_FI.UTF-8:\
+    :charset=UTF-8:\
+```
+Update language change to database:
+```
+cap_mkdb /etc/login.conf
+```
+12. Login as normal user
+```
+exit
+
+# login:
+# password: 
+```
+13. If change language, check is there language support:
+```
+locale -a grep fi_FI
+```
+14. nano ~/.xinitrc , add `exec` line. If change language, add those `export` lines too.
+```
+export LANG=fi_FI.UTF-8
+export LC_ALL=fi_FI.UTF-8
+export LANGUAGE=fi_FI.UTF-8
+exec startxfce4
+```
+15. If change language and VirtualBox:
+```
+su -
+nano /usr/local/etc/X11/xorg.conf.d/90-keyboard.conf
+```
+There at 90-keyboard.conf add:
+```
+Section "InputClass"
+    Identifier "KeyboardDefaults"
+    MatchIsKeyboard "on"
+    Option "XkbLayout" "fi"
+EndSection
+```
+16. Reboot
+```
+reboot
+```
+17. If you changed language, it may ask for renamin user directories, like Desktop,
+Downloads, etc. You can answer "Yes", so you get full translated experience.
+
 ## A critical look at NetBSD’s installer
 
 - https://eerielinux.wordpress.com/2025/05/31/installing-bsd-in-2025-part-3-a-critical-look-at-netbsds-installer/
