@@ -654,6 +654,7 @@ Heavyweight KDE: https://rsadowski.de/posts/2024-01-09-openbsd-kde/
 
 ```
 pkg_add kde kde_plasma kde_plasma_extra
+```
 
 ## Pacman
 
