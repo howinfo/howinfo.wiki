@@ -144,6 +144,8 @@ reboot
 14. If you changed language, it may ask for renamin user directories, like Desktop,
 Downloads, etc. You can answer "Yes", so you get full translated experience.
 
+15. At XFCE desktop keyboard settings, change language, if needed.
+
 ## A critical look at NetBSD’s installer
 
 - https://eerielinux.wordpress.com/2025/05/31/installing-bsd-in-2025-part-3-a-critical-look-at-netbsds-installer/
