@@ -146,6 +146,54 @@ Downloads, etc. You can answer "Yes", so you get full translated experience.
 
 15. At XFCE desktop keyboard settings, change language, if needed.
 
+16. At XFCE desktop terminal, add more software:
+
+Firefox:
+```
+su -
+
+pkg search firefox | more
+
+pkg install firefox
+```
+Lazarus IDE:
+```
+pkg install lazarus-gtk2 fpc-source gdb
+
+# FPC source at directory:
+#   /usr/local/share/fpc-source-3.2.3
+# gdb at directory:
+#   /usr/local/bin/gdb151
+# IDE layout: Modern IDE, Modern Form Editor
+```
+tcl tk 8.6:
+```
+pkg install tcl86 tk86
+
+# search where it is
+pkg info -l tk86 | grep bin/
+
+/usr/local/bin/wish8.6 something.tcl
+
+# make wish command working:
+ln -s /usr/local/bin/wish8.6 /usr/local/bin/wish
+```
+tcl tk 9.0:
+```
+pkg install tcl90 tk90
+```
+locate:
+```
+pkg install plocate
+
+# This did run:
+updatedb
+# But required to run this:
+/etc/periodic/weekly/310.locate
+
+locate something
+```
+
 ## A critical look at NetBSD’s installer
 
 - https://eerielinux.wordpress.com/2025/05/31/installing-bsd-in-2025-part-3-a-critical-look-at-netbsds-installer/
