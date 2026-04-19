@@ -11,6 +11,21 @@
 - [Pacman](#Pacman)
 - [Haiku](#Haiku)
 
+## BSD Week 18-26 of April 2027
+
+https://forum.lunduke.com/t/bsd-week-begins/4118
+
+## Differences between OpenBSD, NetBSD and FreeBSD
+
+For OpenBSD/NetBSD/FreeBSD, they have differences in
+commands and config files how to setup XFCE,
+and different login screens.
+I have not yet figured out how to have graphical
+login screen at NetBSD, so I need to login at
+text mode, and then write `startx`
+
+<img src="https://howinfo.github.io/bsd/linuxmint-screenshot.png" width="100%" alt="VirtualBox Screenshot" />
+
 ## CLI args
 
 `"$@"` adds all cli arguments
