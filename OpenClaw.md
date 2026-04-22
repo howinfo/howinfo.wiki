@@ -1,5 +1,10 @@
 [RasPi](RasPi)
 
+## Anthropic says OpenClaw-style Claude CLI usage is allowed again
+
+- https://docs.openclaw.ai/providers/anthropic
+- https://news.ycombinator.com/item?id=47844269
+
 ## Show HN: CongaLine – Self-hosted isolated AI agent fleet (OpenClaw, Hermes)
 
 - https://github.com/cruxdigital-llc/congaline
