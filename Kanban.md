@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Atlassian enables default data collection to train AI
+
+- https://letsdatascience.com/news/atlassian-enables-default-data-collection-to-train-ai-f71343d8
+- https://news.ycombinator.com/item?id=47833247
+
 ## Show HN: Mini-Diarium - An encrypted, local, cross-platform journaling app
 
 - https://github.com/fjrevoredo/mini-diarium
