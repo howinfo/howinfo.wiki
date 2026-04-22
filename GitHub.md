@@ -1,5 +1,10 @@
 [RISC-V](RISC-V)
 
+## GitHub CLI now collects pseudoanonymous telemetry
+
+- https://cli.github.com/telemetry
+- https://news.ycombinator.com/item?id=47862331
+
 ## GitHub backs down, kills Copilot pull-request ads after backlash
 
 - https://www.theregister.com/2026/03/30/github_copilot_ads_pull_requests/
