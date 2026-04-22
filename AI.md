@@ -4,7 +4,7 @@
 
 [Audio](Audio)
 
-[Claude](Claude)
+[Claude](Claude) - [Mythos](Mythos)
 
 [Codex](Codex)
 
