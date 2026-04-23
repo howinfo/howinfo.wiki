@@ -1,5 +1,9 @@
 [SmartGlasses](SmartGlasses)
 
+## Meta to start capturing employee mouse movements, keystrokes for AI training
+
+- https://www.reuters.com/sustainability/boards-policy-regulation/meta-start-capturing-employee-mouse-movements-keystrokes-ai-training-data-2026-04-21/
+- https://news.ycombinator.com/item?id=47851948
 
 ## Author of "Careless People" banned from saying anything negative about Meta
 
