@@ -12,6 +12,11 @@
 
 ## Backdoor wars
 
+### Iran claims US exploited networking equipment backdoors during strikes
+
+- https://www.tomshardware.com/tech-industry/cyber-security/iran-claims-us-exploited-networking-equipment-backdoors-during-strikes
+- https://news.ycombinator.com/item?id=47861881
+
 ### Surveillance vendors caught abusing access to telcos to track people's locations
 
 - https://techcrunch.com/2026/04/23/surveillance-vendors-caught-abusing-access-to-telcos-to-track-peoples-phone-locations-researchers-say/
