@@ -10,6 +10,11 @@
   - https://the.unknown-universe.co.uk/privacy-security/little-snitch-linux/
   - https://news.ycombinator.com/item?id=47705834
 
+## Linux 7.1 Removes Drivers for Bus Mouse Support
+
+- https://www.phoronix.com/news/Linux-7.1-Input
+- https://news.ycombinator.com/item?id=47890365
+
 ## Linux 7.1 Expected to Begin Removing I486 CPU Support
 
 - https://www.phoronix.com/news/Linux-7.1-Phasing-Out-i486
