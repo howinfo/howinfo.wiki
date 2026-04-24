@@ -406,6 +406,9 @@ Schickling
 
 ## SQLite
 
+- Show HN: Honker – Postgres NOTIFY/LISTEN Semantics for SQLite
+  - https://github.com/russellromney/honker
+  - https://news.ycombinator.com/item?id=47874647
 - Modern SQLite: Features You Didn't Know It Had
   - https://slicker.me/sqlite/features.htm
   - https://news.ycombinator.com/item?id=47616704
