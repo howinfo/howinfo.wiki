@@ -46,6 +46,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Apple fixes bug that cops used to extract deleted chat messages from iPhones
+
+- https://techcrunch.com/2026/04/22/apple-fixes-bug-that-cops-used-to-extract-deleted-chat-messages-from-iphones/
+- https://news.ycombinator.com/item?id=47868867
+
 ## Running YOLO26 Natively on Apple Silicon with MLX
 
 - https://www.webai.com/blog/running-yolo26-natively-on-apple-silicon-with-mlx
