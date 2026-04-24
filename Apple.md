@@ -46,6 +46,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Show HN: Run TRELLIS.2 Image-to-3D generation natively on Apple Silicon
+
+- https://github.com/shivampkumar/trellis-mac
+- https://news.ycombinator.com/item?id=47828896
+
 ## Apple fixes bug that cops used to extract deleted chat messages from iPhones
 
 - https://techcrunch.com/2026/04/22/apple-fixes-bug-that-cops-used-to-extract-deleted-chat-messages-from-iphones/

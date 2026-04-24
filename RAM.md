@@ -2,6 +2,9 @@
 
 - https://www.youtube.com/watch?v=h6GWikWlAQA
 - https://news.ycombinator.com/item?id=47842569
+- YouTuber has DIMM idea, builds working DRAM in backyard
+  - https://www.theregister.com/2026/04/23/youtuber_builds_working_dram/
+  - https://news.ycombinator.com/item?id=47879082
 
 ## Samsung Raises DRAM Prices Another ~30% for Q2 2026
 
