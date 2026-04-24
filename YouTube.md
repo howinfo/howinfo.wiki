@@ -1,3 +1,7 @@
+## Tell HN: YouTube RSS feeds no longer work
+
+- https://news.ycombinator.com/item?id=47872660
+
 ## YouTube showing 90 second non-skippable ads
 
 - https://www.youtube.com/watch?v=pbqM8c9vTyE
