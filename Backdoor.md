@@ -12,6 +12,15 @@
 
 ## Backdoor wars
 
+### Surveillance vendors caught abusing access to telcos to track people's locations
+
+- https://techcrunch.com/2026/04/23/surveillance-vendors-caught-abusing-access-to-telcos-to-track-peoples-phone-locations-researchers-say/
+- https://news.ycombinator.com/item?id=47874814
+
+### The Shocking Secrets of Madison Square Garden’s Surveillance Machine
+
+- https://www.youtube.com/watch?v=pYGHAn83tQk
+
 ### I decompiled the White House's new app
 
 - https://thereallo.dev/blog/decompiling-the-white-house-app
