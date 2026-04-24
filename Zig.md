@@ -1,3 +1,9 @@
+## MerJS: A Zig-native web framework that ships without Node
+
+- https://github.com/justrach/merjs
+- https://merlionjs.com
+- https://news.ycombinator.com/item?id=47832687
+
 ## Minimal x86 Kernel Zig
 
 - https://github.com/lopespm/zig-minimal-kernel-x86
