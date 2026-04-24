@@ -4,6 +4,11 @@
 
 [Mythos](Mythos)
 
+## Anthropic installed a spyware bridge on my machine?
+
+- https://www.thatprivacyguy.com/blog/anthropic-spyware/
+- https://news.ycombinator.com/item?id=47829800
+
 ## Anthropic bans orgs without warning
 
 - https://news.ycombinator.com/item?id=47853021
