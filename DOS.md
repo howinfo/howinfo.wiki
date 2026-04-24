@@ -32,6 +32,11 @@
 - Web search with retro browsers
   - http://frogfind.com
 
+## SDL Now Supports DOS
+
+- https://github.com/libsdl-org/SDL/pull/15377
+- https://news.ycombinator.com/item?id=47892291
+
 ## Open Source DOS Games Community
 
 - DOS games in gwbasic fb for dos and c/c++/fb games converted to ecmascripten
