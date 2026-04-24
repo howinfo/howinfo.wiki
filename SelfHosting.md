@@ -4,6 +4,11 @@
 
 [LocalAI](LocalAI)
 
+## Show HN: Alien – Self-hosting with remote management (written in Rust)
+
+- https://github.com/alienplatform/alien
+- https://news.ycombinator.com/item?id=47835599
+
 ## Show HN: Fakecloud – Free, open-source AWS emulator
 
 - https://github.com/faiscadev/fakecloud
