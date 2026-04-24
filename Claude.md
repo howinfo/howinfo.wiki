@@ -4,6 +4,10 @@
 
 [Mythos](Mythos)
 
+## Anthropic bans orgs without warning
+
+- https://news.ycombinator.com/item?id=47853021
+
 ## gstack
 
 - Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA 
