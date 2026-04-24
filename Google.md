@@ -1,5 +1,10 @@
 [Email](Email)
 
+## Google Cloud customer wakes up to $18,000 bill despite $7 budget
+
+- https://www.tomshardware.com/tech-industry/artificial-intelligence/google-cloud-customer-wakes-up-to-usd18-000-bill-despite-usd7-budget-thanks-to-forgotten-public-api-key-attacker-put-in-60-000-requests-and-blasted-through-usd1-400-spending-cap
+- https://news.ycombinator.com/item?id=47866293
+
 ## Google broke its promise to me – now ICE has my data
 
 - https://www.eff.org/deeplinks/2026/04/google-broke-its-promise-me-now-ice-has-my-data
