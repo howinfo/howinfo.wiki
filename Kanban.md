@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Notion leaks email addresses of all editors of any public page
+
+- https://twitter.com/weezerOSINT/status/2045849358462222720
+- https://news.ycombinator.com/item?id=47824945
+
 ## Atlassian enables default data collection to train AI
 
 - https://letsdatascience.com/news/atlassian-enables-default-data-collection-to-train-ai-f71343d8
