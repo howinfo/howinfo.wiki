@@ -1,3 +1,8 @@
+## Amazon's AI boom is creating mess of duplicate tools and data inside the company
+
+- https://www.businessinsider.com/ai-sprawl-amazon-tool-duplication-data-risk-2026-4
+- https://news.ycombinator.com/item?id=47833134
+
 ## Iranian missile blitz takes down AWS data centers in Bahrain and Dubai
 
 - https://www.tomshardware.com/tech-industry/iranian-missile-blitz-takes-down-aws-data-centers-in-bahrain-and-dubai-amazon-declares-hard-down-status-for-multiple-zones
