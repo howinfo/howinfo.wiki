@@ -1,6 +1,9 @@
 ## Mythos users
 
 - Mozilla
+  - A quick look at Mythos run on Firefox: too much hype?
+    - https://xark.es/b/mythos-firefox-150
+    - https://news.ycombinator.com/item?id=47885042
   - Mozilla Used Anthropic's Mythos to Find and Fix 271 Bugs in Firefox
     - https://www.wired.com/story/mozilla-used-anthropics-mythos-to-find-271-bugs-in-firefox/
     - https://news.ycombinator.com/item?id=47853649
