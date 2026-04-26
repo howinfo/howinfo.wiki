@@ -1,3 +1,13 @@
+## Outlook Linux
+
+a) MS365/Exchange support at Thunderbird/Betterbird
+
+b) https://davmail.sourceforge.net , uses EWS
+
+c) `apt-get install evolution-ews`
+
+c) Paid AddOn for Thunderbird/Betterbird: "Owl for Outlook"
+
 ## Accepting a calendar invite in Outlook could leak your password
 
 - https://www.scmagazine.com/news/accepting-a-calendar-invite-in-outlook-could-leak-your-password

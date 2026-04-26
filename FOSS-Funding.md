@@ -1,3 +1,7 @@
+## Sovereign Tech Fund
+
+- https://de.wikipedia.org/wiki/Sovereign_Tech_Fund#Unterst%C3%BCtzte_Projekte
+
 ## Fossjobs: A job board for Free and Open Source jobs
 
 - https://www.fossjobs.net
