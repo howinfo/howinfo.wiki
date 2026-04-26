@@ -116,9 +116,13 @@ GitHub page at https://github.com/aclap-dev/video-downloadhelper
 
 1. Install vlc and yt-dlp. Deno is needed to solve YouTube download challenges.
 ```
-brew install vlc ffmpeg deno
+brew install vlc ffmpeg deno python@3.14 python-tk@3.14
 
-pip3 install yt-dlp[curl-cffi] --upgrade --user --break-system-packages
+pip3 install "yt-dlp[curl-cffi]" --upgrade --user
+
+echo 'export PATH="/opt/homebrew/opt/python@3.14/bin:$PATH"' >> ~/.zshrc
+
+source ~/.zshrc
 ```
 2. Edit .zshrc:
 ```
