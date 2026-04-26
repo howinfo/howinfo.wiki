@@ -5,6 +5,10 @@
 - https://web.archive.org/web/20230414224923/https://tel.red/
 - https://catalog.redhat.com/en/software/applications/detail/200377
 
+## b) qemu
+
+https://panther.kapsi.fi/posts/2017-09-09_skype_for_business
+
 ## b) Install Pidgin SIPE
 
 Ubuntu, Debian, Linux Mint:
