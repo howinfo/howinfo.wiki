@@ -1,5 +1,16 @@
 [RISC-V](RISC-V)
 
+## Eternal September of Open Source
+
+- https://github.blog/open-source/maintainers/welcome-to-the-eternal-september-of-open-source-heres-what-we-plan-to-do-for-maintainers/
+- https://news.ycombinator.com/item?id=46995142
+- https://news.ycombinator.com/item?id=46999729
+- https://news.ycombinator.com/item?id=47033062
+- https://en.wikipedia.org/wiki/Eternal_September
+- Prolog's Eternal September (2017)
+  - https://storytotell.org/prologs-eternal-september
+  - https://news.ycombinator.com/item?id=43925132
+
 ## GitHub CLI now collects pseudoanonymous telemetry
 
 - https://cli.github.com/telemetry
