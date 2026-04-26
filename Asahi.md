@@ -1,5 +1,9 @@
 # Asahi Linux
 
+## Progress Report: Linux 7.0
+
+- https://asahilinux.org/2026/04/progress-report-7-0/
+
 ## ALS (Ambient Light Sensor) working on M2 MacBook Air
 
 — [Calibration extraction & auto-brightness](https://github.com/AsahiLinux/docs/issues/248)

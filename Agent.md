@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Databases Were Not Designed for This
+
+- https://arpitbhayani.me/blogs/defensive-databases/
+- https://news.ycombinator.com/item?id=47897140
+
 ## Show HN: Paseo – Open-source coding agent interface (desktop, mobile, CLI)
 
 - https://github.com/getpaseo/paseo

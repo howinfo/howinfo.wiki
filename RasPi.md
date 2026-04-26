@@ -2,6 +2,14 @@
 
 [OpenClaw](OpenClaw)
 
+## Explaining Computers: Top 7 Raspberry Pi Desktop OS 2026
+
+- https://www.youtube.com/watch?v=hCN3EkJlwAU
+
+Raspberry Pi desktop operating system group review, featuring
+Raspberry Pi OS, Ubuntu, FydeOS, Twister OS, Armbian, Kali Linux and DietPi.
+All OS included work on the Pi 5, Pi 500, Pi 500+, Pi4 and Pi 400.
+
 ## Experience AI Impact report 2026
 
 - https://static.raspberrypi.org/files/about/Experience_AI_Impact_report_2026.pdf

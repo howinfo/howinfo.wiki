@@ -1,3 +1,8 @@
+## Amateur armed with ChatGPT solves an Erdős problem
+
+- https://www.scientificamerican.com/article/amateur-armed-with-chatgpt-vibe-maths-a-60-year-old-problem/
+- https://news.ycombinator.com/item?id=47903126
+
 ## The Math Is Haunted
 
 - https://overreacted.io/the-math-is-haunted/

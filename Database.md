@@ -10,6 +10,11 @@
 
 [Turso](Turso)
 
+## Statecharts: hierarchical state machines
+
+- https://statecharts.dev
+- https://news.ycombinator.com/item?id=47908833
+
 ## Your File System Is Already A Graph Database
 
 - https://rumproarious.com/2026/04/04/your-file-system-is-already-a-graph-database/

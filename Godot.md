@@ -4,6 +4,11 @@
 
 [Redot](Redot)
 
+## Godot 4.7 Beta with HDR Output, Ray-Tracing Improvements and Editor Enhancements
+
+- https://www.phoronix.com/news/Godot-4.7-Beta
+- https://news.ycombinator.com/item?id=47907350
+
 ## Claude Tips for 3D Work
 
 - https://www.davesnider.com/posts/claude-3d

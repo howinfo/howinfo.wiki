@@ -5,6 +5,9 @@
     - https://github.com/dos-fx/dos-fx
   - [FreeDOS](FreeDOS)
     - https://freedos.org
+- SDL Now Supports DOS
+  - https://github.com/libsdl-org/SDL/pull/15377
+  - https://news.ycombinator.com/item?id=47892291
 - Basic
   - QB64
     - https://en.wikipedia.org/wiki/QB64
