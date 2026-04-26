@@ -92,115 +92,117 @@ Then watch it all collapse when a crisis demands what you optimized away.
 
 In defense, the substitute was the peace dividend. In software, it’s AI.
 
-I wrote about the talent pipeline collapse before. The hiring numbers and the junior-to-senior problem are documented. So is the comprehension crisis. What I didn’t have was the right historical parallel. Now I do.
+I wrote about the [talent pipeline collapse](https://techtrenches.substack.com/p/ai-wont-save-us-from-the-talent-crisis)
+before. The hiring numbers and the junior-to-senior problem are documented.
+So is the [comprehension crisis](https://techtrenches.dev/p/the-comprehension-extinction-ai-isnt).
+What I didn’t have was the right historical parallel. Now I do.
 
 And it tells you something the hiring data doesn’t: how long rebuilding actually takes.
 
-Rebuilding Takes Years. Always.
+### Rebuilding Takes Years. Always.
 
 Every major defense production ramp-up took three to five years for simple systems.
-Five to ten for complex ones. Stinger: thirty months minimum from order to delivery. Javelin: four and a half years to less than double production. 155mm shells: four years and still not at target despite five billion dollars invested. France only restarted propellant production in 2024, seventeen years after shutting it down.
+Five to ten for complex ones.
 
-Money was never the constraint. Knowledge was. RAND found that 10% of technical skills for submarine design need ten years of on-the-job experience to develop, sometimes following a PhD. Apprenticeships in defense trades take two to four years, with five to eight years to reach supervisory competence.
+- Stinger: thirty months minimum from order to delivery.
+- Javelin: four and a half years to less than double production.
+- 155mm shells: four years and still not at target despite five billion dollars invested.
+- France only restarted propellant production in 2024, seventeen years after shutting it down.
 
-Now map that onto software. A junior developer needs three to five years to become a competent mid-level engineer. Five to eight years to become senior. Ten or more to become a principal or architect. That timeline can’t be compressed by throwing money at it. It can’t be compressed by AI either.
+Money was never the constraint. Knowledge was. [RAND found](https://www.rand.org/content/dam/rand/pubs/monographs/2007/RAND_MG608.1.pdf)
+that 10% of technical skills for submarine design need ten years of on-the-job experience to develop, sometimes following a PhD.
+Apprenticeships in defense trades take two to four years, with five to eight years to reach supervisory competence.
 
-A METR randomized controlled trial found that experienced developers using AI coding tools actually took 19% longer on real-world open source tasks. Before starting, they predicted AI would make them 24% faster. The gap between prediction and reality was 43 percentage points. When researchers tried to run a follow-up, a significant share of developers refused to participate if it meant working without AI. They couldn’t imagine going back.
+Now map that onto software. A junior developer needs three to five years to become a competent mid-level engineer.
+Five to eight years to become senior. Ten or more to become a principal or architect.
+That timeline can’t be compressed by throwing money at it. It can’t be compressed by AI either.
 
-The Bill Always Comes Due
+A [METR](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
+randomized controlled trial found that experienced developers using AI coding tools actually took 19% longer
+on real-world open source tasks. Before starting, they predicted AI would make them 24% faster.
+The gap between prediction and reality was 43 percentage points.
+When researchers tried to run a follow-up, a significant share of developers refused to participate
+if it meant working without AI. They couldn’t imagine going back.
 
-The software industry is in year three of the same optimization. Salesforce said it won’t hire more software engineers in 2025. A LeadDev survey found 54% of engineering leaders believe AI copilots will reduce junior hiring long-term. A CRA survey of university computing departments found 62% reported declining enrollment this year.
+## The Bill Always Comes Due
 
-I see it in code review. Review is now the bottleneck. AI generates code fast. Humans review it slow. The industry’s answer is predictable: let AI review AI’s code. I’m not doing that. I’ve reworked our pull request templates instead. Every PR now has to explain what changed, why, what type of change it is, screenshots of before and after. Structured context so the reviewer isn’t guessing. I’m adding dedicated reviewers per project. More eyes, more chances to catch what the model missed.
+The software industry is in year three of the same optimization.
+[Salesforce said](https://sfstandard.com/2025/02/27/salesforce-marcbenioff-layoffs-tech-agents/)
+it won’t hire more software engineers in 2025. A LeadDev survey found 54% of engineering leaders
+believe AI copilots will reduce junior hiring long-term.
+A [CRA survey](https://cra.org/crn/2025/10/cerp-pulse-survey-a-snapshot-of-2025-undergraduate-computing-enrollment-patterns/)
+of university computing departments found 62% reported declining enrollment this year.
 
-But even that doesn’t solve the deeper problem. The skills you need to be effective now are different. Technical expertise alone isn’t enough anymore. You need people who can take ownership, communicate tradeoffs, push back on bad suggestions from a machine that sounds very confident. Leadership qualities. Our last hiring round tells you how rare that is: 2,253 candidates, 2,069 disqualified, 4 hired. A 0.18% conversion rate. The combination of technical skill and the judgment to know when the AI is wrong barely exists in the market anymore.
+I see it in code review. Review is now the bottleneck. AI generates code fast.
+Humans review it slow. The industry’s answer is predictable: let AI review AI’s code.
+I’m not doing that. I’ve reworked our pull request templates instead.
+Every PR now has to explain what changed, why, what type of change it is, screenshots of before and after.
+Structured context so the reviewer isn’t guessing. I’m adding dedicated reviewers per project.
+More eyes, more chances to catch what the model missed.
 
-We document everything. Site Books, SDDs, RVS reports, boilerplate modules with full coverage. It works today, because the people reading those docs have the engineering expertise to act on them. What happens when they don’t? Honestly, I don’t know. Maybe AI in five years is good enough that it won’t matter. Maybe the problem stays manageable. I can’t predict the capabilities of models in 2031.
+But even that doesn’t solve the deeper problem. The skills you need to be effective now are different.
+Technical expertise alone isn’t enough anymore. You need people who can take ownership, communicate tradeoffs,
+push back on bad suggestions from a machine that sounds very confident. Leadership qualities.
+Our last hiring round tells you how rare that is: 2,253 candidates, 2,069 disqualified, 4 hired.
+A 0.18% conversion rate. The combination of technical skill and the judgment to know when
+the AI is wrong barely exists in the market anymore.
 
-But crises don’t send calendar invites. Nobody expected a full-scale land war in Europe in 2022. The defense industry had thirty years to prepare and didn’t. Even Fogbank had records. They weren’t enough without the people who understood what they meant.
+We document everything. Site Books, SDDs, RVS reports, boilerplate modules with full coverage.
+It works today, because the people reading those docs have the engineering expertise to act on them.
+What happens when they don’t? Honestly, I don’t know. Maybe AI in five years is good enough
+that it won’t matter. Maybe the problem stays manageable. I can’t predict the capabilities of models in 2031.
 
-Five to ten years from now, we’ll need senior engineers. People who understand systems end to end, who can debug distributed failures at 2 AM, who carry institutional knowledge that exists nowhere in the codebase. Those engineers don’t exist yet because we’re not creating them. The juniors who should be learning right now are either not being hired or developing what a DoD-funded workforce study calls “AI-mediated competence.” They can prompt an AI. They can’t tell you what the AI got wrong.
+But crises don’t send calendar invites. Nobody expected a full-scale land war in Europe in 2022.
+The defense industry had thirty years to prepare and didn’t. Even Fogbank had records.
+They weren’t enough without the people who understood what they meant.
 
-It’s Fogbank for code. When juniors skip debugging and skip the formative mistakes, they don’t build the tacit expertise. And when my generation of engineers retires, that knowledge doesn’t transfer to the AI.
+Five to ten years from now, we’ll need senior engineers. People who understand systems end to end,
+who can debug distributed failures at 2 AM, who carry institutional knowledge that
+exists nowhere in the codebase. Those engineers don’t exist yet because we’re not creating them.
+The juniors who should be learning right now are either not being hired or developing
+what a DoD-funded workforce study calls “AI-mediated competence.” They can prompt an AI.
+They can’t tell you what the AI got wrong.
+
+It’s Fogbank for code. When juniors skip debugging and skip the formative mistakes,
+they don’t build the tacit expertise. And when my generation of engineers retires,
+that knowledge doesn’t transfer to the AI.
 
 It just disappears.
 
 The West already made this mistake once. The bill came due in Ukraine.
 
-I know how this sounds. I know I’ve written about the talent pipeline before. The defense example isn’t about repeating the argument. It’s about showing what happens if the industry’s expectations don’t work out. Stinger, Javelin, Fogbank, a million shells nobody could make. That’s the cost of betting wrong on optimization. We’re making the same bet with software engineering right now.
+I know how this sounds. I know I’ve written about the talent pipeline before.
+The defense example isn’t about repeating the argument.
+It’s about showing what happens if the industry’s expectations don’t work out.
+Stinger, Javelin, Fogbank, a million shells nobody could make.
+That’s the cost of betting wrong on optimization.
+We’re making the same bet with software engineering right now.
 
-Maybe AI gets good enough, and the bet pays off. Maybe it doesn’t. The defense industry thought peace would last forever, too.
-
-
-Subscribe
-176 Likes
-∙
-42 Restacks
-Discussion about this post
-
-TheElectricPilgrim 
-5d
-Edited
-
-Well it’s not like software is critical for modern infrastructure and services…… hang on, wait I was channeling some politician/tech CEO inner monologue there. The world is nuts. Great article, thanks. I’ve seen AI work really well in some repetitive high-volume jobs like doc processing, but I’ve yet to be convinced it’s a good jack of all trades. It’s a complicated technology and too often the C-suite buys into the marketing hype while the engineers are left wondering why the tools they’ve been told to use are useless.
-
-LIKE (13)
-REPLY
-SHARE
-1 reply by Denis Stetskov
-RNDM31
-5d
-
-Waaaay back in the early days of Imperial Japan when they ported over much of their stuff from Tang Dynasty China, one of the imports was the quite sophisticated Chinese siege artillery and engineering know-how.
-
-That was lost wholesale in one generation after an Emperor decided maintaining the infrastructure of specialist artisans and engineers was a superfluous expense and those folks duly found other livelihoods.
-
-Fast-foward about a thousand years and you had the newly established Tokugawa Shogunate p much renting cannon and gunners from passing European traders to help reduce particularly stubborn rebel strongholds...
-
-LIKE (8)
-REPLY
-SHARE
-1 reply by Denis Stetskov
-32 more comments...
-
-The Great Software Quality Collapse: How We Normalized Catastrophe
-The Apple Calculator leaked 32GB of RAM.
-SEP 19, 2025 • DENIS STETSKOV
-
-457
-
-90
-
-86
+Maybe AI gets good enough, and the bet pays off. Maybe it doesn’t.
+The defense industry thought peace would last forever, too.
 
 
-The Snake That Ate Itself: What Claude Code’s Source Revealed About AI Engineering Culture
-Anthropic claimed 100% of Claude Code is AI-written. A source leak exposed a 3,167-line function, regex sentiment analysis, and 250K wasted API calls…
-APR 1 • DENIS STETSKOV
+1. Comment by TheElectricPilgrim:
 
-832
+Well it’s not like software is critical for modern infrastructure
+and services…… hang on, wait I was channeling some politician/tech
+CEO inner monologue there. The world is nuts. Great article, thanks.
+I’ve seen AI work really well in some repetitive high-volume jobs
+like doc processing, but I’ve yet to be convinced it’s a good
+jack of all trades. It’s a complicated technology and too often
+the C-suite buys into the marketing hype while the engineers are
+left wondering why the tools they’ve been told to use are useless.
 
-159
+2. Comment by Denis Stetskov
 
-165
+Waaaay back in the early days of Imperial Japan when they ported over
+much of their stuff from Tang Dynasty China, one of the imports was
+the quite sophisticated Chinese siege artillery and engineering know-how.
 
+That was lost wholesale in one generation after an Emperor decided
+maintaining the infrastructure of specialist artisans and engineers
+was a superfluous expense and those folks duly found other livelihoods.
 
-The Human Cost of 10x: How AI Is Physically Breaking Senior Engineers
-AI tools increased code review volume by 98% but your brain still runs at 10 bits per second. The physical toll on senior engineers is measurable.
-APR 7 • DENIS STETSKOV
-
-210
-
-38
-
-37
-
-
-Ready for more?
-
-Subscribe
-© 2026 Denis · Privacy ∙ Terms ∙ Collection notice
-Start your Substack
-Get the app
-Substack is the home for great culture
-
+Fast-foward about a thousand years and you had the newly established
+Tokugawa Shogunate p much renting cannon and gunners from passing
+European traders to help reduce particularly stubborn rebel strongholds...
