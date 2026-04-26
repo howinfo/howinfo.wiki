@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Dillo release 3.3.0
+
+- https://dillo-browser.org/release/3.3.0/
+- https://news.ycombinator.com/item?id=47911977
+
 ## What if the browser built the UI for you?
 
 - https://jonno.nz/posts/what-if-your-browser-built-the-ui-for-you/
