@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## Pgrx: Build Postgres Extensions with Rust
+
+- https://github.com/pgcentralfoundation/pgrx
+- https://news.ycombinator.com/item?id=47899669
+
 ## Show HN: Rust based eBook library for Python, with MIT license
 
 - https://github.com/arc53/fast-ebook

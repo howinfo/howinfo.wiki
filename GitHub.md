@@ -2,6 +2,16 @@
 
 [RISC-V](RISC-V)
 
+## An Update on GitHub Availability
+
+- https://github.blog/news-insights/company-news/an-update-on-github-availability/
+- https://news.ycombinator.com/item?id=47932422
+
+## Securing the Git push pipeline: Responding to a critical remote code execution
+
+- https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/
+- https://news.ycombinator.com/item?id=47936414
+
 ## GitHub Copilot code review will start consuming GitHub Actions minutes
 
 - https://github.blog/changelog/2026-04-27-github-copilot-code-review-will-start-consuming-github-actions-minutes-on-june-1-2026/

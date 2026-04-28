@@ -8,6 +8,11 @@
 
 [Go](Go)
 
+## WASM is not quite a stack machine
+
+- https://purplesyringa.moe/blog/wasm-is-not-quite-a-stack-machine/
+- https://news.ycombinator.com/item?id=47930493
+
 ## Show HN: TurboQuant-WASM – Google's vector quantization in the browser
 
 - https://github.com/teamchong/turboquant-wasm
