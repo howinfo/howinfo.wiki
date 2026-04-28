@@ -1,5 +1,23 @@
 # Asahi Linux
 
+## Upgrade to Fedora Asahi Linux Remix 44
+
+GUI upgrade did not work, so using Konsole:
+
+```
+sudo dnf upgrade --refresh
+
+sudo dnf install dnf-plugin-system-upgrade
+
+sudo dnf system-upgrade download --releasever=44 --allowerasing
+
+sudo dnf system-upgrade reboot
+
+sudo dnf upgrade
+
+sudo dnf system-upgrade clean
+```
+
 ## Progress Report: Linux 7.0
 
 - https://asahilinux.org/2026/04/progress-report-7-0/
