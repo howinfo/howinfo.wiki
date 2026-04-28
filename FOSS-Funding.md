@@ -1,3 +1,8 @@
+## Two years without cookies on the site, here's where we ended up
+
+- https://blog.sentry.io/two-years-without-cookies-on-the-site/
+- https://news.ycombinator.com/item?id=47939495
+
 ## Sovereign Tech Fund
 
 - https://de.wikipedia.org/wiki/Sovereign_Tech_Fund#Unterst%C3%BCtzte_Projekte
