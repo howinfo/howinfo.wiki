@@ -4,6 +4,11 @@
 
 [CSS](CSS)
 
+## DOOM running in ChatGPT and Claude
+
+- https://chrisnager.com/blog/doom-runs-in-chatgpt-and-claude/
+- https://news.ycombinator.com/item?id=47939079
+
 ## We ran Doom on a 40 year old printer controller (Agfa Compugraphic 9000PS)
 
 - https://www.youtube.com/watch?v=cltnlks2-uU

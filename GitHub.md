@@ -1,4 +1,16 @@
+[PhantomPatch](PhantomPatch)
+
 [RISC-V](RISC-V)
+
+## GitHub Copilot code review will start consuming GitHub Actions minutes
+
+- https://github.blog/changelog/2026-04-27-github-copilot-code-review-will-start-consuming-github-actions-minutes-on-june-1-2026/
+- https://news.ycombinator.com/item?id=47932028
+
+## GitHub RCE Vulnerability: CVE-2026-3854 Breakdown
+
+- https://www.wiz.io/blog/github-rce-vulnerability-cve-2026-3854
+- https://news.ycombinator.com/item?id=47936479
 
 ## Eternal September of Open Source
 

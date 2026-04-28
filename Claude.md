@@ -4,6 +4,11 @@
 
 [Mythos](Mythos)
 
+## Who owns the code Claude Code wrote?
+
+- https://legallayer.substack.com/p/who-owns-the-claude-code-wrote
+- https://news.ycombinator.com/item?id=47932937
+
 ## Anthropic installed a spyware bridge on my machine?
 
 - https://www.thatprivacyguy.com/blog/anthropic-spyware/

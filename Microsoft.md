@@ -1,46 +1,8 @@
-## Microsoft Accounts Locked
-
-- Veracrypt project update
-  - https://sourceforge.net/p/veracrypt/discussion/general/thread/9620d7a4b3/
-  - https://news.ycombinator.com/item?id=47686549
-  - https://www.404media.co/microsoft-abruptly-terminates-veracrypt-account-halting-windows-updates/
-  - https://news.ycombinator.com/item?id=47690977
-- WireGuard VPN developer's Microsoft account locked
-  - https://twitter.com/EdgeSecurity/status/2041872931576299888
-  - https://news.ycombinator.com/item?id=47697479
-- Tell HN: Microsoft has locked out a bunch of 3rd party Windows driver developers
-  - https://news.ycombinator.com/item?id=47598929
-- Microsoft Locked My Account – I Lost 30 Years of Photos and Work
-  - https://old.reddit.com/r/pcmasterrace/comments/1ldef4p/microsoft_locked_my_account_i_lost_30_years_of/
-  - https://news.ycombinator.com/item?id=44297652
-- Microsoft account bugs locked me out of Notepad – Are thin clients ruining PCs?
-  - https://www.windowscentral.com/microsoft/windows-11/windows-locked-me-out-of-notepad-is-the-thin-client-era-ruining-pcs
-  - https://news.ycombinator.com/item?id=46927098
-- Microsoft won't let me pay a $24 bill, blocking thousands in Azure spending
-  - https://news.ycombinator.com/item?id=46124930
-
-## Microsoft is employing dark patterns to goad users into paying for storage?
-
-- https://lzon.ca/posts/other/microsoft-user-abuse/
-- https://news.ycombinator.com/item?id=47710149
-
-## Microsoft PhotoDNA scanning problem
-
-- https://www.elevenforum.com/t/microsoft-photodna-scanning-problem-it-is-comical-now.45961/
-- https://news.ycombinator.com/item?id=47712340
-
-## People inside Microsoft are fighting to drop mandatory Microsoft Account
-
-- https://www.windowscentral.com/microsoft/windows-11/people-inside-microsoft-are-fighting-to-drop-windows-11s-mandatory-microsoft-account-requirements-during-setup
-- https://news.ycombinator.com/item?id=47542695
-
-## Microsoft Publisher will no longer be supported after October 2026
-
-- https://support.microsoft.com/en-us/office/microsoft-publisher-will-no-longer-be-supported-after-october-2026-ee6302a2-4bc7-4841-babf-8e9be3acbfd7
-- https://news.ycombinator.com/item?id=47653990
-
 ## Microsoft Open Source
 
+- Microsoft VibeVoice: Open-Source Frontier Voice AI
+  - https://github.com/microsoft/VibeVoice
+  - https://news.ycombinator.com/item?id=47933236
 - Microsoft open-sources LiteBox, a security-focused library OS
   - https://github.com/microsoft/litebox
   - https://news.ycombinator.com/item?id=46913793
@@ -83,6 +45,47 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 [X] No AI. No telemetry. No ads and offers. Local account only.
     Minimal questions. No irrelevant multistep questions.
 ```
+
+## Microsoft Accounts Locked
+
+- Veracrypt project update
+  - https://sourceforge.net/p/veracrypt/discussion/general/thread/9620d7a4b3/
+  - https://news.ycombinator.com/item?id=47686549
+  - https://www.404media.co/microsoft-abruptly-terminates-veracrypt-account-halting-windows-updates/
+  - https://news.ycombinator.com/item?id=47690977
+- WireGuard VPN developer's Microsoft account locked
+  - https://twitter.com/EdgeSecurity/status/2041872931576299888
+  - https://news.ycombinator.com/item?id=47697479
+- Tell HN: Microsoft has locked out a bunch of 3rd party Windows driver developers
+  - https://news.ycombinator.com/item?id=47598929
+- Microsoft Locked My Account – I Lost 30 Years of Photos and Work
+  - https://old.reddit.com/r/pcmasterrace/comments/1ldef4p/microsoft_locked_my_account_i_lost_30_years_of/
+  - https://news.ycombinator.com/item?id=44297652
+- Microsoft account bugs locked me out of Notepad – Are thin clients ruining PCs?
+  - https://www.windowscentral.com/microsoft/windows-11/windows-locked-me-out-of-notepad-is-the-thin-client-era-ruining-pcs
+  - https://news.ycombinator.com/item?id=46927098
+- Microsoft won't let me pay a $24 bill, blocking thousands in Azure spending
+  - https://news.ycombinator.com/item?id=46124930
+
+## Microsoft is employing dark patterns to goad users into paying for storage?
+
+- https://lzon.ca/posts/other/microsoft-user-abuse/
+- https://news.ycombinator.com/item?id=47710149
+
+## Microsoft PhotoDNA scanning problem
+
+- https://www.elevenforum.com/t/microsoft-photodna-scanning-problem-it-is-comical-now.45961/
+- https://news.ycombinator.com/item?id=47712340
+
+## People inside Microsoft are fighting to drop mandatory Microsoft Account
+
+- https://www.windowscentral.com/microsoft/windows-11/people-inside-microsoft-are-fighting-to-drop-windows-11s-mandatory-microsoft-account-requirements-during-setup
+- https://news.ycombinator.com/item?id=47542695
+
+## Microsoft Publisher will no longer be supported after October 2026
+
+- https://support.microsoft.com/en-us/office/microsoft-publisher-will-no-longer-be-supported-after-october-2026-ee6302a2-4bc7-4841-babf-8e9be3acbfd7
+- https://news.ycombinator.com/item?id=47653990
 
 ## Copilot
 
