@@ -2,6 +2,11 @@
 
 [Doom](Doom)
 
+## The woes of sanitizing SVGs
+
+- https://muffin.ink/blog/scratch-svg-sanitization/
+- https://news.ycombinator.com/item?id=47922957
+
 ## I use Excalidraw to manage my diagrams for my blog
 
 - https://blog.lysk.tech/excalidraw-frame-export/
