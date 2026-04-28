@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Lessons from building multiplayer browsers
+
+- https://www.alejandro.pe/writing/sail-muddy-lessons
+- https://news.ycombinator.com/item?id=47910877
+
 ## Dillo release 3.3.0
 
 - https://dillo-browser.org/release/3.3.0/
