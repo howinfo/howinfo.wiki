@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Keep Android Open
+
+- https://keepandroidopen.org/en/
+- https://news.ycombinator.com/item?id=47935853
+
 ## Android now stops you sharing your location in photos
 
 - https://shkspr.mobi/blog/2026/04/android-now-stops-you-sharing-your-location-in-photos/
