@@ -11,11 +11,17 @@ sudo dnf install dnf-plugin-system-upgrade
 
 sudo dnf system-upgrade download --releasever=44 --allowerasing
 
-sudo dnf system-upgrade reboot
+sudo dnf5 offline reboot
 
-sudo dnf upgrade
+sudo dnf5 offline clean
+```
+(maybe not these)
+```
+(sudo dnf system-upgrade reboot)
 
-sudo dnf system-upgrade clean
+(sudo dnf upgrade)
+
+(sudo dnf system-upgrade clean)
 ```
 
 ## Progress Report: Linux 7.0
