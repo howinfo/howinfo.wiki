@@ -26,6 +26,14 @@
 
 [Video](Video)
 
+## Requirements to every OS and software
+
+1) AI disabled by default
+
+2) If AI is later enabled, have Local AI, that works offline, and does not send anything to Internet
+
+3) All telemetry disabled by default
+
 ## Qwen-3.6-Plus is the first model to break 1T tokens processed in a day
 
 - https://twitter.com/openrouter/status/2040239467865489874
