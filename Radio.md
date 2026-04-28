@@ -2,6 +2,11 @@
 
 [Solar](Solar)
 
+## The quiet resurgence of RF engineering
+
+- https://atempleton.bearblog.dev/quiet-resurgence-of-rf-engineering/
+- https://news.ycombinator.com/item?id=47903439
+
 ## MeshCore Project - The most reliable off grid messaging system for low bandwidth radios
 
 - https://www.meshcore.co.uk
