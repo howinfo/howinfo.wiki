@@ -15,14 +15,8 @@ sudo dnf5 offline reboot
 
 sudo dnf5 offline clean
 ```
-(maybe not these)
-```
-(sudo dnf system-upgrade reboot)
 
-(sudo dnf upgrade)
-
-(sudo dnf system-upgrade clean)
-```
+https://lunduke.locals.com/post/7890884/asahilinux-fedora-fedora-linux-asahi-remix-44-released-upgrading-in-progress-gui-upgrade
 
 ## Progress Report: Linux 7.0
 
