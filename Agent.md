@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Show HN: OSS Agent I built topped the TerminalBench on Gemini-3-flash-preview
+
+- https://github.com/dirac-run/dirac
+- https://news.ycombinator.com/item?id=47920787
+
 ## A good AGENTS.md is a model upgrade. A bad one is worse than no docs at all
 
 - https://www.augmentcode.com/blog/how-to-write-good-agents-dot-md-files
