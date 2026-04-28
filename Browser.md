@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## The Prompt API
+
+- https://developer.chrome.com/docs/ai/prompt-api
+- https://news.ycombinator.com/item?id=47917026
+
 ## Lessons from building multiplayer browsers
 
 - https://www.alejandro.pe/writing/sail-muddy-lessons
