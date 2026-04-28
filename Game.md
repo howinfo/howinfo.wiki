@@ -6,6 +6,11 @@
 
 [Flutter](Flutter)
 
+## Super ZSNES – GPU Powered SNES Emulator
+
+- https://zsnes.com
+- https://news.ycombinator.com/item?id=47924877
+
 ## LÖVE: 2D Game Framework for Lua
 
 - https://github.com/love2d/love
