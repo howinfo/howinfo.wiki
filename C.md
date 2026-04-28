@@ -1,5 +1,10 @@
 [MemorySafety](MemorySafety)
 
+## C, Just In Time!
+
+- https://dyne.org/cjit/
+- https://news.ycombinator.com/item?id=47939105
+
 ## Best Software Developers
 
 - Use C89
