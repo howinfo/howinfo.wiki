@@ -5,6 +5,9 @@
 GUI upgrade did not work, so using Konsole:
 
 ```
+# To make upgrade working, I had to remove Gambas
+sudo dnf remove gambas3*
+
 sudo dnf upgrade --refresh
 
 sudo dnf install dnf-plugin-system-upgrade
@@ -14,6 +17,9 @@ sudo dnf system-upgrade download --releasever=44 --allowerasing
 sudo dnf5 offline reboot
 
 sudo dnf5 offline clean
+
+# Installing Gambas again
+sudo dnf install gambas3*
 ```
 
 https://lunduke.locals.com/post/7890884/asahilinux-fedora-fedora-linux-asahi-remix-44-released-upgrading-in-progress-gui-upgrade
