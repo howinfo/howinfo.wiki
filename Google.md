@@ -1,5 +1,10 @@
 [Email](Email)
 
+## Google and Pentagon reportedly agree on deal for 'any lawful' use of AI
+
+- https://www.theverge.com/ai-artificial-intelligence/919494/google-pentagon-classified-ai-deal
+- https://news.ycombinator.com/item?id=47936156
+
 ## Google Cloud customer wakes up to $18,000 bill despite $7 budget
 
 - https://www.tomshardware.com/tech-industry/artificial-intelligence/google-cloud-customer-wakes-up-to-usd18-000-bill-despite-usd7-budget-thanks-to-forgotten-public-api-key-attacker-put-in-60-000-requests-and-blasted-through-usd1-400-spending-cap

@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## A good AGENTS.md is a model upgrade. A bad one is worse than no docs at all
+
+- https://www.augmentcode.com/blog/how-to-write-good-agents-dot-md-files
+- https://news.ycombinator.com/item?id=47938417
+
 ## Databases Were Not Designed for This
 
 - https://arpitbhayani.me/blogs/defensive-databases/
