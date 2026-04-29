@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## Letting AI play my game – building an agentic test harness to help play-testing
+
+- https://blog.jeffschomay.com/letting-ai-play-my-game
+- https://news.ycombinator.com/item?id=47947525
+
 ## DeepSeek-V4: a million-token context that agents can use
 
 - https://huggingface.co/blog/deepseekv4
