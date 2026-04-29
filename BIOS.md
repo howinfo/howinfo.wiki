@@ -1,3 +1,8 @@
+## Lenovo acquires Phoenix Technologies' BIOS business
+
+- https://videocardz.com/newz/lenovo-acquires-phoenix-technologies-bios-business
+- https://news.ycombinator.com/item?id=47939539
+
 ## Ubios: China's Alternative to UEFI
 
 - https://pbxscience.com/ubios-chinas-alternative-to-uefi-and-the-new-era-of-firmware-standards/

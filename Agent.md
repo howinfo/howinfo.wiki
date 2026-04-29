@@ -4,6 +4,11 @@
 
 [MCP](MCP)
 
+## DeepSeek-V4: a million-token context that agents can use
+
+- https://huggingface.co/blog/deepseekv4
+- https://news.ycombinator.com/item?id=47937154
+
 ## Show HN: OSS Agent I built topped the TerminalBench on Gemini-3-flash-preview
 
 - https://github.com/dirac-run/dirac
