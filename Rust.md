@@ -10,6 +10,11 @@
 
 [Swift](Swift)
 
+## Bugs Rust won't catch
+
+- https://corrode.dev/blog/bugs-rust-wont-catch/
+- https://news.ycombinator.com/item?id=47943499
+
 ## Pgrx: Build Postgres Extensions with Rust
 
 - https://github.com/pgcentralfoundation/pgrx
