@@ -9,6 +9,7 @@
     - https://github.com/microsoft/MS-DOS/blob/main/v1.25/Tim_Paterson_16Dec2013_email.txt
   - MS-DOS 1.25, 2.0 and 4.0
     - https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0
+    - https://www.zdnet.com/article/its-baaack-microsoft-and-ibm-open-source-ms-dos-4-0/
     - https://starfrost.net/blog/001-mdos4-part-1/
     - https://devblogs.microsoft.com/commandline/re-open-sourcing-ms-dos-1-25-and-2-0/
     - https://github.com/Microsoft/MS-DOS
