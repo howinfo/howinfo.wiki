@@ -1,5 +1,17 @@
 ## Microsoft Open Source
 
+- MS-DOS
+  - MS-DOS 1.0 etc
+    - https://opensource.microsoft.com/blog/2026/04/28/continuing-the-story-of-early-dos-development/
+    - https://www.zdnet.com/article/microsoft-open-sources-dos-1-0-much-more-than-the-code/
+    - https://news.ycombinator.com/item?id=47939613
+    - https://github.com/DOS-History/Paterson-Listings
+    - https://github.com/microsoft/MS-DOS/blob/main/v1.25/Tim_Paterson_16Dec2013_email.txt
+  - MS-DOS 1.25, 2.0 and 4.0
+    - https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0
+    - https://starfrost.net/blog/001-mdos4-part-1/
+    - https://devblogs.microsoft.com/commandline/re-open-sourcing-ms-dos-1-25-and-2-0/
+    - https://github.com/Microsoft/MS-DOS
 - Microsoft VibeVoice: Open-Source Frontier Voice AI
   - https://github.com/microsoft/VibeVoice
   - https://news.ycombinator.com/item?id=47933236
@@ -30,8 +42,6 @@
   - https://github.com/microsoft/Microsoft-3D-Movie-Maker
   - https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie
   - https://web.archive.org/web/20220504043113/https://lunduke.substack.com/p/microsoft-open-sources-1995s-3d-movie?s=r
-- MS-DOS
-  - https://github.com/Microsoft/MS-DOS
 - WinFile
   - https://github.com/Microsoft/winfile
 - GW-Basic
