@@ -12,6 +12,11 @@
 
 ## Backdoor wars
 
+### Maryland becomes first state to ban surveillance pricing in grocery stores
+
+- https://www.theguardian.com/technology/2026/apr/29/maryland-grocery-stores-ban-surveillance-pricing
+- https://news.ycombinator.com/item?id=47951007
+
 ### Iran claims US exploited networking equipment backdoors during strikes
 
 - https://www.tomshardware.com/tech-industry/cyber-security/iran-claims-us-exploited-networking-equipment-backdoors-during-strikes
