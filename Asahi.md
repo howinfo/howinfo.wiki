@@ -2,6 +2,8 @@
 
 ## Upgrade to Fedora Asahi Linux Remix 44
 
+https://fedoramagazine.org/announcing-fedora-linux-44/
+
 GUI upgrade did not work, so using Konsole:
 
 ```
