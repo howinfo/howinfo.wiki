@@ -305,6 +305,9 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- Making AI chatbots friendly leads to mistakes and support of conspiracy theories
+  - https://www.theguardian.com/technology/2026/apr/29/making-ai-chatbots-more-friendly-mistakes-support-false-beliefs-conspiracy-theories-study
+  - https://news.ycombinator.com/item?id=47949538
 - Project Glasswing: Securing critical software for the AI era
   - https://www.anthropic.com/glasswing
   - TLDR: It's an ad for private expensive AI that only Big Tech is allowed to use, so Anthropic gets more money
