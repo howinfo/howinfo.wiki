@@ -4,6 +4,11 @@
 
 [LocalAI](LocalAI)
 
+## Self-updating screenshots
+
+- https://interblah.net/self-updating-screenshots
+- https://news.ycombinator.com/item?id=47908051
+
 ## Localsend: An open-source cross-platform alternative to AirDrop
 
 - https://github.com/localsend/localsend
