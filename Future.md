@@ -1,5 +1,10 @@
 # Future is already here
 
+## How to Build the Future: Demis Hassabis
+
+- https://www.youtube.com/watch?v=JNyuX1zoOgU
+- https://news.ycombinator.com/item?id=47948664
+
 ## Hardware
 
 - Not unrepairable devices, that produce E-waste https://www.youtube.com/watch?v=JgDZF5Aiums

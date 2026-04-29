@@ -18,6 +18,9 @@
   - https://news.ycombinator.com/item?id=47479183
 - ExplainingComputers: Linux Age Verification: FOSS in the Brave New World
   - https://www.youtube.com/watch?v=ud7NEaHKP-k
+- Online age verification is the hill to die on
+  - https://x.com/GlennMeder/status/2049088498163216560
+  - https://news.ycombinator.com/item?id=47950091
 
 ## Some of the Operating Systems that exclude California/Colorado due to age verification
 
