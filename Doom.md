@@ -4,6 +4,11 @@
 
 [CSS](CSS)
 
+## A playable DOOM MCP app
+
+- https://chrisnager.com/blog/doom-runs-in-chatgpt-and-claude/
+- https://news.ycombinator.com/item?id=47939079
+
 ## Cubedoom
 
 - License: GPL-3.0-only
