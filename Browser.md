@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Show HN: Adblock-rust Manager – Firefox extension to enable the Brave ad blocker
+
+- https://github.com/electricant/adblock-rust-manager
+- https://news.ycombinator.com/item?id=47947369
+
 ## The Prompt API
 
 - https://developer.chrome.com/docs/ai/prompt-api
