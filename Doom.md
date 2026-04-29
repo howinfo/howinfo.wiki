@@ -4,6 +4,14 @@
 
 [CSS](CSS)
 
+## Cubedoom
+
+- License: GPL-3.0-only
+- https://github.com/navid-m/cubedoom
+- arena shooter
+- implemented entirely in the Spectre Programming Language https://github.com/spectrelang/spectre
+- https://spectrelang.org/log/devlog#cubedoom
+
 ## DOOM running in ChatGPT and Claude
 
 - https://chrisnager.com/blog/doom-runs-in-chatgpt-and-claude/
