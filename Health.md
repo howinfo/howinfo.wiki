@@ -1,3 +1,8 @@
+## FDA approves first gene therapy for treatment of genetic hearing loss
+
+- https://www.fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher
+- https://news.ycombinator.com/item?id=47919733
+
 ## Scientists observe an immune signaling complex forming inside cells
 
 - https://news.stanford.edu/stories/2026/03/immune-response-inside-cells-inflammation-research
