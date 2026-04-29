@@ -6,6 +6,13 @@
 
 [Rust](Rust)
 
+## Quarkdown – Markdown with Superpowers
+
+- GPL-3.0 license
+- https://quarkdown.com
+- https://github.com/iamgio/quarkdown
+- https://news.ycombinator.com/item?id=47919240
+
 ## Pretty Fish: A better mermaid diagram editor
 
 - https://pretty.fish
