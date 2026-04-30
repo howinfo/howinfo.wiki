@@ -10,6 +10,16 @@ https://github.com/wekan/omi
 
 https://lunduke.locals.com/post/7681638/versioncontrol-amiga-freedos-omi-new-version-control-i-was-thinking-about-porting-fossil
 
+## We need a federation of forges
+
+- https://blog.tangled.org/federation/
+- https://news.ycombinator.com/item?id=47948603
+
+## Soft launch of open-source code platform for government
+
+- https://www.nldigitalgovernment.nl/news/soft-launch-for-government-open-source-code-platform/
+- https://news.ycombinator.com/item?id=47945918
+
 ## More on Version Control
 
 - https://bramcohen.com/p/more-on-version-control

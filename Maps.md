@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## OpenTrafficMap
+
+- https://opentrafficmap.org
+- https://news.ycombinator.com/item?id=47953541
+
 ## Show HN: Moon simulator game, ray-casting
 
 - https://mooncraft2000.com
