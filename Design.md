@@ -8,6 +8,11 @@
 
 [StyleGuide](StyleGuide)
 
+## Laws of UX
+
+- https://lawsofux.com
+- https://news.ycombinator.com/item?id=47951137
+
 ## Show HN: I spent 4 years building a UI design tool with only the features I use
 
 - https://vecti.com

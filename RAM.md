@@ -1,3 +1,8 @@
+## DRAM Crunch: Lessons for System Design
+
+- https://www.eetimes.com/what-the-dram-crunch-teaches-us-about-system-design/
+- https://news.ycombinator.com/item?id=47933359
+
 ## Making RAM at Home
 
 - https://www.youtube.com/watch?v=h6GWikWlAQA
