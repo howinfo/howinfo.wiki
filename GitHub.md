@@ -130,6 +130,9 @@
 
 ## Alternatives
 
+- If I could make my own GitHub
+  - https://matduggan.com/if-i-could-make-my-own-github/
+  - https://news.ycombinator.com/item?id=47962269
 - OpenAI is developing alternative to Microsoft's GitHub
   - https://www.reuters.com/business/openai-is-developing-alternative-microsofts-github-information-reports-2026-03-03/
   - https://news.ycombinator.com/item?id=47241272

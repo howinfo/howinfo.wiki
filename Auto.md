@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Can I disable all data collection from my vehicle?
+
+- https://rivian.com/support/article/can-i-disable-all-data-collection-from-my-vehicle
+- https://news.ycombinator.com/item?id=47967786
+
 ## Honda is killing its EVs
 
 - https://techcrunch.com/2026/03/14/honda-is-killing-its-evs-and-any-chance-of-competing-in-the-future/

@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Copyfail
+
+- https://copy.fail
+- https://news.ycombinator.com/item?id=47952181
+
 ## Credentials for Linux: Bringing Passkeys to the Linux Desktop
 
 - https://alfioemanuele.io/talks/2026/02/01/fosdem-2026-credentials-for-linux.html
