@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## For Linux kernel vulnerabilities, there is no heads-up to distributions
+
+- https://www.openwall.com/lists/oss-security/2026/04/30/10
+- https://news.ycombinator.com/item?id=47965108
+
 ## Copyfail
 
 - https://copy.fail
