@@ -2,6 +2,13 @@
 
 [SmallWeb](SmallWeb)
 
+## SearXNG
+
+- https://searxng.org
+- https://github.com/searxng/searxng
+- https://searxng.space
+- https://en.wikipedia.org/wiki/SearXNG
+
 ## Braxman discusses various search alternatives
 
 Braxman discusses what each search does, what each is, and what each offers. Choose the right one for you need.
