@@ -4,6 +4,11 @@
 
 [LocalAI](LocalAI)
 
+## Tvheadend: Self-Hosted IPTV Server
+
+- https://tvheadend.org
+- https://news.ycombinator.com/item?id=47944409
+
 ## Self-updating screenshots
 
 - https://interblah.net/self-updating-screenshots
