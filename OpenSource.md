@@ -1,3 +1,8 @@
+## A Report on Burnout in Open Source Software Communities (2025)
+
+- https://mirandaheath.website/static/oss_burnout_report_mh_25.pdf
+- https://news.ycombinator.com/item?id=47981669
+
 ## FOSDEM: Open-Source Is Political – Resist Organize Protect
 
 - https://ftp.belnet.be/mirror/FOSDEM/video/2026/janson/SFKNTZ-welcome_to_fosdem_2026.mp4
