@@ -1,6 +1,20 @@
+[3D](3D)
+
+[Document](Document)
+
+[Image](Image)
+
+[PDF](PDF)
+
+[PostScript](PostScript)
+
 [Search](Search)
 
 [SmallWeb](SmallWeb)
+
+[SVG](SVG)
+
+[Video](Video)
 
 ## Show HN: Adblock-rust Manager – Firefox extension to enable the Brave ad blocker
 

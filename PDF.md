@@ -1,8 +1,12 @@
-Also see: [Document](Document)
+[Browser](Browser)
 
-Also see: [Doom](Doom)
+[Document](Document)
 
-Also see: [Quake](Quake)
+[Doom](Doom)
+
+[PostScript](PostScript)
+
+[Quake](Quake)
 
 ## Show HN: Mdpdf a 2k line C CLI to convert Markdown to tiny PDFs
 
