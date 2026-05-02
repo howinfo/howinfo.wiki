@@ -1,5 +1,10 @@
 [MemorySafety](MemorySafety)
 
+## Lib0xc: A set of C standard library-adjacent APIs for safer systems programming
+
+- https://github.com/microsoft/lib0xc
+- https://news.ycombinator.com/item?id=47978834
+
 ## C, Just In Time!
 
 - https://dyne.org/cjit/
