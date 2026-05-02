@@ -1,5 +1,10 @@
 Note: These links about Azure are from news about opinions of someone else. These are not opinions of maintainer of this news wiki.
 
+## Chasing a SharedKey signature mismatch: fix azurerm_storage_table_entity
+
+- https://topaz.thecloudtheory.com/blog/debugging-table-entity-auth/
+- https://news.ycombinator.com/item?id=47959907
+
 ## Decisions that eroded trust in Azure – by a former Azure Core engineer
 
 - https://isolveproblems.substack.com/p/how-microsoft-vaporized-a-trillion
