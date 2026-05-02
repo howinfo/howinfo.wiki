@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Whohas – Command-line utility for cross-distro, cross-repository package search
+
+- https://github.com/whohas/whohas
+- https://news.ycombinator.com/item?id=47975592
+
 ## SearXNG
 
 - https://searxng.org
