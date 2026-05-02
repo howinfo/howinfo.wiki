@@ -4,6 +4,13 @@
 
 [MCP](MCP)
 
+[Testing](Testing)
+
+## I built the Playwright for desktop apps. 80% token savings
+
+- https://github.com/lahfir/agent-desktop
+- https://news.ycombinator.com/item?id=47982708
+
 ## Letting AI play my game – building an agentic test harness to help play-testing
 
 - https://blog.jeffschomay.com/letting-ai-play-my-game
