@@ -1,8 +1,17 @@
 [AI](AI)
 
+[Agent](Agent)
+
 [CLI](CLI)
 
 [Mythos](Mythos)
+
+[Testing](Testing)
+
+## Governor – a Claude Code plugin to reduce token/context waste
+
+- https://github.com/0xhimanshu/governor
+- https://news.ycombinator.com/item?id=47982718
 
 ## Who owns the code Claude Code wrote?
 
