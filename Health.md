@@ -1,7 +1,6 @@
-## The smelly baby problem 
+[RestoreParadise](RestoreParadise)
 
-- https://www.worksinprogress.news/p/how-disposable-diapers-conquered
-- https://news.ycombinator.com/item?id=47950070
+[Smell](Smell)
 
 ## FDA approves first gene therapy for treatment of genetic hearing loss
 
