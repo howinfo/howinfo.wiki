@@ -1,5 +1,9 @@
 [Repair](Repair)
 
+## Chinese Robots Are Flooding America. I Brought One Home.
+
+- https://www.youtube.com/watch?v=ucy9VTLDwPU
+
 ## Eka’s robotic claw feels like we're approaching a ChatGPT moment
 
 - https://www.wired.com/story/when-robots-have-their-chatgpt-moment-remember-these-pincers/
