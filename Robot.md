@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Eka’s robotic claw feels like we're approaching a ChatGPT moment
+
+- https://www.wired.com/story/when-robots-have-their-chatgpt-moment-remember-these-pincers/
+- https://news.ycombinator.com/item?id=47955789
+
 ## 30 Years Ago, Robots Learned to Walk Without Falling
 
 - https://spectrum.ieee.org/honda-p2-robot-ieee-milestone
