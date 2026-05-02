@@ -2,6 +2,9 @@
 
 ## Artemis
 
+- Artemis II Photo Timeline
+  - https://artemistimeline.com/#artemis-ii-walkout-nhq202604010003
+  - https://news.ycombinator.com/item?id=47954394
 - Artemis II crew see first glimpse of far side of Moon
   - https://www.bbc.com/news/videos/ce3d5gkd2geo
   - https://news.ycombinator.com/item?id=47649721
