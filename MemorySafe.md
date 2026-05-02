@@ -2,6 +2,11 @@
 
 [Rust](Rust)
 
+## Integer Overflow Checking Cost
+
+- https://danluu.com/integer-overflow/
+- https://news.ycombinator.com/item?id=47956671
+
 ## RustCC: Bringing Rust-Style Safety to C++17 via Policy Enforcement
 
 - https://github.com/yunquleonliu/RustCC-Profiler/blob/main/Rust_Cpp_Manifesto.md
