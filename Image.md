@@ -2,6 +2,8 @@
 
 [AI](AI)
 
+[Animation](Animation)
+
 [Audio](Audio)
 
 [Archive](Archive)
