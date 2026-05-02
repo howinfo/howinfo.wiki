@@ -1,5 +1,9 @@
 [Repair](Repair)
 
+## Tesla Optimus Robot New Hands and Grok Integration
+
+- https://www.youtube.com/shorts/mOIxtSSa1NE
+
 ## Chinese Robots Are Flooding America. I Brought One Home.
 
 - https://www.youtube.com/watch?v=ucy9VTLDwPU
