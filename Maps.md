@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## Apocalypse Early Warning System
+
+- https://ews.kylemcdonald.net
+- https://news.ycombinator.com/item?id=47976566
+
 ## OpenTrafficMap
 
 - https://opentrafficmap.org
