@@ -5,7 +5,7 @@ Website: https://leo-editor.github.io/leo-editor/
 ## How to install Leo to Ubuntu 24.04
 
 ```
-sudo apt -y install python-is-python3 python3-setuptools python3-pip qt6* *pyqt6*
+sudo apt-get -y install python-is-python3 python3-setuptools python3-pip qt6* *pyqt6*
 
 pip install leo --break-system-packages --upgrade
 ```
