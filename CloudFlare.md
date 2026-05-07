@@ -2,7 +2,19 @@
 
 [Browser](Browser)
 
+[Email](Email)
+
 [Sandbox](Sandbox)
+
+## Agents can now create Cloudflare accounts, buy domains, and deploy
+
+- https://blog.cloudflare.com/agents-stripe-projects/
+- https://news.ycombinator.com/item?id=48031684
+
+## Cloudflare Email Service: now in public beta. Ready for your agents
+
+- https://blog.cloudflare.com/email-for-agents/
+- https://news.ycombinator.com/item?id=47792593
 
 ## Building a CLI for All of Cloudflare
 

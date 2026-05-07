@@ -1,3 +1,5 @@
+[Agent](Agent)
+
 [CloudFlare](CloudFlare)
 
 [BrowserStack](BrowserStack)
@@ -12,6 +14,11 @@
 
 - https://blog.cloudflare.com/email-for-agents/
 - https://news.ycombinator.com/item?id=47792593
+
+## Show HN: I built an open-source email builder, alternative to Beefree/Unlayer
+
+- https://play.templatical.com
+- https://news.ycombinator.com/item?id=48038019
 
 ## We have a 99% email reputation, but Gmail disagrees
 

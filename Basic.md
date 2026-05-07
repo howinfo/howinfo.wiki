@@ -1,3 +1,8 @@
+## Building my own Vi text editor in BASIC
+
+- https://leetusman.com/nosebook/yvi
+- https://news.ycombinator.com/item?id=48025540
+
 ## Bringing BASIC back: Microsoft's 6502 BASIC is now Open Source
 
 - https://opensource.microsoft.com/blog/2025/09/03/microsoft-open-source-historic-6502-basic/
