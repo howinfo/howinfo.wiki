@@ -8,6 +8,8 @@
 
 [ORM](ORM)
 
+[SQLite](SQLite)
+
 [Turso](Turso)
 
 ## Statecharts: hierarchical state machines
@@ -408,84 +410,6 @@ Schickling
   - Pull or push requests for events since time something, or rebase. Just persist event log to D1, turso, postgres, elsewhere.
   - Store can be CloudFlare Workers, using web sockets get realtime feedback, receives events, lets everyone know. Replicache is similar architecture.
   - LocalFirstFM podcast has more info
-
-## SQLite
-
-- Show HN: Honker – Postgres NOTIFY/LISTEN Semantics for SQLite
-  - https://github.com/russellromney/honker
-  - https://news.ycombinator.com/item?id=47874647
-- Modern SQLite: Features You Didn't Know It Had
-  - https://slicker.me/sqlite/features.htm
-  - https://news.ycombinator.com/item?id=47616704
-- SQLite: Query Result Formatting in the CLI
-  - https://www.sqlite.org/climode.html
-  - https://news.ycombinator.com/item?id=47306517
-- Show HN: Micasa – track your house from the terminal
-  - https://micasa.dev
-  - https://news.ycombinator.com/item?id=47075124
-- Hamming Distance for Hybrid Search in SQLite
-  - https://notnotp.com/notes/hamming-distance-for-hybrid-search-in-sqlite/
-  - https://news.ycombinator.com/item?id=47021711
-- Many small queries are efficient in SQLite
-  - https://sqlite.org/np1queryprob.html
-  - https://news.ycombinator.com/item?id=46564268
-- Rqlite: Distributed Database Built on SQLite
-  - https://rqlite.io/docs/features/
-  - https://news.ycombinator.com/item?id=46564350
-- Marmot – A distributed SQLite server with MySQL wire compatible interface
-  - https://github.com/maxpert/marmot
-  - https://news.ycombinator.com/item?id=46460676
-  - https://archive.is/wip/wJFLa
-- Building a Durable Execution Engine with SQLite
-  - https://www.morling.dev/blog/building-durable-execution-engine-with-sqlite/
-  - https://news.ycombinator.com/item?id=45992316
-- SQLiteData: A fast, lightweight replacement for SwiftData using SQL and CloudKit
-  - https://github.com/pointfreeco/sqlite-data
-  - https://news.ycombinator.com/item?id=45275582
-- PSA: SQLite WAL checksums fail silently and may lose data
-  - https://avi.im/blag/2025/sqlite-wal-checksum/
-  - https://news.ycombinator.com/item?id=44671373
-- Show HN: AnuDB– Backed on RocksDB, 279x Faster Than SQLite in Parallel Workloads
-  - https://github.com/hash-anu/AnuDB
-  - https://news.ycombinator.com/item?id=43903414
-- Pbf2sqlite: Reading OpenStreetMap into a SQLite Database
-  - https://github.com/osmzoso/pbf2sqlite
-  - https://news.ycombinator.com/item?id=44432058
-- Retrieval Augmented Generation Based on SQLite
-  - https://github.com/ggozad/haiku.rag
-  - https://news.ycombinator.com/item?id=44364216
-- Show HN: gRPSQLite – A SQLite VFS for remote databases via gRPC
-  - https://github.com/danthegoodman1/gRPSQLite
-  - https://news.ycombinator.com/item?id=44282620
-- Show HN: SoloDB – A document database build on top of SQLite with JSONB
-  - https://github.com/Unconcurrent/SoloDB
-  - https://news.ycombinator.com/item?id=44145801
-- Show HN: SQLite JavaScript - extend your database with JavaScript
-  - https://github.com/sqliteai/sqlite-js
-  - https://news.ycombinator.com/item?id=44061836
-- LumoSQL
-  - https://lumosql.org/src/lumosql/doc/trunk/README.md
-  - https://news.ycombinator.com/item?id=44105619
-- Graft
-  - https://sqlsync.dev/posts/stop-syncing-everything/
-  - https://github.com/orbitinghail/graft
-  - https://news.ycombinator.com/item?id=43537272
-- SQLite-on-the-server is misunderstood: Better at hyper-scale than micro-scale
-  - https://rivet.gg/blog/2025-02-16-sqlite-on-the-server-is-misunderstood
-  - https://news.ycombinator.com/item?id=43244307
-- Show HN: SQLite disk page explorer
-  - https://github.com/QuadrupleA/sqlite-page-explorer
-  - https://news.ycombinator.com/item?id=42965198
-  - Uses [Cosmopolitan](Cosmopolitan)
-- Supercharge the One Person Framework with SQLite
-  - https://fractaledmind.github.io/2024/10/16/sqlite-supercharges-rails/
-  - https://news.ycombinator.com/item?id=41858018
-- Zero-latency SQLite storage in every Durable Object
-  - https://simonwillison.net/2024/Oct/13/zero-latency-sqlite-storage-in-every-durable-object/
-  - https://news.ycombinator.com/item?id=41832547
-- Sqlite3 WebAssembly
-  - https://sqlite.org/wasm/doc/trunk/index.md
-  - https://news.ycombinator.com/item?id=41851051
 
 ## Valkey Turns One: Community fork of Redis
 
