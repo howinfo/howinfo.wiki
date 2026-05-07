@@ -1,3 +1,8 @@
+## What PWA Can Do Today
+
+- https://whatpwacando.today
+- https://forums.meteor.com/t/cordova-pwa-todays-thoughts/64577
+
 ## PWA Browser Scorecards
 
 - https://pwascore.com
