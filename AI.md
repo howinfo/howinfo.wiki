@@ -24,6 +24,8 @@
 
 [OpenClaw](OpenClaw)
 
+[TiinyAI](TiinyAI)
+
 [Video](Video)
 
 [Water](Water)
