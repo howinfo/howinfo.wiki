@@ -8,6 +8,10 @@
 
 [Testing](Testing)
 
+## Tell HN: Dont use Claude Design, lost access to my projects after unsubscribing
+
+- https://news.ycombinator.com/item?id=48128003
+
 ## Governor – a Claude Code plugin to reduce token/context waste
 
 - https://github.com/0xhimanshu/governor
