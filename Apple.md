@@ -35,10 +35,10 @@ But ghostty uses a lot of battery, because it's rendering with GPU, it's better 
 ```
 brew install ghostty
 ```
-IRC, install with MacPorts, start with command: hexchat
+HexChat IRC, install with MacPorts, copy ~/.config/hexchat from Linux to macOS and install:
 ```
 yes | sudo port install xorg-server hexchat
-export DISPLAY=:0
+yes | sudo reboot
 hexchat
 ```
 Video player
