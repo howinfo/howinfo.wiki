@@ -4,6 +4,11 @@
 
 [LocalAI](LocalAI)
 
+## I moved my digital stack to Europe
+
+- https://monokai.com/articles/how-i-moved-my-digital-stack-to-europe/
+- https://news.ycombinator.com/item?id=48120629
+
 ## Tvheadend: Self-Hosted IPTV Server
 
 - https://tvheadend.org

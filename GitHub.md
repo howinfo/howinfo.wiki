@@ -130,6 +130,9 @@
 
 ## Alternatives
 
+- Leaving GitHub for Forgejo
+  - https://jorijn.com/en/blog/leaving-github-for-forgejo/
+  - https://news.ycombinator.com/item?id=48121266
 - If I could make my own GitHub
   - https://matduggan.com/if-i-could-make-my-own-github/
   - https://news.ycombinator.com/item?id=47962269
