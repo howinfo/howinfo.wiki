@@ -9,6 +9,7 @@
 
 - https://www.youtube.com/watch?v=AjfrlcmObus
 - One million lines PR merged, Rewrite Bun in Rust: https://github.com/oven-sh/bun/pull/30412
+- https://news.ycombinator.com/item?id=48132488
 - Simplicity is king https://news.ycombinator.com/item?id=43175592
 - Previous video:
   - Zig vs Rust, agentic coding, and intellectual control
