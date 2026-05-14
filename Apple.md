@@ -29,7 +29,9 @@ Homebrew GUI
 ```
 brew install applite
 ```
-Terminal, where split window to many terminals, like Linux Terminator or Konsole
+Terminal, where split window to many terminals, like Linux Terminator or Konsole.
+
+But ghostty uses a lot of battery, because it's rendering with GPU, it's better to use original macOS Terminal.
 ```
 brew install ghostty
 ```
