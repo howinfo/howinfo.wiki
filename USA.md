@@ -1,3 +1,8 @@
+## Twin brothers wipe 96 government databases minutes after being fired
+
+- https://arstechnica.com/tech-policy/2026/05/drop-database-what-not-to-do-after-losing-an-it-job/
+- https://news.ycombinator.com/item?id=48115438
+
 ## War: USA+Israel+Ukraine vs Iran+Russia
 
 - Iran-linked hackers breach FBI director's personal email
