@@ -1,5 +1,10 @@
 [Architecture](Architecture)
 
+## The limits of Rust, or why you should probably not follow Amazon and Cloudflare
+
+- https://kerkour.com/the-limits-of-rust
+- https://news.ycombinator.com/item?id=48122954
+
 ## Bun's Zig-to-Rust rewrite could pop the AI bubble
 
 - https://www.youtube.com/watch?v=AjfrlcmObus
