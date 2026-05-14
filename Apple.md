@@ -10,13 +10,6 @@
 
 [Rust](Rust)
 
-## PearOS: macOS Clone, based on Arch Linux KDE Plasma
-
-- https://pearos.xyz
-- https://www.youtube.com/watch?v=OkVCG0BrXjw
-- https://distrowatch.com/table.php?distribution=pearos
-- https://lunduke.locals.com/post/7914448/pearos-pearos-macos-clone-based-on-arch-linux-kde-plasma-https-pearos-xyz-https-di
-
 ## Update
 
 Homebrew
@@ -58,6 +51,19 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+
+## Microsoft to Brick Office 2019 for Mac on July 13, 2026
+
+- https://support.microsoft.com/en-us/office/update-microsoft-365-or-office-on-your-macos-or-ios-device-f418ae5d-bb5f-4078-b3d9-9340f5dd084e
+- https://news.ycombinator.com/item?id=48140585
+
+## PearOS: macOS Clone, based on Arch Linux KDE Plasma
+
+- https://pearos.xyz
+- https://www.youtube.com/watch?v=OkVCG0BrXjw
+- https://distrowatch.com/table.php?distribution=pearos
+- https://lunduke.locals.com/post/7914448/pearos-pearos-macos-clone-based-on-arch-linux-kde-plasma-https-pearos-xyz-https-di
+
 ## Show HN: Run TRELLIS.2 Image-to-3D generation natively on Apple Silicon
 
 - https://github.com/shivampkumar/trellis-mac
