@@ -2,6 +2,8 @@
 
 [Cheap](Cheap)
 
+[Complexity](Complexity)
+
 [CPU](CPU)
 
 [ConfidentialComputing](ConfidentialComputing)
@@ -11,6 +13,11 @@
 [Python](Python)
 
 [Swift](Swift)
+
+## My graduation cap runs Rust
+
+- https://ericswpark.com/blog/2026/2026-05-12-my-graduation-cap-runs-rust/
+- https://news.ycombinator.com/item?id=48116207
 
 ## Bugs Rust won't catch
 
