@@ -1,5 +1,14 @@
 [Architecture](Architecture)
 
+## Bun's Zig-to-Rust rewrite could pop the AI bubble
+
+- https://www.youtube.com/watch?v=AjfrlcmObus
+- One million lines PR merged, Rewrite Bun in Rust: https://github.com/oven-sh/bun/pull/30412
+- Simplicity is king https://news.ycombinator.com/item?id=43175592
+- Previous video:
+  - Zig vs Rust, agentic coding, and intellectual control
+  - https://www.youtube.com/watch?v=urMV1JKbIxs
+
 ## Category Theory Illustrated – Types
 
 - https://abuseofnotation.github.io/category-theory-illustrated/06_type/
