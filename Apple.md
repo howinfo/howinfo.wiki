@@ -37,8 +37,9 @@ brew install ghostty
 ```
 IRC, install with MacPorts, start with command: hexchat
 ```
-yes | sudo port install hexchat
-
+yes | sudo port install xorg-server hexchat
+export DISPLAY=:0
+hexchat
 ```
 Video player
 ```
