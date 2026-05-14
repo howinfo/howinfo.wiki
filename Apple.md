@@ -10,6 +10,13 @@
 
 [Rust](Rust)
 
+## PearOS: macOS Clone, based on Arch Linux KDE Plasma
+
+- https://pearos.xyz
+- https://www.youtube.com/watch?v=OkVCG0BrXjw
+- https://distrowatch.com/table.php?distribution=pearos
+- https://lunduke.locals.com/post/7914448/pearos-pearos-macos-clone-based-on-arch-linux-kde-plasma-https-pearos-xyz-https-di
+
 ## Update
 
 Homebrew
