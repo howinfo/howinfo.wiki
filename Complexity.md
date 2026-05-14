@@ -8,6 +8,7 @@
 - Previous video:
   - Zig vs Rust, agentic coding, and intellectual control
   - https://www.youtube.com/watch?v=urMV1JKbIxs
+  - Linux ranting about C++: https://harmful.cat-v.org/software/c++/linus
 
 ## Category Theory Illustrated – Types
 
