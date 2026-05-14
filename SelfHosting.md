@@ -4,6 +4,11 @@
 
 [LocalAI](LocalAI)
 
+## Traceway: MIT-licensed observability stack you can self-host in ~90s
+
+- https://github.com/tracewayapp/traceway
+- https://news.ycombinator.com/item?id=48091898
+
 ## I moved my digital stack to Europe
 
 - https://monokai.com/articles/how-i-moved-my-digital-stack-to-europe/

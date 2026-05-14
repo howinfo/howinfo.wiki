@@ -1,3 +1,8 @@
+## Web Server on a Nintendo Wii
+
+- http://wii.sjmulder.nl
+- https://news.ycombinator.com/item?id=48078452
+
 ## WavePhoenix – open-source implementation of the Nintendo WaveBird protocol
 
 - https://github.com/loopj/wavephoenix
