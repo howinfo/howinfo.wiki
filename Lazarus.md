@@ -1,3 +1,7 @@
+## Lazarus MDI
+
+- Package/Install: dockedformeditor, AnchorDocking, AnchorDockingDsgn
+
 ## HeidiSQL Available Also for Linux
 
 - https://www.heidisql.com/forum.php?t=44068
