@@ -1,5 +1,11 @@
 [SVG](SVG)
 
+## ASCII by Jason Scott
+
+- https://ascii.textfiles.com
+- https://web.archive.org/web/20260501220231/https://ascii.textfiles.com/
+- https://news.ycombinator.com/item?id=48148726
+
 ## IBM 3270 Information Display System: Color and Programmed Symbols (1979)
 
 - https://bitsavers.org/pdf/ibm/3278/GA33-3056-0_3270_Information_Display_System_Color_and_Programmed_Symbols_3278_3279_3287_Sep1979.pdf
