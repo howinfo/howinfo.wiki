@@ -52,6 +52,11 @@ Local Password Manager
 brew install keepassxc
 ```
 
+## Advanced Mac Substitute
+
+- https://www.v68k.org/advanced-mac-substitute/
+- https://forum.lunduke.com/t/advanced-mac-substitute/4100
+
 ## Microsoft to Brick Office 2019 for Mac on July 13, 2026
 
 - https://support.microsoft.com/en-us/office/update-microsoft-365-or-office-on-your-macos-or-ios-device-f418ae5d-bb5f-4078-b3d9-9340f5dd084e
