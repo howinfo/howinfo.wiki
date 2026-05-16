@@ -2,6 +2,12 @@
 
 [Solar](Solar)
 
+## An australian teen team is making radio astronomy affordable for rural schools
+
+- https://mag.openrockets.com/p/how-an-australian-teen-team-is-making-radio-astronomy-affordable-for-rural-schools-4894opuisyhfdisubgi/?b=2
+- https://parttelescopes.web.app/
+- https://news.ycombinator.com/item?id=48160914
+
 ## The quiet resurgence of RF engineering
 
 - https://atempleton.bearblog.dev/quiet-resurgence-of-rf-engineering/
