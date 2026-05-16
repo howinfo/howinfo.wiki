@@ -15,6 +15,11 @@
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 - [MAKERphone 2](MAKERphone2)
 
+## Where to buy a non-Apple, non-Google smartphone
+
+- https://www.theregister.com/on-prem/2026/05/01/where-to-buy-a-non-apple-non-google-smartphone/5219681
+- https://news.ycombinator.com/item?id=48158130
+
 ## Privacy phone
 
 - Punkt. Unveils MC03 Smartphone
