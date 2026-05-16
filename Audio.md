@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## DIY open-source ultrasound hardware on the rp2040/rp2350
+
+- http://un0rick.cc/pic0rick
+- https://news.ycombinator.com/item?id=48138913
+
 ## Škoda DuoBell: A bicycle bell that penetrates noise-cancelling headphones
 
 - https://www.skoda-storyboard.com/en/skoda-world/skoda-duobell-a-bicycle-bell-that-outsmarts-even-smart-headphones/
