@@ -1,3 +1,8 @@
+## Windows 9x Subsystem for Linux
+
+- https://codeberg.org/hails/wsl9x
+- https://news.ycombinator.com/item?id=48120162
+
 ## Works
 
 - Win95: Tcl/Tk https://www.tcl-lang.org/software/tcltk/8.0.html#platforms
