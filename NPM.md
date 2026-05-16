@@ -1,3 +1,9 @@
+## Postmortem: TanStack NPM supply-chain compromise
+
+- https://tanstack.com/blog/npm-supply-chain-compromise-postmortem
+- https://github.com/TanStack/router/issues/7383
+- https://news.ycombinator.com/item?id=48100706
+
 ## Post Mortem: axios NPM supply chain compromise
 
 - https://github.com/axios/axios/issues/10636
