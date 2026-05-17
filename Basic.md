@@ -1,3 +1,7 @@
+## Awesome Basic
+
+https://github.com/JohnBlood/awesome-basic
+
 ## asp-classic-emulator: Run ASP Classic on macOS, Linux and BSD
 
 - https://github.com/MarceloDelgadoDev/asp-classic-emulator
@@ -18,10 +22,6 @@
 
 - https://sublevelgames.github.io/blogs/2025-07-20-basic-game-hexapawn/
 - https://news.ycombinator.com/item?id=44625846
-
-## Awesome Basic
-
-https://github.com/JohnBlood/awesome-basic
 
 ## Craft Basic (Windows 95 and up)
 
