@@ -25,6 +25,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Playing Atari ST Music on the Amiga with Zero CPU
+
+- https://arnaud-carre.github.io/2026-05-15-ym-fast-emu/
+- https://news.ycombinator.com/item?id=48166920
+
 ## AmiBerry now has JIT for macOS
 
 - Now has JIT (Just In Time) that makes AmiBerry faster at macOS
