@@ -1,5 +1,10 @@
 [3D](3D)
 
+## GenCAD
+
+- https://gencad.github.io
+- https://news.ycombinator.com/item?id=48173429
+
 ## Show HN: AI CAD Harness
 
 - https://fusion.adam.new/install
