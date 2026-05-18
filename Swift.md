@@ -8,6 +8,11 @@
 
 [Haskell](Haskell)
 
+## Native all the way, until you need text
+
+- https://justsitandgrin.im/posts/native-all-the-way-until-you-need-text/
+- https://news.ycombinator.com/item?id=48168058
+
 ## Expanding Swift's IDE Support
 
 - https://swift.org/blog/expanding-swift-ide-support/
