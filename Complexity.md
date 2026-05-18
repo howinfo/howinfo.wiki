@@ -1,5 +1,10 @@
 [Architecture](Architecture)
 
+## Don't Outsource the Learning
+
+- https://addyosmani.com/blog/dont-outsource-learning/
+- https://news.ycombinator.com/item?id=48170118
+
 ## The limits of Rust, or why you should probably not follow Amazon and Cloudflare
 
 - https://kerkour.com/the-limits-of-rust
