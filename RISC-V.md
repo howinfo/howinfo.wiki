@@ -8,6 +8,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## RISC-V and Floating Point
+
+- https://fprox.substack.com/p/risc-v-and-floating-point
+- https://news.ycombinator.com/item?id=48179531
+
 ## Tracking down a 25% Regression on LLVM RISC-V
 
 - https://blog.kaving.me/blog/tracking-down-a-25-regression-on-llvm-risc-v/
