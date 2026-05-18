@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## Design posters showcasing your country's electrical grid
+
+- https://github.com/open-energy-transition/grid2poster
+- https://news.ycombinator.com/item?id=48173849
+
 ## Understand Anything
 
 - https://github.com/Lum1104/Understand-Anything
