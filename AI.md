@@ -24,6 +24,8 @@
 
 [OpenClaw](OpenClaw)
 
+[Qwen](Qwen)
+
 [TiinyAI](TiinyAI)
 
 [Video](Video)
@@ -37,16 +39,6 @@
 2) If AI is later enabled, have Local AI, that works offline, and does not send anything to Internet
 
 3) All telemetry disabled by default
-
-## Qwen 3.7 Preview
-
-- https://twitter.com/Alibaba_Qwen/status/2056403591464984753
-- https://news.ycombinator.com/item?id=48181877
-
-## Qwen-3.6-Plus is the first model to break 1T tokens processed in a day
-
-- https://twitter.com/openrouter/status/2040239467865489874
-- https://news.ycombinator.com/item?id=47653975
 
 ## Eight years of wanting, three months of building with AI
 
@@ -736,11 +728,6 @@ donut: Anti-detect web browser
   - https://www.datarobot.com/blog/pareto-optimized-ai-workflows-syftr/
   - https://news.ycombinator.com/item?id=44116130
 
-## Running Qwen3:30B MoE on an RTX 3070 laptop with Ollama
-
-- https://blog.kekepower.com/blog/2025/jun/02/optimizing_qwen3_large_language_models_on_a_consumer_rtx_3070_laptop.html
-- https://news.ycombinator.com/item?id=44162878
-
 ## Prompting
 
 - Starship: A minimal, fast, and customizable prompt for any shell
@@ -1018,11 +1005,6 @@ Three major architectural innovations have accelerated AI: transformers, diffusi
 
 - https://hanlab.mit.edu/blog/svdquant
 - https://news.ycombinator.com/item?id=42093112
-
-## Qwen2.5-Coder-32B is an LLM that can code well that runs on my Mac
-
-- https://simonwillison.net/2024/Nov/12/qwen25-coder/
-- https://news.ycombinator.com/item?id=42123909
 
 ## Awesome Generative AI Guide
 
