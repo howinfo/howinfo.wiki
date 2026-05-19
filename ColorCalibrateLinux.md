@@ -1,3 +1,5 @@
+[PhotoGIMP](PhotoGIMP)
+
 # Color Calibrate Linux and Gimp
 
 Color calibrating on Linux is a bit more "hands-on" than on Windows or macOS,

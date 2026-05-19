@@ -8,9 +8,11 @@
 
 [Archive](Archive)
 
-[SVG](SVG)
-
 [PDF](PDF)
+
+[PhotoGIMP](PhotoGIMP)
+
+[SVG](SVG)
 
 [Video](Video)
 
