@@ -2,6 +2,12 @@
 
 [Security](Security)
 
+## Q4OS
+
+- https://q4os.org
+- This ultra-lightweight Linux OS just saved my Windows 10 laptop from the scrapheap
+  - https://www.neowin.net/editorials/this-ultra-lightweight-linux-os-just-saved-my-windows-10-laptop-from-the-scrapheap/
+
 ## LittleSnitch for Linux
 
 - https://obdev.at/products/littlesnitch-linux/

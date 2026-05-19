@@ -38,6 +38,11 @@
 
 3) All telemetry disabled by default
 
+## Qwen 3.7 Preview
+
+- https://twitter.com/Alibaba_Qwen/status/2056403591464984753
+- https://news.ycombinator.com/item?id=48181877
+
 ## Qwen-3.6-Plus is the first model to break 1T tokens processed in a day
 
 - https://twitter.com/openrouter/status/2040239467865489874
