@@ -104,41 +104,9 @@ sudo dd if=/dev/sda of=/dev/sdb bs=64M conv=sync status=progress
    at other terminal tab or terminal window to sync write buffers to disk,
    so that copying will not slow down because of buffers full:
 
-syncloop.sh:
-```
-#!/bin/bash
 
-# Set counter
-counter=1
+7. After copying, wait a while that files have been copied to disk. Then unmount, and wait that it unmounts safely. Then:
 
-while true
-do
-  echo "$counter: Syncing write buffers. Press CTRL-C to stop."
-  
-  # Write sync buffers to disk
-  sync
-  
-  # Increment counter
-  ((counter++))
-  
-  # Wait one second
-  sleep 1
-done
-```
-7. Make it executeable:
-```
-chmod +x syncloop.sh
-```
-8. Run it:
-```
-sudo ./syncloop.sh
-```
-9. After copying, stop syncing with Ctrl-C.
-
-Test that all is synced to disk:
-```
-sudo sync
-```
 At file manager click ⏏ Eject to remove disk safely, if it is mounted.
 
 ## Copying all files recursively
@@ -149,8 +117,6 @@ This copies all files and subdirectories recursively. Also run syncloop.sh like 
 sudo su
 
 rsync -aur --progress /media/mint/sourcedir /media/mint/destinationdir
-
-sync
 ```
 If there is need delete files from source so that it fits to destination,
 delete from source, and then sync like this to also delete from destination:
@@ -158,8 +124,6 @@ delete from source, and then sync like this to also delete from destination:
 sudo su
 
 rsync -aur --progress --delete /media/mint/sourcedir /media/mint/destinationdir
-
-sync
 ```
 ## Making partitions
 
