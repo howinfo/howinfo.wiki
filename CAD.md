@@ -1,5 +1,10 @@
 [3D](3D)
 
+## Step.parts, 12,000 open source CAD parts
+
+- https://www.step.parts
+- https://news.ycombinator.com/item?id=48161733
+
 ## GenCAD
 
 - https://gencad.github.io
