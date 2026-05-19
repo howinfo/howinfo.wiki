@@ -5,6 +5,8 @@ Toshiba HDD 4 TB USB3 GPT ext4 disk when the rsync copy speed varies between 70 
 
 ## TLDR: Slow down copying speed
 
+Note: Do not force immediate writes with `sudo sync` command, it will mess up hard drive cache and write operation with too much to do.
+
 **Limit rsync speed:** If you are doing large copies to this disk,
 you can use the `--bwlimit=40M` flag in rsync (limit e.g. 40 MB/s).
 This prevents the disk's own cache from immediately clogging up and can actually
