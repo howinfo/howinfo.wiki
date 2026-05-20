@@ -19,7 +19,7 @@ git clone https://github.com/howinfo/howinfo.github.io.git
 Hard Disk
 
 - [Rescue drive that has bad blocks. Increase disk size with MBR to GPT](HDDrescue)
-- [Slow down copy speed]](HDDcopySpeed.md) so that drive can handle it without going from MB/sec to struggle mode of kb/sec transfer speed
+- [Slow down copy speed](HDDcopySpeed.md) so that drive can handle it without going from MB/sec to struggle mode of kb/sec transfer speed
 - [HDD to SSD, for in-use fast use](HDDtoSSD) but HDD better for longer time storage
 
 Battery
