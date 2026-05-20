@@ -13,10 +13,12 @@ This prevents the disk's own cache from immediately clogging up and can actually
 keep the overall copy smoother as the disk has time to chew through data
 in the background without overwhelming the operating system's queues.
 
+In practice, I needed to limit to 10 MB/s to make it
+not slowing down to kb/s:
 ```
 cd /media/user/BackupDisk
 
-rsync -aur --progress --bwlimit=40M /home/user/files .
+rsync -aur --progress --bwlimit=10M /home/user/files .
 ```
 
 ## Long answer
