@@ -26,6 +26,8 @@
 
 [Qwen](Qwen)
 
+[Security](Security)
+
 [TiinyAI](TiinyAI)
 
 [Video](Video)
