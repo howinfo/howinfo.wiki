@@ -1,5 +1,7 @@
 [Architecture](Architecture)
 
+[Bun](Bun)
+
 ## Don't Outsource the Learning
 
 - https://addyosmani.com/blog/dont-outsource-learning/
@@ -9,17 +11,6 @@
 
 - https://kerkour.com/the-limits-of-rust
 - https://news.ycombinator.com/item?id=48122954
-
-## Bun's Zig-to-Rust rewrite could pop the AI bubble
-
-- https://www.youtube.com/watch?v=AjfrlcmObus
-- One million lines PR merged, Rewrite Bun in Rust: https://github.com/oven-sh/bun/pull/30412
-- https://news.ycombinator.com/item?id=48132488
-- Simplicity is king https://news.ycombinator.com/item?id=43175592
-- Previous video:
-  - Zig vs Rust, agentic coding, and intellectual control
-  - https://www.youtube.com/watch?v=urMV1JKbIxs
-  - Linux ranting about C++: https://harmful.cat-v.org/software/c++/linus
 
 ## Category Theory Illustrated – Types
 
