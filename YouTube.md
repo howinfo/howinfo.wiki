@@ -122,7 +122,7 @@ echo 'export PATH="~/Library/Python/3.14/bin:/opt/homebrew/opt/python@3.14/bin:$
 
 source ~/.zshrc
 
-pip3 install "yt-dlp[curl-cffi]" --upgrade --user --break-system-packages
+pip3 install "yt-dlp[curl-cffi]" --upgrade --user --break-system-packages"
 ```
 2. Edit .zshrc:
 ```
