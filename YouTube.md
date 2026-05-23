@@ -118,7 +118,7 @@ GitHub page at https://github.com/aclap-dev/video-downloadhelper
 ```
 brew install vlc ffmpeg deno python@3.14 python-tk@3.14
 
-echo 'export PATH="/Users/USERNAME/Library/Python/3.14/bin:/opt/homebrew/opt/python@3.14/bin:$PATH"' >> ~/.zshrc
+echo 'export PATH="~/Library/Python/3.14/bin:/opt/homebrew/opt/python@3.14/bin:$PATH"' >> ~/.zshrc
 
 source ~/.zshrc
 
