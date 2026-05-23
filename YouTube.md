@@ -118,7 +118,7 @@ GitHub page at https://github.com/aclap-dev/video-downloadhelper
 ```
 brew install vlc ffmpeg deno python@3.14 python-tk@3.14
 
-echo 'export PATH="~/Library/Python/3.14/bin:/opt/homebrew/opt/python@3.14/bin:$PATH"' >> ~/.zshrc
+echo 'export PATH="~/Library/Python/3.14/bin:$PATH"' >> ~/.zshrc
 
 source ~/.zshrc
 
@@ -130,8 +130,8 @@ nano .zshrc
 ```
 3. Add there this. (noglob option make possible that there is no no need to add escape backslash before `?` in YouTube URL)
 ```
-alias yd="noglob /opt/homebrew/bin/yt-dlp -f 'bv+ba/b' -c --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github"
-alias yd2="noglob /opt/homebrew/bin/yt-dlp -f 'bv+ba/b'  -c --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github --cookies-from-browser chrome"
+alias yd="noglob ~/Library/Python/3.14/bin/yt-dlp -f 'bv+ba/b' -c --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github"
+alias yd2="noglob ~/Library/Python/3.14/bin/yt-dlp -f 'bv+ba/b'  -c --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github --cookies-from-browser chrome"
 ```
 
 4. Save and Exith with Ctrl-o Enter Ctrl-x
