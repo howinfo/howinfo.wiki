@@ -1,6 +1,11 @@
 
 [RISC-V](RISC-V)
 
+## GitHub confirms breach of 3,800 repos via malicious VSCode extension
+
+- https://www.bleepingcomputer.com/news/security/github-confirms-breach-of-3-800-repos-via-malicious-vscode-extension/
+- https://news.ycombinator.com/item?id=48207660
+
 ## The Missing GitHub Status Page
 
 - https://mrshu.github.io/github-statuses/

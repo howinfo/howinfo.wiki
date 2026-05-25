@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Launch HN: Superset (YC P26) – IDE for the agents era
+
+- https://github.com/superset-sh/superset
+- https://news.ycombinator.com/item?id=48236770
+
 ## I built the Playwright for desktop apps. 80% token savings
 
 - https://github.com/lahfir/agent-desktop

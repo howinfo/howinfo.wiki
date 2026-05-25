@@ -4,6 +4,11 @@
 
 [Phone](Phone)
 
+## Slumber a TUI HTTP Client
+
+- https://slumber.lucaspickering.me/
+- https://news.ycombinator.com/item?id=48231938
+
 ## Your Framework May Not Matter
 
 - https://cemrehancavdar.com/2026/02/19/your-framework-may-not-matter/
