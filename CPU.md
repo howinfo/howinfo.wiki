@@ -2,6 +2,11 @@
 
 [AGI](AGI)
 
+## 80386 microcode disassembled
+
+- https://www.reenigne.org/blog/80386-microcode-disassembled/
+- https://news.ycombinator.com/item?id=48247004
+
 ## Arm AGI CPU
 
 - https://newsroom.arm.com/blog/introducing-arm-agi-cpu
