@@ -1,6 +1,9 @@
 ## Microsoft Open Source
 
 - MS-DOS
+  - Microsoft open-sources “the earliest DOS source code discovered to date”
+    - https://arstechnica.com/gadgets/2026/04/microsoft-open-sources-the-earliest-dos-source-code-discovered-to-date/
+    - https://news.ycombinator.com/item?id=48253386
   - MS-DOS 1.0 etc
     - https://opensource.microsoft.com/blog/2026/04/28/continuing-the-story-of-early-dos-development/
     - https://www.zdnet.com/article/microsoft-open-sources-dos-1-0-much-more-than-the-code/

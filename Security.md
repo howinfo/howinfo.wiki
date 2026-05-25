@@ -8,6 +8,11 @@
 
 [Sandbox](Sandbox)
 
+## 2026 HIPAA Security Rule Update
+
+- https://medcurity.com/hipaa-security-rule-2026-update/
+- https://news.ycombinator.com/item?id=48266895
+
 ## CyberGym
 
 - Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale 

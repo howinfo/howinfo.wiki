@@ -1,3 +1,15 @@
+[C64](C64)
+
+## The C64 Dead Test Font
+
+- https://www.masswerk.at/nowgobang/2026/c64-dead-test-font
+- https://news.ycombinator.com/item?id=48254236
+
+## Noroboto: Lying Fonts and Mitigation in Rust
+
+- https://tritium.legal/blog/noroboto
+- https://news.ycombinator.com/item?id=48236791
+
 ## Font Smuggler – Copy hidden brand fonts into Google Docs
 
 - https://brianmoore.com/fontsmuggler/

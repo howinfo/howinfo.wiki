@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Search engines alternatives now that Google isn't Google anymore
+
+- https://techcrunch.com/2026/05/21/six-search-engines-worth-trying-now-that-google-isnt-really-google-anymore/
+- https://news.ycombinator.com/item?id=48266051
+
 ## Whohas – Command-line utility for cross-distro, cross-repository package search
 
 - https://github.com/whohas/whohas

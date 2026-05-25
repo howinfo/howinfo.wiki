@@ -1,3 +1,8 @@
+## CBP Directive 3340-049B: Border Search of Electronic Devices
+
+- https://www.cbp.gov/document/directives/cbp-directive-no-3340-049b-border-search-electronic-devices
+- https://news.ycombinator.com/item?id=48260140
+
 ## Twin brothers wipe 96 government databases minutes after being fired
 
 - https://arstechnica.com/tech-policy/2026/05/drop-database-what-not-to-do-after-losing-an-it-job/
