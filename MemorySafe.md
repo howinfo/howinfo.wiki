@@ -2,6 +2,11 @@
 
 [Rust](Rust)
 
+## Improving C# Memory Safety
+
+- https://devblogs.microsoft.com/dotnet/improving-csharp-memory-safety/
+- https://news.ycombinator.com/item?id=48225782
+
 ## Integer Overflow Checking Cost
 
 - https://danluu.com/integer-overflow/
