@@ -9,7 +9,10 @@
 - [X] Mirror of ReactOS compatible software
 - Translate remaining English texts to Finnish:
   - [ ] ReactOS, In Progress
+    - 2026 https://github.com/reactos/reactos/pull/9066
+    - 2017 https://github.com/reactos/reactos/pull/218
   - [ ] Lazarus
+  - [ ] Gambas Basic
 
 ## ReactOS Shows Improved Stability and 64-Bit Support at Chemnitz Linux Days 2026
 
@@ -55,12 +58,6 @@ This is it for now. More and more details will follow.
 ReactOS 32bit, compiled from source at 2025-03-17, running newest Lazarus 4.0 RC2:
 
 <img src="https://howinfo.github.io/reactos/reactos-lazarus.png" width="100%" alt="ReactOS with newest Lazarus IDE" />
-
-## Translation to Finnish progress
-
-xet7 translated Explorer of ReactOS to Finnish at 2017 https://github.com/reactos/reactos/pull/218
-
-Later will be added more translations to Finnish.
 
 ## What is ReactOS ?
 
