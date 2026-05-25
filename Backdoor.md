@@ -12,6 +12,11 @@
 
 ## Backdoor wars
 
+## Oura says it gets government demands for user data
+
+- https://this.weekinsecurity.com/oura-says-it-gets-government-demands-for-user-data-will-it-share-how-many/
+- https://news.ycombinator.com/item?id=48247876
+
 ### Maryland becomes first state to ban surveillance pricing in grocery stores
 
 - https://www.theguardian.com/technology/2026/apr/29/maryland-grocery-stores-ban-surveillance-pricing
