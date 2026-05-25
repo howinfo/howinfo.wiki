@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## Hengefinder: Finding when the sun aligns with your street
+
+- https://victoriaritvo.com/blog/hengefinder/
+- https://news.ycombinator.com/item?id=48241335
+
 ## Design posters showcasing your country's electrical grid
 
 - https://github.com/open-energy-transition/grid2poster
