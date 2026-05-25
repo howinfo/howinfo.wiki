@@ -1,5 +1,10 @@
 [MemorySafety](MemorySafety)
 
+## Curly braces: An evolution of Unix and C
+
+- https://thalia.dev/blog/unix-braces/
+- https://news.ycombinator.com/item?id=48211418
+
 ## Lib0xc: A set of C standard library-adjacent APIs for safer systems programming
 
 - https://github.com/microsoft/lib0xc

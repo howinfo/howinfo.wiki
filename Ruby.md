@@ -1,5 +1,10 @@
 [Erlang](Erlang)
 
+## Ruby for Good
+
+- https://ti.to/codeforgood/rubyforgood
+- https://news.ycombinator.com/item?id=48258254
+
 ## But what about Ruby on Rails? Why is that not more popular?
 
 It depends on who you ask that from:
