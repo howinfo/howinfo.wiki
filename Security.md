@@ -8,6 +8,11 @@
 
 [Sandbox](Sandbox)
 
+## Netherlands Seizes 800 Servers, Arrests 2 for Aiding Cyberattacks
+
+- https://krebsonsecurity.com/2026/05/netherlands-seizes-800-servers-arrests-2-for-aiding-cyberattacks/
+- https://news.ycombinator.com/item?id=48266906
+
 ## 2026 HIPAA Security Rule Update
 
 - https://medcurity.com/hipaa-security-rule-2026-update/

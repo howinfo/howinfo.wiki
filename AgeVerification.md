@@ -2,6 +2,11 @@
 
 [eIDAS](eIDAS)
 
+## Yoti age checks share facial photos and device fingerprints with third parties
+
+- https://techxplore.com/news/2026-05-online-age-pointless-privacy.html
+- https://news.ycombinator.com/item?id=48271327
+
 ## Does It Age Verify?
 
 - https://github.com/BryanLunduke/DoesItAgeVerify
