@@ -51,6 +51,10 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## CVE-2026-28952: Apple macOS 26.5 Kernel Vuln found by Claude
+
+- https://support.apple.com/en-us/127115
+- https://news.ycombinator.com/item?id=48273169
 
 ## Advanced Mac Substitute
 
