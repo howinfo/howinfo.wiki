@@ -2,6 +2,11 @@
 
 [OpenClaw](OpenClaw)
 
+## CPPL: A Circuit Prompt Programming Language
+
+- https://arxiv.org/abs/2605.17892
+- https://news.ycombinator.com/item?id=48221122
+
 ## Explaining Computers: Top 7 Raspberry Pi Desktop OS 2026
 
 - https://www.youtube.com/watch?v=hCN3EkJlwAU
