@@ -14,6 +14,11 @@
 
 [Swift](Swift)
 
+## Learnings from 100K lines of Rust with AI (2025)
+
+- https://zfhuang99.github.io/rust/claude%20code/codex/contracts/spec-driven%20development/2025/12/01/rust-with-ai.html
+- https://news.ycombinator.com/item?id=48205415
+
 ## My graduation cap runs Rust
 
 - https://ericswpark.com/blog/2026/2026-05-12-my-graduation-cap-runs-rust/

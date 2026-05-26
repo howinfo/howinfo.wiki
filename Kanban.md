@@ -1,5 +1,66 @@
 [Archive](Archive)
 
+## Open source Kanban desktop app that runs parallel agents on every card
+
+- https://www.kanbots.dev
+- https://news.ycombinator.com/item?id=48239413
+
+## Show HN: Multi Kanban Task Board and MCP Server
+
+- https://github.com/dizlexic/moo-tasks
+- https://news.ycombinator.com/item?id=47929378
+
+## Show HN: AgentKanban for VS Code – A task board with agent harness integration
+
+- https://www.agentkanban.io
+- https://news.ycombinator.com/item?id=48120260
+
+## Show HN: Agetor - An open-source Harness Orchestrator
+
+- https://agetor.dev
+- https://github.com/alamops/agetor
+- https://news.ycombinator.com/item?id=48174057
+
+## Ask HN: How do you pilot a service company full of AI agents?
+
+- https://news.ycombinator.com/item?id=48026033
+
+## Show HN: Coding agent where a second agent QAs every PR in a real browser
+
+- https://www.notesasm.com
+- https://news.ycombinator.com/item?id=48197661
+
+## OpenAI shipped privacy-filter, a 1.5B PII tagger you can run locally
+
+- https://redactdesk.app/blog/openai-privacy-filter
+- https://news.ycombinator.com/item?id=47906239
+
+## Show HN: Nimbalyst open-source visual workspace for ClaudeCode, Codex, OpenCode
+
+- https://nimbalyst.com
+- https://github.com/Nimbalyst/nimbalyst
+- https://news.ycombinator.com/item?id=47962230
+
+## Kanban board web app powered by the Redmine API
+
+- https://ricardoborges.github.io/RedKanban/
+- https://news.ycombinator.com/item?id=48250197
+
+## Show HN: Kanban CLI (A local-first, agent-first task manager for the terminal)
+
+- https://codeberg.org/hydrafog/kanban
+- https://news.ycombinator.com/item?id=48256520
+
+## Show HN: Kanban-CLI – a web UI for local Markdown todo lists
+
+- https://github.com/Vochsel/kanban-cli
+- https://news.ycombinator.com/item?id=48016648
+
+## Show HN: I gave Claude and Cursor a seat on my Kanban board
+
+- https://www.youtube.com/watch?v=CD2-NGtshrY
+- https://news.ycombinator.com/item?id=47902406
+
 ## Notion leaks email addresses of all editors of any public page
 
 - https://twitter.com/weezerOSINT/status/2045849358462222720

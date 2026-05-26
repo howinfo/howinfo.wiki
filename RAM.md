@@ -1,7 +1,3 @@
-## COLLAPSE of Personal Computing | Investigation Into the Destruction of Ownership
-
-- https://www.youtube.com/watch?v=zyQwAhppWj8
-
 ## The memory shortage is causing a repricing of consumer electronics
 
 - https://davidoks.blog/p/ai-is-killing-the-cheap-smartphone
