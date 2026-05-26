@@ -8,6 +8,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## Riscrithm – An intuitive RISC-V assembler and optimizer coded in Go
+
+- https://github.com/ghetea-patrick/riscrithm
+- https://news.ycombinator.com/item?id=48271632
+
 ## RISC-V and Floating Point
 
 - https://fprox.substack.com/p/risc-v-and-floating-point

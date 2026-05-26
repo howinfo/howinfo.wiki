@@ -4,6 +4,11 @@
 
 [Image](Image)
 
+## Show HN: OpenBrief – Local-first video downloader/summarizer
+
+- https://github.com/tantara/openbrief
+- https://news.ycombinator.com/item?id=48272393
+
 ## Demonstrating Real Time AV2 Decoding on Consumer Laptops
 
 - http://aomedia.org/blog%20posts/Demonstrating-Real-Time-AV2-Decoding-on-Consumer-Laptops/

@@ -4,6 +4,13 @@
 
 [LocalAI](LocalAI)
 
+[Video](Video)
+
+## Show HN: OpenBrief – Local-first video downloader/summarizer 
+
+- https://github.com/tantara/openbrief
+- https://news.ycombinator.com/item?id=48272393
+
 ## Traceway: MIT-licensed observability stack you can self-host in ~90s
 
 - https://github.com/tracewayapp/traceway
