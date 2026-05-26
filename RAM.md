@@ -1,3 +1,12 @@
+## COLLAPSE of Personal Computing | Investigation Into the Destruction of Ownership
+
+- https://www.youtube.com/watch?v=zyQwAhppWj8
+
+## The memory shortage is causing a repricing of consumer electronics
+
+- https://davidoks.blog/p/ai-is-killing-the-cheap-smartphone
+- https://news.ycombinator.com/item?id=48229319
+
 ## Chinese memory module makers ramp up production as DDR5 breakthrough hits market
 
 - https://www.scmp.com/tech/tech-trends/article/3353464/chinese-memory-module-makers-ramp-production-cxmt-ddr5-breakthrough-hits-market
