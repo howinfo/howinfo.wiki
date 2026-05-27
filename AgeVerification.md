@@ -2,6 +2,8 @@
 
 [eIDAS](eIDAS)
 
+
+
 ## Yoti age checks share facial photos and device fingerprints with third parties
 
 - https://techxplore.com/news/2026-05-online-age-pointless-privacy.html
@@ -110,6 +112,9 @@
 
 ## Discord
 
+- Texas Sues Discord, Seeks Mandatory Age Verification
+  - https://reclaimthenet.org/texas-sues-discord-seeks-mandatory-age-verification
+  - https://news.ycombinator.com/item?id=48297339
 - Discord: Getting Global Age Assurance Right: What We Got Wrong and What's Changing
   - https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing
   - https://news.ycombinator.com/item?id=47140502
