@@ -25,6 +25,12 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Amelinium Web Browser for Amiga
+
+- https://juen.in
+- https://eab.abime.net/showthread.php?t=122494
+- https://www.youtube.com/watch?v=8XqTsS-3-RE
+
 ## Playing Atari ST Music on the Amiga with Zero CPU
 
 - https://arnaud-carre.github.io/2026-05-15-ym-fast-emu/
