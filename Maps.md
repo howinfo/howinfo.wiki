@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## Erin Brockovich made a map to track data centers around the country
+
+- https://www.niemanlab.org/2026/05/erin-brockovich-made-a-map-to-track-data-centers-around-the-country/
+- https://news.ycombinator.com/item?id=48287952
+
 ## Hengefinder: Finding when the sun aligns with your street
 
 - https://victoriaritvo.com/blog/hengefinder/
