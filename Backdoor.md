@@ -12,6 +12,11 @@
 
 ## Backdoor wars
 
+## Motorola phones have started hijacking the Amazon app to insert affiliate codes
+
+- https://9to5google.com/2026/05/25/motorola-amazon-app-hijacking-behavior/
+- https://news.ycombinator.com/item?id=48274794
+
 ## Oura says it gets government demands for user data
 
 - https://this.weekinsecurity.com/oura-says-it-gets-government-demands-for-user-data-will-it-share-how-many/
