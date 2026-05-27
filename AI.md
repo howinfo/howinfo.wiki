@@ -308,6 +308,9 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- Power bills more than 250 per cent higher near data centres
+  - https://www.theglobeandmail.com/investing/investment-ideas/article-market-factors-power-bills-more-than-250-per-cent-higher-near-data/
+  - https://news.ycombinator.com/item?id=48289203
 - Uber president says AI spending is getting 'harder to justify'
   - https://www.theverge.com/transportation/937116/uber-ai-investment-hard-to-justify
   - https://news.ycombinator.com/item?id=48277485
