@@ -8,6 +8,11 @@
 
 [Go](Go)
 
+## Theseus: Translating Win32 to WASM
+
+- https://neugierig.org/software/blog/2026/05/theseus-wasm.html
+- https://news.ycombinator.com/item?id=48264328
+
 ## WASM is not quite a stack machine
 
 - https://purplesyringa.moe/blog/wasm-is-not-quite-a-stack-machine/
