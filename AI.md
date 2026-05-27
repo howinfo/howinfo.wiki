@@ -308,6 +308,9 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- Uber president says AI spending is getting 'harder to justify'
+  - https://www.theverge.com/transportation/937116/uber-ai-investment-hard-to-justify
+  - https://news.ycombinator.com/item?id=48277485
 - I'm Tired of Talking to AI
   - https://orchidfiles.com/im-tired-of-ai-generated-answers/
   - https://news.ycombinator.com/item?id=48292224
