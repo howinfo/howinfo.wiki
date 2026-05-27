@@ -4,6 +4,11 @@
 
 [Image](Image)
 
+## TSDuck: Open-source toolkit for MPEG-TS analysis and manipulation
+
+- https://tsduck.io
+- https://news.ycombinator.com/item?id=48288709
+
 ## Show HN: OpenBrief – Local-first video downloader/summarizer
 
 - https://github.com/tantara/openbrief

@@ -1,5 +1,10 @@
 [MemorySafety](MemorySafety)
 
+## C array types are weird
+
+- https://anselmschueler.com/blogposts/2025-c-pointers/
+- https://news.ycombinator.com/item?id=48263560
+
 ## Curly braces: An evolution of Unix and C
 
 - https://thalia.dev/blog/unix-braces/
