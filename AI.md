@@ -308,6 +308,9 @@ donut: Anti-detect web browser
 
 [Climate](Climate)
 
+- I'm Tired of Talking to AI
+  - https://orchidfiles.com/im-tired-of-ai-generated-answers/
+  - https://news.ycombinator.com/item?id=48292224
 - Making AI chatbots friendly leads to mistakes and support of conspiracy theories
   - https://www.theguardian.com/technology/2026/apr/29/making-ai-chatbots-more-friendly-mistakes-support-false-beliefs-conspiracy-theories-study
   - https://news.ycombinator.com/item?id=47949538
