@@ -2,6 +2,11 @@
 
 [OpenClaw](OpenClaw)
 
+## Show HN: Open-source private home security camera system (end-to-end encryption)
+
+- https://github.com/secluso/core
+- https://news.ycombinator.com/item?id=48330192
+
 ## CPPL: A Circuit Prompt Programming Language
 
 - https://arxiv.org/abs/2605.17892
