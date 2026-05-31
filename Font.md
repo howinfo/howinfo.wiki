@@ -1,5 +1,10 @@
 [C64](C64)
 
+## Shantell Sans
+
+- https://shantellsans.com/process
+- https://news.ycombinator.com/item?id=48341062
+
 ## A few interesting modern pixel fonts
 
 - https://unsung.aresluna.org/a-few-interesting-modern-pixel-fonts/
