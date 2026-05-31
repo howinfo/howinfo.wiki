@@ -1,3 +1,8 @@
+## Zig ELF Linker Improvements Devlog
+
+- https://ziglang.org/devlog/2026/#2026-05-30
+- https://news.ycombinator.com/item?id=48338673
+
 ## MerJS: A Zig-native web framework that ships without Node
 
 - https://github.com/justrach/merjs
