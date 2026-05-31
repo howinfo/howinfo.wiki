@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Pandoc Templates
+
+- https://pandoc-templates.org
+- https://news.ycombinator.com/item?id=48334515
+
 ## ASCII by Jason Scott
 
 - https://ascii.textfiles.com
