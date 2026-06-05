@@ -1,5 +1,12 @@
 ## Microsoft Open Source
 
+- Linux
+  - Azure Linux 4.0 is Microsoft's first general-purpose Linux, derived from Fedora
+    - https://github.com/microsoft/azurelinux
+    - https://en.wikipedia.org/wiki/Azure_Linux
+    - https://techcommunity.microsoft.com/blog/linuxandopensourceblog/announcing-azure-linux-4-0-purpose-built-for-azure-now-in-public-preview/4524267
+    - https://www.boxofcables.dev/azure-linux-4-0-is-microsofts-first-general-purpose-linux/
+    - https://news.ycombinator.com/item?id=48407499
 - MS-DOS
   - Microsoft open-sources “the earliest DOS source code discovered to date”
     - https://arstechnica.com/gadgets/2026/04/microsoft-open-sources-the-earliest-dos-source-code-discovered-to-date/
@@ -50,6 +57,15 @@
   - https://github.com/Microsoft/winfile
 - GW-Basic
   -  https://github.com/microsoft/GW-BASIC
+
+## Microsoft Office 2019 and 2021 for Mac view-only conversion
+
+- https://support.microsoft.com/en-us/office/update-microsoft-365-or-office-on-your-macos-or-ios-device-f418ae5d-bb5f-4078-b3d9-9340f5dd084e
+- https://consumerrights.wiki/w/Microsoft_Office_2019_and_2021_for_Mac_view-only_conversion_(2026)
+- https://news.ycombinator.com/item?id=48341578
+- Lunduke: Microsoft to Brick Office 2019 for Mac
+  - https://www.youtube.com/watch?v=rDihYI2wxtM
+  - https://lunduke.locals.com/post/7978026/microsoft-to-brick-office-2019-for-mac
 
 ## Dear Microsoft
 
