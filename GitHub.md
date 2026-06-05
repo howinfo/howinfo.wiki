@@ -1,6 +1,11 @@
 
 [RISC-V](RISC-V)
 
+## Microsoft Compromised Again. Shuts Down Azure Function GitHub Actions
+
+- https://opensourcemalware.com/blog/miasma-reaches-azure
+- https://news.ycombinator.com/item?id=48418318
+
 ## GitHub confirms breach of 3,800 repos via malicious VSCode extension
 
 - https://www.bleepingcomputer.com/news/security/github-confirms-breach-of-3-800-repos-via-malicious-vscode-extension/
