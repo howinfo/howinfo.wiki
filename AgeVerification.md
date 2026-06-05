@@ -2,7 +2,10 @@
 
 [eIDAS](eIDAS)
 
+## South Korean forums will need to scan every images with AI censorship tools
 
+- https://discuss.privacyguides.net/t/south-korean-online-communities-will-need-to-scan-every-images-with-ai-censorship-tools/38341
+- https://news.ycombinator.com/item?id=48406198
 
 ## Yoti age checks share facial photos and device fingerprints with third parties
 
