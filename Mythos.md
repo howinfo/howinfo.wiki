@@ -1,3 +1,8 @@
+## Anthropic's open-source framework for AI-powered vulnerability discovery
+
+- https://github.com/anthropics/defending-code-reference-harness
+- https://news.ycombinator.com/item?id=48403980
+
 ## Mythos users
 
 - Mozilla

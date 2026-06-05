@@ -8,6 +8,11 @@
 
 [Testing](Testing)
 
+## Programmers will document for Claude, but not for each other
+
+- https://blog.plover.com/2026/03/09/#documentation-wins-2
+- https://news.ycombinator.com/item?id=48411510
+
 ## Tell HN: Dont use Claude Design, lost access to my projects after unsubscribing
 
 - https://news.ycombinator.com/item?id=48128003
