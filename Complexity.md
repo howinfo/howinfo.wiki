@@ -2,6 +2,11 @@
 
 [Bun](Bun)
 
+## Do the Hardest Thing
+
+- https://justinjackson.ca/hard-thing
+- https://news.ycombinator.com/item?id=48400653
+
 ## Don't Outsource the Learning
 
 - https://addyosmani.com/blog/dont-outsource-learning/
