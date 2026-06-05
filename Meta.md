@@ -1,5 +1,34 @@
 [SmartGlasses](SmartGlasses)
 
+## Meta officially enabled a developer mode (ADB) on its older, discontinued Meta Portal smart displays
+
+This is effectively saving them from becoming useless e-waste.
+
+Here is a breakdown of what this means:
+
+### 1. What are "Portal devices"?
+
+**Meta Portal** (originally Facebook Portal) was a line of smart displays and video calling devices developed by Meta (including models like Portal, Portal+, Portal Go, and Portal TV). They featured high-quality cameras and speakers designed for easy video calling. Meta discontinued the consumer line and phased out support, which usually means such gadgets eventually become completely non-functional.
+
+### 2. What does "Meta enables ADB" mean?
+
+**ADB** (*Android Debug Bridge*) is a programming tool that lets a computer communicate with and send commands to an Android-based device (since Portal's operating system is built on Android).
+
+* **Before:** Portal devices were completely locked down. You couldn't install your own apps or modify the software.
+* **Now:** Meta has officially allowed users to toggle ADB on (usually by tapping the "Build Number" 7 times in the system settings), opening up the device's backside backend.
+
+### 3. Why is this a big deal? ("Deprecated" = Discontinued)
+
+Because these devices are deprecated, enabling ADB gives them a **second life**. The physical hardware of the Portal—including the crisp displays, capable processors, great microphones, and solid speakers—is actually very high quality.
+
+Now that ADB access is open, enthusiasts and developers can:
+
+* **Sideload apps:** You can install standard Android apps (`.apk` files) directly onto the device.
+* **Repurpose the hardware:** You can turn an old Portal into a dedicated smart home dashboard (like a *Home Assistant* terminal), a digital photo frame, or a kitchen media/weather station.
+* **Utilize AI integration:** Thanks to Meta releasing tools alongside this update, users can even leverage AI coding assistants to help tweak and optimize existing apps to fit the Portal screen perfectly.
+
+Essentially, it is a rare and welcome move by a tech giant to prevent e-waste, allowing consumers to keep using the premium hardware they paid for, even after the official cloud services have been shut down. The "[video]" tag in the headline indicates that the source includes a walkthrough or demonstration of this process.
+
 ## Meta to start capturing employee mouse movements, keystrokes for AI training
 
 - https://www.reuters.com/sustainability/boards-policy-regulation/meta-start-capturing-employee-mouse-movements-keystrokes-ai-training-data-2026-04-21/
