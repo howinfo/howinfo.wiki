@@ -1,3 +1,8 @@
+## ESP32 Bit Pirate, a Hardware Hacking Tool with WebCLI That Speaks Every Protocol
+
+- https://github.com/geo-tp/ESP32-Bit-Pirate
+- https://news.ycombinator.com/item?id=48409306
+
 ## Reporting potholes with an ESP32, LoRA, and AI
 
 - https://thingswemake.com/pothole-in-one/
