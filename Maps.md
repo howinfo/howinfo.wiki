@@ -2,6 +2,11 @@
 
 [Space](Space)
 
+## The IsUpMap lets you check the status of over 100 major sites at once
+
+- https://isupmap.com
+- https://news.ycombinator.com/item?id=48408067
+
 ## Erin Brockovich made a map to track data centers around the country
 
 - https://www.niemanlab.org/2026/05/erin-brockovich-made-a-map-to-track-data-centers-around-the-country/
