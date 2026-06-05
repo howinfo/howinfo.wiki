@@ -12,6 +12,11 @@
 
 [Turso](Turso)
 
+## databow: a Rust CLI to query any database with an ADBC driver
+
+- https://columnar.tech/blog/introducing-databow/
+- https://news.ycombinator.com/item?id=48377510
+
 ## Statecharts: hierarchical state machines
 
 - https://statecharts.dev
