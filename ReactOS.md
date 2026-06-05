@@ -6,11 +6,12 @@
 - [X] How to download ReactOS 32bit and 64bit nightly builds
 - [X] How to compile ReactOS 32bit at Ubuntu 24.10 amd64
 - [ ] How to compile ReactOS 64bit at Ubuntu 24.10 amd64
+- [ ] How to compile ReactOS ARMv8 https://reactos.org/wiki/AArch64
 - [X] Mirror of ReactOS compatible software
 - Translate remaining English texts to Finnish:
   - [ ] ReactOS, In Progress
-    - 2026 https://github.com/reactos/reactos/pull/9066
-    - 2017 https://github.com/reactos/reactos/pull/218
+    - [ ] 2026 https://github.com/reactos/reactos/pull/9066
+    - [X] 2017 https://github.com/reactos/reactos/pull/218
   - [ ] Lazarus
   - [ ] Gambas Basic
 
