@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Show HN: Local-first fast CPU image to text for screenshots, PDFs, webpages
+
+- https://github.com/kouhxp/textsnap
+- https://news.ycombinator.com/item?id=48410841
+
 ## Show HN: OpenBrief – Local-first video downloader/summarizer 
 
 - https://github.com/tantara/openbrief
