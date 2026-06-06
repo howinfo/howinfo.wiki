@@ -2,6 +2,13 @@
 
 [eIDAS](eIDAS)
 
+[GrapheneOS](GrapheneOS)
+
+## GrapheneOS user reported to authorities for using GrapheneOS
+
+- https://discuss.grapheneos.org/d/36134-grapheneos-user-reported-to-authorities-for-using-grapheneos
+- https://news.ycombinator.com/item?id=48422798
+
 ## South Korean forums will need to scan every images with AI censorship tools
 
 - https://discuss.privacyguides.net/t/south-korean-online-communities-will-need-to-scan-every-images-with-ai-censorship-tools/38341

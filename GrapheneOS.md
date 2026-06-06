@@ -1,3 +1,10 @@
+[AgeVerification](AgeVerification)
+
+## GrapheneOS user reported to authorities for using GrapheneOS
+
+- https://discuss.grapheneos.org/d/36134-grapheneos-user-reported-to-authorities-for-using-grapheneos
+- https://news.ycombinator.com/item?id=48422798
+
 ## GrapheneOS: Duress Pin/Password
 
 - https://grapheneos.org/features
