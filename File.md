@@ -1,3 +1,8 @@
+## Castor: CERN Advanced STORage Manager
+
+- https://castor.web.cern.ch/content/home.html
+- https://news.ycombinator.com/item?id=48403753
+
 ## On File Formats
 
 - https://solhsa.com/oldernews2025.html#ON-FILE-FORMATS

@@ -1,3 +1,8 @@
+## New IronWorm malware hits 36 packages in NPM supply-chain attack
+
+- https://www.bleepingcomputer.com/news/security/new-ironworm-malware-hits-36-packages-in-npm-supply-chain-attack/
+- https://news.ycombinator.com/item?id=48413615
+
 ## Postmortem: TanStack NPM supply-chain compromise
 
 - https://tanstack.com/blog/npm-supply-chain-compromise-postmortem
