@@ -1,5 +1,9 @@
 [SmartGlasses](SmartGlasses)
 
+## Ask HN: So what happened to Facebook "localhost" tracking?
+
+- https://news.ycombinator.com/item?id=48397731
+
 ## Meta officially enabled a developer mode (ADB) on its older, discontinued Meta Portal smart displays
 
 This is effectively saving them from becoming useless e-waste.
