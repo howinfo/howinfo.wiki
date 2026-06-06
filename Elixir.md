@@ -2,6 +2,11 @@
 
 [WASM](WASM)
 
+## Elixir v1.20: Now a gradually typed language
+
+- https://elixir-lang.org/blog/2026/06/03/elixir-v1-20-0-released/
+- https://news.ycombinator.com/item?id=48388324
+
 ## Bridging Elixir and Python with Oban
 
 - https://oban.pro/articles/bridging-with-oban
