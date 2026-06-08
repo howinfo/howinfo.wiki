@@ -1,4 +1,25 @@
+## Endless OS: Includes most software, books etc for offline use
+
+- https://support.endlessos.org/en/installation/direct-download
+
+## Anna’s Archive
+
+- https://annas-archive.gl
+
+## The Cypherpunk Library
+
+- https://www.cypherpunkbooks.com
+
+## LibGen
+
+- https://shadowlibraries.github.io/DirectDownloads/libgen/
+
 ## Q&A with Malcolm Gladwell: "Revenge of the Tipping Point"
 
 - https://davidepstein.substack.com/p/q-and-a-with-malcolm-gladwell-revenge
 - https://news.ycombinator.com/item?id=41781935
+
+## Wikipedia
+
+- https://www.wikipedia.org
+
