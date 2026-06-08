@@ -1,12 +1,23 @@
-[AI](AI)
+[AI](AI) - [LocalAI](LocalAI) - [SelfHosting](SelfHosting)
 
-[Apple](Apple)
+[Backdoor](Backdoor) - [Right to Compute](RightToCompute) - [Right to Repair](Repair)
 
-[Backdoor](Backdoor)
+[Complexity](Complexity)
 
-[Linux](Linux)
+Security: [ConfidentialComputing](ConfidentialComputing) - [Rowhammer](Rowhammer) - [Encrypt](Encrypt) - [ZeroTrust](ZeroTrust)
 
-[Sandbox](Sandbox)
+Programming: [MemorySafety](MemorySafety) - [FormalVerification](FormalVerification) - [C](C) - [Go](Go) - [Rust](Rust) - [Swift](Swift) - [Zig](Zig)
+
+VM: [Sandbox](Sandbox) - [Qemu](Qemu)
+
+Hardware: [CPU](CPU) - [GPU](GPU) - [Phone](Phone) - [Laptop](Laptop) - [YubiKey](YubiKey)
+
+OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS](DOS) - [Haiku](Haiku) - [Amiga](Amiga) - [Atari](Atari)
+
+## What is a vulnerability?
+
+- https://owasp.org/www-community/vulnerabilities/
+- https://www.cve.org
 
 ## Netherlands Seizes 800 Servers, Arrests 2 for Aiding Cyberattacks
 
