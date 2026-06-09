@@ -1,5 +1,10 @@
 [Climate](Climate)
 
+## US publishers tell Common Crawl to stop scraping and delete archive
+
+- https://pressgazette.co.uk/media_law/common-crawl-ai-news-publishers-scraping-cease-and-desist-letter/
+- https://news.ycombinator.com/item?id=48461144
+
 ## Microsoft team creates data-storage system that lasts for millennia
 
 - https://www.nature.com/articles/d41586-026-00502-2
