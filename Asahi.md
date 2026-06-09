@@ -1,5 +1,10 @@
 # Asahi Linux
 
+## macOS 27 Beta Breaks The Ability To Boot Asahi Linux
+
+- https://www.phoronix.com/news/macOS-27-Beta-Breaks-Asahi
+- https://news.ycombinator.com/item?id=48462070
+
 ## Upgrade to Fedora Asahi Linux Remix 44
 
 https://fedoramagazine.org/announcing-fedora-linux-44/
