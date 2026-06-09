@@ -53,6 +53,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Apple decided not to roll out Siri in EU after denied request for exemption
+
+- https://www.reuters.com/business/apple-failed-make-its-ai-tool-comply-eu-regulations-eu-commission-says-2026-06-09/
+- https://news.ycombinator.com/item?id=48463024
+
 ## CVE-2026-28952: Apple macOS 26.5 Kernel Vuln found by Claude
 
 - https://support.apple.com/en-us/127115
