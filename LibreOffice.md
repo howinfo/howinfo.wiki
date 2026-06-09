@@ -1,3 +1,11 @@
+## Make LibreOffice drawing tools buttons visible
+
+Install remaining theme icons:
+```
+sudo apt -y install libreoffice-style-breeze libreoffice-style-colibre
+```
+Tools/Options/View/Icon style: Select Breeze or Colibre theme, Dark or Light theme SVG or non-SVG icons.
+
 ## LibreOffice – Let's put an end to the speculation
 
 - https://blog.documentfoundation.org/blog/2026/04/05/lets-put-an-end-to-the-speculation/
