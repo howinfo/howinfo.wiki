@@ -308,8 +308,10 @@ donut: Anti-detect web browser
 
 ## Cons
 
-[Climate](Climate)
-
+- Cleaning up after AI rockstar developers
+  - https://www.codingwithjesse.com/blog/rockstar-developers/
+  - https://news.ycombinator.com/item?id=48458586
+- [Climate](Climate)
 - Power bills more than 250 per cent higher near data centres
   - https://www.theglobeandmail.com/investing/investment-ideas/article-market-factors-power-bills-more-than-250-per-cent-higher-near-data/
   - https://news.ycombinator.com/item?id=48289203
