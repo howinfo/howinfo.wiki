@@ -1,3 +1,8 @@
+## GentleOS – Classic operating system with a lovely retro GUI
+
+- https://github.com/luke8086/gentleos32
+- https://news.ycombinator.com/item?id=48458890
+
 ## VitruvianOS – Desktop Linux Inspired by the BeOS
 
 - https://v-os.dev
