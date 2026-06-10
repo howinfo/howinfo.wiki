@@ -308,6 +308,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- Farmer donates land for a park, city sells it for $10M as data center land
+  - https://www.tomshardware.com/tech-industry/farmer-donates-land-for-a-park-city-sells-it-for-data-center-development-usd10-gift-became-usd10m-for-city-government-with-usd30m-tax-expected-over-next-decade
+  - https://news.ycombinator.com/item?id=48481126
 - Cleaning up after AI rockstar developers
   - https://www.codingwithjesse.com/blog/rockstar-developers/
   - https://news.ycombinator.com/item?id=48458586
