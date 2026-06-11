@@ -675,6 +675,9 @@ donut: Anti-detect web browser
 
 ## Managers
 
+- CEOs who think AI replaces their employees are just bad CEOs
+  - https://www.techdirt.com/2026/06/09/ceos-who-think-ai-replaces-their-employees-are-just-bad-ceos/
+  - https://news.ycombinator.com/item?id=48465675
 - Amazon blames human employees for an AI coding agent's mistake
   - https://www.theverge.com/ai-artificial-intelligence/882005/amazon-blames-human-employees-for-an-ai-coding-agents-mistake
   - https://news.ycombinator.com/item?id=47105637
