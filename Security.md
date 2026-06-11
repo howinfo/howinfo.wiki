@@ -19,6 +19,11 @@ OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS
 - https://owasp.org/www-community/vulnerabilities/
 - https://www.cve.org
 
+## AMD Gaslights Security Researcher, Changes Rules Retroactively
+
+- https://www.youtube.com/watch?v=4HjWHNLRMB0
+- https://news.ycombinator.com/item?id=48490946
+
 ## Netherlands Seizes 800 Servers, Arrests 2 for Aiding Cyberattacks
 
 - https://krebsonsecurity.com/2026/05/netherlands-seizes-800-servers-arrests-2-for-aiding-cyberattacks/
