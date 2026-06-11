@@ -14,6 +14,11 @@
 
 ## Backdoor wars
 
+## Let's Encrypt bans certificate usage in any US sanctioned territory
+
+- https://letsencrypt.org/documents/LE-SA-v1.7-June-04-2026-diff.pdf
+- https://news.ycombinator.com/item?id=48453275
+
 ## Motorola phones have started hijacking the Amazon app to insert affiliate codes
 
 - https://9to5google.com/2026/05/25/motorola-amazon-app-hijacking-behavior/
