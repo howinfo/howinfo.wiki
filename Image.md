@@ -8,6 +8,8 @@
 
 [Archive](Archive)
 
+[Camera](Camera)
+
 [PDF](PDF)
 
 [PhotoGIMP](PhotoGIMP)
