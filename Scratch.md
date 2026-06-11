@@ -1,3 +1,5 @@
+[Diagram](Diagram)
+
 ## Show HN: Goboscript, text-based programming language, compiles to Scratch
 
 - https://github.com/aspizu/goboscript
