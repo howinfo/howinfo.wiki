@@ -290,6 +290,9 @@
 
 ## PostgreSQL
 
+- PgDog is funded and coming to a database near you
+  - https://pgdog.dev/blog/our-funding-announcement
+  - https://news.ycombinator.com/item?id=48476466
 - AWS engineer reports PostgreSQL perf halved by Linux 7.0, fix may not be easy
   - https://www.phoronix.com/news/Linux-7.0-AWS-PostgreSQL-Drop
   - https://news.ycombinator.com/item?id=47644864
