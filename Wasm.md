@@ -8,6 +8,13 @@
 
 [Go](Go)
 
+[Python](Python)
+
+## Pyodide 314.0: Python packages can now publish WebAssembly wheels to PyPI 
+
+- https://blog.pyodide.org/posts/314-release/
+- https://news.ycombinator.com/item?id=48462759
+
 ## Theseus: Translating Win32 to WASM
 
 - https://neugierig.org/software/blog/2026/05/theseus-wasm.html
