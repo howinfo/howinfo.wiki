@@ -2,6 +2,11 @@
 
 [Wasm](Wasm)
 
+## Python 3.14 garbage collection rigamarole
+
+- https://theconsensus.dev/p/2026/06/06/python-3-14-garbage-collection-rigamarole.html
+- https://news.ycombinator.com/item?id=48503009
+
 ## Telnyx package compromised on PyPI
 
 - https://telnyx.com/resources/telnyx-python-sdk-supply-chain-security-notice-march-2026
