@@ -308,6 +308,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- Police officer investigated for using AI to 'create evidence' in multiple cases
+  - https://news.sky.com/story/derbyshire-police-officer-investigated-for-using-ai-to-create-evidence-in-multiple-cases-13553661
+  - https://news.ycombinator.com/item?id=48520807
 - Farmer donates land for a park, city sells it for $10M as data center land
   - https://www.tomshardware.com/tech-industry/farmer-donates-land-for-a-park-city-sells-it-for-data-center-development-usd10-gift-became-usd10m-for-city-government-with-usd30m-tax-expected-over-next-decade
   - https://news.ycombinator.com/item?id=48481126
