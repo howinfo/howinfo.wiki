@@ -25,6 +25,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## LGR Vlogs: VCF Southwest 2026
+
+- https://www.youtube.com/watch?v=ZzPFjAJGpIA
+
 ## Amelinium Web Browser for Amiga
 
 - https://juen.in
