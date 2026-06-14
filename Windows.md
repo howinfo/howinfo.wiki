@@ -1,5 +1,10 @@
 [OneDrive](OneDrive)
 
+## Windows 1.0 and the WinAPI, 40 Years Later
+
+- https://medium.com/@stassaf.uae/windows-1-0-and-the-winapi-40-years-later-abaf64832918
+- https://news.ycombinator.com/item?id=48492366
+
 ## Windows Notepad App Remote Code Execution Vulnerability
 
 - https://www.cve.org/CVERecord?id=CVE-2026-20841
