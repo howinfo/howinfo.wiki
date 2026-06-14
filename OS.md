@@ -1,3 +1,5 @@
+[Illumos](Illumos)
+
 ## GentleOS – Classic operating system with a lovely retro GUI
 
 - https://github.com/luke8086/gentleos32
