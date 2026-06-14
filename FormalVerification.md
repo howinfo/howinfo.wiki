@@ -1,3 +1,8 @@
+## Formal Methods and the Future of Programming
+
+- https://blog.janestreet.com/formal-methods-at-jane-street-index/
+- https://news.ycombinator.com/item?id=48526633
+
 ## Toward automated verification of unreviewed AI-generated code
 
 - https://peterlavigne.com/writing/verifying-ai-generated-code
