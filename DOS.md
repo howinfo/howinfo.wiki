@@ -5,6 +5,9 @@
 ## Created Outside of Microsoft
 
 - DOS
+  - Running DOS on Behringers DDX3216 with a DIY x86-Bios from Scratch
+    - https://chrisdevblog.com/2026/06/08/running-dos-on-behringers-ddx3216-using-a-diy-x86-bios/
+    - https://news.ycombinator.com/item?id=48520080
   - CP/M-86 & MS-DOS Cross Development Environment
     - https://github.com/tsupplis/cpm86-crossdev   
     - https://news.ycombinator.com/item?id=48348040

@@ -15,6 +15,11 @@
   - [ ] Lazarus
   - [ ] Gambas Basic
 
+## ReactOS (FOSS "Windows") achieves 3D-accelerated Half-Life on real hardware
+
+- https://www.phoronix.com/news/ReactOS-Running-Half-Life
+- https://news.ycombinator.com/item?id=48522486
+
 ## ReactOS Shows Improved Stability and 64-Bit Support at Chemnitz Linux Days 2026
 
 - https://old.reddit.com/r/reactos/comments/1sa26yu/back_from_chemnitz_linux_days_2026/
