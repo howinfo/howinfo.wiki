@@ -1,8 +1,8 @@
 ## AI for FOSS
 
-- Codex: https://openai.com/fi-FI/form/codex-for-oss/
+- [Codex](Codex): https://openai.com/fi-FI/form/codex-for-oss/
   - https://news.ycombinator.com/item?id=48497195
-- Claude: https://claude.com/contact-sales/claude-for-oss
+- [Claude](Claude): https://claude.com/contact-sales/claude-for-oss
   - https://news.ycombinator.com/item?id=47172819
 
 ## Two years without cookies on the site, here's where we ended up

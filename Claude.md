@@ -4,9 +4,21 @@
 
 [CLI](CLI)
 
+[FOSS-Funding](FOSS-Funding)
+
 [Mythos](Mythos)
 
 [Testing](Testing)
+
+## AI for FOSS
+
+- [Claude](Claude): https://claude.com/contact-sales/claude-for-oss
+  - https://news.ycombinator.com/item?id=47172819
+
+## Making Claude a Chemist
+
+- https://www.anthropic.com/research/making-claude-a-chemist
+- https://news.ycombinator.com/item?id=48523752
 
 ## Programmers will document for Claude, but not for each other
 
