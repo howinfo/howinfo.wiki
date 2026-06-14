@@ -10,6 +10,8 @@
 
 [Camera](Camera)
 
+[Exif](Exif)
+
 [PDF](PDF)
 
 [PhotoGIMP](PhotoGIMP)
