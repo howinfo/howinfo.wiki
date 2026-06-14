@@ -1,5 +1,10 @@
 [Complexity](Complexity)
 
+## Software Architecture Guide (2019)
+
+- https://martinfowler.com/architecture/
+- https://news.ycombinator.com/item?id=48524084
+
 ## How to Design Programs 2nd Ed (2024)
 
 - https://htdp.org
