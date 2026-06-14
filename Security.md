@@ -4,7 +4,7 @@
 
 [Complexity](Complexity)
 
-Security: [ConfidentialComputing](ConfidentialComputing) - [Rowhammer](Rowhammer) - [Encrypt](Encrypt) - [ZeroTrust](ZeroTrust)
+Security: [ConfidentialComputing](ConfidentialComputing) - [Rowhammer](Rowhammer) - [Encrypt](Encrypt) - [Obfuscate](Obfuscate) - [ZeroTrust](ZeroTrust)
 
 Programming: [MemorySafety](MemorySafety) - [FormalVerification](FormalVerification) - [C](C) - [Go](Go) - [Rust](Rust) - [Swift](Swift) - [Zig](Zig)
 
