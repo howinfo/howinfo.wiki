@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Weave: Merging based on language structure and not lines
+
+- https://ataraxy-labs.github.io/weave/
+- https://news.ycombinator.com/item?id=48523705
+
 ## Launch HN: Superset (YC P26) – IDE for the agents era
 
 - https://github.com/superset-sh/superset
