@@ -6,6 +6,11 @@
 
 [Flutter](Flutter)
 
+## Pac-Man, but you're the ghost
+
+- https://garrit.xyz/posts/2026-06-13-pac-man-but-you-re-the-ghost
+- https://news.ycombinator.com/item?id=48524135
+
 ## Super ZSNES – GPU Powered SNES Emulator
 
 - https://zsnes.com
