@@ -2,6 +2,11 @@
 
 - [Forever](Forever)
 
+## How did Atari apply side art to Arcade Cabinets?
+
+- https://arcadeblogger.com/2026/06/14/how-did-atari-apply-side-art-to-arcade-cabinets/
+- https://news.ycombinator.com/item?id=48526793
+
 ## A word processor from 1990s for Atari ST/TOS is still supported by enthusiasts
 
 - https://tempus-word.de/en/index
