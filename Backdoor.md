@@ -14,6 +14,11 @@
 
 ## Backdoor wars
 
+## A backdoor in a LinkedIn job offer
+
+- https://roman.pt/posts/linkedin-backdoor/
+- https://news.ycombinator.com/item?id=48546294
+
 ## Let's Encrypt bans certificate usage in any US sanctioned territory
 
 - https://letsencrypt.org/documents/LE-SA-v1.7-June-04-2026-diff.pdf
