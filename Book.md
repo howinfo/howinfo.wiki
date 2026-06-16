@@ -6,6 +6,11 @@
 
 - https://annas-archive.gl
 
+## Banned Book Library in a Wi-Fi Smart Light Bulb
+
+- https://www.richardosgood.com/posts/banned-book-library/
+- https://news.ycombinator.com/item?id=48547985
+
 ## The Cypherpunk Library
 
 - https://www.cypherpunkbooks.com
