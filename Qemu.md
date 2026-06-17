@@ -1,5 +1,11 @@
 [VirtualBox](VirtualBox)
 
+## Unicorn – The Ultimate CPU Emulator
+
+- Based on Qemu
+- https://www.unicorn-engine.org
+- https://news.ycombinator.com/item?id=48553450
+
 ## Big-Endian Testing with QEMU
 
 - https://www.hanshq.net/big-endian-qemu.html
