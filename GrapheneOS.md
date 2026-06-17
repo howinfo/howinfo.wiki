@@ -1,5 +1,10 @@
 [AgeVerification](AgeVerification)
 
+## GrapheneOS has been ported to Android 17
+
+- https://discuss.grapheneos.org/d/36469-grapheneos-has-been-ported-to-android-17-and-official-releases-are-coming-soon
+- https://news.ycombinator.com/item?id=48561654
+
 ## GrapheneOS user reported to authorities for using GrapheneOS
 
 - https://discuss.grapheneos.org/d/36134-grapheneos-user-reported-to-authorities-for-using-grapheneos
