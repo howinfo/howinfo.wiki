@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Temporary Cloudflare Accounts for AI Agents
+
+- https://blog.cloudflare.com/temporary-accounts/
+- https://news.ycombinator.com/item?id=48608394
+
 ## Agents can now create Cloudflare accounts, buy domains, and deploy
 
 - https://blog.cloudflare.com/agents-stripe-projects/
