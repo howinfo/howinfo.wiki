@@ -5,6 +5,11 @@
 - https://www.businessinsider.com/meta-ai-training-data-leak-exposed-employee-activity-across-company-2026-6
 - https://news.ycombinator.com/item?id=48636632
 
+## Meta Exposed Data Internally from Its Controversial Employee-Tracking Program
+
+- https://www.wired.com/story/meta-accidentally-let-employees-access-each-others-keystroke-data/
+- https://news.ycombinator.com/item?id=48636810
+
 ## Ask HN: So what happened to Facebook "localhost" tracking?
 
 - https://news.ycombinator.com/item?id=48397731
