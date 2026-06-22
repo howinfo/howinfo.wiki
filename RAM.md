@@ -1,3 +1,8 @@
+## Memory crisis is getting so bad that even retro RAM prices are going to the Moon
+
+- https://www.theregister.com/personal-tech/2026/06/22/the-memory-crisis-is-getting-so-bad-that-even-retro-ram-prices-are-going-to-the-moon/5259627
+- https://news.ycombinator.com/item?id=48634559
+
 ## The memory shortage is causing a repricing of consumer electronics
 
 - https://davidoks.blog/p/ai-is-killing-the-cheap-smartphone
