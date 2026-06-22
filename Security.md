@@ -19,6 +19,11 @@ OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS
 - https://owasp.org/www-community/vulnerabilities/
 - https://www.cve.org
 
+## Daybreak: Tools for securing every organization in the world
+
+- https://openai.com/index/daybreak-securing-the-world/
+- https://news.ycombinator.com/item?id=48632944
+
 ## AMD Gaslights Security Researcher, Changes Rules Retroactively
 
 - https://www.youtube.com/watch?v=4HjWHNLRMB0
