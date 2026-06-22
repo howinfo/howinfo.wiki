@@ -1,3 +1,8 @@
+## QSOE: QNX-inspired OS with dual-kernel architecture
+
+- https://qsoe-dev.blogspot.com/2026/06/qsoe-project-v01-is-released.html
+- https://news.ycombinator.com/item?id=48630085
+
 ## QRV Operating System: QNX on RISC-V
 
 - https://r-tty.blogspot.com/2026/03/qrv-operating-system-first-publication.html
