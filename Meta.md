@@ -1,5 +1,10 @@
 [SmartGlasses](SmartGlasses)
 
+## Meta pauses AI training program tracking employee keystrokes after internal leak
+
+- https://www.businessinsider.com/meta-ai-training-data-leak-exposed-employee-activity-across-company-2026-6
+- https://news.ycombinator.com/item?id=48636632
+
 ## Ask HN: So what happened to Facebook "localhost" tracking?
 
 - https://news.ycombinator.com/item?id=48397731
