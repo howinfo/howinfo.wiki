@@ -1,5 +1,11 @@
 [Amiga](Amiga)
 
+[Git](Git)
+
+[GitHub](GitHub)
+
+[Fossil](Fossil)
+
 # Version Control
 
 ## Omi: New Version Control
@@ -9,6 +15,11 @@ I was thinking about porting Fossil SCM to Amiga, FreeDOS etc, but instead I cre
 https://github.com/wekan/omi
 
 https://lunduke.locals.com/post/7681638/versioncontrol-amiga-freedos-omi-new-version-control-i-was-thinking-about-porting-fossil
+
+## Show HN: Oak – Git alternative designed for agents
+
+- https://oak.space/oak/oak
+- https://news.ycombinator.com/item?id=48631726
 
 ## We need a federation of forges
 
