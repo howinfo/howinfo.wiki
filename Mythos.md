@@ -1,3 +1,8 @@
+## Will It Mythos?
+
+- https://swelljoe.com/post/will-it-mythos/
+- https://news.ycombinator.com/item?id=48640196
+
 ## Anthropic's open-source framework for AI-powered vulnerability discovery
 
 - https://github.com/anthropics/defending-code-reference-harness
