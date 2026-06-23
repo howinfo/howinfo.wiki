@@ -1,3 +1,8 @@
+## Windows 11 New Media Player Uses 3.5x More RAM, Charges for Popular Video Codecs
+
+- https://www.extremetech.com/computing/windows-11s-new-media-player-uses-35x-more-ram-charges-for-popular-video
+- https://news.ycombinator.com/item?id=48609343
+
 ## BitLocker encryption permanently locks users' backup drives causing loss of data
 
 - https://www.tomshardware.com/software/windows/bitlocker-reportedly-auto-locks-users-backup-drives-causing-loss-of-3tb-of-valuable-data-windows-automatic-disk-encryption-can-permanently-lock-your-drives
