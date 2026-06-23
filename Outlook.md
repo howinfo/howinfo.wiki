@@ -1,3 +1,8 @@
+## Microsoft new Outlook takes 10 seconds to do what Outlook Classic does instantly
+
+- https://www.windowslatest.com/2026/06/15/microsofts-new-outlook-takes-10-seconds-to-do-what-outlook-classic-does-instantly-on-windows/
+- https://news.ycombinator.com/item?id=48584207
+
 ## Outlook Linux
 
 a) MS365/Exchange support at Thunderbird/Betterbird
