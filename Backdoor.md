@@ -14,6 +14,14 @@
 
 ## Backdoor wars
 
+## Apple is about to make Hide My Email domains useless
+
+- Hide My Email will have @private.icloud.com , making it easy to block
+- https://arseniyshestakov.com/2026/06/16/apple-is-about-to-make-hide-my-email-useless/
+- https://techcrunch.com/2026/06/16/apple-plans-to-change-its-hide-my-email-privacy-feature-that-could-make-it-less-effective/
+- https://news.ycombinator.com/item?id=48559935
+- https://www.youtube.com/watch?v=4sJJtd1LgL8
+
 ## A backdoor in a LinkedIn job offer
 
 - https://roman.pt/posts/linkedin-backdoor/
