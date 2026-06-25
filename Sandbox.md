@@ -1,3 +1,13 @@
+## Minimus container images are now free
+
+- https://images.minimus.io
+- https://news.ycombinator.com/item?id=48658361
+
+## AWS Lambda Introduces MicroVMs
+
+- https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms/
+- https://news.ycombinator.com/item?id=48647444
+
 ## Sandbox Strategy Game for AI
 
 - https://villagewars.xyz
