@@ -4,6 +4,11 @@
 
 [Wasm](Wasm)
 
+## River, Fast and reliable background jobs in Go
+
+- https://github.com/riverqueue/river
+- https://news.ycombinator.com/item?id=48628338
+
 ## Go on Embedded Systems and WebAssembly
 
 - https://tinygo.org
