@@ -8,6 +8,11 @@
 
 [Repair](Repair)
 
+## Digital euro clears key hurdle as EU seeks to break free from U.S. credit cards
+
+- https://finance.yahoo.com/markets/currencies/articles/ecb-secures-key-parliamentary-backing-102718449.html
+- https://news.ycombinator.com/item?id=48647444
+
 ## Top Brussels official urges Europeans to work from home and drive less
 
 - https://www.politico.eu/article/europeans-urged-to-work-from-home-and-drive-less-as-eu-warns-of-long-crisis/
