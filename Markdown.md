@@ -6,6 +6,11 @@
 
 [Rust](Rust)
 
+## Markdy: Like Mermaid Diagrams, but for Motion
+
+- https://markdy.com
+- https://news.ycombinator.com/item?id=48646077
+
 ## Quarkdown – Markdown with Superpowers
 
 - GPL-3.0 license
