@@ -1,5 +1,10 @@
 [AgeVerification](AgeVerification)
 
+## Hyundai and Kia added official GrapheneOS support to their apps
+
+- https://xcancel.com/GrapheneOS/status/2069846696574472688#m
+- https://news.ycombinator.com/item?id=48669084
+
 ## GrapheneOS has been ported to Android 17
 
 - https://discuss.grapheneos.org/d/36469-grapheneos-has-been-ported-to-android-17-and-official-releases-are-coming-soon
