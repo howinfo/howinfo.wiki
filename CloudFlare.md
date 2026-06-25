@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Cloudflare launched self-managed OAuth for all
+
+- https://blog.cloudflare.com/oauth-for-all/
+- https://news.ycombinator.com/item?id=48668033
+
 ## Temporary Cloudflare Accounts for AI Agents
 
 - https://blog.cloudflare.com/temporary-accounts/
