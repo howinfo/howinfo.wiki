@@ -36,6 +36,23 @@
 
 [Water](Water)
 
+## USA decides who uses AI
+
+- U.S. allows Anthropic to release Mythos AI to ‘trusted’ US organizations
+  - https://www.semafor.com/article/06/27/2026/us-releases-powerful-anthropic-model-mythos-to-some-us-companies
+  - https://news.ycombinator.com/item?id=48692995
+- Previewing GPT‑5.6 Sol: a next-generation model
+  - https://openai.com/index/previewing-gpt-5-6-sol/
+  - https://news.ycombinator.com/item?id=48689028
+- U.S. government will decide who gets to use GPT-5.6
+  - https://www.washingtonpost.com/technology/2026/06/26/openai-says-us-government-will-vet-users-its-latest-ai-model/
+  - https://news.ycombinator.com/item?id=48690101
+
+## The gap between open weights LLMs and closed source LLMs
+
+- https://blog.doubleword.ai/frontier-os-llm
+- https://news.ycombinator.com/item?id=48692058
+
 ## Requirements to every OS and software
 
 1) AI disabled by default

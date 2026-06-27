@@ -1,6 +1,12 @@
 
 [RISC-V](RISC-V)
 
+## GitHub Copilot Token Billing Starts Today: Devs Report 10x-50x Cost Increases
+
+- https://techjournal.org/github-copilot-token-billing-backlash
+- https://lunduke.locals.com/post/8029662/github-copilot-token-billing-starts-today-devs-report-10x-50x-cost-increases-https-techjournal-or
+- https://news.ycombinator.com/item?id=48352533
+
 ## Microsoft Compromised Again. Shuts Down Azure Function GitHub Actions
 
 - https://opensourcemalware.com/blog/miasma-reaches-azure

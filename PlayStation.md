@@ -1,3 +1,10 @@
+[Archive](Arhive)
+
+## PlayStation Is Deleting 551 Movies from Customers' Accounts
+
+- https://kotaku.com/playstation-store-movies-digital-studio-canal-terminator-2000711013
+- https://news.ycombinator.com/item?id=48691346
+
 ## PlayStation Architecture
 
 - https://www.copetti.org/writings/consoles/playstation/

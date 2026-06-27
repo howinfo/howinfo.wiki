@@ -1,5 +1,12 @@
 [Climate](Climate)
 
+[PlayStation](PlayStation)
+
+## PlayStation Is Deleting 551 Movies from Customers' Accounts
+
+- https://kotaku.com/playstation-store-movies-digital-studio-canal-terminator-2000711013
+- https://news.ycombinator.com/item?id=48691346
+
 ## US publishers tell Common Crawl to stop scraping and delete archive
 
 - https://pressgazette.co.uk/media_law/common-crawl-ai-news-publishers-scraping-cease-and-desist-letter/
