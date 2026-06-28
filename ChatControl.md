@@ -1,3 +1,8 @@
+## EU to legislate about Chat Control behind closed doors
+
+- https://www.patrick-breyer.de/en/double-threat-to-private-communications-undemocratic-chat-control-backroom-deals-and-imminent-concessions-spark-relaunch-of-fightchatcontrol-eu/
+- https://news.ycombinator.com/item?id=48707719
+
 ## EU council reaches position on Chat Control
 
 - https://www.consilium.europa.eu/en/press/press-releases/2025/11/26/child-sexual-abuse-council-reaches-position-on-law-protecting-children-from-online-abuse/
