@@ -5,6 +5,7 @@
 - https://kotaku.com/playstation-store-movies-digital-studio-canal-terminator-2000711013
 - https://news.ycombinator.com/item?id=48691346
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
+- https://www.youtube.com/watch?v=1VSAvEpTj2U
 
 ## PlayStation Architecture
 
