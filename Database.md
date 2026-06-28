@@ -12,6 +12,11 @@
 
 [Turso](Turso)
 
+## Show HN: WebBase-III – dBASE III rebuilt in the browser with its own interpreter
+
+- https://github.com/DDecoene/WebBaseIII
+- https://news.ycombinator.com/item?id=48656986
+
 ## databow: a Rust CLI to query any database with an ADBC driver
 
 - https://columnar.tech/blog/introducing-databow/
