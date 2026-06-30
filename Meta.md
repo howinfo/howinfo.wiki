@@ -1,5 +1,10 @@
 [SmartGlasses](SmartGlasses)
 
+## Instagram is incorporating users' photos in ads for Meta Glasses
+
+- https://twitter.com/i/status/2071277885646868536
+- https://news.ycombinator.com/item?id=48719027
+
 ## Meta pauses AI training program tracking employee keystrokes after internal leak
 
 - https://www.businessinsider.com/meta-ai-training-data-leak-exposed-employee-activity-across-company-2026-6

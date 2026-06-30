@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## Studio Canal Movies purchased on PlayStation Store removed without refund
+
+- https://www.playstation.com/en-gb/legal/psvideocontent/
+- https://news.ycombinator.com/item?id=48718967
+
 ## PlayStation Is Deleting 551 Movies from Customers' Accounts
 
 - https://kotaku.com/playstation-store-movies-digital-studio-canal-terminator-2000711013
