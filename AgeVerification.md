@@ -4,6 +4,11 @@
 
 [GrapheneOS](GrapheneOS)
 
+## Age verification is just a precursor to automated attribution of speech
+
+- https://nonogra.ph/age-verification-is-just-a-precursor-to-attribution-of-speech-06-29-2026
+- https://news.ycombinator.com/item?id=48714529
+
 ## GrapheneOS user reported to authorities for using GrapheneOS
 
 - https://discuss.grapheneos.org/d/36134-grapheneos-user-reported-to-authorities-for-using-grapheneos
