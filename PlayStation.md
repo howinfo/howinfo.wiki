@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## Physical disc production ending in Jan 2028 for new games on PlayStation
+
+- https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/
+- https://news.ycombinator.com/item?id=48745456
+
 ## Sony will no longer produce discs for PlayStation games starting in January 2028
 
 - https://www.eurogamer.net/sony-ending-playstation-discs-physical-media-january-2028
