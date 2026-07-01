@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Ornith-1.0: self-improving open-source models for agentic coding
+
+- https://github.com/deepreinforce-ai/Ornith-1
+- https://news.ycombinator.com/item?id=48722052
+
 ## Ornith-1.0: Self-scaffolding LLMs for agentic coding
 
 - https://deep-reinforce.com/ornith_1_0.html
