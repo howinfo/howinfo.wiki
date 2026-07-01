@@ -2,6 +2,11 @@
 
 [Rust](Rust)
 
+## Memory Safe Context Switching
+
+- https://fil-c.org/context_switches
+- https://news.ycombinator.com/item?id=48727177
+
 ## Improving C# Memory Safety
 
 - https://devblogs.microsoft.com/dotnet/improving-csharp-memory-safety/

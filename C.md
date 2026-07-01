@@ -1,5 +1,10 @@
 [MemorySafety](MemorySafety)
 
+## Memory Safe Context Switching 
+
+- https://fil-c.org/context_switches
+- https://news.ycombinator.com/item?id=48727177
+
 ## Single header Parser Combinators for C
 
 - https://github.com/steve-chavez/CParseC
