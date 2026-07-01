@@ -4,6 +4,11 @@
 
 [Redot](Redot)
 
+## Godot will no longer accept AI-authored code contributions
+
+- https://www.pcgamer.com/gaming-industry/open-source-game-engine-godot-will-no-longer-accept-ai-authored-code-contributions-we-cant-trust-heavy-users-of-ai-to-understand-their-code-enough-to-fix-it/
+- https://news.ycombinator.com/item?id=48743472
+
 ## Godot 4.7 Beta with HDR Output, Ray-Tracing Improvements and Editor Enhancements
 
 - https://www.phoronix.com/news/Godot-4.7-Beta
