@@ -1,5 +1,10 @@
 [SmartGlasses](SmartGlasses)
 
+## Meta Is Building a Cloud Business to Sell Excess AI Compute
+
+- https://www.bloomberg.com/news/articles/2026-07-01/meta-is-building-a-cloud-business-to-sell-excess-ai-compute
+- https://news.ycombinator.com/item?id=48745966
+
 ## Instagram is incorporating users' photos in ads for Meta Glasses
 
 - https://twitter.com/i/status/2071277885646868536
