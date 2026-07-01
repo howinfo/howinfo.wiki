@@ -1,3 +1,8 @@
+## Antares achieves criticality of Mark-0 reactor
+
+- https://antaresindustries.com/updates/antares-achieves-criticality
+- https://news.ycombinator.com/item?id=48730246
+
 ## Doubting U.S. resolve, Europe looks to bolster its own nuclear arsenal
 
 - https://www.nbcnews.com/politics/white-house/doubting-us-resolve-europe-looks-bolster-nuclear-arsenal-rcna254925
