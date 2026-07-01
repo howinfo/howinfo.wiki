@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## Sony will no longer produce discs for PlayStation games starting in January 2028
+
+- https://www.eurogamer.net/sony-ending-playstation-discs-physical-media-january-2028
+- https://news.ycombinator.com/item?id=48745785
+
 ## Studio Canal Movies purchased on PlayStation Store removed without refund
 
 - https://www.playstation.com/en-gb/legal/psvideocontent/
