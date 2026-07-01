@@ -1,6 +1,8 @@
 ## I ported Kubernetes to the browser
 
 - https://ngrok.com/blog/i-ported-kubernetes-to-the-browser
+- https://github.com/ngrok/webernetes
+- https://webernetes-demo.ngrok.app
 - https://news.ycombinator.com/item?id=48738985
 
 ## Kubernetes Failure Stories
