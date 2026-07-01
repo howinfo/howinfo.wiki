@@ -2,6 +2,11 @@
 
 [PlayStation](PlayStation)
 
+## Gone but Not Forgotten: Recovering the Dead Web
+
+- https://blog.archive.org/2026/04/23/gone-but-not-forgotten-recovering-the-dead-web/
+- https://news.ycombinator.com/item?id=48739682
+
 ## PlayStation Is Deleting 551 Movies from Customers' Accounts
 
 - https://kotaku.com/playstation-store-movies-digital-studio-canal-terminator-2000711013
