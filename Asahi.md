@@ -1,6 +1,12 @@
 # Asahi Linux
 
-## macOS 27 Beta Breaks The Ability To Boot Asahi Linux
+## Asahi Linux 7.1 Progress Report
+
+- https://asahilinux.org/2026/06/progress-report-7-1/
+  - Includes fix for macOS 27 Beta
+- https://news.ycombinator.com/item?id=48744518
+
+## Fix for this above: macOS 27 Beta Breaks The Ability To Boot Asahi Linux
 
 - https://www.phoronix.com/news/macOS-27-Beta-Breaks-Asahi
 - https://news.ycombinator.com/item?id=48462070
