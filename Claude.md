@@ -10,6 +10,14 @@
 
 [Testing](Testing)
 
+## Claude Code is steganographically marking requests
+
+- TLDR:
+  - Claude Code marks timezone etc to requests it makes to Claude servers
+  - Claude does not hide anything to your local code
+- https://thereallo.dev/blog/claude-code-prompt-steganography
+- https://news.ycombinator.com/item?id=48734373
+
 ## AI for FOSS
 
 - [Claude](Claude): https://claude.com/contact-sales/claude-for-oss
