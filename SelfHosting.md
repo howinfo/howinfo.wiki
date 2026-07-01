@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## I Don't Maintain My Homelab
+
+- https://cleberg.net/blog/homelab-maintenance.html
+- https://news.ycombinator.com/item?id=48719573
+
 ## Show HN: Local-first fast CPU image to text for screenshots, PDFs, webpages
 
 - https://github.com/kouhxp/textsnap
