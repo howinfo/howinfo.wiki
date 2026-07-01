@@ -2,6 +2,11 @@
 
 [Smell](Smell)
 
+## Single Dose of Frog-Derived Gut Bacterium Eradicates 100% of Tumors in Mice
+
+- https://www.thefocalpoints.com/p/new-study-frog-derived-gut-bacterium
+- https://news.ycombinator.com/item?id=48744232
+
 ## FDA approves first gene therapy for treatment of genetic hearing loss
 
 - https://www.fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher

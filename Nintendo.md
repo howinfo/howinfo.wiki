@@ -1,3 +1,8 @@
+## Nintendo has raised its employees base salary by 10%
+
+- https://mynintendonews.com/2026/06/26/nintendo-has-raised-its-employees-base-salary-by-10/
+- https://news.ycombinator.com/item?id=48745113
+
 ## Web Server on a Nintendo Wii
 
 - http://wii.sjmulder.nl
