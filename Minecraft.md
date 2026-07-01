@@ -1,3 +1,8 @@
+## ESA declares private Minecraft servers 'illegal' in StopKillingGames hearing
+
+- https://www.pcgamer.com/gaming-industry/esa-bafflingly-declares-private-minecraft-servers-illegal-in-stop-killing-games-hearing-we-consider-it-piracy-we-have-lawsuits/
+- https://news.ycombinator.com/item?id=48742350
+
 ## Show HN: Pumpkin – A Modern Minecraft server written in Rust
 
 - https://github.com/Snowiiii/Pumpkin
