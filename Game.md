@@ -9,6 +9,9 @@
 ## Does it play?
 
 - https://www.doesitplay.org
+- [PlayStation](PlayStation)
+- https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
+- https://www.youtube.com/watch?v=1VSAvEpTj2U
 
 ## Pac-Man, but you're the ghost
 
