@@ -10,6 +10,11 @@
 
 [Testing](Testing)
 
+## Claude Sonnet 5
+
+- https://www.anthropic.com/news/claude-sonnet-5
+- https://news.ycombinator.com/item?id=48736605
+
 ## Claude Code is steganographically marking requests
 
 - TLDR:
