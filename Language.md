@@ -1,3 +1,8 @@
+## Computer-Aided Language Development in Nonspeaking Children (1968)
+
+- https://archive.org/details/colby1968-computer-aided-language-development-in-non-speaking-children
+- https://news.ycombinator.com/item?id=48710350
+
 ## Kagi Translate now supports LinkedIn Speak as an output language
 
 - https://translate.kagi.com/?from=en&to=LinkedIn+speak
