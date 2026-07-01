@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Ornith-1.0: Self-scaffolding LLMs for agentic coding
+
+- https://deep-reinforce.com/ornith_1_0.html
+- https://news.ycombinator.com/item?id=48709744
+
 ## Weave: Merging based on language structure and not lines
 
 - https://ataraxy-labs.github.io/weave/
