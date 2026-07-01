@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Qwen 3.6 27B is the sweet spot for local development
+
+- https://quesma.com/blog/qwen-36-is-awesome/
+- https://news.ycombinator.com/item?id=48721903
+
 ## RTX 5080 and RTX 3090 Setup: 80 Tok/s on Qwen 3.6 27B Q8
 
 - https://imil.net/blog/posts/2026/rtx-5080-+-rtx-3090-setup-80+-tok-s-on-qwen-3.6-27b-q8/
