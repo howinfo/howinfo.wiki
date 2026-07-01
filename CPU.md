@@ -2,6 +2,11 @@
 
 [AGI](AGI)
 
+## Sandia National Labs SA3000 8085 CPU
+
+- https://www.cpushack.com/2026/06/03/sandia-national-labs-sa3000-8085-cpu/
+- https://news.ycombinator.com/item?id=48717287
+
 ## 80386 microcode disassembled
 
 - https://www.reenigne.org/blog/80386-microcode-disassembled/
