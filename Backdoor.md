@@ -12,7 +12,12 @@
 
 [Sideloading](Sideloading)
 
-## Backdoor wars
+# Backdoor wars
+
+## Google's New reCAPTCHA Wants Your Camera Access and 21 Points of Your Hand
+
+- https://reclaimthenet.org/googles-new-recaptcha-wants-your-camera-access-and-21-points-of-your-hand
+- https://news.ycombinator.com/item?id=48724995
 
 ## Apple is about to make Hide My Email domains useless
 
