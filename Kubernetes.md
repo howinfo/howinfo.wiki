@@ -1,3 +1,8 @@
+## I ported Kubernetes to the browser
+
+- https://ngrok.com/blog/i-ported-kubernetes-to-the-browser
+- https://news.ycombinator.com/item?id=48738985
+
 ## Kubernetes Failure Stories
 
 - https://k8s.af
