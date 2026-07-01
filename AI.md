@@ -325,6 +325,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- How employment changes when firms adopt generative AI
+  - https://ramp.com/data/ai-jobs-impact
+  - https://news.ycombinator.com/item?id=48742176
 - Police officer investigated for using AI to 'create evidence' in multiple cases
   - https://news.sky.com/story/derbyshire-police-officer-investigated-for-using-ai-to-create-evidence-in-multiple-cases-13553661
   - https://news.ycombinator.com/item?id=48520807
