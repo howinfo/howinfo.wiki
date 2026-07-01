@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Segmenting Robot Video into Actionable Subtasks
+
+- https://macrodata.co/blog/annotating-robot-video-subtasks
+- https://news.ycombinator.com/item?id=48724274
+
 ## Tesla Optimus Robot New Hands and Grok Integration
 
 - https://www.youtube.com/shorts/mOIxtSSa1NE
