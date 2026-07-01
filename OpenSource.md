@@ -1,3 +1,8 @@
+## Open Source Low Tech
+
+- https://opensourcelowtech.org
+- https://news.ycombinator.com/item?id=48683098
+
 ## A Report on Burnout in Open Source Software Communities (2025)
 
 - https://mirandaheath.website/static/oss_burnout_report_mh_25.pdf
