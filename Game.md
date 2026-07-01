@@ -6,6 +6,10 @@
 
 [Flutter](Flutter)
 
+## Does it play?
+
+- https://www.doesitplay.org
+
 ## Pac-Man, but you're the ghost
 
 - https://garrit.xyz/posts/2026-06-13-pac-man-but-you-re-the-ghost

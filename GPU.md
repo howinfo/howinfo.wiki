@@ -2,6 +2,11 @@
 
 [Rowhammer](Rowhammer)
 
+## Bolt: Alternative to NVidia
+
+- https://www.youtube.com/watch?v=-fZM9wOvbh0
+- https://lunduke.locals.com/post/8034515/a-very-interesting-video-card-https-youtu-be-fzm9wovbh0-si-tvkkfjv6ystugzpp
+
 ## Every GPU That Mattered
 
 - https://sheets.works/data-viz/every-gpu
