@@ -8,6 +8,11 @@
 
 [Repair](Repair)
 
+## EU plots long game against US digital supremacy
+
+- https://www.politico.eu/article/eu-plots-long-game-against-us-digital-supremacy/
+- https://news.ycombinator.com/item?id=48745485
+
 ## Digital euro clears key hurdle as EU seeks to break free from U.S. credit cards
 
 - https://finance.yahoo.com/markets/currencies/articles/ecb-secures-key-parliamentary-backing-102718449.html
