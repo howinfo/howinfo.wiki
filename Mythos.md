@@ -1,3 +1,8 @@
+## Department of Commerce has lifted export controls on Claude Fable 5 and Mythos 5
+
+- https://twitter.com/AnthropicAI/status/2072106151890809341
+- https://news.ycombinator.com/item?id=48740771
+
 ## U.S. allows Anthropic to release Mythos AI to ‘trusted’ US organizations
 
 - https://www.semafor.com/article/06/27/2026/us-releases-powerful-anthropic-model-mythos-to-some-us-companies
