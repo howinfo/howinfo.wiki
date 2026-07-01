@@ -22,6 +22,11 @@
 
 [WebGL](WebGL)
 
+## Dissecting Apple's Sparse Image Format (ASIF)
+
+- https://schamper.dev/dissecting-apples-sparse-image-format-asif/
+- https://news.ycombinator.com/item?id=48708644
+
 ## OpenScreen is an open-source alternative to Screen Studio
 
 - https://github.com/siddharthvaddem/openscreen
