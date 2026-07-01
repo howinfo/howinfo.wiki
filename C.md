@@ -1,5 +1,10 @@
 [MemorySafety](MemorySafety)
 
+## Single header Parser Combinators for C
+
+- https://github.com/steve-chavez/CParseC
+- https://news.ycombinator.com/item?id=48742049
+
 ## C array types are weird
 
 - https://anselmschueler.com/blogposts/2025-c-pointers/
