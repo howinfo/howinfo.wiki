@@ -1,5 +1,10 @@
 [Keyboard](Keyboard)
 
+## Old Computer Challenge
+
+- http://occ.sdf.org
+- https://news.ycombinator.com/item?id=48702320
+
 ## Using the Apple ][+ with the RetroTink-5X
 
 - https://nicole.express/2025/apple-ii-more-like-apple-5x.html
