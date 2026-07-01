@@ -1,0 +1,4 @@
+## Pine64 launch $50 smart speaker for Home Assistant tinkerers
+
+- https://www.omgubuntu.co.uk/2026/06/pine64-pinevoice-riscv-smart-speaker-launch
+- https://news.ycombinator.com/item?id=48744446
