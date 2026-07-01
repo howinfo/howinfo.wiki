@@ -1,5 +1,10 @@
 [Illumos](Illumos)
 
+## HamsterOS: A graphical desktop OS that fits on a 1.44MB floppy
+
+- https://hackaday.com/2026/06/29/hamsteros-crams-complete-graphical-desktop-onto-1-44-mb-floppy/
+- https://news.ycombinator.com/item?id=48721031
+
 ## GentleOS – Classic operating system with a lovely retro GUI
 
 - https://github.com/luke8086/gentleos32
