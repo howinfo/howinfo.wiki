@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## PlayStation Store for PS3 and PS Vita closing in 2026-2027
+
+- https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
+- https://news.ycombinator.com/item?id=48745476
+
 ## Physical disc production ending in Jan 2028 for new games on PlayStation
 
 - https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/
