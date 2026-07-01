@@ -6,6 +6,11 @@
 
 [Meta](Meta)
 
+## Meta is adding rate limits and soft paywall to smart glasses
+
+- https://www.theverge.com/gadgets/959899/meta-ai-glasses-paywall-rate-limit
+- https://news.ycombinator.com/item?id=48742717
+
 ## Meta's ships facial recognition on smart glasses
 
 - https://www.buchodi.com/meta-glasses-facial-recognition/
