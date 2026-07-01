@@ -2,6 +2,11 @@
 
 [Solar](Solar)
 
+## RF hacking my cloud-controlled ceiling fan
+
+- https://samwilkinson.io/posts/2026-06-24-rf-hacking-dreo
+- https://news.ycombinator.com/item?id=48660258
+
 ## An australian teen team is making radio astronomy affordable for rural schools
 
 - https://mag.openrockets.com/p/how-an-australian-teen-team-is-making-radio-astronomy-affordable-for-rural-schools-4894opuisyhfdisubgi/?b=2
