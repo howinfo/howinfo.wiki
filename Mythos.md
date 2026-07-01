@@ -1,3 +1,8 @@
+## Claude Fable 5 available globally tomorrow
+
+- https://twitter.com/anthropicai/status/2072163884430229756
+- https://news.ycombinator.com/item?id=48742236
+
 ## Department of Commerce has lifted export controls on Claude Fable 5 and Mythos 5
 
 - https://twitter.com/AnthropicAI/status/2072106151890809341
