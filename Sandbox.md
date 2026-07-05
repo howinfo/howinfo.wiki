@@ -1,3 +1,8 @@
+## Thundersnap 0.01: an undo button for everything
+
+- https://apenwarr.ca/log/20260704
+- https://news.ycombinator.com/item?id=48788689
+
 ## Minimus container images are now free
 
 - https://images.minimus.io
