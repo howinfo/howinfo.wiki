@@ -13,6 +13,11 @@
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
 - https://www.youtube.com/watch?v=1VSAvEpTj2U
 
+## Germany's 60K-game preservation project collapses after €1.5M funding dries up
+
+- https://www.tomshardware.com/video-games/retro-gaming/germanys-1-5-million-project-to-build-the-worlds-largest-game-archive-collapses-after-funding-dries-up
+- https://news.ycombinator.com/item?id=48795252
+
 ## Command and Conquer Generals natively ported to macOS, iPhone, iPad using Fable
 
 - https://github.com/ammaarreshi/Generals-Mac-iOS-iPad
