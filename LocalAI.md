@@ -1,5 +1,10 @@
 [AI token reduction](AI-token-reduction)
 
+## Protect your right to run local AI
+
+- https://righttointelligence.org
+- https://news.ycombinator.com/item?id=48768951
+
 ## Jamesob's guide to running SOTA LLMs locally
 
 - https://github.com/jamesob/local-llm
