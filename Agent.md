@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## OpenWiki: CLI that writes and maintains agent documentation for your codebase
+
+- https://github.com/langchain-ai/openwiki
+- https://news.ycombinator.com/item?id=48752949
+
 ## Agentic coding notes
 
 - https://danluu.com/ai-coding/#appendix-agentic-loops-and-writing-this-post
