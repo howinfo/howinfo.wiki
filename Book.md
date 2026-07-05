@@ -19,6 +19,11 @@
 
 - https://shadowlibraries.github.io/DirectDownloads/libgen/
 
+## Mir Books – Books from the Soviet Era
+
+- https://mirtitles.org
+- https://news.ycombinator.com/item?id=48739018
+
 ## Q&A with Malcolm Gladwell: "Revenge of the Tipping Point"
 
 - https://davidepstein.substack.com/p/q-and-a-with-malcolm-gladwell-revenge
