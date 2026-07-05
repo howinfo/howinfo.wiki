@@ -1,3 +1,8 @@
+## Web-based cryptography is always snake oil
+
+- https://www.devever.net/~hl/webcrypto
+- https://news.ycombinator.com/item?id=48792203
+
 ## Don't pass on small block ciphers
 
 - https://00f.net/2026/02/10/small-block-ciphers/
