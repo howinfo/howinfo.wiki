@@ -1,3 +1,10 @@
+[AI token reduction](AI-token-reduction)
+
+## Jamesob's guide to running SOTA LLMs locally
+
+- https://github.com/jamesob/local-llm
+- https://news.ycombinator.com/item?id=48775921
+
 ## Show HN: sllm – Split a GPU node with other developers, unlimited tokens
 
 - https://sllm.cloud

@@ -2,6 +2,11 @@
 
 [Wasm](Wasm)
 
+## Backon – Python retry (zero deps, circuit breaker, async native)
+
+- https://github.com/Llucs/backon
+- https://news.ycombinator.com/item?id=48790898
+
 ## Python 3.14 garbage collection rigamarole
 
 - https://theconsensus.dev/p/2026/06/06/python-3-14-garbage-collection-rigamarole.html
