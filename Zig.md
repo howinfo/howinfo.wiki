@@ -1,3 +1,8 @@
+## Zig: All Package Management Functionality Moved from Compiler to Build System
+
+- https://ziglang.org/devlog/2026/#2026-06-30
+- https://news.ycombinator.com/item?id=48786638
+
 ## Zig – SPIR-V Backend Progress
 
 - https://ziglang.org/devlog/2026/#2026-06-26
