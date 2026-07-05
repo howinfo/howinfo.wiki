@@ -12,6 +12,11 @@
 
 [Turso](Turso)
 
+## Designing DB partitions you don't have to babysit
+
+- https://explainanalyze.com/p/designing-partitioning-you-dont-have-to-babysit/
+- https://news.ycombinator.com/item?id=48746090
+
 ## Show HN: WebBase-III – dBASE III rebuilt in the browser with its own interpreter
 
 - https://github.com/DDecoene/WebBaseIII
