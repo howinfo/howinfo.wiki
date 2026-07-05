@@ -1,3 +1,8 @@
+## EU Council forces Chat Control via fast-track
+
+- https://www.heise.de/en/news/Chat-Control-1-0-EU-Council-forces-messenger-scans-via-fast-track-11353659.html
+- https://news.ycombinator.com/item?id=48793393
+
 ## EU to legislate about Chat Control behind closed doors
 
 - https://www.patrick-breyer.de/en/double-threat-to-private-communications-undemocratic-chat-control-backroom-deals-and-imminent-concessions-spark-relaunch-of-fightchatcontrol-eu/
