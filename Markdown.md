@@ -4,6 +4,8 @@
 
 [Frameworks](Frameworks)
 
+[Pandoc](Pandoc)
+
 [Rust](Rust)
 
 ## Markdy: Like Mermaid Diagrams, but for Motion
