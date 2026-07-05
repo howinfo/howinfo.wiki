@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Beyond the limit: Satellites and mirrors in space pose threat to the night sky
+
+- https://www.eso.org/public/news/eso2607/
+- https://news.ycombinator.com/item?id=48787042
+
 ## Artemis
 
 - Artemis II Photo Timeline
