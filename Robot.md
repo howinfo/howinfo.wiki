@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Autonomous flying umbrella follows and shields users from rain and sunlight
+
+- https://www.designboom.com/technology/autonomous-flying-umbrella-follows-users-rain-sunlight-i-build-stuff-01-13-2026/
+- https://news.ycombinator.com/item?id=48795174
+
 ## Segmenting Robot Video into Actionable Subtasks
 
 - https://macrodata.co/blog/annotating-robot-video-subtasks
