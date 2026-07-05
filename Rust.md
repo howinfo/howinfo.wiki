@@ -14,6 +14,11 @@
 
 [Swift](Swift)
 
+## RTS a TypeScript-to-Native Compiler/Runtime in Rust (Cranelift JIT and AOT)
+
+- https://github.com/UrubuCode/rts
+- https://news.ycombinator.com/item?id=48791195
+
 ## Learnings from 100K lines of Rust with AI (2025)
 
 - https://zfhuang99.github.io/rust/claude%20code/codex/contracts/spec-driven%20development/2025/12/01/rust-with-ai.html
