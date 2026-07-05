@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## GetSuperpower, an installable skill tree for coding agents
+
+- https://github.com/0xroylee/getsuperpower
+- https://news.ycombinator.com/item?id=48791847
+
 ## The Log is the Agent
 
 - https://arxiv.org/abs/2605.21997
