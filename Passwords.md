@@ -2,6 +2,11 @@
 
 [Linux](Linux)
 
+## Show HN: Bramble – Local-first password manager
+
+- https://github.com/flythenimbus/bramble
+- https://news.ycombinator.com/item?id=48766242
+
 ## Password managers less secure than promised
 
 - https://ethz.ch/en/news-and-events/eth-news/news/2026/02/password-managers-less-secure-than-promised.html
