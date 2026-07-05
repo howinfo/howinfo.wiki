@@ -1,3 +1,8 @@
+## Breaking the Bird Barrier: Scientist Decodes Zebra Finch Language
+
+- https://www.freepressjournal.in/education/breaking-the-bird-barrier-scientist-decodes-zebra-finch-language
+- https://news.ycombinator.com/item?id=48739446
+
 ## Computer-Aided Language Development in Nonspeaking Children (1968)
 
 - https://archive.org/details/colby1968-computer-aided-language-development-in-non-speaking-children
