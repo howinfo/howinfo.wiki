@@ -1,5 +1,7 @@
 [Auto](Auto)
 
+[Hotel](Hotel)
+
 [Space](Space)
 
 ## The IsUpMap lets you check the status of over 100 major sites at once
