@@ -1,3 +1,8 @@
+## BareMetal RAM Dumper – Bare-metal x86 tool for Cold Boot Attack experiments
+
+- https://github.com/pIat0n/BareMetal-RAM-Dumper
+- https://news.ycombinator.com/item?id=48787201
+
 ## Memory crisis is getting so bad that even retro RAM prices are going to the Moon
 
 - https://www.theregister.com/personal-tech/2026/06/22/the-memory-crisis-is-getting-so-bad-that-even-retro-ram-prices-are-going-to-the-moon/5259627
