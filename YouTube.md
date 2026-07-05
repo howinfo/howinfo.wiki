@@ -1,3 +1,8 @@
+## Leaking YouTube creators' private videos
+
+- https://javoriuski.com/post/youtube
+- https://news.ycombinator.com/item?id=48786781
+
 ## Tell HN: YouTube RSS feeds no longer work
 
 - https://news.ycombinator.com/item?id=47872660
