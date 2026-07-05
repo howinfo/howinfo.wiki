@@ -9,6 +9,11 @@ https://github.com/JohnBlood/awesome-basic
 - https://github.com/MarceloDelgadoDev/asp-classic-emulator
 - https://news.ycombinator.com/item?id=48163898
 
+## EndBASIC 0.14: Are we multimedia yet?
+
+- https://www.endbasic.dev/2026/07/endbasic-0.14.html
+- https://news.ycombinator.com/item?id=48786970
+
 ## Building my own Vi text editor in BASIC
 
 - https://leetusman.com/nosebook/yvi
