@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Agentic coding notes
+
+- https://danluu.com/ai-coding/#appendix-agentic-loops-and-writing-this-post
+- https://news.ycombinator.com/item?id=48782671
+
 ## Ornith-1.0: self-improving open-source models for agentic coding
 
 - https://github.com/deepreinforce-ai/Ornith-1
