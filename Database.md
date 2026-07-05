@@ -300,6 +300,9 @@
 
 ## PostgreSQL
 
+- Postgres data stored in Parquet on S3: LTAP architecture explained
+  - https://www.databricks.com/blog/lakebase-ltap-rethinking-database-storage
+  - https://news.ycombinator.com/item?id=48745855
 - PostgreSQL and the OOM killer: Why we use strict memory overcommit
   - https://www.ubicloud.com/blog/postgresql-and-the-oom-killer-why-we-use-strict-memory-overcommit
   - https://news.ycombinator.com/item?id=48774509
