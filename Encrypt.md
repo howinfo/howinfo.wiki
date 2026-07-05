@@ -1,3 +1,8 @@
+## Since Linux 6.9, LUKS suspend stopped wiping disk-encryption keys from memory
+
+- https://mathstodon.xyz/@iblech/116769502749142438
+- https://news.ycombinator.com/item?id=48763035
+
 ## Web-based cryptography is always snake oil
 
 - https://www.devever.net/~hl/webcrypto
