@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## Mapping with In-Memory Layers to Reduce LLM Overload
+
+- https://ridgetext.com/blog/mapbox-llm-composition
+- https://news.ycombinator.com/item?id=48789986
+
 ## The IsUpMap lets you check the status of over 100 major sites at once
 
 - https://isupmap.com
