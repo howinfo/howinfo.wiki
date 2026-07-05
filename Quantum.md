@@ -1,3 +1,8 @@
+## Intuitive Quantum Electrodynamics
+
+- https://forwardscattering.org/page/Intuitive%20Quantum%20Electrodynamics
+- https://news.ycombinator.com/item?id=48792483
+
 ## Quantum computing bombshells that are not April Fools
 
 - https://scottaaronson.blog/?p=9665
