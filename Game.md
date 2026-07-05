@@ -13,6 +13,11 @@
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
 - https://www.youtube.com/watch?v=1VSAvEpTj2U
 
+## Command and Conquer Generals natively ported to macOS, iPhone, iPad using Fable
+
+- https://github.com/ammaarreshi/Generals-Mac-iOS-iPad
+- https://news.ycombinator.com/item?id=48788283
+
 ## Pac-Man, but you're the ghost
 
 - https://garrit.xyz/posts/2026-06-13-pac-man-but-you-re-the-ghost
