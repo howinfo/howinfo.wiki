@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Mouse: Precision Editing Tools for AI Coding Agents
+
+- https://hic-ai.com
+- https://news.ycombinator.com/item?id=48791380
+
 ## GetSuperpower, an installable skill tree for coding agents
 
 - https://github.com/0xroylee/getsuperpower

@@ -750,6 +750,9 @@ donut: Anti-detect web browser
 
 ## School
 
+- Instead of banning AI, I made a classroom contract with my students
+  - https://www.science.org/content/article/instead-banning-ai-i-made-classroom-contract-my-students
+  - https://news.ycombinator.com/item?id=48775499
 - Students using “humanizer” programs to beat accusations of cheating with AI
   - https://www.nbcnews.com/tech/internet/college-students-ai-cheating-detectors-humanizers-rcna253878
   - https://news.ycombinator.com/item?id=46799244
