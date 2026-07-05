@@ -161,10 +161,12 @@ deno upgrade
 pip3 install yt-dlp[curl-cffi] --upgrade --user --break-system-packages
 ```
 
-Add to .bashrc:
+Add to .bashrc. This can download channel /videos from oldest to newest.
 ```
-alias yd="yt-dlp -f 'bv+ba/b'  -c --keep-fragments  --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github"
-alias yd2="yt-dlp -f 'bv+ba/b'  -c --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github --cookies-from-browser chrome"
+# Without cookies
+alias yd="yt-dlp -f 'bv+ba/b' -c --abort-on-error --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github --download-archive downloaded.txt --playlist-reverse"
+# With cookies from Firefox. Keep Firefox YouTube page open, so cookies can be read.
+alias yd2="yt-dlp -f 'bv+ba/b' -c --abort-on-error --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github --cookies-from-browser firefox --download-archive downloaded.txt --playlist-reverse"
 ```
 May not work for many languages at once: Subtitle options at .bashrc or .zshrc:
 ```
