@@ -4,6 +4,11 @@
 
 [Phone](Phone)
 
+## Arrest 0.2.1, an HTTP client with data validation
+
+- https://github.com/s-bose/arrest
+- https://news.ycombinator.com/item?id=48792293
+
 ## Slumber a TUI HTTP Client
 
 - https://slumber.lucaspickering.me/
