@@ -1,3 +1,8 @@
+## But what is quantum computing? (3blue1brown 2025)
+
+- https://www.youtube.com/watch?v=RQWpF2Gb-gU
+- https://news.ycombinator.com/item?id=48793890
+
 ## Bugs happen: The easy way to compare solo PQ to ECC+PQ
 
 - https://blog.cr.yp.to/20260704-bugs.html
