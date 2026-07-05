@@ -8,6 +8,11 @@
 
 [Repair](Repair)
 
+## Espionage Against the European Parliament
+
+- https://citizenlab.ca/research/member-of-committee-investigating-spyware-hacked-with-pegasus/
+- https://news.ycombinator.com/item?id=48779683
+
 ## EU plots long game against US digital supremacy
 
 - https://www.politico.eu/article/eu-plots-long-game-against-us-digital-supremacy/
