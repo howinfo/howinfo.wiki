@@ -2,6 +2,8 @@
 
 [AGI](AGI)
 
+[AI token reduction](AI-token-reduction)
+
 [Audio](Audio)
 
 [Claude](Claude) - [Mythos](Mythos)
