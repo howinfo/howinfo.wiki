@@ -1,5 +1,9 @@
-
 [RISC-V](RISC-V)
+
+## GitFut – Your GitHub stats turned into a World-Cup-style player card
+
+- https://gitfut.com
+- https://news.ycombinator.com/item?id=48780812
 
 ## GitHub Copilot Token Billing Starts Today: Devs Report 10x-50x Cost Increases
 
