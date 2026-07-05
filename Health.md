@@ -2,6 +2,11 @@
 
 [Smell](Smell)
 
+## For first time, a cell built from scratch grows and divides
+
+- https://www.quantamagazine.org/for-the-first-time-a-cell-built-from-scratch-grows-and-divides-20260701/
+- https://news.ycombinator.com/item?id=48747304
+
 ## Single Dose of Frog-Derived Gut Bacterium Eradicates 100% of Tumors in Mice
 
 - https://www.thefocalpoints.com/p/new-study-frog-derived-gut-bacterium
