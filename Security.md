@@ -24,6 +24,11 @@ OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS
 - https://openai.com/index/daybreak-securing-the-world/
 - https://news.ycombinator.com/item?id=48632944
 
+## Soatok's Informal Guide to Threat Models
+
+- https://soatok.blog/2026/06/30/soatoks-informal-guide-to-threat-models/
+- https://news.ycombinator.com/item?id=48781597
+
 ## AMD Gaslights Security Researcher, Changes Rules Retroactively
 
 - https://www.youtube.com/watch?v=4HjWHNLRMB0
