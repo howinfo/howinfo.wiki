@@ -1,5 +1,10 @@
 [SmartGlasses](SmartGlasses)
 
+## Meta's Un-Stable Signature
+
+- https://hackerfactor.com/blog/index.php?/archives/1098-Metas-Un-Stable-Signature.html
+- https://news.ycombinator.com/item?id=48750405
+
 ## Mark Zuckerberg tells staff that AI agents haven't progressed enough
 
 - https://techcrunch.com/2026/07/02/mark-zuckerberg-tells-staff-that-ai-agents-havent-progressed-as-quickly-as-hed-hoped/
