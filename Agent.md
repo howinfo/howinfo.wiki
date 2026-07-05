@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Senior SWE-Bench: open-source benchmark that assesses agents as senior engineers
+
+- https://senior-swe-bench.snorkel.ai
+- https://news.ycombinator.com/item?id=48755928
+
 ## Mouse: Precision Editing Tools for AI Coding Agents
 
 - https://hic-ai.com
