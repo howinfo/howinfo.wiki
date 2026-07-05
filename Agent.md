@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## The Log is the Agent
+
+- https://arxiv.org/abs/2605.21997
+- https://news.ycombinator.com/item?id=48790912
+
 ## OpenWiki: CLI that writes and maintains agent documentation for your codebase
 
 - https://github.com/langchain-ai/openwiki
