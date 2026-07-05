@@ -1,5 +1,10 @@
 [3D](3D)
 
+## Show HN: KiCad in the Browser
+
+- https://demo.pcbjam.com
+- https://news.ycombinator.com/item?id=48793542
+
 ## Step.parts, 12,000 open source CAD parts
 
 - https://www.step.parts
