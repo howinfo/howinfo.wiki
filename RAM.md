@@ -1,3 +1,8 @@
+## Top Companies in the Global Hybrid Memory Cube High-Bandwidth Memory Market
+
+- https://www.sphericalinsights.com/blogs/top-20-companies-in-the-global-hybrid-memory-cube-high-bandwidth-memory-market-2026-2035-expert-view-by-spherical-insights
+- https://news.ycombinator.com/item?id=48791696
+
 ## BareMetal RAM Dumper – Bare-metal x86 tool for Cold Boot Attack experiments
 
 - https://github.com/pIat0n/BareMetal-RAM-Dumper
