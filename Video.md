@@ -6,6 +6,11 @@
 
 [Meta](Meta)
 
+## PeerTube is a free, decentralized and federated video platform
+
+- https://github.com/Chocobozzz/PeerTube
+- https://news.ycombinator.com/item?id=48759634
+
 ## TSDuck: Open-source toolkit for MPEG-TS analysis and manipulation
 
 - https://tsduck.io
