@@ -300,6 +300,9 @@
 
 ## PostgreSQL
 
+- PostgreSQL and the OOM killer: Why we use strict memory overcommit
+  - https://www.ubicloud.com/blog/postgresql-and-the-oom-killer-why-we-use-strict-memory-overcommit
+  - https://news.ycombinator.com/item?id=48774509
 - PgDog is funded and coming to a database near you
   - https://pgdog.dev/blog/our-funding-announcement
   - https://news.ycombinator.com/item?id=48476466
