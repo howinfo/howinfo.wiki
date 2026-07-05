@@ -1,5 +1,8 @@
 ## Air Quality
 
+- The bottleneck might be the air in the room
+  - https://blog.mikebowler.ca/2026/07/03/co2-and-decision-making/
+  - https://news.ycombinator.com/item?id=48783117
 - Smallest particulate matter air quality sensor for ultra-compact IoT devices
   - https://www.bosch-sensortec.com/news/worlds-smallest-particulate-matter-sensor-bmv080.html
   - https://news.ycombinator.com/item?id=44698733

@@ -1,5 +1,10 @@
 [3D](3D)
 
+## LibreCAD in the Browser
+
+- https://magik.net/librecad/
+- https://news.ycombinator.com/item?id=48755075
+
 ## Show HN: KiCad in the Browser
 
 - https://demo.pcbjam.com
