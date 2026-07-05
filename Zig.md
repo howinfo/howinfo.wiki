@@ -1,3 +1,8 @@
+## Returning to Zig after losing trust in Rust's governance
+
+- https://gracefulliberty.com/articles/return-to-zig/
+- https://news.ycombinator.com/item?id=48793102
+
 ## Zig: All Package Management Functionality Moved from Compiler to Build System
 
 - https://ziglang.org/devlog/2026/#2026-06-30
