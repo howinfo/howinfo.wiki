@@ -1,3 +1,8 @@
+## Solar rail could become common in Europe after successful trial in Switzerland
+
+- https://www.euronews.com/2026/07/05/italy-could-be-the-next-country-to-build-a-solar-railway-after-switzerlands-successful-tri
+- https://news.ycombinator.com/item?id=48794704
+
 ## Renewables reached nearly 50% of global electricity capacity last year
 
 - https://www.theregister.com/2026/04/01/renewables_generated_nearly_half_global_power/
