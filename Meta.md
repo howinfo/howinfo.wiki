@@ -1,5 +1,10 @@
 [SmartGlasses](SmartGlasses)
 
+## Mark Zuckerberg tells staff that AI agents haven't progressed enough
+
+- https://techcrunch.com/2026/07/02/mark-zuckerberg-tells-staff-that-ai-agents-havent-progressed-as-quickly-as-hed-hoped/
+- https://news.ycombinator.com/item?id=48795826
+
 ## Meta Is Building a Cloud Business to Sell Excess AI Compute
 
 - https://www.bloomberg.com/news/articles/2026-07-01/meta-is-building-a-cloud-business-to-sell-excess-ai-compute
