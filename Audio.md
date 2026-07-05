@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## Show HN: Skred – my opinionated sound/pattern engine and live coding thingy
+
+- https://octetta.github.io/pulp/doc/show-hn-1.html
+- https://news.ycombinator.com/item?id=48793195
+
 ## DIY open-source ultrasound hardware on the rp2040/rp2350
 
 - http://un0rick.cc/pic0rick
