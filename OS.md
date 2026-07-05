@@ -1,5 +1,10 @@
 [Illumos](Illumos)
 
+## Installing A/UX 1.1 like it's the 90s
+
+- https://thomasw.dev/post/aux11/
+- https://news.ycombinator.com/item?id=48795323
+
 ## HamsterOS: A graphical desktop OS that fits on a 1.44MB floppy
 
 - https://hackaday.com/2026/06/29/hamsteros-crams-complete-graphical-desktop-onto-1-44-mb-floppy/
