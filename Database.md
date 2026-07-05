@@ -300,6 +300,9 @@
 
 ## PostgreSQL
 
+- Postgres transactions are a distributed systems superpower
+  - https://www.dbos.dev/blog/co-locating-workflow-state-with-your-data
+  - https://news.ycombinator.com/item?id=48765639
 - Postgres data stored in Parquet on S3: LTAP architecture explained
   - https://www.databricks.com/blog/lakebase-ltap-rethinking-database-storage
   - https://news.ycombinator.com/item?id=48745855
