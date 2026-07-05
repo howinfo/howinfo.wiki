@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Android Developer Verification: Threat masquerading as protection
+
+- https://f-droid.org/2026/07/01/adv-malware.html
+- https://news.ycombinator.com/item?id=48755965
+
 ## Keep Android Open
 
 - https://keepandroidopen.org/en/
