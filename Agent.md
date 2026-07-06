@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Speck – AI spec-driven agents, inspired by compilers and build tools
+
+- https://github.com/gi-dellav/speck
+- https://news.ycombinator.com/item?id=48788707
+
 ## Exploiting LLM Agent Supply Chains via Payload-Less Skills
 
 - https://arxiv.org/abs/2605.14460
