@@ -10,6 +10,11 @@
 
 [Testing](Testing)
 
+## Claude-real-video － any LLM can watch a video
+
+- https://github.com/HUANGCHIHHUNGLeo/claude-real-video
+- https://news.ycombinator.com/item?id=48766005
+
 ## Claude Sonnet 5
 
 - https://www.anthropic.com/news/claude-sonnet-5
