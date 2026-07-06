@@ -10,6 +10,11 @@
 
 [Testing](Testing)
 
+## Claude Science
+
+- https://claude.com/product/claude-science
+- https://news.ycombinator.com/item?id=48735770
+
 ## Show HN: Claudoro, Pomodoro timer embedded in the Claude Code statusline
 
 - https://github.com/emson/claudoro
