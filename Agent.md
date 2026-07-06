@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Exploiting LLM Agent Supply Chains via Payload-Less Skills
+
+- https://arxiv.org/abs/2605.14460
+- https://news.ycombinator.com/item?id=48789488
+
 ## Senior SWE-Bench: open-source benchmark that assesses agents as senior engineers
 
 - https://senior-swe-bench.snorkel.ai

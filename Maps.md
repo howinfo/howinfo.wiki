@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## 3D Airplane tracker on Mercator map
+
+- https://github.com/jamalrfordii-arch/Vanguard-Map
+- https://news.ycombinator.com/item?id=48789445
+
 ## Mapping with In-Memory Layers to Reduce LLM Overload
 
 - https://ridgetext.com/blog/mapbox-llm-composition
