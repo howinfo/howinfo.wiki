@@ -1,3 +1,8 @@
+## Invisible Cities: The Legal Analysis of Space Based Solar Power
+
+- https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6881678&__cf_chl_f_tk=hLQWAnW2Nv4B5PaV4xX16mFKY6ZcdYe5kns6VhbvSBE-1783201819-1.0.1.1-Q.b4.IL77H5gphXxXez_vTHU_DWXLrRtqYpmJTYM6dI
+- https://news.ycombinator.com/item?id=48789435
+
 ## Solar rail could become common in Europe after successful trial in Switzerland
 
 - https://www.euronews.com/2026/07/05/italy-could-be-the-next-country-to-build-a-solar-railway-after-switzerlands-successful-tri
