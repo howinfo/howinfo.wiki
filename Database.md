@@ -300,6 +300,9 @@
 
 ## PostgreSQL
 
+- Understanding B-Tree Indexes in PostgreSQL: A Comprehensive Guide– Part 1
+  - https://medium.com/@devli0/b-tree-indexes-in-postgresql-part-1-theory-eb2668c52520
+  - https://news.ycombinator.com/item?id=48797443
 - Commodore 64 Basic for PostgreSQL
   - https://thombrown.blogspot.com/2026/07/load-plcbmbasic81-commodore-64-basic.html
   - https://github.com/darkixion/pl-cbmbasic
