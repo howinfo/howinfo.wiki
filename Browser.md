@@ -16,6 +16,11 @@
 
 [Video](Video)
 
+## The <usermedia> HTML element
+
+- https://developer.chrome.com/blog/usermedia-html-element
+- https://news.ycombinator.com/item?id=48754700
+
 ## Show HN: Adblock-rust Manager – Firefox extension to enable the Brave ad blocker
 
 - https://github.com/electricant/adblock-rust-manager
