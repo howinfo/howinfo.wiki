@@ -8,6 +8,8 @@
 
 [Go](Go)
 
+[OLAP](OLAP)
+
 [Python](Python)
 
 ## Pyodide 314.0: Python packages can now publish WebAssembly wheels to PyPI 
