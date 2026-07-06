@@ -14,6 +14,11 @@
 
 [Swift](Swift)
 
+## crustc: entirety of `rustc`, translated to C
+
+- https://github.com/FractalFir/crustc
+- https://news.ycombinator.com/item?id=48768464
+
 ## RTS a TypeScript-to-Native Compiler/Runtime in Rust (Cranelift JIT and AOT)
 
 - https://github.com/UrubuCode/rts
