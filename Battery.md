@@ -1,5 +1,10 @@
 [EU](EU)
 
+## Liquid transforms into an energy-rich gel that stores power for months
+
+- https://news.northwestern.edu/stories/2026/06/cell-inspired-material-captures-energy-and-releases-it-on-demand
+- https://news.ycombinator.com/item?id=48786925
+
 ## EV Batteries Are Defying Expectations After Miles
 
 - https://www.wsj.com/business/autos/ev-batteries-are-defying-expectations-after-hundreds-of-thousands-of-miles-8579de13
