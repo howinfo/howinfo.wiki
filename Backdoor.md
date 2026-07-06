@@ -19,13 +19,17 @@
 - https://reclaimthenet.org/googles-new-recaptcha-wants-your-camera-access-and-21-points-of-your-hand
 - https://news.ycombinator.com/item?id=48724995
 
-## Apple is about to make Hide My Email domains useless
+## Apple Hide My Email vulnerability
 
-- Hide My Email will have @private.icloud.com , making it easy to block
-- https://arseniyshestakov.com/2026/06/16/apple-is-about-to-make-hide-my-email-useless/
-- https://techcrunch.com/2026/06/16/apple-plans-to-change-its-hide-my-email-privacy-feature-that-could-make-it-less-effective/
-- https://news.ycombinator.com/item?id=48559935
-- https://www.youtube.com/watch?v=4sJJtd1LgL8
+- Apple 'Hide My Email' vulnerability reveals peoples' real email addresses
+  - https://easyoptouts.com/guides/apple-hide-my-email-is-leaking-email-addresses
+  - https://news.ycombinator.com/item?id=48744606
+- Apple is about to make Hide My Email domains useless
+  - Hide My Email will have @private.icloud.com , making it easy to block
+  - https://arseniyshestakov.com/2026/06/16/apple-is-about-to-make-hide-my-email-useless/
+  - https://techcrunch.com/2026/06/16/apple-plans-to-change-its-hide-my-email-privacy-feature-that-could-make-it-less-effective/
+  - https://news.ycombinator.com/item?id=48559935
+  - https://www.youtube.com/watch?v=4sJJtd1LgL8
 
 ## A backdoor in a LinkedIn job offer
 
