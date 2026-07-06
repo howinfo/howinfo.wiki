@@ -1,5 +1,10 @@
 [AI token reduction](AI-token-reduction)
 
+## Using Local Coding Agents – By Sebastian Raschka, PhD
+
+- https://magazine.sebastianraschka.com/p/using-local-coding-agents
+- https://news.ycombinator.com/item?id=48787002
+
 ## Local Reasoning for Global Properties
 
 - https://tratt.net/laurie/blog/2026/local_reasoning_for_global_properties.html
@@ -14,6 +19,7 @@
 - It can pull back earlier decisions, attempts, and discussion without making you reconstruct the history.
 - If you take a look, I would value your read on whether a history-search
   subagent would produce useful context for later coding work.
+- https://news.ycombinator.com/item?id=48763462
 
 ## Protect your right to run local AI
 
