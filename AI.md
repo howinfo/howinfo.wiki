@@ -332,6 +332,10 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- Rehire
+  - Ford rehires human engineers after AI fails to match quality checks
+    - https://www.bbc.com/news/articles/cgrkd41n2v9o
+    - https://news.ycombinator.com/item?id=48788679
 - How employment changes when firms adopt generative AI
   - https://ramp.com/data/ai-jobs-impact
   - https://news.ycombinator.com/item?id=48742176
