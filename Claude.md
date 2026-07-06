@@ -10,6 +10,11 @@
 
 [Testing](Testing)
 
+## Show HN: Claudoro, Pomodoro timer embedded in the Claude Code statusline
+
+- https://github.com/emson/claudoro
+- https://news.ycombinator.com/item?id=48745590
+
 ## Claude-real-video － any LLM can watch a video
 
 - https://github.com/HUANGCHIHHUNGLeo/claude-real-video
