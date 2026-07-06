@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Show HN: CLI that helps AI agents avoid vulnerable dependencies
+
+- https://github.com/clidey/deptrust
+- https://news.ycombinator.com/item?id=48752948
+
 ## Speck – AI spec-driven agents, inspired by compilers and build tools
 
 - https://github.com/gi-dellav/speck
