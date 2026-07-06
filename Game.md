@@ -13,6 +13,11 @@
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
 - https://www.youtube.com/watch?v=1VSAvEpTj2U
 
+## EVE Online's Carbon engine is now open source: Fenris Creations explains why
+
+- https://www.gamesindustry.biz/eve-onlines-carbon-engine-is-now-open-source-fenris-creations-explains-why
+- https://news.ycombinator.com/item?id=48780387
+
 ## GTA 2 ported to JavaScript, with WebRTC P2P multiplayer
 
 - https://gta2js.vercel.app
