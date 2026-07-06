@@ -2,6 +2,11 @@
 
 [Bun](Bun)
 
+## Best Simple System for Now (2025)
+
+- https://dannorth.net/blog/best-simple-system-for-now/
+- https://news.ycombinator.com/item?id=48775949
+
 ## Do the Hardest Thing
 
 - https://justinjackson.ca/hard-thing
