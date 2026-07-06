@@ -1,5 +1,10 @@
 [SmartGlasses](SmartGlasses)
 
+## From brain waves to words: a new path to communication without surgery
+
+- https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/
+- https://news.ycombinator.com/item?id=48739466
+
 ## Meta's Un-Stable Signature
 
 - https://hackerfactor.com/blog/index.php?/archives/1098-Metas-Un-Stable-Signature.html
