@@ -1,5 +1,10 @@
 [OneDrive](OneDrive)
 
+## Microsoft GDID telemetry includes full browsing and gaming history
+
+- https://old.reddit.com/r/sysadmin/comments/1undrrd/microsoft_gdid_tracks_all_windows_installations/
+- https://news.ycombinator.com/item?id=48787239
+
 ## Windows 1.0 and the WinAPI, 40 Years Later
 
 - https://medium.com/@stassaf.uae/windows-1-0-and-the-winapi-40-years-later-abaf64832918
