@@ -10,6 +10,12 @@
 
 [Testing](Testing)
 
+## OLD NEWS: Anthropic Issued with a Cease and Desist
+
+- https://www.thatprivacyguy.com/blog/anthropic-cease-and-desist/
+- https://www.thatprivacyguy.com/blog/anthropic-spyware/
+- https://news.ycombinator.com/item?id=48786514
+
 ## Claude Science
 
 - https://claude.com/product/claude-science
