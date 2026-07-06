@@ -2,6 +2,11 @@
 
 [Smell](Smell)
 
+## California bans 'sell by' labels, hoping to cut food waste
+
+- https://www.nytimes.com/2026/07/02/us/california-food-labels-sell-by.html
+- https://news.ycombinator.com/item?id=48785720
+
 ## For first time, a cell built from scratch grows and divides
 
 - https://www.quantamagazine.org/for-the-first-time-a-cell-built-from-scratch-grows-and-divides-20260701/

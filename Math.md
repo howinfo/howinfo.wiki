@@ -1,3 +1,8 @@
+## Mir Little Mathematics Library
+
+- https://mirtitles.org/2011/06/02/little-mathematics-library/
+- https://news.ycombinator.com/item?id=48783153
+
 ## Amateur armed with ChatGPT solves an Erdős problem
 
 - https://www.scientificamerican.com/article/amateur-armed-with-chatgpt-vibe-maths-a-60-year-old-problem/
