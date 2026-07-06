@@ -1,3 +1,8 @@
+## Supersonic flight returning to US after half-century ban
+
+- https://www.forbes.com/sites/suzannerowankelleher/2026/06/30/faa-supersonic-flight-no-boom/
+- https://news.ycombinator.com/item?id=48741654
+
 ## UK's Vertical VX4 eVTOL flies outside Kemble circuit for first time
 
 - https://flyer.co.uk/feature/uks-vertical-vx4-evtol-flies-outside-kemble-circuit-for-first-time/
