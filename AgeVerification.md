@@ -4,6 +4,11 @@
 
 [GrapheneOS](GrapheneOS)
 
+## Opening up 'Zero-Knowledge Proof' technology to promote privacy in age assurance
+
+- https://blog.google/innovation-and-ai/technology/safety-security/opening-up-zero-knowledge-proof-technology-to-promote-privacy-in-age-assurance/
+- https://news.ycombinator.com/item?id=48753979
+
 ## Age verification is just a precursor to automated attribution of speech
 
 - https://nonogra.ph/age-verification-is-just-a-precursor-to-attribution-of-speech-06-29-2026

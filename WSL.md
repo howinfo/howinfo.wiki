@@ -1,3 +1,8 @@
+## WSL Keeps Getting Better
+
+- https://www.xda-developers.com/wsl-keeps-getting-better-and-its-because-microsoft-is-finally-admitting-where-developers-want-to-be/
+- https://news.ycombinator.com/item?id=48796037
+
 ## Getting Windows compiled executeables for to be detected as safe to use by Defender
 
 1. I login to Win11 using my outlook.com account.
