@@ -1,3 +1,8 @@
+## Show HN: Inkwell – An RSS reader for e-ink devices
+
+- https://kendal.codeberg.page/inkwell/
+- https://news.ycombinator.com/item?id=48763222
+
 ## E-paper display reaches the realm of LCD screens
 
 - https://spectrum.ieee.org/e-paper-display-modos
