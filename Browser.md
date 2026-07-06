@@ -16,6 +16,11 @@
 
 [Video](Video)
 
+## Brave's latest browser release offers Containers for better and easier workflow
+
+- https://brave.com/blog/containers/
+- https://news.ycombinator.com/item?id=48763595
+
 ## The <usermedia> HTML element
 
 - https://developer.chrome.com/blog/usermedia-html-element
