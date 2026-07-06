@@ -1,5 +1,10 @@
 [EU](EU)
 
+## EV Batteries Are Defying Expectations After Miles
+
+- https://www.wsj.com/business/autos/ev-batteries-are-defying-expectations-after-hundreds-of-thousands-of-miles-8579de13
+- https://news.ycombinator.com/item?id=48791755
+
 ## EU mandates replaceable batteries by 2027 (2023)
 
 - https://environment.ec.europa.eu/news/new-law-more-sustainable-circular-and-safe-batteries-enters-force-2023-08-17_en
