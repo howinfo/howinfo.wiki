@@ -8,6 +8,11 @@
 
 [MPC](MPC)
 
+## The Safari MCP server for web developers
+
+- https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers/
+- https://news.ycombinator.com/item?id=48769639
+
 ## Welcome to FastMCP
 
 - https://gofastmcp.com/getting-started/welcome
