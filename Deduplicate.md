@@ -1,5 +1,10 @@
 [Rust](Rust)
 
+## Show HN: CLI tool for detecting non-exact code duplication with embedding models
+
+- https://github.com/rafal-qa/slopo
+- https://news.ycombinator.com/item?id=48762038
+
 ## Rust based high performance deduplicate
 
 MIT or BSD license:
