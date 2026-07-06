@@ -1,5 +1,10 @@
 [RISC-V](RISC-V)
 
+## Kimi K2.7 Code is generally available in GitHub Copilot
+
+- https://github.blog/changelog/2026-07-01-kimi-k2-7-is-now-available-in-github-copilot/
+- https://news.ycombinator.com/item?id=48756602
+
 ## GitFut – Your GitHub stats turned into a World-Cup-style player card
 
 - https://gitfut.com
