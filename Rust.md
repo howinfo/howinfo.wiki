@@ -14,6 +14,11 @@
 
 [Swift](Swift)
 
+## Out-of-core LLM inference engine written from scratch in Rust
+
+- https://github.com/Vage91/Kortex
+- https://news.ycombinator.com/item?id=48789790
+
 ## crustc: entirety of `rustc`, translated to C
 
 - https://github.com/FractalFir/crustc

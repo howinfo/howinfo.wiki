@@ -8,6 +8,11 @@
 
 [Repair](Repair)
 
+## EU appears to find datacenter emissions easier to offset than lobbyists
+
+- https://www.theregister.com/on-prem/2026/07/03/eu-appears-to-find-datacenter-emissions-easier-to-offset-than-lobbyists/5265814
+- https://news.ycombinator.com/item?id=48787816
+
 ## Germany’s Infineon opens major chip plant as EU seeks tech autonomy
 
 - https://www.rfi.fr/en/international-news/20260702-germany-s-infineon-opens-major-chip-plant-as-eu-seeks-tech-autonomy
