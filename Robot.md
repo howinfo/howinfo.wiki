@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Oomwoo, an open-source robot vacuum you build yourself
+
+- https://makerspet.com/blog/building-an-open-source-robot-vacuum-meet-oomwoo/
+- https://news.ycombinator.com/item?id=48755005
+
 ## Autonomous flying umbrella follows and shields users from rain and sunlight
 
 - https://www.designboom.com/technology/autonomous-flying-umbrella-follows-users-rain-sunlight-i-build-stuff-01-13-2026/
