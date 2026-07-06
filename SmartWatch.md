@@ -1,5 +1,10 @@
 [RasPi](RasPi)
 
+## Verizon is about to break our Gizmo watches
+
+- https://www.jefftk.com/p/verizon-is-about-to-break-our-watches
+- https://news.ycombinator.com/item?id=48787329
+
 ## Show HN: Ticking Away, a Dark Side of the Moon Watchface Written in Zig
 
 - https://clebert.github.io/ticking-away/
