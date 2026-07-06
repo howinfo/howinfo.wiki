@@ -38,6 +38,11 @@
 
 [Water](Water)
 
+## Show HN: Gemma 3 inference in pure C++ with Metal acceleration
+
+- https://github.com/ybubnov/metalchat
+- https://news.ycombinator.com/item?id=48786298
+
 ## LongCat-2.0, a large-scale MoE model with 1.6T total and 48B Active
 
 - https://longcat.chat/blog/longcat-2.0/
