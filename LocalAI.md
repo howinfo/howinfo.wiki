@@ -1,5 +1,10 @@
 [AI token reduction](AI-token-reduction)
 
+## Local Reasoning for Global Properties
+
+- https://tratt.net/laurie/blog/2026/local_reasoning_for_global_properties.html
+- https://news.ycombinator.com/item?id=48739140
+
 ## ctx: Local CLI for fast search over past coding-agent sessions
 
 - https://github.com/ctxrs/ctx
