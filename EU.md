@@ -8,6 +8,11 @@
 
 [Repair](Repair)
 
+## Germany’s Infineon opens major chip plant as EU seeks tech autonomy
+
+- https://www.rfi.fr/en/international-news/20260702-germany-s-infineon-opens-major-chip-plant-as-eu-seeks-tech-autonomy
+- https://news.ycombinator.com/item?id=48760669
+
 ## Espionage Against the European Parliament
 
 - https://citizenlab.ca/research/member-of-committee-investigating-spyware-hacked-with-pegasus/
