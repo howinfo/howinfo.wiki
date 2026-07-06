@@ -1,3 +1,8 @@
+## Avoiding SQLite Database Locks in Production
+
+- https://www.bendangelo.me/2026/07/04/avoiding-sqlite-database-locks-in-production/
+- https://news.ycombinator.com/item?id=48794458
+
 ## SQLite Is a Library of Congress Recommended Storage Format
 
 - https://sqlite.org/locrsf.html
