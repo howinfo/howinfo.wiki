@@ -1,5 +1,10 @@
 [AI token reduction](AI-token-reduction)
 
+## Show HN: I built an open-source alternative to Claude Cowork
+
+- https://github.com/valmishq/valmis
+- https://news.ycombinator.com/item?id=48761096
+
 ## Using Local Coding Agents – By Sebastian Raschka, PhD
 
 - https://magazine.sebastianraschka.com/p/using-local-coding-agents

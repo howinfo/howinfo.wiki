@@ -1,3 +1,8 @@
+## Show HN: Grade your code's post-quantum crypto exposure A–F, free, in-browser
+
+- https://throndar.ai/cbom
+- https://news.ycombinator.com/item?id=48788829
+
 ## Shipping post-quantum cryptography to Python – The Trail of Bits Blog
 
 - https://blog.trailofbits.com/2026/06/30/shipping-post-quantum-cryptography-to-python/

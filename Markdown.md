@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Show HN: TeXposit – LaTeX and Markdown Editor
+
+- https://texposit.com
+- https://news.ycombinator.com/item?id=48788723
+
 ## Markdy: Like Mermaid Diagrams, but for Motion
 
 - https://markdy.com

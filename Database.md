@@ -12,6 +12,11 @@
 
 [Turso](Turso)
 
+## Lightning Memory-Mapped Database Manager (LMDB) 1.0
+
+- http://www.lmdb.tech/doc/
+- https://news.ycombinator.com/item?id=48766598
+
 ## Designing DB partitions you don't have to babysit
 
 - https://explainanalyze.com/p/designing-partitioning-you-dont-have-to-babysit/
@@ -270,6 +275,9 @@
 
 ## SQL
 
+- Ray Tracer in SQL
+  - https://github.com/ClickHouse/RayTracer
+  - https://news.ycombinator.com/item?id=48747407
 - Taking over 60k spyware user accounts with SQL injection
   - https://ericdaigle.ca/posts/taking-over-60k-spyware-user-accounts/
   - https://news.ycombinator.com/item?id=44455707
