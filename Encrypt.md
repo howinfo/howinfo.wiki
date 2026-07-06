@@ -1,3 +1,8 @@
+## Enigma M4 Breaker with GPU
+
+- https://github.com/vladimir-cicovic/EnigmaM4Breaker
+- https://news.ycombinator.com/item?id=48791683
+
 ## Since Linux 6.9, LUKS suspend stopped wiping disk-encryption keys from memory
 
 - https://mathstodon.xyz/@iblech/116769502749142438
