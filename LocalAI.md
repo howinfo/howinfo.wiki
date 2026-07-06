@@ -1,5 +1,15 @@
 [AI token reduction](AI-token-reduction)
 
+## ctx: Local CLI for fast search over past coding-agent sessions
+
+- https://github.com/ctxrs/ctx
+- ctx turns supported local agent transcripts into a SQLite database,
+  so an agent can search previous sessions for the module, migration,
+  or feature it is working on.
+- It can pull back earlier decisions, attempts, and discussion without making you reconstruct the history.
+- If you take a look, I would value your read on whether a history-search
+  subagent would produce useful context for later coding work.
+
 ## Protect your right to run local AI
 
 - https://righttointelligence.org
