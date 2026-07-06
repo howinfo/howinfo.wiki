@@ -1,3 +1,8 @@
+## New serious vulnerabilities spiked around release of Claude Mythos Preview
+
+- https://epoch.ai/data-insights/cve-severity-spike
+- https://news.ycombinator.com/item?id=48780056
+
 ## Claude Fable 5 available globally tomorrow
 
 - https://twitter.com/anthropicai/status/2072163884430229756
