@@ -1,3 +1,8 @@
+## Wireless LAN SD
+
+- https://www.sdcard.org/developers/sd-standard-overview/sdio-isdio/wireless-lan-sd/
+- https://news.ycombinator.com/item?id=48766297
+
 ## The Capacity, Performance, and Reliability of microSD Cards
 
 - https://www.bahjeez.com/the-great-microsd-card-survey/
