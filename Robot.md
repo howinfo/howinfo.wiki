@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Weave Robotics launches Isaac 1, a $7,999 home robot with Fall 2026 deliveries
+
+- https://www.weaverobotics.com/isaac-1
+- https://news.ycombinator.com/item?id=48750989
+
 ## Oomwoo, an open-source robot vacuum you build yourself
 
 - https://makerspet.com/blog/building-an-open-source-robot-vacuum-meet-oomwoo/
