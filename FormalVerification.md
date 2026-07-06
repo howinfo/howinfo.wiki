@@ -1,3 +1,8 @@
+## Show HN: zkGolf – Competitive optimization of formally verified circuits
+
+- https://zk.golf
+- https://news.ycombinator.com/item?id=48763246
+
 ## Formal Methods and the Future of Programming
 
 - https://blog.janestreet.com/formal-methods-at-jane-street-index/
