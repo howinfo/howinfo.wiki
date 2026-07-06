@@ -302,6 +302,7 @@
 
 - Commodore 64 Basic for PostgreSQL
   - https://thombrown.blogspot.com/2026/07/load-plcbmbasic81-commodore-64-basic.html
+  - https://github.com/darkixion/pl-cbmbasic
   - https://news.ycombinator.com/item?id=48772717
 - Postgres transactions are a distributed systems superpower
   - https://www.dbos.dev/blog/co-locating-workflow-state-with-your-data
