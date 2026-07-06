@@ -2,6 +2,11 @@
 
 [Bun](Bun)
 
+## Understanding Is the New Bottleneck
+
+- https://www.geoffreylitt.com/2026/07/02/understanding-is-the-new-bottleneck.html
+- https://news.ycombinator.com/item?id=48786845
+
 ## Best Simple System for Now (2025)
 
 - https://dannorth.net/blog/best-simple-system-for-now/
