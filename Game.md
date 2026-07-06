@@ -13,6 +13,11 @@
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
 - https://www.youtube.com/watch?v=1VSAvEpTj2U
 
+## Show HN: 3·6·9 COMMANDER, a turn-based strategy card game
+
+- https://forgottenmachine.itch.io/369-commander
+- https://news.ycombinator.com/item?id=48797346
+
 ## EVE Online's Carbon engine is now open source: Fenris Creations explains why
 
 - https://www.gamesindustry.biz/eve-onlines-carbon-engine-is-now-open-source-fenris-creations-explains-why
