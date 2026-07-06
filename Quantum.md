@@ -1,3 +1,8 @@
+## Shipping post-quantum cryptography to Python – The Trail of Bits Blog
+
+- https://blog.trailofbits.com/2026/06/30/shipping-post-quantum-cryptography-to-python/
+- https://news.ycombinator.com/item?id=48787000
+
 ## But what is quantum computing? (3blue1brown 2025)
 
 - https://www.youtube.com/watch?v=RQWpF2Gb-gU
