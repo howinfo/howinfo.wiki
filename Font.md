@@ -1,5 +1,10 @@
 [C64](C64)
 
+## Notes from Building Tinkerfont
+
+- https://mighil.com/notes-from-building-tinkerfont
+- https://news.ycombinator.com/item?id=48746695
+
 ## Shantell Sans
 
 - https://shantellsans.com/process
