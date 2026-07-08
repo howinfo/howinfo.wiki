@@ -1,5 +1,10 @@
 [OneDrive](OneDrive)
 
+## Microsoft Can Track Users via a Windows Device ID
+
+- https://www.pcmag.com/news/a-hackers-arrest-reveals-microsoft-can-track-users-via-a-windows-device
+- https://news.ycombinator.com/item?id=48815196
+
 ## Microsoft GDID telemetry includes full browsing and gaming history
 
 - https://old.reddit.com/r/sysadmin/comments/1undrrd/microsoft_gdid_tracks_all_windows_installations/
