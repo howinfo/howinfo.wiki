@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## PlayStation can delete all your digital games after 3 years of inactivity (EU)
+
+- https://www.flatpanelshd.com/news.php?subaction=showfull&id=1783340582
+- https://news.ycombinator.com/item?id=48834919
+
 ## PlayStation Store for PS3 and PS Vita closing in 2026-2027
 
 - https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
