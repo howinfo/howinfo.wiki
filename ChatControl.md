@@ -1,5 +1,10 @@
 [Car](Car)
 
+## Chat Control 1.0 and 2.0 Explained
+
+- https://fightchatcontrol.eu/chat-control-overview
+- https://news.ycombinator.com/item?id=48818311
+
 ## Chat Control passed first round in EU Parliament
 
 - https://www.heise.de/en/news/Showdown-in-Strasbourg-The-unexpected-return-of-Chat-Control-1-0-11356680.html
