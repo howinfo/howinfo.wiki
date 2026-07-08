@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Cloudflare Meerkat - Globally distributed consensus
+
+- https://blog.cloudflare.com/meerkat-introduction/
+- https://news.ycombinator.com/item?id=48831565
+
 ## Cloudflare launched self-managed OAuth for all
 
 - https://blog.cloudflare.com/oauth-for-all/
