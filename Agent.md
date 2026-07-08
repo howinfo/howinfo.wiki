@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Show HN: Halo – open-source, tamper-evident runtime evidence for AI agents
+
+- https://github.com/bkuan001/halo-record
+- https://news.ycombinator.com/item?id=48818098
+
 ## Show HN: Agent Draw: An agent draws while you talk, built on TLDraw
 
 - https://techstackups.com/articles/tldraw-agent-draw/
