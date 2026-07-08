@@ -2,6 +2,11 @@
 
 [Security](Security)
 
+## Open-Source Firmware for PicoCalc/Cardputer/Video Game Module/ESP32/Raspberry
+
+- https://github.com/jblanked/Picoware
+- https://news.ycombinator.com/item?id=48829825
+
 ## ESP32 Bit Pirate, a Hardware Hacking Tool with WebCLI That Speaks Every Protocol
 
 - https://github.com/geo-tp/ESP32-Bit-Pirate
