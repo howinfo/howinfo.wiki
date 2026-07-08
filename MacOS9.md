@@ -1,5 +1,10 @@
 [Apple](Apple)
 
+## MacSurf 1.68 – NetSurf on OS 9 Released
+
+- https://github.com/mplsllc/macsurf/releases/tag/v1.86
+- https://news.ycombinator.com/item?id=48820022
+
 # MacOS 9 Week
 
 - https://forum.lunduke.com/t/classic-macos-9-week-modern-browser/4379
