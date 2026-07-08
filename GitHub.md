@@ -1,5 +1,10 @@
 [RISC-V](RISC-V)
 
+## New Research: A "Verified" GitHub Commit Is Not Unique
+
+- https://www.internationalcyberdigest.com/new-research-a-verified-github-commit-is-not-unique/
+- https://news.ycombinator.com/item?id=48823878
+
 ## Kimi K2.7 Code is generally available in GitHub Copilot
 
 - https://github.blog/changelog/2026-07-01-kimi-k2-7-is-now-available-in-github-copilot/
