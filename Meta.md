@@ -1,5 +1,10 @@
 [SmartGlasses](SmartGlasses)
 
+## Meta Now Lets Anyone Use Your Instagram Photos in AI Images–Unless You Opt Out
+
+- https://www.wired.com/story/meta-now-lets-anyone-use-your-instagram-photos-in-ai-images-unless-you-opt-out/
+- https://news.ycombinator.com/item?id=48831365
+
 ## From brain waves to words: a new path to communication without surgery
 
 - https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/
