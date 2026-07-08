@@ -1,3 +1,8 @@
+## AI Meets Cryptography 1: What AI Found in Cloudflare's Circl
+
+- https://blog.zksecurity.xyz/posts/circl-bugs/
+- https://news.ycombinator.com/item?id=48821749
+
 ## Enigma M4 Breaker with GPU
 
 - https://github.com/vladimir-cicovic/EnigmaM4Breaker
