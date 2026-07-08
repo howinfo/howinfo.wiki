@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## OfficeCLI: Office suite for AI agents to read and edit Microsoft Office files
+
+- https://github.com/iOfficeAI/OfficeCLI
+- https://news.ycombinator.com/item?id=48807225
+
 ## Show HN: CLI that helps AI agents avoid vulnerable dependencies
 
 - https://github.com/clidey/deptrust
