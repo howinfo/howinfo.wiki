@@ -1,5 +1,9 @@
 [RISC-V](RISC-V)
 
+## Ask HN: Is GitHub preparing to go behind a login wall?
+
+- https://news.ycombinator.com/item?id=48821803
+
 ## New Research: A "Verified" GitHub Commit Is Not Unique
 
 - https://www.internationalcyberdigest.com/new-research-a-verified-github-commit-is-not-unique/
