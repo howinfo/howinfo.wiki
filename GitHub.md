@@ -1,5 +1,10 @@
 [RISC-V](RISC-V)
 
+## GitLost: We Tricked GitHub's AI Agent into Leaking Private Repos
+
+- https://noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos/
+- https://news.ycombinator.com/item?id=48827858
+
 ## Ask HN: Is GitHub preparing to go behind a login wall?
 
 - https://news.ycombinator.com/item?id=48821803
