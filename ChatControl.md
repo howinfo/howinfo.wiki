@@ -1,5 +1,10 @@
 [Car](Car)
 
+## Chat Control passed first round in EU Parliament
+
+- https://www.heise.de/en/news/Showdown-in-Strasbourg-The-unexpected-return-of-Chat-Control-1-0-11356680.html
+- https://news.ycombinator.com/item?id=48819008
+
 ## EU now one step away from reviving private message scanning rules
 
 - https://cyberinsider.com/eu-now-one-step-away-from-reviving-private-message-scanning-rules/
