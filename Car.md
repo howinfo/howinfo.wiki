@@ -1,3 +1,10 @@
+[ChatControl](ChatControl)
+
+## Every new car sold in the European Union must include a driver monitoring camera
+
+- https://allaboutcookies.org/eu-mandatory-distracted-driver-system
+- https://news.ycombinator.com/item?id=48823557
+
 ## Mazda DMCA Takedown of Open Source Home Assistant App
 
 - https://consumerrights.wiki/Mazda_DMCA_takedown_of_Open_Source_Home_Assistant_App
