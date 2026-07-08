@@ -1,5 +1,10 @@
 [AI token reduction](AI-token-reduction)
 
+## Small AI Models Gain Traction In places with unreliable networks
+
+- https://spectrum.ieee.org/small-language-models-ai-pharmaceuticals
+- https://news.ycombinator.com/item?id=48812055
+
 ## Show HN: I built an open-source alternative to Claude Cowork
 
 - https://github.com/valmishq/valmis
