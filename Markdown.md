@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Satteri: A Markdown pipeline forged in Rust for the JavaScript world
+
+- https://satteri.bruits.org
+- https://news.ycombinator.com/item?id=48823803
+
 ## Show HN: TeXposit – LaTeX and Markdown Editor
 
 - https://texposit.com
