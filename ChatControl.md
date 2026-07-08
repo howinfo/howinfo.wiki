@@ -1,10 +1,5 @@
 [Car](Car)
 
-## Every new car sold in the European Union must include a driver monitoring camera
-
-- https://allaboutcookies.org/eu-mandatory-distracted-driver-system
-- https://news.ycombinator.com/item?id=48823557
-
 ## EU now one step away from reviving private message scanning rules
 
 - https://cyberinsider.com/eu-now-one-step-away-from-reviving-private-message-scanning-rules/

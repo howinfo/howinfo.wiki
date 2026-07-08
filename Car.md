@@ -1,5 +1,10 @@
 [ChatControl](ChatControl)
 
+## All New Cars Sold in the EU Now Require a Camera Aimed at Your Face
+
+- https://allaboutcookies.org/eu-mandatory-distracted-driver-system#google_vignette
+- https://news.ycombinator.com/item?id=48833177
+
 ## Every new car sold in the European Union must include a driver monitoring camera
 
 - https://allaboutcookies.org/eu-mandatory-distracted-driver-system
