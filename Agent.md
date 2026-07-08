@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Show HN: Agent Draw: An agent draws while you talk, built on TLDraw
+
+- https://techstackups.com/articles/tldraw-agent-draw/
+- https://news.ycombinator.com/item?id=48805475
+
 ## OfficeCLI: Office suite for AI agents to read and edit Microsoft Office files
 
 - https://github.com/iOfficeAI/OfficeCLI
