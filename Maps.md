@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## Geosql: A Claude/Codex skill for geospatial data
+
+- https://github.com/dekart-xyz/geosql
+- https://news.ycombinator.com/item?id=48829242
+
 ## Show HN: Follow London Trains in 3D
 
 - https://ride.nexttrain.london
