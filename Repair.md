@@ -2,6 +2,11 @@
 
 [Robot](Robot)
 
+## John Deere owners will get the right to repair equipment under FTC settlement
+
+- https://apnews.com/article/john-deere-right-to-repair-agriculture-equipment-cb7514ffedb95c130a976af661f2bc02
+- https://news.ycombinator.com/item?id=48838876
+
 ## Right to repair: Why the US military can't fix much of its own equipment
 
 - https://taskandpurpose.com/tech-tactics/us-military-right-to-repair/
