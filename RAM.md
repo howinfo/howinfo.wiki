@@ -1,3 +1,8 @@
+## Meta reuses old RAM in new servers with custom bridge chip
+
+- https://www.networkworld.com/article/4192827/meta-reuses-old-ram-in-new-servers-with-custom-bridge-chip.html
+- https://news.ycombinator.com/item?id=48778956
+
 ## Top Companies in the Global Hybrid Memory Cube High-Bandwidth Memory Market
 
 - https://www.sphericalinsights.com/blogs/top-20-companies-in-the-global-hybrid-memory-cube-high-bandwidth-memory-market-2026-2035-expert-view-by-spherical-insights
