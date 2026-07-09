@@ -8,11 +8,18 @@
 
 [ConfidentialComputing](ConfidentialComputing)
 
+[Database](Database)
+
 [Deduplicate](Deduplicate)
 
 [Python](Python)
 
 [Swift](Swift)
+
+## Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
+
+- https://github.com/malisper/pgrust
+- https://news.ycombinator.com/item?id=48841676
 
 ## Cargo-nextest: 3x faster than cargo test, per-test isolation, first-class CI
 

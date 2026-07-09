@@ -308,6 +308,9 @@
 
 ## PostgreSQL
 
+- Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
+  - https://github.com/malisper/pgrust
+  - https://news.ycombinator.com/item?id=48841676
 - Show HN: PostgreSQL performance and cost across 23 EC2 instance types
   - https://postgres.saneengineer.com
   - https://news.ycombinator.com/item?id=48816900
