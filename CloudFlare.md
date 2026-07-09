@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Cloudflare Drop
+
+- https://www.cloudflare.com/drop/
+- https://news.ycombinator.com/item?id=48836233
+
 ## Cloudflare Meerkat - Globally distributed consensus
 
 - https://blog.cloudflare.com/meerkat-introduction/
