@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Unicode's transliteration rules are Turing-complete
+
+- https://seriot.ch/computation/uts35/
+- https://news.ycombinator.com/item?id=48829797
+
 ## Show HN: An ASCII 3D Rendering Engine
 
 - https://glyphcss.com
