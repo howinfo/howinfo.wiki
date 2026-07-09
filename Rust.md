@@ -14,6 +14,11 @@
 
 [Swift](Swift)
 
+## Cargo-nextest: 3x faster than cargo test, per-test isolation, first-class CI
+
+- https://nexte.st
+- https://news.ycombinator.com/item?id=48800596
+
 ## Out-of-core LLM inference engine written from scratch in Rust
 
 - https://github.com/Vage91/Kortex
