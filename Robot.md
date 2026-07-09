@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## Mistral's Robostral Navigate: a state of the art robotics navigation model
+
+- https://mistral.ai/news/robostral-navigate/
+- https://news.ycombinator.com/item?id=48832212
+
 ## In-browser programmable robot simulator
 
 - https://bittlex-sim.petoi.com
