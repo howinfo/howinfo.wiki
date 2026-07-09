@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Show HN: Frugon – Find which LLM calls a cheaper model could handle (local, MIT)
+
+- https://github.com/Rodiun/frugon
+- https://news.ycombinator.com/item?id=48816724
+
 ## Save Claude Code Tokens with Smart Routing
 
 - https://github.com/regolo-ai/brick-SR1
