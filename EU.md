@@ -10,6 +10,11 @@
 
 [Repair](Repair)
 
+## EU's five regulations that will change how we live, drive, and use the internet
+
+- https://twitter.com/dziki_zachod/status/2074795633442201804
+- https://news.ycombinator.com/item?id=48842564
+
 ## EU appears to find datacenter emissions easier to offset than lobbyists
 
 - https://www.theregister.com/on-prem/2026/07/03/eu-appears-to-find-datacenter-emissions-easier-to-offset-than-lobbyists/5265814
