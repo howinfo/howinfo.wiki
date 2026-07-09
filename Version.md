@@ -8,6 +8,11 @@
 
 # Version Control
 
+## Beyond Git: Real-Time Version Control for Godot – Lilith Duncan – GodotCon 2026
+
+- https://www.youtube.com/watch?v=CAJ_iIedx_I
+- https://news.ycombinator.com/item?id=48760258
+
 ## Omi: New Version Control
 
 I was thinking about porting Fossil SCM to Amiga, FreeDOS etc, but instead I created simpler version control with some scripts. CLI uses commands like SQLite and CURL, so for “omi push” it would upload text and files to server, using HTTP(S) FORM, POST, upload field etc. There is username, password, 2FA and language at users.txt for login. Server is like GitHub, so it has API for uploading/downloading changes, and web UI.
