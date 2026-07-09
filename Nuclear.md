@@ -1,3 +1,8 @@
+## Four nuclear reactors hit a big milestone in the US
+
+- https://www.technologyreview.com/2026/07/09/1140235/nuclear-reactor-milestone-criticality/
+- https://news.ycombinator.com/item?id=48843906
+
 ## Antares achieves criticality of Mark-0 reactor
 
 - https://antaresindustries.com/updates/antares-achieves-criticality
