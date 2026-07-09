@@ -1,5 +1,10 @@
 [Repair](Repair)
 
+## In-browser programmable robot simulator
+
+- https://bittlex-sim.petoi.com
+- https://news.ycombinator.com/item?id=48784126
+
 ## Weave Robotics launches Isaac 1, a $7,999 home robot with Fall 2026 deliveries
 
 - https://www.weaverobotics.com/isaac-1

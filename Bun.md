@@ -1,5 +1,10 @@
 [Complexity](Complexity)
 
+## My Thoughts on the Bun Rust Rewrite
+
+- https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html
+- https://news.ycombinator.com/item?id=48843352
+
 ## Anthropic acquires Bun
 
 - https://bun.com/blog/bun-joins-anthropic
