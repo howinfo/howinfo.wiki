@@ -308,6 +308,9 @@
 
 ## PostgreSQL
 
+- Postgres locks do not scale
+  - https://www.recall.ai/blog/postgres-locks-do-not-scale
+  - https://news.ycombinator.com/item?id=48849079
 - Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
   - https://github.com/malisper/pgrust
   - https://news.ycombinator.com/item?id=48841676
