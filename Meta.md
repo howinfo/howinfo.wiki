@@ -1,5 +1,10 @@
 [SmartGlasses](SmartGlasses)
 
+## Disable autoplay and infinite scroll or risk fines, EU tells Meta
+
+- https://arstechnica.com/tech-policy/2026/07/disable-auto-play-and-infinite-scroll-or-risk-massive-fines-eu-tells-meta/
+- https://news.ycombinator.com/item?id=48862916
+
 ## EU Commission: addictive design Instagram and Facebook in breach of the DSA
 
 - https://ec.europa.eu/commission/presscorner/home/en
