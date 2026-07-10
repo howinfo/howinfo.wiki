@@ -6,6 +6,10 @@
 
 [Testing](Testing)
 
+## Show HN: Reverse-engineering web apps into agent tools
+
+- https://news.ycombinator.com/item?id=48847834
+
 ## Show HN: Halo – open-source, tamper-evident runtime evidence for AI agents
 
 - https://github.com/bkuan001/halo-record
