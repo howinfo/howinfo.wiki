@@ -16,6 +16,11 @@
 
 [Swift](Swift)
 
+## Cpp2Rust: Translates C++ to safe Rust automatically
+
+- https://github.com/Cpp2Rust/cpp2rust
+- https://news.ycombinator.com/item?id=48862086
+
 ## Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
 
 - https://github.com/malisper/pgrust
