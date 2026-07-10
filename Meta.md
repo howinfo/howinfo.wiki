@@ -1,5 +1,10 @@
 [SmartGlasses](SmartGlasses)
 
+## EU Commission: addictive design Instagram and Facebook in breach of the DSA
+
+- https://ec.europa.eu/commission/presscorner/home/en
+- https://news.ycombinator.com/item?id=48858292
+
 ## Meta Now Lets Anyone Use Your Instagram Photos in AI Images–Unless You Opt Out
 
 - https://www.wired.com/story/meta-now-lets-anyone-use-your-instagram-photos-in-ai-images-unless-you-opt-out/
