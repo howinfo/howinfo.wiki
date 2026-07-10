@@ -53,6 +53,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Apple Silicon Exec Explains Mac Mini AI Demand and On-Device Future
+
+- https://www.macrumors.com/2026/07/06/apple-silicon-exec-explains-mac-mini-ai-demand/
+- https://news.ycombinator.com/item?id=48805598
+
 ## Apple decided not to roll out Siri in EU after denied request for exemption
 
 - https://www.reuters.com/business/apple-failed-make-its-ai-tool-comply-eu-regulations-eu-commission-says-2026-06-09/
