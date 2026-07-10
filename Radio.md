@@ -1,6 +1,13 @@
 [Power](Power)
 
+[Robot](Robot)
+
 [Solar](Solar)
+
+## QuadRF can spot drones and see WiFi through my wall
+
+- https://www.jeffgeerling.com/blog/2026/quadrf-can-spot-drones-and-see-wifi-through-my-wall/
+- https://news.ycombinator.com/item?id=48861717
 
 ## RF hacking my cloud-controlled ceiling fan
 
