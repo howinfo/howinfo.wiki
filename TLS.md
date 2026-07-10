@@ -1,3 +1,8 @@
+## TLS certificates for internal services done right
+
+- https://tuxnet.dev/posts/tls-for-internal-services/
+- https://news.ycombinator.com/item?id=48846995
+
 ## lego: Let's Encrypt/ACME client and library written in Go
 
 - https://github.com/go-acme/lego
