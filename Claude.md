@@ -10,6 +10,11 @@
 
 [Testing](Testing)
 
+## Show HN: Abralo – Free, easy way to run several Claude Code agents in one window
+
+- https://abralo.com
+- https://news.ycombinator.com/item?id=48832797
+
 ## OLD NEWS: Anthropic Issued with a Cease and Desist
 
 - https://www.thatprivacyguy.com/blog/anthropic-cease-and-desist/
