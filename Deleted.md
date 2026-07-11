@@ -11,6 +11,9 @@
   - Happened to me:
     - Email: macOS corrupted my Betterbird emails
     - Upgrading macOS at Intel Mac corrupted all local MySQL databases
+- Google:
+  - Google deleting all recently inactive accounts without phone number
+  - https://news.ycombinator.com/item?id=48872175
 - Microsoft:
   - Windows Defender deleted Nim programming language, that I downloaded 
 - Notes: Notion deleted work, Obsidian sync created new empty file that replaced old data causing data loss
@@ -18,6 +21,10 @@
 - AI: Claude, Cursor, GPT 5.3 Codex, Google Antigravity
 - Media: Twitch limiting uploads to 100 hours, deleting the rest starting April 19th
 - Forum: Forum with 2.6M posts being deleted due to UK Online Safety Act
+
+## Google deleting all recently inactive accounts without phone number
+
+- https://news.ycombinator.com/item?id=48872175
 
 ## Windows Defender deleted Nim programming language, that I downloaded 
 

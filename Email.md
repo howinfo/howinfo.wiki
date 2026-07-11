@@ -1,14 +1,20 @@
 [Agent](Agent)
 
+[BrowserStack](BrowserStack)
+
 [CloudFlare](CloudFlare)
 
-[BrowserStack](BrowserStack)
+[Google](Google)
 
 [Markdown](Markdown)
 
 [ProtonMail](ProtonMail)
 
 [SelfHosting](SelfHosting)
+
+## Google deleting all recently inactive accounts without phone number
+
+- https://news.ycombinator.com/item?id=48872175
 
 ## Cloudflare Email Service: now in public beta. Ready for your agents
 

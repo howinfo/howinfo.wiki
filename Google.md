@@ -1,5 +1,9 @@
 [Email](Email)
 
+## Google deleting all recently inactive accounts without phone number
+
+- https://news.ycombinator.com/item?id=48872175
+
 ## Google and Pentagon reportedly agree on deal for 'any lawful' use of AI
 
 - https://www.theverge.com/ai-artificial-intelligence/919494/google-pentagon-classified-ai-deal
