@@ -1,3 +1,8 @@
+## LisaFPGA: The Apple Lisa computer implemented inside an FPGA
+
+- https://github.com/alexthecat123/LisaFPGA
+- https://news.ycombinator.com/item?id=48873555
+
 ## Aegis – open-source FPGA silicon
 
 - https://github.com/MidstallSoftware/aegis
