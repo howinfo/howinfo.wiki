@@ -1,5 +1,10 @@
 [OneDrive](OneDrive)
 
+## Microsoft admits Windows 11 has a GDID tracker with no off switch
+
+- https://www.windowslatest.com/2026/07/10/you-cant-fully-disable-microsofts-gdid-windows-11-tracker-but-these-settings-limit-what-it-captures/
+- https://news.ycombinator.com/item?id=48872561
+
 ## Microsoft Can Track Users via a Windows Device ID
 
 - https://www.pcmag.com/news/a-hackers-arrest-reveals-microsoft-can-track-users-via-a-windows-device
