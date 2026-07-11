@@ -16,15 +16,24 @@
 
 [Swift](Swift)
 
+## Rewritten in Rust
+
+- [Bun](Bun)
+- Ladybird Javascript Engine
+- Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
+  - https://github.com/malisper/pgrust
+  - https://news.ycombinator.com/item?id=48841676
+- ToyDB rewritten: a distributed SQL database in Rust, for education
+  - https://github.com/erikgrinaker/toydb
+  - https://news.ycombinator.com/item?id=43956547
+- Lessons learned from a successful Rust rewrite
+  - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
+  - https://news.ycombinator.com/item?id=41994189
+
 ## Cpp2Rust: Translates C++ to safe Rust automatically
 
 - https://github.com/Cpp2Rust/cpp2rust
 - https://news.ycombinator.com/item?id=48862086
-
-## Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
-
-- https://github.com/malisper/pgrust
-- https://news.ycombinator.com/item?id=48841676
 
 ## Cargo-nextest: 3x faster than cargo test, per-test isolation, first-class CI
 
@@ -551,11 +560,6 @@ backdoored Rust everywhere so they can hack everyone.
 - https://www.geldata.com/blog/c-stdlib-isn-t-threadsafe-and-even-safe-rust-didn-t-save-us
 - https://news.ycombinator.com/item?id=44003104
 
-## ToyDB rewritten: a distributed SQL database in Rust, for education
-
-- https://github.com/erikgrinaker/toydb
-- https://news.ycombinator.com/item?id=43956547
-
 ## Don't unwrap options: There are better ways (2024)
 
 - https://corrode.dev/blog/rust-option-handling-best-practices/
@@ -738,11 +742,6 @@ Also mentioned this at:
 
 - https://davidlattimore.github.io/posts/2024/02/04/speeding-up-the-rust-edit-build-run-cycle.html
 - https://news.ycombinator.com/item?id=42140164
-
-## Lessons learned from a successful Rust rewrite
-
-- https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
-- https://news.ycombinator.com/item?id=41994189
 
 ## Async Rust is not safe with io_uring
 

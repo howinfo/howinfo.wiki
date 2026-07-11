@@ -308,12 +308,15 @@
 
 ## PostgreSQL
 
-- Postgres locks do not scale
-  - https://www.recall.ai/blog/postgres-locks-do-not-scale
-  - https://news.ycombinator.com/item?id=48849079
 - Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
   - https://github.com/malisper/pgrust
   - https://news.ycombinator.com/item?id=48841676
+- We scaled PgBouncer to 4x throughput
+  - https://clickhouse.com/blog/pgbouncer-clickhouse-managed-postgres
+  - https://news.ycombinator.com/item?id=48872874
+- Postgres locks do not scale
+  - https://www.recall.ai/blog/postgres-locks-do-not-scale
+  - https://news.ycombinator.com/item?id=48849079
 - Show HN: PostgreSQL performance and cost across 23 EC2 instance types
   - https://postgres.saneengineer.com
   - https://news.ycombinator.com/item?id=48816900
