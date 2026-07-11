@@ -2,6 +2,11 @@
 
 [Rust](Rust)
 
+## Preemption is GC for memory reordering (2019)
+
+- https://pvk.ca/Blog/2019/01/09/preemption-is-gc-for-memory-reordering/
+- https://news.ycombinator.com/item?id=48831814
+
 ## Memory Safe Context Switching
 
 - https://fil-c.org/context_switches
