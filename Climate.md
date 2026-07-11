@@ -6,6 +6,11 @@
 
 [Weather](Weather)
 
+## Microsoft latest report shows 25% emissions raised due to AI data centers
+
+- https://www.windowscentral.com/microsoft/dropping-greenwashing-credits-and-expanding-ai-datacenters-caused-microsofts-25-percent-emissions-jump
+- https://news.ycombinator.com/item?id=48870229
+
 ## Observations from carbon dioxide monitoring
 
 - https://grieve-smith.com/ftn/2026/03/nine-observations-from-carbon-dioxide-monitoring/
