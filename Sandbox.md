@@ -1,3 +1,8 @@
+## How Container Networking Works: Building a Bridge Network from Scratch
+
+- https://labs.iximiuz.com/tutorials/container-networking-from-scratch
+- https://news.ycombinator.com/item?id=48870605
+
 ## Thundersnap 0.01: an undo button for everything
 
 - https://apenwarr.ca/log/20260704
