@@ -8,6 +8,11 @@
 
 [MPC](MPC)
 
+## The State of MCP Security
+
+- https://www.canopii.dev/State%20of%20MCP%20Security%202026.pdf
+- https://news.ycombinator.com/item?id=48884647
+
 ## The Safari MCP server for web developers
 
 - https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers/
