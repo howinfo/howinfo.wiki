@@ -25,6 +25,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## THEA1200 July 2026 Q&A 
+
+- https://www.youtube.com/watch?v=atZFmK9aOCI
+
 ## LGR Vlogs: VCF Southwest 2026
 
 - https://www.youtube.com/watch?v=ZzPFjAJGpIA
