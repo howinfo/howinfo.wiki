@@ -4,6 +4,11 @@
 
 [Wasm](Wasm)
 
+## Show HN: Shirei, cross-platform GUI framework in native Go
+
+- https://github.com/hasenj/go-shirei/
+- https://news.ycombinator.com/item?id=48882562
+
 ## River, Fast and reliable background jobs in Go
 
 - https://github.com/riverqueue/river
