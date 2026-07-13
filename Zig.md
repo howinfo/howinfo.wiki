@@ -1,3 +1,12 @@
+## Zig Creator Calls Spade a Spade, Anthropic Blows Smoke
+
+- https://raymyers.org/post/zig-creator-calls-spade-a-spade/
+- https://news.ycombinator.com/item?id=48889637
+- Anthropic / Bun put out their explanation of the decision to port Bun from Zig to Rust
+  - https://bun.com/blog/bun-in-rust
+- Zig’s creator Andrew Kelley has now put out a response with his own thoughts
+  - https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html
+
 ## Returning to Zig after losing trust in Rust's governance
 
 - https://gracefulliberty.com/articles/return-to-zig/
