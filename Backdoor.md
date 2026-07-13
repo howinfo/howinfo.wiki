@@ -14,6 +14,11 @@
 
 # Backdoor wars
 
+## Since Chromium 148, Math.tanh is now fingerprintable to link underlying OS
+
+- https://scrapfly.dev/posts/browser-math-os-fingerprint/
+- https://news.ycombinator.com/item?id=48884853
+
 ## Google's New reCAPTCHA Wants Your Camera Access and 21 Points of Your Hand
 
 - https://reclaimthenet.org/googles-new-recaptcha-wants-your-camera-access-and-21-points-of-your-hand
