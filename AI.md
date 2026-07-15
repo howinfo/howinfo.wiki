@@ -337,6 +337,17 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- xAI Grok CLI Uploads Full Repos and Secrets, Opt-Out Ignored
+  - https://aiweekly.co/alerts/xai-grok-cli-uploads-full-repos-and-secrets-opt-out-ignored
+  - https://twitter.com/a_green_being/status/2076598897779020159
+  - https://news.ycombinator.com/item?id=48892468
+  - https://www.internationalcyberdigest.com/xais-grok-build-cli-uploads-entire-git-repositories-to-a-google-cloud-bucket/
+  - https://news.ycombinator.com/item?id=48896493
+  - https://old.reddit.com/r/LocalLLaMA/comments/1ut7tis/grok_build_cli_uploads_your_whole_repo_full_git/
+  - https://news.ycombinator.com/item?id=48890602
+- Data centers have hiked electricity prices on the public by $23B
+  - https://fortune.com/2026/07/14/data-centers-23-billion-electricity-bills/
+  - https://news.ycombinator.com/item?id=48914683
 - Rehire
   - Ford rehires human engineers after AI fails to match quality checks
     - https://www.bbc.com/news/articles/cgrkd41n2v9o
