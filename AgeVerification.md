@@ -4,6 +4,11 @@
 
 [GrapheneOS](GrapheneOS)
 
+## European "age verification" "app" forcing everyone to use Android or iOS
+
+- https://github.com/eu-digital-identity-wallet/av-doc-technical-specification/discussions/19
+- https://news.ycombinator.com/item?id=48903777
+
 ## Opening up 'Zero-Knowledge Proof' technology to promote privacy in age assurance
 
 - https://blog.google/innovation-and-ai/technology/safety-security/opening-up-zero-knowledge-proof-technology-to-promote-privacy-in-age-assurance/
