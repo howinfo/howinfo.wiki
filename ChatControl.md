@@ -1,5 +1,9 @@
 [Car](Car)
 
+## Chat Control wins in Europe: you don't hate your government enough 
+
+- https://www.youtube.com/watch?v=nRqqihy7l10
+
 ## Chat Control 1.0 and 2.0 Explained
 
 - https://fightchatcontrol.eu/chat-control-overview
