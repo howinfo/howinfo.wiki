@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Harness IDE: Run your coding agents on any machine
+
+- https://harness.mikelyons.org/announcements/remote-backends.html
+- https://news.ycombinator.com/item?id=48940574
+
 ## Show HN: Reverse-engineering web apps into agent tools
 
 - https://news.ycombinator.com/item?id=48847834
