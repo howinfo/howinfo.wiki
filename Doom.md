@@ -4,6 +4,11 @@
 
 [CSS](CSS)
 
+## 56,000 lines of DOOM, in a language I made up
+
+- https://betlang.dev/about/
+- https://news.ycombinator.com/item?id=48936657
+
 ## A playable DOOM MCP app
 
 - https://chrisnager.com/blog/doom-runs-in-chatgpt-and-claude/
