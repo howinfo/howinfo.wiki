@@ -2,6 +2,11 @@
 
 [Backdoor](Backdoor)
 
+## Grok Build is open source
+
+- https://github.com/xai-org/grok-build
+- https://news.ycombinator.com/item?id=48926590
+
 ## xAI Grok CLI Uploads Full Repos and Secrets, Opt-Out Ignored
 
 - https://aiweekly.co/alerts/xai-grok-cli-uploads-full-repos-and-secrets-opt-out-ignored
