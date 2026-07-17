@@ -1,3 +1,8 @@
+## SQLite Is All You Need
+
+- https://www.dbpro.app/blog/sqlite-is-all-you-need
+- https://news.ycombinator.com/item?id=48905491
+
 ## Avoiding SQLite Database Locks in Production
 
 - https://www.bendangelo.me/2026/07/04/avoiding-sqlite-database-locks-in-production/
