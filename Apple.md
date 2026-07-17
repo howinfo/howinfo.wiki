@@ -1,12 +1,16 @@
+[Backdoor](Backdoor)
+
 [Cheap](Cheap)
 
-[Starlink](Starlink)
-
-[Backdoor](Backdoor)
+[iOS](iOS)
 
 [MacOS9](MacOS9)
 
 [Sideloading](Sideloading)
+
+[SmartWatch](SmartWatch)
+
+[Starlink](Starlink)
 
 [Swift](Swift)
 
@@ -53,6 +57,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Reynard: A real Firefox web browser for iOS 13 or later
+
+- https://github.com/minh-ton/reynard-browser
+- https://news.ycombinator.com/item?id=48930397
+
 ## Apple Silicon Exec Explains Mac Mini AI Demand and On-Device Future
 
 - https://www.macrumors.com/2026/07/06/apple-silicon-exec-explains-mac-mini-ai-demand/

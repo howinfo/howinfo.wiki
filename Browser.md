@@ -1,5 +1,7 @@
 [3D](3D)
 
+[Apple](Apple)
+
 [Document](Document)
 
 [Image](Image)
@@ -15,6 +17,11 @@
 [SVG](SVG)
 
 [Video](Video)
+
+## Reynard: A real Firefox web browser for iOS 13 or later
+
+- https://github.com/minh-ton/reynard-browser
+- https://news.ycombinator.com/item?id=48930397
 
 ## Brave's latest browser release offers Containers for better and easier workflow
 

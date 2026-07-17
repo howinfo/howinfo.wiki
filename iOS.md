@@ -1,3 +1,12 @@
+[Apple](Apple)
+
+[Browser](Browser)
+
+## Reynard: A real Firefox web browser for iOS 13 or later
+
+- https://github.com/minh-ton/reynard-browser
+- https://news.ycombinator.com/item?id=48930397
+
 ## CLI
 
 - iSH: Alpine Linux x86, with [commands like apk upgrade, apk add](https://github.com/howinfo/howinfo/wiki/BSD#alpinelinux)
