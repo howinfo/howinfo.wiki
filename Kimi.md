@@ -1,0 +1,8 @@
+[AI](AI)
+
+[Mythos](Mythos)
+
+## Kimi K3 is now #1 in the Front end Code Arena with 1679 pts, surpassing Fable 5
+
+- https://twitter.com/arena/status/2077824029126504525
+- https://news.ycombinator.com/item?id=48939019

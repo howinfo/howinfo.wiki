@@ -20,6 +20,8 @@
 
 [Image](Image)
 
+[Kimi](Kimi)
+
 [Law](Law)
 
 [LocalAI](LocalAI)
