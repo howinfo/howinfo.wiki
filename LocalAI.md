@@ -1,5 +1,10 @@
 [AI token reduction](AI-token-reduction)
 
+## Governments, companies, nonprofits should invest in free, open source AI
+
+- https://www.siegelendowment.org/wp-content/uploads/2026/07/fortune-david-siegel-open-source-ai.pdf
+- https://news.ycombinator.com/item?id=48927095
+
 ## Small AI Models Gain Traction In places with unreliable networks
 
 - https://spectrum.ieee.org/small-language-models-ai-pharmaceuticals
