@@ -4,6 +4,9 @@
 
 ## Microsoft Open Source
 
+- Microsoft Comic Chat is now open source
+  - https://opensource.microsoft.com/blog/2026/07/16/microsoft-comic-chat-is-now-open-source/
+  - https://news.ycombinator.com/item?id=48936426
 - Linux
   - Azure Linux 4.0 is Microsoft's first general-purpose Linux, derived from Fedora
     - https://github.com/microsoft/azurelinux
