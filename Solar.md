@@ -1,3 +1,8 @@
+## Switzerland turned its train tracks into solar power plants
+
+- https://www.goodgoodgood.co/articles/switzerland-train-tracks-solar-panels
+- https://news.ycombinator.com/item?id=48937889
+
 ## Invisible Cities: The Legal Analysis of Space Based Solar Power
 
 - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6881678&__cf_chl_f_tk=hLQWAnW2Nv4B5PaV4xX16mFKY6ZcdYe5kns6VhbvSBE-1783201819-1.0.1.1-Q.b4.IL77H5gphXxXez_vTHU_DWXLrRtqYpmJTYM6dI
