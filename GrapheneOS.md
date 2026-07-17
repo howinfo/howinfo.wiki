@@ -1,5 +1,10 @@
 [AgeVerification](AgeVerification)
 
+## GrapheneOS recommended for domestic abuse victims
+
+- https://privacypros.com.au/privacy-hub/articles/dv-safe-phone-australia/
+- https://news.ycombinator.com/item?id=48942454
+
 ## Hyundai and Kia added official GrapheneOS support to their apps
 
 - https://xcancel.com/GrapheneOS/status/2069846696574472688#m
