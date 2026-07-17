@@ -1,3 +1,8 @@
+## Scaling to 1M concurrent sandboxes in seconds
+
+- https://modal.com/blog/scaling-to-1-million-concurrent-sandboxes-in-seconds
+- https://news.ycombinator.com/item?id=48940231
+
 ## How Container Networking Works: Building a Bridge Network from Scratch
 
 - https://labs.iximiuz.com/tutorials/container-networking-from-scratch

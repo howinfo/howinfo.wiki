@@ -1,3 +1,9 @@
+[AgeVerification](AgeVerification)
+
+## Win: VPN not blocked
+
+- https://www.youtube.com/watch?v=A8seLprk9K8
+
 ## Who owns Express VPN, Nord, Surfshark? VPN relationships explained (2024)
 
 - https://windscribe.com/blog/the-vpn-relationship-map/

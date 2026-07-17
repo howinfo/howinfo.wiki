@@ -4,6 +4,8 @@
 
 [GrapheneOS](GrapheneOS)
 
+[VPN](VPN)
+
 ## European "age verification" "app" forcing everyone to use Android or iOS
 
 - https://github.com/eu-digital-identity-wallet/av-doc-technical-specification/discussions/19
