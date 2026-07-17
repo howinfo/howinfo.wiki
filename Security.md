@@ -19,6 +19,11 @@ OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS
 - https://owasp.org/www-community/vulnerabilities/
 - https://www.cve.org
 
+## VulnHunter: Capital One's agentic AI code security tool
+
+- https://www.capitalone.com/tech/open-source/announcing-vulnhunter/
+- https://news.ycombinator.com/item?id=48946692
+
 ## Daybreak: Tools for securing every organization in the world
 
 - https://openai.com/index/daybreak-securing-the-world/

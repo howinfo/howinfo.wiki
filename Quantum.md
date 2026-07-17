@@ -1,3 +1,8 @@
+## PennyLane is an open-source quantum software platform for quantum
+
+- https://github.com/PennyLaneAI/pennylane
+- https://news.ycombinator.com/item?id=48947184
+
 ## Show HN: Grade your code's post-quantum crypto exposure A–F, free, in-browser
 
 - https://throndar.ai/cbom
