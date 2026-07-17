@@ -22,6 +22,11 @@
 
 [WebGL](WebGL)
 
+## Timeline Scan – AI fixes the dates on your scanned photos
+
+- https://timelinescan.com
+- https://news.ycombinator.com/item?id=48939764
+
 ## Dissecting Apple's Sparse Image Format (ASIF)
 
 - https://schamper.dev/dissecting-apples-sparse-image-format-asif/
