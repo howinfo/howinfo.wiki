@@ -1,3 +1,9 @@
+## Apple vs OpenAI
+
+- Apple targets dozens of OpenAI employees with legal letters
+  - https://www.ft.com/content/1b8c9d52-88a9-426b-ba47-f1811f859166
+  - https://news.ycombinator.com/item?id=48946303
+
 ## OpenAI is fast-tracking its own "AI Agent Phone" for 2027 to challenge iPhone
 
 - https://old.reddit.com/r/OpenAI/comments/1unbqyd/openai_is_fasttracking_its_own_ai_agent_phone_for/
