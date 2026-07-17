@@ -1,3 +1,8 @@
+## How Our Rust-to-Zig Rewrite Is Going
+
+- https://rtfeldman.com/rust-to-zig
+- https://news.ycombinator.com/item?id=48933149
+
 ## Zig Creator Calls Spade a Spade, Anthropic Blows Smoke
 
 - https://raymyers.org/post/zig-creator-calls-spade-a-spade/
