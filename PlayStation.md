@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## Sony deletes more movies from the accounts of people who ‘bought’ them
+
+- https://www.techdirt.com/2026/07/15/sony-deletes-a-bunch-more-movies-from-the-accounts-of-people-who-bought-them/
+- https://news.ycombinator.com/item?id=48933419
+
 ## PlayStation can delete all your digital games after 3 years of inactivity (EU)
 
 - https://www.flatpanelshd.com/news.php?subaction=showfull&id=1783340582
