@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## My car’s OTA update broke Android Auto
+
+- https://imdanielkendall.com/the-great-software-regress-how-move-fast-and-break-things-broke-our-lives/
+- https://news.ycombinator.com/item?id=48941129
+
 ## Android Developer Verification: Threat masquerading as protection
 
 - https://f-droid.org/2026/07/01/adv-malware.html
