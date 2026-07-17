@@ -1,3 +1,8 @@
+## Stripe and Advent have made a joint offer to acquire PayPal – sources
+
+- https://www.reuters.com/business/finance/stripe-advent-offer-buy-paypal-more-than-53-billion-sources-say-2026-07-15/
+- https://news.ycombinator.com/item?id=48915953
+
 ## PayPal discloses data breach that exposed user info for 6 months
 
 - https://www.bleepingcomputer.com/news/security/paypal-discloses-data-breach-exposing-users-personal-information/
