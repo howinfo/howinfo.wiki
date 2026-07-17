@@ -15,6 +15,12 @@
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 - [MAKERphone 2](MAKERphone2)
 
+## I ported modern Linux to a ten-year-old HTC QWERTY phone as a handheld terminal
+
+- https://tmzt.github.io/blog/a-modern-port-of-linux-to-a-ten-year-old-qwerty-phone/
+- https://github.com/tmzt/linux-stable-msm-dtsi
+- https://news.ycombinator.com/item?id=48936554
+
 ## A low-carbon computing platform from your retired phones
 
 - https://research.google/blog/a-low-carbon-computing-platform-from-your-retired-phones/
