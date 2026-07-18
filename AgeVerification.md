@@ -6,6 +6,11 @@
 
 [VPN](VPN)
 
+## Texas wins court order to suspend domain name for violating age-verification law
+
+- https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-landmark-legal-victory-lock-pornographic-website-domain-and
+- https://news.ycombinator.com/item?id=48952939
+
 ## European "age verification" "app" forcing everyone to use Android or iOS
 
 - https://github.com/eu-digital-identity-wallet/av-doc-technical-specification/discussions/19
