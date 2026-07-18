@@ -1,3 +1,8 @@
+## Open Book Touch: open-source e-reader
+
+- https://www.crowdsupply.com/oddly-specific-objects/open-book-touch
+- https://news.ycombinator.com/item?id=48952135
+
 ## Show HN: Inkwell – An RSS reader for e-ink devices
 
 - https://kendal.codeberg.page/inkwell/
