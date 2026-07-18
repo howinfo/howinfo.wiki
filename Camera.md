@@ -1,3 +1,8 @@
+## TP-Link Kasa cameras leaked home GPS via unauthenticated UDP for 6 years
+
+- https://github.com/BadChemical/IoT-Vulnerability-Research-Public/blob/main/TP-Link_Kasa_EC71/Kasa_EC71.md
+- https://news.ycombinator.com/item?id=48952565
+
 ## OpenCV 5 Is Here: The Biggest Leap in Years for Computer Vision
 
 - https://opencv.org/opencv-5/
