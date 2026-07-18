@@ -1,3 +1,8 @@
+## Learning a few things about running SQLite
+
+- https://jvns.ca/blog/2026/07/17/learning-about-running-sqlite/
+- https://news.ycombinator.com/item?id=48950122
+
 ## SQLite Is All You Need
 
 - https://www.dbpro.app/blog/sqlite-is-all-you-need
