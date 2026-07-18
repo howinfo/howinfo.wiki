@@ -1,3 +1,8 @@
+## Pre-Authentication RCE in WordPress Core
+
+- https://wp2shell.com
+- https://news.ycombinator.com/item?id=48951744
+
 ## Someone Bought 30 WordPress Plugins and Planted a Backdoor in All of Them
 
 - https://anchor.host/someone-bought-30-wordpress-plugins-and-planted-a-backdoor-in-all-of-them/
