@@ -2,6 +2,11 @@
 
 [Health](Health)
 
+## CD sales growth outpaced vinyl in the first half of 2026
+
+- https://consequence.net/2026/07/the-cd-revival-is-getting-hard-to-ignore/
+- https://news.ycombinator.com/item?id=48937398
+
 ## Show HN: Skred – my opinionated sound/pattern engine and live coding thingy
 
 - https://octetta.github.io/pulp/doc/show-hn-1.html
