@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Agent Security Is a Systems Problem
+
+- https://arxiv.org/abs/2605.18991
+- https://news.ycombinator.com/item?id=48951509
+
 ## Harness IDE: Run your coding agents on any machine
 
 - https://harness.mikelyons.org/announcements/remote-backends.html
