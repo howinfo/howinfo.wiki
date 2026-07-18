@@ -2,6 +2,11 @@
 
 [Mythos](Mythos)
 
+## Kimi K3, and what we can still learn from the pelican benchmark
+
+- https://simonwillison.net/2026/Jul/16/kimi-k3/
+- https://news.ycombinator.com/item?id=48947717
+
 ## Kimi K3: Open Frontier Intelligence
 
 - https://www.kimi.com/blog/kimi-k3
