@@ -1,3 +1,8 @@
+## Lobste.rs is now running on SQLite
+
+- https://lobste.rs/s/ko1ji1
+- https://news.ycombinator.com/item?id=48899847
+
 ## Learning a few things about running SQLite
 
 - https://jvns.ca/blog/2026/07/17/learning-about-running-sqlite/
