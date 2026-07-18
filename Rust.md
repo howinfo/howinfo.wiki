@@ -30,6 +30,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Topcoat: The full full-stack framework for Rust
+
+- https://github.com/tokio-rs/topcoat
+- https://news.ycombinator.com/item?id=48952067
+
 ## Cpp2Rust: Translates C++ to safe Rust automatically
 
 - https://github.com/Cpp2Rust/cpp2rust
