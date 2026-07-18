@@ -1,3 +1,9 @@
+## AWS: Inaccurate Estimated Billing Data – $1.7 billion
+
+- https://health.aws.amazon.com/health/status
+- https://www.reddit.com/r/aws/comments/1uyuaw7/help_my_bill_skyrocketed_from_around_5_cents_per/
+- https://news.ycombinator.com/item?id=48945241
+
 ## Amazon's AI boom is creating mess of duplicate tools and data inside the company
 
 - https://www.businessinsider.com/ai-sprawl-amazon-tool-duplication-data-risk-2026-4
