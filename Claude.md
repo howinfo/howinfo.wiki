@@ -10,6 +10,11 @@
 
 [Testing](Testing)
 
+## Claude Code(Fable) refused my slow down instruction
+
+- https://qusaisuwan.github.io/cc-incident/
+- https://news.ycombinator.com/item?id=48953519
+
 ## Show HN: Abralo – Free, easy way to run several Claude Code agents in one window
 
 - https://abralo.com
