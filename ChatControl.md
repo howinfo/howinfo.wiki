@@ -1,5 +1,9 @@
 [Car](Car)
 
+## EU Pushes Mass Chat Scanning Onto Millions Who Don't Approve
+
+- www.youtube.com/watch?v=uy_brLDX6tI
+
 ## Chat Control wins in Europe: you don't hate your government enough 
 
 - https://www.youtube.com/watch?v=nRqqihy7l10
