@@ -215,6 +215,8 @@
     - https://news.ycombinator.com/item?id=43461503
     - https://news.ycombinator.com/item?id=43458717
 - Canada
+  - Is Canada Becoming a SURVEILLANCE STATE?
+    - https://www.youtube.com/watch?v=GReZsLXpPi0
   - 2025-09-12 People at Canada can not watch news about Canada, because news is hosted at USA.
     - https://www.youtube.com/watch?v=4KGmIW9uXOI
   - Canada's "Strong Borders Act" (Bill C-2) Contains Four Surveillance Provisions
