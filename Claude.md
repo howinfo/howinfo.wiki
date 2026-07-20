@@ -2,11 +2,15 @@
 
 [Agent](Agent)
 
+[Bun](Bun)
+
 [CLI](CLI)
 
 [FOSS-Funding](FOSS-Funding)
 
 [Mythos](Mythos)
+
+[Rust](Rust])
 
 [Testing](Testing)
 

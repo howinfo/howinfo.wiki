@@ -1,6 +1,10 @@
-[FlipperZero](FlipperZero
+[FlipperZero](FlipperZero)
 
 [Security](Security)
+
+## Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s
+
+- https://news.ycombinator.com/item?id=48968606
 
 ## Open-Source Firmware for PicoCalc/Cardputer/Video Game Module/ESP32/Raspberry
 
