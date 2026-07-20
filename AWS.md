@@ -1,3 +1,8 @@
+## Airbus Takes Flight from AWS
+
+- https://www.theregister.com/columnists/2026/07/20/airbus-takes-flight-from-aws-what-happens-next-is-critical/5274109
+- https://news.ycombinator.com/item?id=48976682
+
 ## AWS: Inaccurate Estimated Billing Data – $1.7 billion
 
 - https://health.aws.amazon.com/health/status
