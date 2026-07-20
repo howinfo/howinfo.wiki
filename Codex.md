@@ -1,6 +1,13 @@
 [AI](AI)
 
+[OpenAI](OpenAI)
+
 [FOSS-Funding](FOSS-Funding)
+
+## OpenAI reduces Codex Model Context Size from 372k to 272k
+
+- https://github.com/openai/codex/pull/33972/files
+- https://news.ycombinator.com/item?id=48965850
 
 ## Codex logging bug may write TBs to local SSDs
 
