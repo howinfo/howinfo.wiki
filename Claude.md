@@ -14,6 +14,11 @@
 
 [Testing](Testing)
 
+## The Memory Heist
+
+- https://www.ayush.digital/blog/the-memory-heist
+- https://news.ycombinator.com/item?id=48912013
+
 ## Claude Code uses Bun written in Rust now
 
 - https://simonwillison.net/2026/Jul/19/claude-code-in-bun-in-rust/
