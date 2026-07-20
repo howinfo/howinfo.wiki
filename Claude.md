@@ -10,6 +10,11 @@
 
 [Testing](Testing)
 
+## Claude Code uses Bun written in Rust now
+
+- https://simonwillison.net/2026/Jul/19/claude-code-in-bun-in-rust/
+- https://news.ycombinator.com/item?id=48966569
+
 ## Claude Code(Fable) refused my slow down instruction
 
 - https://qusaisuwan.github.io/cc-incident/
