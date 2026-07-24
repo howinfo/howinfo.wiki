@@ -2,6 +2,11 @@
 
 - https://www.haiku-os.org
 
+## Half-Life 2 running natively on HaikuOS
+
+- https://discuss.haiku-os.org/t/haiku-nvidia-porting-nvidia-driver-for-turing-gpus/16520?page=18
+- https://news.ycombinator.com/item?id=49034868
+
 ## Cosmoe: BeOS Class Library on Top of Wayland
 
 - https://cosmoe.org
