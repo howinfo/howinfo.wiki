@@ -35,6 +35,11 @@
 - https://github.com/tokio-rs/topcoat
 - https://news.ycombinator.com/item?id=48952067
 
+## Extending Polars with Rust Expression Plugins
+
+- https://fenic.ai/blog/extending-polars-with-rust-expression-plugins
+- https://news.ycombinator.com/item?id=48998589
+
 ## Cpp2Rust: Translates C++ to safe Rust automatically
 
 - https://github.com/Cpp2Rust/cpp2rust
