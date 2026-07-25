@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## BGP ORIGIN attribute manipulation and its impact on the Internet
+
+- https://blog.cloudflare.com/bgp-origin-attribute/
+- https://news.ycombinator.com/item?id=49039490
+
 ## Cloudflare Drop
 
 - https://www.cloudflare.com/drop/
