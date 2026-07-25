@@ -1,9 +1,6 @@
+[Fil-C](Fil-C)
+
 [MemorySafety](MemorySafety)
-
-## Memory Safe Context Switching 
-
-- https://fil-c.org/context_switches
-- https://news.ycombinator.com/item?id=48727177
 
 ## Single header Parser Combinators for C
 
@@ -334,11 +331,6 @@
 
 - https://fosdem.org/2025/schedule/event/fosdem-2025-6606-imposing-memory-security-in-c/
 - https://news.ycombinator.com/item?id=43194538
-
-## Fil-C
-
-- https://github.com/pizlonator/llvm-project-deluge/blob/deluge/gimso_semantics.md
-- https://github.com/pizlonator/llvm-project-deluge
 
 ## The need for memory safety standards
 
