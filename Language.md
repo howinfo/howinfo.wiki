@@ -1,3 +1,8 @@
+## The rise and fall of language diversity through the Holocene
+
+- https://www.science.org/doi/10.1126/science.adx4343
+- https://news.ycombinator.com/item?id=49038181
+
 ## Breaking the Bird Barrier: Scientist Decodes Zebra Finch Language
 
 - https://www.freepressjournal.in/education/breaking-the-bird-barrier-scientist-decodes-zebra-finch-language
