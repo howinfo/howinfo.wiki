@@ -1,5 +1,10 @@
 [RISC-V](RISC-V)
 
+## My security camera shipped a GitHub admin token in its login page
+
+- https://hhh.hn/hanwha-github-token/
+- https://news.ycombinator.com/item?id=49034292
+
 ## GitLost: We Tricked GitHub's AI Agent into Leaking Private Repos
 
 - https://noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos/
