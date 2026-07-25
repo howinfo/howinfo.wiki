@@ -6,6 +6,11 @@
 
 [Phone](Phone)
 
+## The front end framework for correctness: built on Effect, architected like Elm
+
+- https://foldkit.dev
+- https://news.ycombinator.com/item?id=49037031
+
 ## Arrest 0.2.1, an HTTP client with data validation
 
 - https://github.com/s-bose/arrest

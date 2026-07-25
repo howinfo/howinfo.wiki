@@ -2,6 +2,11 @@
 
 [Search](Search)
 
+## The small, real, original web
+
+- https://spacetimetech.wordpress.com/2026/07/19/the-small-real-original-web/
+- https://news.ycombinator.com/item?id=49038977
+
 ## Small Web
 
 - The “small web” is bigger than you might think

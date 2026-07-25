@@ -1,5 +1,10 @@
 [AI token reduction](AI-token-reduction)
 
+## Nvidia, Microsoft, Meta warn against overregulating open-weight models
+
+- https://www.cnbc.com/2026/07/24/nvidia-microsoft-meta-open-weight-ai-models.html
+- https://news.ycombinator.com/item?id=49035303
+
 ## Governments, companies, nonprofits should invest in free, open source AI
 
 - https://www.siegelendowment.org/wp-content/uploads/2026/07/fortune-david-siegel-open-source-ai.pdf

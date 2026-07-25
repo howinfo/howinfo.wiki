@@ -14,6 +14,11 @@
 
 [Testing](Testing)
 
+## Claude Opus 5
+
+- https://www.anthropic.com/news/claude-opus-5
+- https://news.ycombinator.com/item?id=49038433
+
 ## The Memory Heist
 
 - https://www.ayush.digital/blog/the-memory-heist
