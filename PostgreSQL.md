@@ -3,6 +3,15 @@
 - https://github.com/malisper/pgrust
 - https://news.ycombinator.com/item?id=48841676
 
+## Postgres LISTEN/NOTIFY
+
+- Actually scales
+  - https://www.dbos.dev/blog/postgres-listen-notify-scalability
+  - https://news.ycombinator.com/item?id=49040296
+- Does not scale
+  - https://www.recall.ai/blog/postgres-listen-notify-does-not-scale
+  - https://news.ycombinator.com/item?id=44490510
+
 ## We scaled PgBouncer to 4x throughput
 
 - https://clickhouse.com/blog/pgbouncer-clickhouse-managed-postgres
@@ -76,11 +85,6 @@
 
 - https://matrix.org/blog/2025/07/postgres-corruption-postmortem/
 - https://lwn.net/Articles/1031148/
-
-## Postgres LISTEN/NOTIFY does not scale
-
-- https://www.recall.ai/blog/postgres-listen-notify-does-not-scale
-- https://news.ycombinator.com/item?id=44490510
 
 ## Coming to PostgreSQL – on-disk database encryption
 
