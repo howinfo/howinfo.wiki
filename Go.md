@@ -4,6 +4,11 @@
 
 [Wasm](Wasm)
 
+## Gsxui – Shadcn-style components for Go
+
+- https://ui.gsxhq.dev
+- https://news.ycombinator.com/item?id=49039395
+
 ## Show HN: Shirei, cross-platform GUI framework in native Go
 
 - https://github.com/hasenj/go-shirei/
