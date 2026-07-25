@@ -1,3 +1,8 @@
+## The hardest way to make a GIF
+
+- https://blog.willgrant.org/2026/07/23/the-hardest-way-to-make-gif.html
+- https://news.ycombinator.com/item?id=49032126
+
 ## Just for fun: animating a mosaic of 90s GIFs
 
 - https://alexplescan.com/posts/2025/09/15/gifs/
