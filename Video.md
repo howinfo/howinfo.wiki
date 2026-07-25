@@ -6,6 +6,11 @@
 
 [Meta](Meta)
 
+## Flux 3 X Mimic: The Next Generation of Video-Action Models
+
+- https://bfl.ai/blog/flux-3-mimic
+- https://news.ycombinator.com/item?id=49033127
+
 ## PeerTube is a free, decentralized and federated video platform
 
 - https://github.com/Chocobozzz/PeerTube
