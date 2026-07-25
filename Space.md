@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## India's first privately-developed rocket reaches orbit on dramatic debut launch
+
+- https://arstechnica.com/space/2026/07/indias-first-privately-developed-rocket-reaches-orbit-on-dramatic-debut-launch/
+- https://news.ycombinator.com/item?id=48973835
+
 ## Beyond the limit: Satellites and mirrors in space pose threat to the night sky
 
 - https://www.eso.org/public/news/eso2607/
