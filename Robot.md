@@ -2,6 +2,11 @@
 
 [Repair](Repair)
 
+## Unitree As2-W
+
+- https://www.unitree.com/As2-W
+- https://news.ycombinator.com/item?id=49038045
+
 ## Mistral's Robostral Navigate: a state of the art robotics navigation model
 
 - https://mistral.ai/news/robostral-navigate/
