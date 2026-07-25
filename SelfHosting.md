@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Self-host your mail server
+
+- https://blog.haschek.at/2026/you-should-selfhost-your-mail.html
+- https://news.ycombinator.com/item?id=49020751
+
 ## I Don't Maintain My Homelab
 
 - https://cleberg.net/blog/homelab-maintenance.html
