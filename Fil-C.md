@@ -1,3 +1,8 @@
+## Memory Safety Absolutists
+
+- https://itsallaboutthebit.com/memory-safety-absolutists/
+- https://news.ycombinator.com/item?id=49050058
+
 ## Fil-C
 
 - https://github.com/pizlonator/llvm-project-deluge/blob/deluge/gimso_semantics.md
