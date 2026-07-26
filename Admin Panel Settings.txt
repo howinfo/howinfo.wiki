@@ -1,0 +1,28 @@
+if there is previous one setting "Add board members only from the same Organization or Team" checked, then there should be checked both as separate options
+
+Admin Panel / People / Login. Rename translation keys and values, using existing translations where possible, at all code this way:
+Login => Login: Allow
+Disable Forgot Password => [_] Forgot Password
+Disable Self-Registration => [_] Self-Registration
+Allow Username Change Yes/No=> [_] Username Change
+Allow users to self delete their account Yes/No => [_] Self delete user account
+Display Authentication Method Yes/No => [X] Display Authentication Method
+
+
+
+Admin Panel / Settings / Visibility. Rename translation keys and values, using existing translations where possible, at all code this way:
+All Boards => All Boards: Hide
+Boards visibility: Allow private boards only => Public boards
+Don't show the board activities on all boards => Board activities
+Hide card count list on All Boards => Card counter list
+Hide board member list on All Boards => Board member list
+
+
+
+
+Admin Panel / Settings: Move left menu options "Login" and "Email" to Admin Panel / People, above left menu option "Organizations". Include right pages of "Login" and "Email" when moving.
+
+At these changes, include right pages of these left menu options.
+Admin Panel / Problems: Rename "Security" to "Security Report", and move above of "Broken Cards". Move "Impersonation Report" below of "Security Report".
+Admin Panel / Settings: Move left menu options "Performance", "Security" and "Notifications"  to Admin Panel / Problems, below Left menu option "Summary".
+

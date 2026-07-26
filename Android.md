@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Android May Soon Restrict On-Device ADB
+
+- https://kitsumed.github.io/blog/posts/android-may-soon-restrict-on-device-adb/
+- https://news.ycombinator.com/item?id=49045159
+
 ## My car’s OTA update broke Android Auto
 
 - https://imdanielkendall.com/the-great-software-regress-how-move-fast-and-break-things-broke-our-lives/
