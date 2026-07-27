@@ -2,6 +2,11 @@
 
 [SmallWeb](SmallWeb)
 
+## Judge Rejects Google's Attempt to DMCA Its Way Out of Being Scraped
+
+- https://www.techdirt.com/2026/07/27/judge-rejects-googles-attempt-to-dmca-its-way-out-of-being-scraped/
+- https://news.ycombinator.com/item?id=49073513
+
 ## Search engines alternatives now that Google isn't Google anymore
 
 - https://techcrunch.com/2026/05/21/six-search-engines-worth-trying-now-that-google-isnt-really-google-anymore/
