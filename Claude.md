@@ -14,6 +14,11 @@
 
 [Testing](Testing)
 
+## Benchmarking Opus 5 on SlopCodeBench
+
+- https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/benchmarking-opus-5-on-slop-code-bench.md
+- https://news.ycombinator.com/item?id=49076391
+
 ## Claude Opus 5
 
 - https://www.anthropic.com/news/claude-opus-5
