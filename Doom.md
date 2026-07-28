@@ -4,6 +4,11 @@
 
 [CSS](CSS)
 
+## DOOM for C64
+
+- https://lunduke.locals.com/post/8098669/doom-for-commodore-64
+- https://www.youtube.com/watch?v=mGHxdF_6AOA
+
 ## 56,000 lines of DOOM, in a language I made up
 
 - https://betlang.dev/about/
