@@ -2,6 +2,11 @@
 
 [Mythos](Mythos)
 
+## Kimi K3 Now Available via Telnyx Inference API
+
+- https://telnyx.com/release-notes/kimi-k3-telnyx-inference
+- https://news.ycombinator.com/item?id=49076505
+
 ## Kimi K3, and what we can still learn from the pelican benchmark
 
 - https://simonwillison.net/2026/Jul/16/kimi-k3/
