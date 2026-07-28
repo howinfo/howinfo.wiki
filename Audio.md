@@ -1,6 +1,13 @@
+[Apple](Apple)
+
 [Archive](Archive)
 
 [Health](Health)
+
+## Show HN: Yap – OSS on-device voice dictation for macOS with no model to download
+
+- https://github.com/FrigadeHQ/yap
+- https://news.ycombinator.com/item?id=49073834
 
 ## CD sales growth outpaced vinyl in the first half of 2026
 

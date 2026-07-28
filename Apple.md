@@ -57,6 +57,12 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+
+## Show HN: Yap – OSS on-device voice dictation for macOS with no model to download
+
+- https://github.com/FrigadeHQ/yap
+- https://news.ycombinator.com/item?id=49073834
+
 ## Reynard: A real Firefox web browser for iOS 13 or later
 
 - https://github.com/minh-ton/reynard-browser
