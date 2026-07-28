@@ -1,5 +1,10 @@
 [AI token reduction](AI-token-reduction)
 
+## Using an open model feels surprisingly good
+
+- https://matthewsaltz.com/blog/using-an-open-model-feels-surprisingly-good/
+- https://news.ycombinator.com/item?id=49078583
+
 ## Nvidia, Microsoft, Meta warn against overregulating open-weight models
 
 - https://www.cnbc.com/2026/07/24/nvidia-microsoft-meta-open-weight-ai-models.html

@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Vehicle Motion Cues
+
+- https://support.apple.com/guide/iphone/iphone-comfortably-riding-a-vehicle-iph55564cb22/ios
+- https://news.ycombinator.com/item?id=49077999
+
 ## Can I disable all data collection from my vehicle?
 
 - https://rivian.com/support/article/can-i-disable-all-data-collection-from-my-vehicle

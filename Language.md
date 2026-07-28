@@ -1,3 +1,8 @@
+## Ars Astronomica – English translations of rare Hebrew and Latin astronomy texts
+
+- https://arsastronomica.com
+- https://news.ycombinator.com/item?id=49079727
+
 ## The rise and fall of language diversity through the Holocene
 
 - https://www.science.org/doi/10.1126/science.adx4343

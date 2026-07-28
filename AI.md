@@ -26,6 +26,8 @@
 
 [LocalAI](LocalAI)
 
+[Neutrino](Neutrino)
+
 [OpenClaw](OpenClaw)
 
 [Qwen](Qwen)
@@ -39,6 +41,11 @@
 [Video](Video)
 
 [Water](Water)
+
+## A $500 RL fine-tune of a 9B open model beat frontier models on catalog review
+
+- https://fermisense.com/when-machines-take-the-wheel/
+- https://news.ycombinator.com/item?id=49078454
 
 ## Show HN: Gemma 3 inference in pure C++ with Metal acceleration
 
