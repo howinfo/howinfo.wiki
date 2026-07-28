@@ -1,6 +1,13 @@
 [Julia](Julia)
 
+[RAM](RAM)
+
 [Rowhammer](Rowhammer)
+
+## RTX 2080 Ti Memory Upgrade to 22 GB
+
+- https://gpusolutions.net/rbservices/graphics-card-upgrade/
+- https://news.ycombinator.com/item?id=49041256
 
 ## Bolt: Alternative to NVidia
 

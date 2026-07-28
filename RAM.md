@@ -1,3 +1,10 @@
+[GPU](GPU)
+
+## RTX 2080 Ti Memory Upgrade to 22 GB
+
+- https://gpusolutions.net/rbservices/graphics-card-upgrade/
+- https://news.ycombinator.com/item?id=49041256
+
 ## Meta reuses old RAM in new servers with custom bridge chip
 
 - https://www.networkworld.com/article/4192827/meta-reuses-old-ram-in-new-servers-with-custom-bridge-chip.html

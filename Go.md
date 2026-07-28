@@ -4,6 +4,11 @@
 
 [Wasm](Wasm)
 
+## Watching Go's new garbage collector move through the heap
+
+- https://theconsensus.dev/p/2026/07/19/observing-gos-garbage-collector-old-and-new.html
+- https://news.ycombinator.com/item?id=49045474
+
 ## Gsxui – Shadcn-style components for Go
 
 - https://ui.gsxhq.dev
