@@ -6,8 +6,31 @@
 
 ## DOOM for C64
 
+a) RAD-Doom
+
+- https://github.com/frntc/RAD-Doom
+- Uses RAD Expansion Unit, Raspberry Pi-powered cartridge/expansion for C64 and C128
+
+b) Escape from PETSCII Planet C64
+
+- https://jimbo.itch.io/escape-from-petscii-planet-c64
+
+c) Not available port of DOOM for C64
+
+- Not available
+  - Not available to buy.
+  - No playable binary.
+  - No source code at GitHub.
+- Videos of progress at https://x.com/Kweepa
+- https://github.com/Kweepa
+- https://www.generationamiga.com/2026/07/21/commodore-64-doom-port-shows-impressive-early-progress/
 - https://lunduke.locals.com/post/8098669/doom-for-commodore-64
 - https://www.youtube.com/watch?v=mGHxdF_6AOA
+- https://www.reddit.com/r/c64/comments/1v8zk85/doom_for_c64_by_steve_mccrea/
+
+## DOOM for VIC-64
+
+- https://github.com/Kweepa/vicdoom
 
 ## 56,000 lines of DOOM, in a language I made up
 
