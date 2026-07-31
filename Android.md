@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Show HN: Gander, an Android file viewer that asks for no permissions at all
+
+- https://github.com/mokshablr/gander
+- https://news.ycombinator.com/item?id=49119425
+
 ## Google will expand age checks on Android worldwide till the end of the year
 
 - https://android-developers.googleblog.com/2026/07/google-play-age-signals-api-safer-experiences.html
