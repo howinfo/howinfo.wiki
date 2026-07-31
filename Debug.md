@@ -1,3 +1,8 @@
+## The mean means nothing: data visualization to debug a latency problem
+
+- https://fzakaria.com/2026/07/27/the-mean-means-nothing
+- https://news.ycombinator.com/item?id=49096170
+
 ## Demystifying Debuggers
 
 - https://www.rfleury.com/p/demystifying-debuggers-part-1-a-busy
