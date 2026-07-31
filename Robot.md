@@ -2,6 +2,11 @@
 
 [Repair](Repair)
 
+## Gemini Robotics 2 brings whole body intelligence to robots
+
+- https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/
+- https://news.ycombinator.com/item?id=49111237
+
 ## Unitree As2-W
 
 - https://www.unitree.com/As2-W
