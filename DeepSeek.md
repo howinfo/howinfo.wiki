@@ -1,3 +1,8 @@
+## Show HN: Distilling DeepSeek into GPT-OSS doesn't transfer censorship. Try it
+
+- https://www.ctgt.ai/research/distillation-censorship-transfer
+- https://news.ycombinator.com/item?id=49113599
+
 ## DeepSeek-V4-Flash Update
 
 - https://api-docs.deepseek.com/updates/
