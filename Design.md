@@ -8,6 +8,11 @@
 
 [StyleGuide](StyleGuide)
 
+## The AI Aesthetic
+
+- https://blog.jim-nielsen.com/2026/ai-aesthetic/
+- https://news.ycombinator.com/item?id=49117099
+
 ## Laws of UX
 
 - https://lawsofux.com
