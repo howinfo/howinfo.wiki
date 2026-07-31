@@ -14,6 +14,8 @@
 
 [CPU](CPU)
 
+[DeepSeek](DeepSeek)
+
 [GPU](GPU)
 
 [Grok](Grok)
