@@ -347,6 +347,9 @@
     - https://www.neowin.net/news/microsoft-begins-turning-off-ublock-origin-and-other-extensions-in-edge/
     - https://news.ycombinator.com/item?id=43201974
 - Chrome
+  - Google fixed more Chrome bugs in June than over the past two years, thanks to AI
+    - https://blog.google/security/chrome-stronger-with-every-update/
+    - https://news.ycombinator.com/item?id=49120097
   - 2025-09-20 Google stuffs Chrome full of AI features whether you like it or not
     - https://www.theregister.com/2025/09/18/google_chrome_ai_browser/
     - https://archive.is/hdBsi

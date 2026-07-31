@@ -1,5 +1,10 @@
 [RISC-V](RISC-V)
 
+## Stacked PRs are now live on GitHub
+
+- https://github.blog/changelog/2026-07-30-stacked-pull-requests-are-now-in-public-preview/
+- https://news.ycombinator.com/item?id=49112232
+
 ## My security camera shipped a GitHub admin token in its login page
 
 - https://hhh.hn/hanwha-github-token/
