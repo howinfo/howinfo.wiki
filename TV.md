@@ -1,3 +1,8 @@
+## Read this before you buy that TV streaming stick
+
+- https://krebsonsecurity.com/2026/07/read-this-before-you-buy-that-tv-streaming-stick/
+- https://news.ycombinator.com/item?id=49112744
+
 ## DO NOT BUY: LG’s Spyware TVs, Monitors, and Wiretapping Concerns 
 
 - https://www.youtube.com/watch?v=Q9uefFYe6bM
