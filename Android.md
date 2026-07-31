@@ -4,6 +4,11 @@
 
 [WASM](WASM)
 
+## Google will expand age checks on Android worldwide till the end of the year
+
+- https://android-developers.googleblog.com/2026/07/google-play-age-signals-api-safer-experiences.html
+- https://news.ycombinator.com/item?id=49107950
+
 ## Android May Soon Restrict On-Device ADB
 
 - https://kitsumed.github.io/blog/posts/android-may-soon-restrict-on-device-adb/
