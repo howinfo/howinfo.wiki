@@ -1,5 +1,7 @@
 [Android](Android)
 
+[Debug](Debug)
+
 [Document](Document)
 
 [Erlang](Erlang)
