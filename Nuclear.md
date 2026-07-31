@@ -1,3 +1,8 @@
+## Danube's record low levels force shutdown of Hungary's only nuclear plant
+
+- https://www.bbc.com/news/articles/cn0nqv05g0do
+- https://news.ycombinator.com/item?id=49120120
+
 ## Four nuclear reactors hit a big milestone in the US
 
 - https://www.technologyreview.com/2026/07/09/1140235/nuclear-reactor-milestone-criticality/
