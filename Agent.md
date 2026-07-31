@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Show HN: What should the GUI for AI agents look like?
+
+- https://marbleos.com/demo
+- https://news.ycombinator.com/item?id=49119274
+
 ## Agent Security Is a Systems Problem
 
 - https://arxiv.org/abs/2605.18991
