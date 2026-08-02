@@ -1,7 +1,12 @@
-CRA: https://fosdem.org/2024/schedule/event/fosdem-2024-3683-the-regulators-are-coming-one-year-on/
 
+## Show HN: Bor – Open-source policy management for Linux desktops
 
-***
+- https://getbor.dev/blog/2026-08-02-bor-v080-release/
+- https://news.ycombinator.com/item?id=49142569
+
+## CRA
+
+https://fosdem.org/2024/schedule/event/fosdem-2024-3683-the-regulators-are-coming-one-year-on/
 
 > [Offline](https://en.wikipedia.org/wiki/Online_and_offline) is the [new normal](https://en.wiktionary.org/wiki/new_normal). [Open Source](https://en.wikipedia.org/wiki/Open-source_software) and [Free Software](https://en.wikipedia.org/wiki/Free_software) and [Open-Source Hardware](https://en.wikipedia.org/wiki/Open-source_hardware) is [eating the world](https://en.wikipedia.org/wiki/Marc_Andreessen#cite_note-WSJ_Software_Eating-35) in the [war on general-purpose computing](https://boingboing.net/2012/01/10/lockdown.html) ([HN](https://news.ycombinator.com/item?id=14335261)). [Encrypted](https://en.wikipedia.org/wiki/Encryption) everywhere. [Secure by design](https://en.wikipedia.org/wiki/Secure_by_design). [Defence in depth](https://en.wikipedia.org/wiki/Defense_in_depth_(computing)). [Legal](https://en.wikipedia.org/wiki/Law). Allowed to do [business](https://en.wikipedia.org/wiki/Business). - [xet7](https://github.com/xet7) 2017-05, implementing GDPR
 
