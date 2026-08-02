@@ -10,6 +10,11 @@
 
 [Repair](Repair)
 
+## EU rules on AI models become enforceable. What's going to change?
+
+- https://www.euronews.com/my-europe/2026/08/02/eu-rules-on-ai-models-become-enforceable-whats-going-to-change
+- https://news.ycombinator.com/item?id=49147606
+
 ## EU's five regulations that will change how we live, drive, and use the internet
 
 - https://twitter.com/dziki_zachod/status/2074795633442201804
