@@ -4,6 +4,8 @@
 
 [Health](Health)
 
+[Tracker](Tracker)
+
 ## Show HN: Yap – OSS on-device voice dictation for macOS with no model to download
 
 - https://github.com/FrigadeHQ/yap
