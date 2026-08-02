@@ -1,3 +1,8 @@
+## Twenty Years of RISC OS Open
+
+- https://www.riscosopen.org/news/articles/2026/06/20/twenty-years-of-risc-os-open
+- https://news.ycombinator.com/item?id=49143967
+
 ## "Moonshots" Initiative to Secure the Future of RISC OS
 
 - https://www.riscosopen.org/news/articles/2025/03/28/moonshots-initiative-to-secure-the-future-of-the-os

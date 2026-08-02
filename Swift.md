@@ -8,6 +8,11 @@
 
 [Haskell](Haskell)
 
+## SwiftUI After 7 Years: A Story of Mediocrity
+
+- https://ykvm.com/2026/07/swiftui-a-story-of-mediocrity/
+- https://news.ycombinator.com/item?id=49147263
+
 ## Native all the way, until you need text
 
 - https://justsitandgrin.im/posts/native-all-the-way-until-you-need-text/

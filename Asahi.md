@@ -1,5 +1,10 @@
 # Asahi Linux
 
+## Show HN: Kakehashi – Experimental userspace to run macOS binaries on Linux ARM
+
+- https://github.com/wie-project/kakehashi
+- https://news.ycombinator.com/item?id=49145937
+
 ## Asahi Linux 7.1 Progress Report
 
 - https://asahilinux.org/2026/06/progress-report-7-1/
