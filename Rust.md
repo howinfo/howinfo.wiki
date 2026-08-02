@@ -30,6 +30,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Rust All Hands 2026 Retrospective
+
+- https://blog.rust-lang.org/inside-rust/2026/07/31/all-hands-2026-retrospective/
+- https://news.ycombinator.com/item?id=49143096
+
 ## Topcoat: The full full-stack framework for Rust
 
 - https://github.com/tokio-rs/topcoat
