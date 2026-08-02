@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Europe EV Sales BEVs Jump 50% & Reach 26% Market Share
+
+- https://cleantechnica.com/2026/08/02/europe-ev-sales-report-bevs-jump-50-reach-26-market-share/
+- https://news.ycombinator.com/item?id=49147450
+
 ## Vehicle Motion Cues
 
 - https://support.apple.com/guide/iphone/iphone-comfortably-riding-a-vehicle-iph55564cb22/ios
