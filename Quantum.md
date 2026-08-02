@@ -1,3 +1,7 @@
+## ExplainingComputers: Quantum Computing 2026 Update
+
+- https://www.youtube.com/watch?v=lnJCJslcoNg
+
 ## PennyLane is an open-source quantum software platform for quantum
 
 - https://github.com/PennyLaneAI/pennylane
