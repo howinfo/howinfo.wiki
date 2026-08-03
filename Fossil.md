@@ -1,3 +1,5 @@
+[Version](Version)
+
 ## Fossil Week Forever
 
 - https://forum.lunduke.com/t/fossil-as-version-control/1029/7

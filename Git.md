@@ -1,3 +1,5 @@
+[Version](Version)
+
 ## Show HN: Git bayesect – Bayesian Git bisection for non-deterministic bugs
 
 - https://github.com/hauntsaninja/git_bayesect

@@ -1,5 +1,7 @@
 [RISC-V](RISC-V)
 
+[Version](Version)
+
 ## Stacked PRs are now live on GitHub
 
 - https://github.blog/changelog/2026-07-30-stacked-pull-requests-are-now-in-public-preview/
