@@ -25,6 +25,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Amiga 500 Core Version 1 is officially here for the MEGA65!
+
+- https://www.youtube.com/watch?v=Y_YNyg2NRtE
+
 ## Why 2026 Could Be the Biggest Year for the Amiga in Decades
 
 - https://www.youtube.com/watch?v=gcBXXBhI_aA
