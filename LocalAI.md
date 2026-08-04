@@ -1,5 +1,10 @@
 [AI token reduction](AI-token-reduction)
 
+## Show HN: Run an 80B Qwen in 4.3 GB of RAM on a Mac, and a 35B on an iPhone
+
+- https://github.com/leonickson1/Swiftlet
+- https://news.ycombinator.com/item?id=49158333
+
 ## Local AI On Apple Silicon uses 7X Less RAM
 
 - https://www.youtube.com/watch?v=vHhephsP6vU
