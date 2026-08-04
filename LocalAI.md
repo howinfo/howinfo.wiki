@@ -1,5 +1,19 @@
 [AI token reduction](AI-token-reduction)
 
+## Local AI On Apple Silicon uses 7X Less RAM
+
+- https://www.youtube.com/watch?v=vHhephsP6vU
+
+## Bypassing AI guardrails is so easy a script kiddie can do it
+
+- https://www.theregister.com/security/2026/08/04/bypassing-ai-guardrails-is-so-easy-a-script-kiddie-can-do-it/5282973
+- https://news.ycombinator.com/item?id=49175066
+
+## Show HN: Fine-tune an 8B model on a 4 GB laptop GPU
+
+- https://github.com/MakazhanAlpamys/Soup
+- https://news.ycombinator.com/item?id=49166984
+
 ## Using an open model feels surprisingly good
 
 - https://matthewsaltz.com/blog/using-an-open-model-feels-surprisingly-good/
