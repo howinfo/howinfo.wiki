@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## Hop.earth – OpenStreetMap based car racing game
+
+- https://hop.earth/?server=lkhr7&route=fQ5nuu9R
+- https://news.ycombinator.com/item?id=49172405
+
 ## Geosql: A Claude/Codex skill for geospatial data
 
 - https://github.com/dekart-xyz/geosql

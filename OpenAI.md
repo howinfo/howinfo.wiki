@@ -1,5 +1,8 @@
 ## Apple vs OpenAI
 
+- Apple says more ex-employees may have taken confidential data to OpenAI
+  - https://techcrunch.com/2026/08/04/apple-says-more-ex-employees-may-have-taken-confidential-data-to-openai/
+  - https://news.ycombinator.com/item?id=49170479
 - Apple targets dozens of OpenAI employees with legal letters
   - https://www.ft.com/content/1b8c9d52-88a9-426b-ba47-f1811f859166
   - https://news.ycombinator.com/item?id=48946303
