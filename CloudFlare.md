@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Cloudflare enforces engineering standards using AI
+
+- https://blog.cloudflare.com/engineering-standards-enforcement/
+- https://news.ycombinator.com/item?id=49170628
+
 ## BGP ORIGIN attribute manipulation and its impact on the Internet
 
 - https://blog.cloudflare.com/bgp-origin-attribute/
