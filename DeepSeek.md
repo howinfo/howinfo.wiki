@@ -1,3 +1,8 @@
+## DeepSeek V4 Flash on a Single AMD MI300X
+
+- https://github.com/ryanzhou/deepseek-v4-flash-mi300x
+- https://news.ycombinator.com/item?id=49166386
+
 ## Show HN: Distilling DeepSeek into GPT-OSS doesn't transfer censorship. Try it
 
 - https://www.ctgt.ai/research/distillation-censorship-transfer
