@@ -119,29 +119,35 @@ GitHub page at https://github.com/aclap-dev/video-downloadhelper
 
 ## macOS
 
-1. Install vlc and yt-dlp. Deno is needed to solve YouTube download challenges.
+1. Install vlc, ffmpeg, deno and yt-dlp with Homebrew. Homebrew's yt-dlp runs on
+the newest Python (python@3.14, installed automatically as a dependency), and it
+lives in `/opt/homebrew/bin`, which is already on PATH, so no PATH edit is needed.
+Deno is needed to solve YouTube download challenges.
 ```
-brew install vlc ffmpeg deno python@3.14 python-tk@3.14
+brew install vlc ffmpeg deno yt-dlp
+```
+2. Add to .zshrc these aliases. They are the same download command used on Ubuntu
+below (oldest to newest with `--playlist-reverse`, resumable download archive,
+abort on error).
 
-echo 'export PATH="~/Library/Python/3.14/bin:$PATH"' >> ~/.zshrc
-
+noglob option makes it possible that there is no need to add escape backslash before `?` in YouTube URL.
+```
+# Without cookies. This can download channel /videos from oldest to newest.
+alias yd="noglob yt-dlp -f 'bv+ba/b' -c --abort-on-error --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github --download-archive downloaded.txt --playlist-reverse"
+# With cookies from Chrome. Keep Chrome YouTube page open, so cookies can be read.
+alias yd2="noglob yt-dlp -f 'bv+ba/b' -c --abort-on-error --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github --cookies-from-browser chrome --download-archive downloaded.txt --playlist-reverse"
+```
+3. Reload .zshrc.
+```
 source ~/.zshrc
+```
+Upgrading:
+```
+yt-dlp --rm-cache-dir
 
-pip3 install "yt-dlp[curl-cffi]" --upgrade --user --break-system-packages"
+brew upgrade yt-dlp deno
 ```
-2. Edit .zshrc:
-```
-nano .zshrc
-```
-3. Add there this. (noglob option make possible that there is no no need to add escape backslash before `?` in YouTube URL)
-```
-alias yd="noglob ~/Library/Python/3.14/bin/yt-dlp -f 'bv+ba/b' -c --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github"
-alias yd2="noglob ~/Library/Python/3.14/bin/yt-dlp -f 'bv+ba/b'  -c --keep-fragments --compat-options no-youtube-unavailable-videos --audio-multistreams --video-multistreams --no-clean-infojson --remote-components ejs:github --cookies-from-browser chrome"
-```
-
-4. Save and Exith with Ctrl-o Enter Ctrl-x
-
-5. In new terminal download YouTube video or channel, and then play video:
+4. You can download YouTube video or channel, and then play video:
 ```
 yd https://youtube.com/....
 
@@ -153,8 +159,11 @@ vlc "filename.webm"
 Deno is needed to solve YouTube download challenges.
 ```
 sudo apt-get -y install vlc ffmpeg python3-pip
+
 curl -fsSL https://deno.land/install.sh | sh
+
 pip3 install pip --upgrade --user
+
 pip3 install yt-dlp[curl-cffi] --user --break-system-packages
 ```
 Upgrading:
