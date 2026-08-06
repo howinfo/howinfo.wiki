@@ -1,3 +1,8 @@
+## I stopped trusting USB-C cable labels and started testing them
+
+- https://www.makeuseof.com/i-stopped-trusting-usb-c-cable-labels-started-testing-with-meter-instead/
+- https://news.ycombinator.com/item?id=49152255
+
 ## Show HN: WhatCable, a tiny menu bar app for inspecting USB-C cables
 
 - https://github.com/darrylmorley/whatcable
