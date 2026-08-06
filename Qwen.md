@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Qwen 3.0 Image Pro
+
+- https://www.qwencloud.com/models/qwen-image-3.0-pro
+- https://news.ycombinator.com/item?id=49183850
+
 ## Qwen 3.6 27B is the sweet spot for local development
 
 - https://quesma.com/blog/qwen-36-is-awesome/
