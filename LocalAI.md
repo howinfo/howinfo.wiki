@@ -1,5 +1,9 @@
 [AI token reduction](AI-token-reduction)
 
+## How DeepSeek V4 Flash fits on a laptop and what does it mean to us? 
+
+- https://www.youtube.com/watch?v=un55TZ2ASO8
+
 ## Show HN: Run an 80B Qwen in 4.3 GB of RAM on a Mac, and a 35B on an iPhone
 
 - https://github.com/leonickson1/Swiftlet
@@ -7,6 +11,7 @@
 
 ## Local AI On Apple Silicon uses 7X Less RAM
 
+- https://github.com/drumih/turbo-fieldfare
 - https://www.youtube.com/watch?v=vHhephsP6vU
 
 ## Bypassing AI guardrails is so easy a script kiddie can do it

@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Qwen3.8 Max now ranked as the best overall model by agentic index
+
+- https://artificialanalysis.ai/?intelligence=agentic-index
+- https://news.ycombinator.com/item?id=49200652
+
 ## Qwen 3.0 Image Pro
 
 - https://www.qwencloud.com/models/qwen-image-3.0-pro
