@@ -9,6 +9,11 @@
 - https://github.com/openai/codex/pull/33972/files
 - https://news.ycombinator.com/item?id=48965850
 
+## A way to exclude sensitive files issue still open for OpenAI Codex
+
+- https://github.com/openai/codex/issues/2847
+- https://news.ycombinator.com/item?id=48706714
+
 ## Codex logging bug may write TBs to local SSDs
 
 - https://github.com/openai/codex/issues/28224
