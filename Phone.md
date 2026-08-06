@@ -15,6 +15,11 @@
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 - [MAKERphone 2](MAKERphone2)
 
+## My phone detects going on a run as "someone snatching my phone and running off"
+
+- https://mastodon.gamedev.place/@rygorous/117047697255584965
+- https://news.ycombinator.com/item?id=49200439
+
 ## I ported modern Linux to a ten-year-old HTC QWERTY phone as a handheld terminal
 
 - https://tmzt.github.io/blog/a-modern-port-of-linux-to-a-ten-year-old-qwerty-phone/
