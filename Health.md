@@ -360,6 +360,9 @@
 
 ## Cancer
 
+- Bioengineered chewing gum may offer a way to fight microbes linked to cancers
+  - https://www.sciencedaily.com/releases/2026/08/260803080917.htm
+  - https://news.ycombinator.com/item?id=49202716
 - Scientists are discovering a powerful new way to prevent cancer (Economist)
   - https://www.economist.com/science-and-technology/2025/09/02/scientists-are-discovering-a-powerful-new-way-to-prevent-cancer
   - https://archive.is/vOR6x
