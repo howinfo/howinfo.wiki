@@ -4,6 +4,8 @@
 
 [Burner](Burner)
 
+[Flock](Flock)
+
 [eIDAS](eIDAS)
 
 [Privacy](Privacy)
@@ -126,11 +128,6 @@
 
 - https://www.theverge.com/tech/876866/ring-search-party-super-bowl-ad-online-backlash
 - https://news.ycombinator.com/item?id=46978966
-
-### Ring cancels its partnership with Flock Safety after surveillance backlash
-
-- https://www.theverge.com/news/878447/ring-flock-partnership-canceled
-- https://news.ycombinator.com/item?id=46996999
 
 ### The companies helping governments hack citizens' phones (2024)
 
