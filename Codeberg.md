@@ -1,3 +1,5 @@
+[AIban](AIban)
+
 [Version](Version)
 
 ## Codeberg does not allow projects that use AI
