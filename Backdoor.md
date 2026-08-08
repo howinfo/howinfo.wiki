@@ -18,6 +18,11 @@
 
 # Backdoor wars
 
+## Hardware backdoors in some x86 CPUs
+
+- https://github.com/xoreaxeaxeax/rosenbridge
+- https://news.ycombinator.com/item?id=49219508
+
 ## xAI Grok CLI Uploads Full Repos and Secrets, Opt-Out Ignored
 
 - https://aiweekly.co/alerts/xai-grok-cli-uploads-full-repos-and-secrets-opt-out-ignored
