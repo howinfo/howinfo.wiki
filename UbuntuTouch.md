@@ -1,3 +1,9 @@
+[AdBlock](AdBlock)
+
+## uAdBlockNG
+
+- uAdBlockNG at Ubuntu Touch OpenStore for global adblocking for all apps
+
 ## Ubuntu Touch Week
 
 - Release WeKan App for:

@@ -1,3 +1,10 @@
+[AdBlock](AdBlock)
+
+## YouTube's new anti-adblock measures
+
+- https://iter.ca/post/yt-adblock/
+- https://news.ycombinator.com/item?id=44329712
+
 ## Leaking YouTube creators' private videos
 
 - https://javoriuski.com/post/youtube
@@ -99,11 +106,6 @@ GitHub page at https://github.com/aclap-dev/video-downloadhelper
 ## Unhinged Rant About YouTube Getting Worse
 
 - https://www.youtube.com/watch?v=cmmf2x2muyA
-
-## YouTube's new anti-adblock measures
-
-- https://iter.ca/post/yt-adblock/
-- https://news.ycombinator.com/item?id=44329712
 
 ## YouTube DRM added on ALL videos with TV (TVHTML5) clients
 

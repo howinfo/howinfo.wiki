@@ -1,5 +1,7 @@
 [3D](3D)
 
+[AdBlock](AdBlock)
+
 [Apple](Apple)
 
 [Document](Document)
@@ -18,6 +20,11 @@
 
 [Video](Video)
 
+## Show HN: Adblock-rust Manager – Firefox extension to enable the Brave ad blocker
+
+- https://github.com/electricant/adblock-rust-manager
+- https://news.ycombinator.com/item?id=47947369
+
 ## Reynard: A real Firefox web browser for iOS 13 or later
 
 - https://github.com/minh-ton/reynard-browser
@@ -32,11 +39,6 @@
 
 - https://developer.chrome.com/blog/usermedia-html-element
 - https://news.ycombinator.com/item?id=48754700
-
-## Show HN: Adblock-rust Manager – Firefox extension to enable the Brave ad blocker
-
-- https://github.com/electricant/adblock-rust-manager
-- https://news.ycombinator.com/item?id=47947369
 
 ## The Prompt API
 

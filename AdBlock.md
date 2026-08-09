@@ -1,0 +1,24 @@
+[Browser](Browser)
+
+[UbuntuTouch](UbuntuTouch)
+
+[YouTube](YouTube)
+
+## uAdBlockNG
+
+- uAdBlockNG at Ubuntu Touch OpenStore for global adblocking for all apps
+
+## Show HN: Adblock-rust Manager – Firefox extension to enable the Brave ad blocker
+
+- https://github.com/electricant/adblock-rust-manager
+- https://news.ycombinator.com/item?id=47947369
+
+## Microsoft Edge is about to lock out older ad blockers, just like Chrome did
+
+- https://www.theverge.com/tech/976880/microsoft-edge-extensions-ad-blockers-mv2-mv3
+- https://news.ycombinator.com/item?id=49220392
+
+## YouTube's new anti-adblock measures
+
+- https://iter.ca/post/yt-adblock/
+- https://news.ycombinator.com/item?id=44329712
