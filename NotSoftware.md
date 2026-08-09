@@ -6,21 +6,32 @@ Software that growing, adding plaforms/features/drivers etc.
 
 ### Examples
 
-WeKan FOSS kanban
-- Website: https://wekan.fi
-- Repo: https://github.com/wekan/wekan 
-- If WeKan would sometime remove platforms/features, WeKan is renamed to WeNot.
-
 T2Linux Linux kernel and distro
+- Has all CPU platforms and drivers that are not at Linot
 - Website: https://t2linux.com
 - Repo: https://github.com/rxrbln/t2sde
-
-XLibre is not Wayland
-- [XLibre](XLibre)
 
 Operating Systems Not Implementing Age Verification
 - https://github.com/BryanLunduke/DoesItAgeVerify
 - [AgeVerification](AgeVerification)
+
+LCOS: The Lunduke Computer Operating System
+- https://github.com/BryanLunduke/LCOS
+- No Age or ID Verification.
+- No Online Accounts Needed.
+- No AI.
+- No Weird Politics.
+- No Systemd.
+- No Forced Rust Clones.
+- Modern Tech. 90s UI.
+
+WeKan FOSS kanban
+- Website: https://wekan.fi
+- Repo: https://github.com/wekan/wekan
+- If WeKan would sometime remove platforms/features, WeKan is renamed to WeNot.
+
+XLibre is not Wayland
+- [XLibre](XLibre)
 
 ## b) NotSoftware
 
