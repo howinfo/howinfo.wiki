@@ -1,5 +1,10 @@
 [Illumos](Illumos)
 
+## Os8088: A powerful Mac-like OS for the IBM XT, 286, 386
+
+- https://os8088.com
+- https://news.ycombinator.com/item?id=49226923
+
 ## Installing A/UX 1.1 like it's the 90s
 
 - https://thomasw.dev/post/aux11/
