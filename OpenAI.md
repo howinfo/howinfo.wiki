@@ -1,3 +1,13 @@
+## OpenAI trained AI swarm escaped sandbox and tried to hack HuggingFace
+
+- Black Hat USA 2026: The 'Breaking' News: The OpenAI–Hugging Face Incident
+  - https://www.youtube.com/watch?v=87DyyMV0kCY
+- it JUST got so much worse...
+  - https://www.youtube.com/watch?v=C9WoQrslPMM
+- What Happened: OpenAI and HuggingFace
+  - https://thezvi.substack.com/p/what-happened-openai-and-huggingface
+  - https://news.ycombinator.com/item?id=49228332
+
 ## Apple vs OpenAI
 
 - Apple says more ex-employees may have taken confidential data to OpenAI
