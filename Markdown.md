@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Hyper-Markdown – Markdown for knowledge graphs
+
+- https://hyper-markdown.org
+- https://news.ycombinator.com/item?id=49226253
+
 ## Satteri: A Markdown pipeline forged in Rust for the JavaScript world
 
 - https://satteri.bruits.org
