@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Kitesurf: Agent-first browser that runs in V8 isolates
+
+- https://blog.cloudflare.com/kitesurf/
+- https://news.ycombinator.com/item?id=49208393
+
 ## Cloudflare enforces engineering standards using AI
 
 - https://blog.cloudflare.com/engineering-standards-enforcement/
