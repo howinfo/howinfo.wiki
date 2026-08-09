@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Termdom: Build terminal apps with HTML, CSS and the DOM
+
+- https://github.com/bikeshaving/termdom
+- https://news.ycombinator.com/item?id=49228625
+
 ## Unicode's transliteration rules are Turing-complete
 
 - https://seriot.ch/computation/uts35/
