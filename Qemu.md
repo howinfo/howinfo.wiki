@@ -1,5 +1,10 @@
 [VirtualBox](VirtualBox)
 
+## Triton: DirectX 11 Driver for QEMU
+
+- https://blog.getutm.app/2026/introducing-triton-directx-11-driver-for-qemu/
+- https://news.ycombinator.com/item?id=49221711
+
 ## Unicorn – The Ultimate CPU Emulator
 
 - Based on Qemu
