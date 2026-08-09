@@ -25,7 +25,7 @@ LCOS: The Lunduke Computer Operating System
 - No Forced Rust Clones.
 - Modern Tech. 90s UI.
 
-NotWoke Software
+Non-Woke Software
 - https://github.com/BryanLunduke/SoftwarePoliticsTracker
 
 WeKan FOSS kanban
