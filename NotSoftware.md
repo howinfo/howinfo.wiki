@@ -45,10 +45,9 @@ LCOS: The Lunduke Computer Operating System
 Non-Woke Software
 - https://github.com/BryanLunduke/SoftwarePoliticsTracker
 
-WeKan FOSS kanban
+WeKan FOSS kanban is not WeNot
 - Website: https://wekan.fi
 - Repo: https://github.com/wekan/wekan
-- If WeKan would sometime remove platforms/features, WeKan is renamed to WeNot.
 
 XLibre is not Wayland
 - [XLibre](XLibre)
