@@ -18,6 +18,10 @@ T2Linux Linux kernel and distro
 XLibre is not Wayland
 - [XLibre](XLibre)
 
+Operating Systems Not Implementing Age Verification
+- https://github.com/BryanLunduke/DoesItAgeVerify
+- [AgeVerification](AgeVerification)
+
 ## b) NotSoftware
 
 ### Definition
