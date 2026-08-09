@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## The first self-driving vehicle on Mars has proven to be a smashing success
+
+- https://arstechnica.com/space/2026/08/the-first-self-driving-vehicle-on-mars-has-proven-to-be-a-smashing-success/
+- https://news.ycombinator.com/item?id=49228967
+
 ## India's first privately-developed rocket reaches orbit on dramatic debut launch
 
 - https://arstechnica.com/space/2026/07/indias-first-privately-developed-rocket-reaches-orbit-on-dramatic-debut-launch/
