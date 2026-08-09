@@ -15,6 +15,9 @@ T2Linux Linux kernel and distro
 - Website: https://t2linux.com
 - Repo: https://github.com/rxrbln/t2sde
 
+XLibre is not Wayland
+- [XLibre](XLibre)
+
 ## b) NotSoftware
 
 ### Definition
