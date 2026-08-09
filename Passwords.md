@@ -2,6 +2,11 @@
 
 [Linux](Linux)
 
+## Show HN: VD – TUI Password Manager and OTP Authenticator for Unix
+
+- https://github.com/ahmedhosssam/vd
+- https://news.ycombinator.com/item?id=49226707
+
 ## Show HN: Bramble – Local-first password manager
 
 - https://github.com/flythenimbus/bramble
