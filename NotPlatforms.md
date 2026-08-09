@@ -2,7 +2,7 @@
 
 ### Definition
 
-- Software that growing, adding plaforms/features/drivers etc
+Software that growing, adding plaforms/features/drivers etc.
 
 ### Examples
 
@@ -19,8 +19,9 @@ T2Linux Linux kernel and distro
 
 ### Definition
 
-- Software that is imploding, removing plaforms/features/drivers etc
-- NotPlatforms need a new name, because they are not adding platforms/features/drivers etc
+Software that is imploding, removing plaforms/features/drivers etc.
+
+NotPlatforms need a new name, because they are not adding platforms/features/drivers etc.
 
 ### Examples
 
