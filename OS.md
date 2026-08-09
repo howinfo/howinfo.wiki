@@ -1,5 +1,10 @@
 [Illumos](Illumos)
 
+## Unearthing my 1996 windowed OS in machine code for Am29000 homebrew computer
+
+- https://nanochess.org/the_am29000_computer.html
+- https://news.ycombinator.com/item?id=49129008
+
 ## Os8088: A powerful Mac-like OS for the IBM XT, 286, 386
 
 - https://os8088.com
