@@ -7,6 +7,11 @@
   - https://www.ft.com/content/1b8c9d52-88a9-426b-ba47-f1811f859166
   - https://news.ycombinator.com/item?id=48946303
 
+## ChatGPT starts blocking direct requests to copy an author's style
+
+- https://arstechnica.com/ai/2026/07/chatgpt-stops-cloning-famous-writers-voices-but-may-capture-a-similar-feeling/
+- https://news.ycombinator.com/item?id=49227718
+
 ## Be skeptical of OpenAI's rogue hacker agent story
 
 - https://www.theguardian.com/technology/2026/jul/24/openai-rogue-hacker
