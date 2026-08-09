@@ -1,4 +1,4 @@
-## a) Platforms
+## a) Software
 
 ### Definition
 
@@ -15,13 +15,13 @@ T2Linux Linux kernel and distro
 - Website: https://t2linux.com
 - Repo: https://github.com/rxrbln/t2sde
 
-## b) NotPlatforms
+## b) NotSoftware
 
 ### Definition
 
 Software that is imploding, removing plaforms/features/drivers etc.
 
-NotPlatforms need a new name, because they are not adding platforms/features/drivers etc.
+NotSoftware need a new name, because they are not adding platforms/features/drivers etc.
 
 ### Examples
 
