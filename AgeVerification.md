@@ -6,6 +6,11 @@
 
 [VPN](VPN)
 
+## Illinois just told every operating system to start reporting your kid's age
+
+- https://itsfoss.com/news/illinois-age-verification-bill/
+- https://news.ycombinator.com/item?id=49228350
+
 ## Texas wins court order to suspend domain name for violating age-verification law
 
 - https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-landmark-legal-victory-lock-pornographic-website-domain-and
