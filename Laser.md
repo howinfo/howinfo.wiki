@@ -1,3 +1,8 @@
+## A viral mosquito-killing laser device could be coming to the U.S.
+
+- https://www.npr.org/2026/06/07/nx-s1-5839969/a-viral-mosquito-killing-laser-device-could-be-coming-to-the-u-s
+- https://news.ycombinator.com/item?id=49227566
+
 ## ZEUS – A new two-petawatt laser facility at the University of Michigan
 
 - https://news.engin.umich.edu/2025/05/the-us-has-a-new-most-powerful-laser/
