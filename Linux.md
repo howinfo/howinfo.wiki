@@ -2,6 +2,8 @@
 
 [AUR](AUR)
 
+[NotPlatforms](NotPlatforms)
+
 [Security](Security)
 
 ## Q4OS
