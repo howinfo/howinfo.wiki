@@ -1,4 +1,12 @@
+[AI](AI)
+
+[Claude](Claude)
+
 [SmartGlasses](SmartGlasses)
+
+## Meta's Claude Code clone is INSANELY cheap
+
+- Theo: https://www.youtube.com/watch?v=-Gj0-EIyx6g
 
 ## Disable autoplay and infinite scroll or risk fines, EU tells Meta
 

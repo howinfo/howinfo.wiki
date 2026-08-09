@@ -8,11 +8,17 @@
 
 [FOSS-Funding](FOSS-Funding)
 
+[Meta](Meta)
+
 [Mythos](Mythos)
 
 [Rust](Rust])
 
 [Testing](Testing)
+
+## Meta's Claude Code clone is INSANELY cheap
+
+- Theo: https://www.youtube.com/watch?v=-Gj0-EIyx6g
 
 ## Benchmarking Opus 5 on SlopCodeBench
 
