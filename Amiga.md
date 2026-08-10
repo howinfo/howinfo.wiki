@@ -27,6 +27,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## COMMODORE & AMIGA: Has Everything Just Changed?
+
+- In a landmark move, Hyperion Entertainment, Commodore International and Amiga Corporation seem to be in sync - Could this be exciting times ahead?
+- https://www.youtube.com/watch?v=pV-o3OwzB-g
+
 ## Amiga 500 Core Version 1 is officially here for the MEGA65!
 
 - https://www.youtube.com/watch?v=Y_YNyg2NRtE
