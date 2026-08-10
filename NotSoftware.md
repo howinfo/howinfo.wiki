@@ -23,7 +23,7 @@ Software that growing, adding plaforms/features/drivers etc.
 
 ### Examples
 
-T2Linux Linux kernel and distro
+[T2Linux](T2Linux) Linux kernel and distro
 - Has all CPU platforms and drivers that are not at Linot
 - Website: https://t2linux.com
 - Repo: https://github.com/rxrbln/t2sde
