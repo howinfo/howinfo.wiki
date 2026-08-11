@@ -16,6 +16,11 @@
 
 [Testing](Testing)
 
+## Exploring Claude/GPT Knowledge Cutoffs and Pre-Training Timelines
+
+- https://blog.sshh.io/p/exploring-claudegpt-knowledge-cutoffs
+- https://news.ycombinator.com/item?id=49244085
+
 ## Learning more about Claude's mathematical capabilities
 
 - https://www.anthropic.com/research/riemann-zeta
