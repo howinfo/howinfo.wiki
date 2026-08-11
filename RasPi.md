@@ -2,6 +2,11 @@
 
 [OpenClaw](OpenClaw)
 
+## Sonic Pi v5
+
+- https://www.patreon.com/samaaron/posts/sonic-pi-v5-166001392
+- https://news.ycombinator.com/item?id=49208296
+
 ## Show HN: Open-source private home security camera system (end-to-end encryption)
 
 - https://github.com/secluso/core
