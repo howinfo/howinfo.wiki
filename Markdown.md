@@ -8,6 +8,11 @@
 
 [Rust](Rust)
 
+## Show HN: Write.md, a free, open-source, themeable Markdown editor for macOS
+
+- https://writemd.app
+- https://news.ycombinator.com/item?id=49258011
+
 ## Hyper-Markdown – Markdown for knowledge graphs
 
 - https://hyper-markdown.org
