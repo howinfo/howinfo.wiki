@@ -348,6 +348,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- Tech leaders say AI means less work – staff say they work up to 90 hours a week
+  - https://www.bbc.com/news/articles/cvgx4yd1gl2o
+  - https://news.ycombinator.com/item?id=49241559
 - xAI Grok CLI Uploads Full Repos and Secrets, Opt-Out Ignored
   - https://aiweekly.co/alerts/xai-grok-cli-uploads-full-repos-and-secrets-opt-out-ignored
   - https://twitter.com/a_green_being/status/2076598897779020159
