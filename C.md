@@ -2,6 +2,11 @@
 
 [MemorySafety](MemorySafety)
 
+## To Save C, We Must Save ABI (2022)
+
+- https://thephd.dev/to-save-c-we-must-save-abi-fixing-c-function-abi
+- https://news.ycombinator.com/item?id=49219679
+
 ## Single header Parser Combinators for C
 
 - https://github.com/steve-chavez/CParseC
