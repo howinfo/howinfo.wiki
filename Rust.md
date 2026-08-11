@@ -12,6 +12,8 @@
 
 [Deduplicate](Deduplicate)
 
+[GPU](GPU)
+
 [Python](Python)
 
 [Swift](Swift)
@@ -29,6 +31,11 @@
 - Lessons learned from a successful Rust rewrite
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
+
+## Rust SIMD on the GPU
+
+- https://www.vectorware.com/blog/simd-on-gpu/
+- https://news.ycombinator.com/item?id=49247477
 
 ## Faster floating point math with Rust's new API
 

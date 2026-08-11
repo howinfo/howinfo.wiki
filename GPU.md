@@ -1,8 +1,17 @@
+[CPU](CPU)
+
 [Julia](Julia)
 
 [RAM](RAM)
 
+[Rust](Rust)
+
 [Rowhammer](Rowhammer)
+
+## Rust SIMD on the GPU
+
+- https://www.vectorware.com/blog/simd-on-gpu/
+- https://news.ycombinator.com/item?id=49247477
 
 ## RTX 2080 Ti Memory Upgrade to 22 GB
 
