@@ -1,8 +1,15 @@
+[Apple](Apple)
+
 [EU](EU)
 
 [Linux](Linux)
 
 [WASM](WASM)
+
+## Run Android ARM64 VR APKs on Apple Vision Pro
+
+- https://github.com/shinyquagsire23/Klepton
+- https://news.ycombinator.com/item?id=49238818
 
 ## Show HN: Gander, an Android file viewer that asks for no permissions at all
 

@@ -1,3 +1,5 @@
+[Android](Android)
+
 [Backdoor](Backdoor)
 
 [Cheap](Cheap)
@@ -913,6 +915,9 @@ Working on a big one for tonight.
 
 ## Apple Vision
 
+- Run Android ARM64 VR APKs on Apple Vision Pro
+  - https://github.com/shinyquagsire23/Klepton
+  - https://news.ycombinator.com/item?id=49238818
 - Apple Scraps Work on Mac-Connected Augmented Reality Glasses
   - https://archive.is/fbYIh
   - https://news.ycombinator.com/item?id=42901132
