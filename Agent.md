@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Show HN: Ante, a coding agent in a single binary that runs offline
+
+- https://github.com/AntigmaLabs/ante
+- https://news.ycombinator.com/item?id=49245437
+
 ## Show HN: What should the GUI for AI agents look like?
 
 - https://marbleos.com/demo

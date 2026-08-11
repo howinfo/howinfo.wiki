@@ -1,4 +1,15 @@
+[AI](AI)
+
+[Agent](Agent)
+
 [AI token reduction](AI-token-reduction)
+
+[MCP](MCP)
+
+## Show HN: Ante, a coding agent in a single binary that runs offline
+
+- https://github.com/AntigmaLabs/ante
+- https://news.ycombinator.com/item?id=49245437
 
 ## Muse Glimmer: 30B-parameter model optimized for always-on local agent workflows
 
