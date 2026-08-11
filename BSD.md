@@ -15,6 +15,8 @@
 
 https://forum.lunduke.com/t/bsd-week-begins/4118
 
+https://lunduke.locals.com/post/8127854/netbsd-11-released-with-continued-i386-improved-risc-v-support
+
 ## Differences between OpenBSD, NetBSD and FreeBSD
 
 For OpenBSD/NetBSD/FreeBSD, they have differences in
