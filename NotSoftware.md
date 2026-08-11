@@ -28,6 +28,8 @@ Software that growing, adding plaforms/features/drivers etc.
 - Website: https://t2linux.com
 - Repo: https://github.com/rxrbln/t2sde
 
+[BSD](BSD)
+
 Operating Systems Not Implementing Age Verification
 - https://github.com/BryanLunduke/DoesItAgeVerify
 - [AgeVerification](AgeVerification)
