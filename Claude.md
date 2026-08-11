@@ -16,6 +16,11 @@
 
 [Testing](Testing)
 
+## Learning more about Claude's mathematical capabilities
+
+- https://www.anthropic.com/research/riemann-zeta
+- https://news.ycombinator.com/item?id=49247070
+
 ## How to organize Claude Code for product work
 
 - https://www.theaithinker.com/p/how-to-organize-claude-code-for-product

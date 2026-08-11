@@ -1,5 +1,10 @@
 [AI token reduction](AI-token-reduction)
 
+## Muse Glimmer: 30B-parameter model optimized for always-on local agent workflows
+
+- https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model
+- https://news.ycombinator.com/item?id=49241679
+
 ## Mark Zuckerberg attacks 'closed' AI rivals as Meta returns to open models
 
 - https://www.ft.com/content/4e3957f8-ea7c-4c46-a3de-cdce8e526878

@@ -2,6 +2,11 @@
 
 [MemorySafety](MemorySafety)
 
+## Tail-call optimization in C is relatively recent (2025)
+
+- https://lwn.net/Articles/1034703/
+- https://news.ycombinator.com/item?id=49242297
+
 ## To Save C, We Must Save ABI (2022)
 
 - https://thephd.dev/to-save-c-we-must-save-abi-fixing-c-function-abi
