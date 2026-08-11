@@ -8,6 +8,11 @@
 
 [MPC](MPC)
 
+## Show HN: Mcptoon – Token-efficient MCP CLI client
+
+- https://github.com/activeing123/mcptoon
+- https://news.ycombinator.com/item?id=49253721
+
 ## The State of MCP Security
 
 - https://www.canopii.dev/State%20of%20MCP%20Security%202026.pdf
