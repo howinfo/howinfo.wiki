@@ -16,6 +16,11 @@
 
 [Testing](Testing)
 
+## How to organize Claude Code for product work
+
+- https://www.theaithinker.com/p/how-to-organize-claude-code-for-product
+- https://news.ycombinator.com/item?id=49256258
+
 ## How Claude marks AI-generated content
 
 - https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content
