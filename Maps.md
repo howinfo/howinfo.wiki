@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## World Train Map – 1247 train routes around the world
+
+- https://worldtrainmap.com
+- https://news.ycombinator.com/item?id=49250894
+
 ## Europe's free satellite service just made it easier to track wildfires
 
 - https://arstechnica.com/gadgets/2026/08/europes-free-satellite-service-just-made-it-easier-to-track-wildfires/
