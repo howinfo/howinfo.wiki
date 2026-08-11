@@ -1,3 +1,7 @@
+## Ask HN: In your experience, what are sound conventions for e-ink UI development?
+
+- https://news.ycombinator.com/item?id=49213660
+
 ## Open Book Touch: open-source e-reader
 
 - https://www.crowdsupply.com/oddly-specific-objects/open-book-touch
