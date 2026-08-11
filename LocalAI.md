@@ -1,5 +1,25 @@
 [AI token reduction](AI-token-reduction)
 
+## Mark Zuckerberg attacks 'closed' AI rivals as Meta returns to open models
+
+- https://www.ft.com/content/4e3957f8-ea7c-4c46-a3de-cdce8e526878
+- https://news.ycombinator.com/item?id=49243880
+
+## LFM2.5 2.6B model competitive with 4x larger models
+
+- https://huggingface.co/LiquidAI/LFM2.5-2.6B
+- https://news.ycombinator.com/item?id=49173107
+
+## Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots
+
+- https://cactuscompute.com/needle
+- https://news.ycombinator.com/item?id=49246804
+
+## H3-metal – Native MiniMax-H3 inference for Apple Silicon
+
+- https://github.com/antirez/h3.c
+- https://news.ycombinator.com/item?id=49252179
+
 ## How DeepSeek V4 Flash fits on a laptop and what does it mean to us? 
 
 - https://www.youtube.com/watch?v=un55TZ2ASO8
