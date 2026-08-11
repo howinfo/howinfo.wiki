@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Launch HN: Stoa Markets (YC S26) – A Marketplace for GPUs and AI Servers
+
+- https://www.stoaexchange.com
+- https://news.ycombinator.com/item?id=49246057
+
 ## Show HN: Ante, a coding agent in a single binary that runs offline
 
 - https://github.com/AntigmaLabs/ante
