@@ -16,6 +16,8 @@
 
 [Turso](Turso)
 
+[Zed](Zed)
+
 ## Lightning Memory-Mapped Database Manager (LMDB) 1.0
 
 - http://www.lmdb.tech/doc/

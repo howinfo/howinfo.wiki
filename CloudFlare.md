@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Celld: Self-hosted, distributed Durable Objects
+
+- https://github.com/denoland/celld
+- https://news.ycombinator.com/item?id=49185430
+
 ## Kitesurf: Agent-first browser that runs in V8 isolates
 
 - https://blog.cloudflare.com/kitesurf/
