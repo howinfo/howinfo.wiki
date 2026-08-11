@@ -16,6 +16,11 @@
 
 [Testing](Testing)
 
+## How Claude marks AI-generated content
+
+- https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content
+- https://news.ycombinator.com/item?id=49250109
+
 ## Meta's Claude Code clone is INSANELY cheap
 
 - Theo: https://www.youtube.com/watch?v=-Gj0-EIyx6g
