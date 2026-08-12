@@ -15,6 +15,11 @@
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
 - https://www.youtube.com/watch?v=1VSAvEpTj2U
 
+## Worms game 30 years: Expansion pack, Album etc
+
+- https://worm.net
+- https://news.ycombinator.com/item?id=49208693
+
 ## Show HN: 3·6·9 COMMANDER, a turn-based strategy card game
 
 - https://forgottenmachine.itch.io/369-commander
