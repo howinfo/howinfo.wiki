@@ -4,6 +4,11 @@
 
 [YouTube](YouTube)
 
+## uBlock Origin Is Giving Up the Fight to Keep Ads Off Facebook
+
+- https://digitalescapetools.com/2026/08/ublock-origin-stops-chasing-facebook-ads.html
+- https://news.ycombinator.com/item?id=49270726
+
 ## uAdBlockNG
 
 - uAdBlockNG at Ubuntu Touch OpenStore for global adblocking for all apps
