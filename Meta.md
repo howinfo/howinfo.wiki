@@ -4,6 +4,11 @@
 
 [SmartGlasses](SmartGlasses)
 
+## Facebook is paying controversial creators to produce rage-bait content
+
+- https://www.abc.net.au/news/2026-08-06/ragebait-how-facebook-is-paying-controversial-creators/106940696
+- https://news.ycombinator.com/item?id=49269818
+
 ## Meta's Claude Code clone is INSANELY cheap
 
 - Theo: https://www.youtube.com/watch?v=-Gj0-EIyx6g
