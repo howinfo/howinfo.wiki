@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Apple Silicon and macOS VMs: Faster LLM Inference with llama.cpp
+
+- https://github.com/trycua/cua/blob/main/blog/gpu-passthrough-macos-vms.md
+- https://news.ycombinator.com/item?id=49259339
+
 ## Launch HN: Stoa Markets (YC S26) – A Marketplace for GPUs and AI Servers
 
 - https://www.stoaexchange.com
