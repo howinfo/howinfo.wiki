@@ -1,3 +1,12 @@
+[Rust](Rust)
+
+[Wolfram](Wolfram)
+
+## Tim Gowers: What sort of maths are LLMs good at?
+
+- https://gowers.wordpress.com/2026/08/12/what-sort-of-maths-are-llms-good-at/
+- https://news.ycombinator.com/item?id=49270022
+
 ## Mir Little Mathematics Library
 
 - https://mirtitles.org/2011/06/02/little-mathematics-library/
