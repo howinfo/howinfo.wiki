@@ -1,5 +1,14 @@
 [RasPi](RasPi)
 
+## PineTime
+
+- https://pine64.org/devices/pinetime/
+
+## Pixel Watch 5
+
+- https://blog.google/products-and-platforms/devices/pixel/pixel-watch-5/
+- https://news.ycombinator.com/item?id=49274757
+
 ## Verizon is about to break our Gizmo watches
 
 - https://www.jefftk.com/p/verizon-is-about-to-break-our-watches
