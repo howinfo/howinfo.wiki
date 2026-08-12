@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## My Agent Setup
+
+- https://chad.cm/posts/2026-8-11-my-agent-setup
+- https://news.ycombinator.com/item?id=49272484
+
 ## What's the best programming language for coding agents?
 
 - https://github.com/AntigmaLabs/ante
