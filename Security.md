@@ -19,6 +19,11 @@ OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS
 - https://owasp.org/www-community/vulnerabilities/
 - https://www.cve.org
 
+## Someone is running mass vulnerability scans, spoofing AI bots like ClaudeBot
+
+- https://knownagents.com/insights
+- https://news.ycombinator.com/item?id=49272569
+
 ## VulnHunter: Capital One's agentic AI code security tool
 
 - https://www.capitalone.com/tech/open-source/announcing-vulnhunter/
