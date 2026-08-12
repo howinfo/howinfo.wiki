@@ -88,6 +88,9 @@
 
 ## MongoDB
 
+- A BSON symbol namespace bypasses MongoDB's authorization check (CVE-2026-18690)
+  - https://hellorecon.com/blog/cve-2026-18690-mongodb-symbol-type-authz-bypass
+  - https://news.ycombinator.com/item?id=49273886
 - Show HN: EloqDoc: MongoDB-compatible doc DB with object storage as first citizen
   - https://github.com/eloqdata/eloqdoc
   - https://news.ycombinator.com/item?id=45634638
