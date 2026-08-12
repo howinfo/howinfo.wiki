@@ -6,6 +6,13 @@
 
 [Meta](Meta)
 
+# Meta
+
+## German advocacy group lodges criminal complaint over Meta AI glasses
+
+- https://www.reuters.com/legal/government/german-advocacy-group-lodges-criminal-complaint-over-meta-ai-glasses-2026-08-12/
+- https://news.ycombinator.com/item?id=49272620
+
 ## Meta is adding rate limits and soft paywall to smart glasses
 
 - https://www.theverge.com/gadgets/959899/meta-ai-glasses-paywall-rate-limit
