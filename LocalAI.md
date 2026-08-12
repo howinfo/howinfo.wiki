@@ -6,6 +6,10 @@
 
 [MCP](MCP)
 
+## You Don't need to use Cloud AI! Switchyard and Nemotron 3.5 Lightning
+
+- https://www.youtube.com/watch?v=-IGB6Avxwgo
+
 ## Apple Silicon and macOS VMs: Faster LLM Inference with llama.cpp
 
 - https://github.com/trycua/cua/blob/main/blog/gpu-passthrough-macos-vms.md
