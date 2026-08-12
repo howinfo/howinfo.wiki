@@ -6,6 +6,11 @@
 
 [Wasm](Wasm)
 
+## Go is an ideal language for AI-assisted software engineering
+
+- https://developers.googleblog.com/why-go-is-an-ideal-language-for-ai-assisted-software-engineering/
+- https://news.ycombinator.com/item?id=49261133
+
 ## Go 1.27 Interactive Tour
 
 - https://victoriametrics.com/blog/go-1-27/
