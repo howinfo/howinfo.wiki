@@ -1,3 +1,8 @@
+## DeepSeek up to 1000% price hike is live
+
+- https://openrouter.ai/deepseek/deepseek-v4-pro-0813
+- https://news.ycombinator.com/item?id=49274600
+
 ## DeepSeek API Pricing Update
 
 - https://twitter.com/deepseek_ai/status/2087864589895798968
