@@ -1,3 +1,8 @@
+## Graduate Student Proves a Quantum Uncertainty Principle for Fractals
+
+- https://www.quantamagazine.org/graduate-student-proves-the-fractal-uncertainty-principle-20260812/
+- https://news.ycombinator.com/item?id=49286424
+
 ## ExplainingComputers: Quantum Computing 2026 Update
 
 - https://www.youtube.com/watch?v=lnJCJslcoNg
