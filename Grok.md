@@ -2,6 +2,11 @@
 
 [Backdoor](Backdoor)
 
+## Grok 4.6 scores 61 on the Artificial Analysis Intelligence Index
+
+- https://artificialanalysis.ai/articles/grok-4-6-benchmarks-and-analysis
+- https://news.ycombinator.com/item?id=49275385
+
 ## Grok Build is open source
 
 - https://github.com/xai-org/grok-build
