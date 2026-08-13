@@ -1,3 +1,8 @@
+## DeepSeek API Pricing Update
+
+- https://twitter.com/deepseek_ai/status/2087864589895798968
+- https://news.ycombinator.com/item?id=49285160
+
 ## DeepSeek Harness
 
 - https://github.com/deepseek-ai/deepseek-harness
