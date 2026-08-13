@@ -1,3 +1,8 @@
+## ChatGPT Desktop (Codex Desktop) for Linux
+
+- https://openai.com/codex/
+- https://news.ycombinator.com/item?id=49281916
+
 ## OpenAI trained AI swarm escaped sandbox and tried to hack HuggingFace
 
 - Black Hat USA 2026: The 'Breaking' News: The OpenAI–Hugging Face Incident
