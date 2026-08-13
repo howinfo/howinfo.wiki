@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Automatic1111 for Apple metal, 40% speed up sd1.5
+
+- https://therad.ninja/from-8-10-seconds-to-3-7-teaching-automatic1111-to-speak-metal-on-an-m3-pro/
+- https://news.ycombinator.com/item?id=49272282
+
 ## You Don't need to use Cloud AI! Switchyard and Nemotron 3.5 Lightning
 
 - https://www.youtube.com/watch?v=-IGB6Avxwgo
