@@ -2,6 +2,11 @@
 
 [Repair](Repair)
 
+## European scientists developed a tactile sensor capable of 100 μm resolution 
+
+- https://spectrum.ieee.org/robot-finger
+- https://news.ycombinator.com/item?id=49271105
+
 ## Gemini Robotics 2 brings whole body intelligence to robots
 
 - https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/
