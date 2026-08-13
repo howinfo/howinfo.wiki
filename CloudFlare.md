@@ -6,10 +6,17 @@
 
 [Sandbox](Sandbox)
 
-## Celld: Self-hosted, distributed Durable Objects
+## Durable Objects
 
-- https://github.com/denoland/celld
-- https://news.ycombinator.com/item?id=49185430
+- Cloudflare Durable Objects, Ported to Rails
+  - https://solidobjects.dev
+  - https://news.ycombinator.com/item?id=49288664
+- Celld: Self-hosted, distributed Durable Objects
+  - https://github.com/denoland/celld
+  - https://news.ycombinator.com/item?id=49185430
+- Durable Object for each user, placed near user
+  - How Durable Objects and D1 Work: A Deep Dive with Cloudflare’s Josh Howard
+    - https://www.youtube.com/watch?v=C5-741uQPVU
 
 ## Kitesurf: Agent-first browser that runs in V8 isolates
 
@@ -121,11 +128,6 @@ that party to cryptographically impersonate the site the mis-issued certificate 
 - https://blog.cloudflare.com/we-shipped-finalizationregistry-in-workers-why-you-should-never-use-it/
 - https://archive.is/XsXZr
 - https://news.ycombinator.com/item?id=44247428
-
-## Durable Object for each user, placed near user
-
-- How Durable Objects and D1 Work: A Deep Dive with Cloudflare’s Josh Howard
-  - https://www.youtube.com/watch?v=C5-741uQPVU
 
 ## Cloudflare Acquires Outerbase
 
