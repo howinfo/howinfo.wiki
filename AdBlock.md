@@ -18,6 +18,13 @@
 - https://github.com/electricant/adblock-rust-manager
 - https://news.ycombinator.com/item?id=47947369
 
+# Edge
+
+## Edge is dropping older extensions(Manifest V2), affecting popular privacy tools
+
+- https://www.malwarebytes.com/blog/news/2026/08/edge-is-dropping-older-extensions-affecting-popular-privacy-tools
+- https://news.ycombinator.com/item?id=49281556
+
 ## Microsoft Edge is about to lock out older ad blockers, just like Chrome did
 
 - https://www.theverge.com/tech/976880/microsoft-edge-extensions-ad-blockers-mv2-mv3
