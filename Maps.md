@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## Shade Map
+
+- https://shademap.app
+- https://news.ycombinator.com/item?id=49271757
+
 ## Dutch Train Map Simulator
 
 - https://spoorkaart.zaza.dev
