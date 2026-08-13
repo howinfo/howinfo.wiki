@@ -6,6 +6,11 @@
 
 [Tracker](Tracker)
 
+## I built a browser-native SysEx librarian for 80s/90s synthesizers
+
+- https://bipluk.com
+- https://news.ycombinator.com/item?id=49279628
+
 ## Show HN: Yap – OSS on-device voice dictation for macOS with no model to download
 
 - https://github.com/FrigadeHQ/yap
