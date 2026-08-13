@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Launch HN: Bullet (YC S26) – A Faster Coding Agent
+
+- https://www.codewithbullet.com
+- https://news.ycombinator.com/item?id=49283063
+
 ## Hax – a minimalist, terminal-native coding agent written in C
 
 - https://usehax.dev
