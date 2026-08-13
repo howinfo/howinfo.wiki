@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Hax – a minimalist, terminal-native coding agent written in C
+
+- https://usehax.dev
+- https://news.ycombinator.com/item?id=49273175
+
 ## My Agent Setup
 
 - https://chad.cm/posts/2026-8-11-my-agent-setup
