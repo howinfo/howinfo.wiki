@@ -1,3 +1,8 @@
+## DeepSeek Harness
+
+- https://github.com/deepseek-ai/deepseek-harness
+- https://news.ycombinator.com/item?id=49285244
+
 ## DeepSeek V4 Pro 0813
 
 - https://openrouter.ai/deepseek/deepseek-v4-pro-0813
