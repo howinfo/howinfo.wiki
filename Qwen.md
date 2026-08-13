@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Qwen3.8-2.4T
+
+- https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B
+- https://news.ycombinator.com/item?id=49273478
+
 ## Qwen3.8 Max now ranked as the best overall model by agentic index
 
 - https://artificialanalysis.ai/?intelligence=agentic-index

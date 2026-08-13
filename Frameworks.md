@@ -6,6 +6,11 @@
 
 [Phone](Phone)
 
+## HTML over WebSockets: real-time SPAs with barely any JavaScript
+
+- https://en.andros.dev/blog/ef4968f5/html-over-websockets-real-time-spas-with-barely-any-javascript/
+- https://news.ycombinator.com/item?id=49275335
+
 ## The front end framework for correctness: built on Effect, architected like Elm
 
 - https://foldkit.dev

@@ -1,3 +1,8 @@
+## Tailscale Traces Database Corruption to 16y/o SQLite WAL-Reset Bug
+
+- https://tailscale.com/blog/sqlite-wal-reset-bug
+- https://news.ycombinator.com/item?id=49272832
+
 ## Lobste.rs is now running on SQLite
 
 - https://lobste.rs/s/ko1ji1

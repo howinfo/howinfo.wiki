@@ -1,3 +1,8 @@
+## DeepSeek V4 Pro 0813
+
+- https://openrouter.ai/deepseek/deepseek-v4-pro-0813
+- https://news.ycombinator.com/item?id=49274600
+
 ## DeepSeek V4 Flash on a Single AMD MI300X
 
 - https://github.com/ryanzhou/deepseek-v4-flash-mi300x
