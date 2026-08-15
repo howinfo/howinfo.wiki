@@ -219,7 +219,6 @@ https://aros.sourceforge.io/download.html
 ## Apollo A6000 that has working keyboard and redesigned Vampire FPGA 68080 board with many improvements
 
 - https://a6000.net
-- Price: 1000 euro
 - Live Demo and Q&A With The Apollo Team https://www.youtube.com/watch?v=mMiGrvHQpho
 - https://lunduke.locals.com/post/7334101/amiga-a6000-vampire-fpga-68080-amiga-a6000-live-demo-and-q-a-with-the-apollo-team-https
 
