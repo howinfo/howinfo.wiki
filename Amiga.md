@@ -205,6 +205,7 @@ Run:
   - Resolution at Grub menu: 1024x786, with VirtualBox 
   - Workbench / AROS / Prefs / Network Preferences:
     - Name: net0, Device: e1000.device
+- ArosOne at [Qemu](Qemu#AROS)
 
 ## Native AROS x86
 
