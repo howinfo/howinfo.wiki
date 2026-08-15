@@ -660,6 +660,16 @@ Also, see Docs, click:
 2. Storage
 3. Icaros Manuals
 
+ArosOne at VirtualBox:
+- Operating System: Other/Unknown (Newest ArosOne 32bit iso install)
+- 20 GB disk
+- Network adapter: Intel PRO/1000 MT Desktop (NAT)
+- Video Memory: 33 MB
+- RAM: 3096 MB
+- Resolution at Grub menu: 1024x786, with VirtualBox
+- Workbench / AROS / Prefs / Network Preferences:
+  - Name: net0, Device: e1000.device
+
 ## Emulating PPC64 inside Docker
 
 https://blog.michael.kuron-germany.de/2023/06/emulating-ppc64-inside-docker/
