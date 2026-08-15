@@ -607,7 +607,16 @@ sudo virt-install -r 4000 -n haiku32 --os-variant haikunightly \
 
 ## Icaros 32bit with networking
 
-Download Icaros .iso from http://vmwaros.blogspot.com
+```
+sudo apt update
+sudo apt install qemu-system-x86 qemu-system-arm libslirp0
+```
+
+Download:
+
+a) ArosOne 32bit .iso from https://sites.google.com/view/arosone
+
+b) Icaros .iso from http://vmwaros.blogspot.com
 
 At Linux Mint or Ubuntu, you can right click mount .iso image, and read manuals from `AROS Live CD / Storage / Icaros Manuals`
 
