@@ -4,6 +4,11 @@
 
 [YouTube](YouTube)
 
+## Firefox is now the last major browser that still supports uBlock Origin
+
+- https://www.pcworld.com/article/3212428/firefox-is-now-the-last-major-browser-that-still-supports-ublock-origin.html
+- https://news.ycombinator.com/item?id=49303202
+
 ## uBlock Origin Is Giving Up the Fight to Keep Ads Off Facebook
 
 - https://digitalescapetools.com/2026/08/ublock-origin-stops-chasing-facebook-ads.html
