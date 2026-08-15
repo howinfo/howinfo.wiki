@@ -605,7 +605,9 @@ sudo virt-install -r 4000 -n haiku32 --os-variant haikunightly \
 --vcpus=4 --vnc --noautoconsole
 ```
 
-## AROS: ArosOne or Icaros 32bit with networking
+## AROS
+
+AROS 32bit with networking.
 
 ```
 sudo apt update
