@@ -4,6 +4,11 @@
 
 [YouTube](YouTube)
 
+## Firefox for iOS now has a native adblocker
+
+- https://support.mozilla.org/en-US/kb/block-ads-firefox-ios
+- https://news.ycombinator.com/item?id=49319633
+
 ## Firefox is now the last major browser that still supports uBlock Origin
 
 - https://www.pcworld.com/article/3212428/firefox-is-now-the-last-major-browser-that-still-supports-ublock-origin.html
