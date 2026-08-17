@@ -16,6 +16,11 @@
 
 [Testing](Testing)
 
+## Anthropic's War on open source AI
+
+- https://twitter.com/TheAhmadOsman/status/2065307070044234186
+- https://news.ycombinator.com/item?id=49332564
+
 ## Exploring Claude/GPT Knowledge Cutoffs and Pre-Training Timelines
 
 - https://blog.sshh.io/p/exploring-claudegpt-knowledge-cutoffs
