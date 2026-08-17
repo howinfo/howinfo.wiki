@@ -2,6 +2,7 @@
 
 ## Buy Your Friends Batteries
 
+- Is this ad from some battery company ?
 - https://domenkozar.com/2026/08/17/buy-your-friends-batteries/
 - https://news.ycombinator.com/item?id=49333932
 
