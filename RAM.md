@@ -1,5 +1,10 @@
 [GPU](GPU)
 
+## Memory prices climb 500% in 12 months, up to 10x the lowest ever tracked prices
+
+- https://www.tomshardware.com/pc-components/ram/memory-prices-climb-500-percent-in-12-months-up-to-10x-the-lowest-ever-tracked-prices-128gb-of-ddr5-now-usd3-399
+- https://news.ycombinator.com/item?id=49334960
+
 ## RTX 2080 Ti Memory Upgrade to 22 GB
 
 - https://gpusolutions.net/rbservices/graphics-card-upgrade/
