@@ -12,6 +12,11 @@
 
 [SelfHosting](SelfHosting)
 
+## An Update on Leaving Gmail for Fastmail
+
+- https://moddedbear.com/an-update-on-leaving-gmail-for-fastmail/
+- https://news.ycombinator.com/item?id=49334409
+
 ## Google deleting all recently inactive accounts without phone number
 
 - https://news.ycombinator.com/item?id=48872175
