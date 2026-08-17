@@ -1,5 +1,10 @@
 [EU](EU)
 
+## Buy Your Friends Batteries
+
+- https://domenkozar.com/2026/08/17/buy-your-friends-batteries/
+- https://news.ycombinator.com/item?id=49333932
+
 ## Liquid transforms into an energy-rich gel that stores power for months
 
 - https://news.northwestern.edu/stories/2026/06/cell-inspired-material-captures-energy-and-releases-it-on-demand
