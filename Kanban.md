@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## AI-Generated GitHub Copilot “Autofix” Allowed Compromise of Snowflake's Jira
+
+- https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug
+- https://news.ycombinator.com/item?id=49331423
+
 ## Open source Kanban desktop app that runs parallel agents on every card
 
 - https://www.kanbots.dev
