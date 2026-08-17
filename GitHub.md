@@ -181,6 +181,8 @@
 
 ## Alternatives
 
+- Ask HN: Alternatives to GitHub
+  - https://news.ycombinator.com/item?id=49331033
 - Why developers are ditching GitHub for Codeberg and self-hosting alternatives
   - https://www.howtogeek.com/why-developers-are-ditching-github-for-codeberg-and-self-hosting-alternatives/
   - https://news.ycombinator.com/item?id=48842611
