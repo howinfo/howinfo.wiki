@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Qwen 3.8 27B is excellent, but it defaults to overthinking things
+
+- https://simonwillison.net/2026/Aug/16/qwen-38-27b/
+- https://news.ycombinator.com/item?id=49324985
+
 ## Qwen3.8-2.4T
 
 - https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B
