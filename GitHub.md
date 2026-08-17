@@ -181,6 +181,9 @@
 
 ## Alternatives
 
+- Cursor launches Origin, GitHub alternative
+  - https://cursor.com/changelog/origin-code-hosting
+  - https://news.ycombinator.com/item?id=49334209
 - Ask HN: Alternatives to GitHub
   - https://news.ycombinator.com/item?id=49331033
 - Why developers are ditching GitHub for Codeberg and self-hosting alternatives
