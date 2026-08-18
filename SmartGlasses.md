@@ -8,6 +8,11 @@
 
 # Meta
 
+## Meta Files Patent for Facial Recognition, Automatic Recording of People
+
+- https://www.privacyguides.org/news/2026/08/17/meta-files-patent-for-facial-recognition-automatic-recording-of-people/
+- https://news.ycombinator.com/item?id=49344654
+
 ## German advocacy group lodges criminal complaint over Meta AI glasses
 
 - https://www.reuters.com/legal/government/german-advocacy-group-lodges-criminal-complaint-over-meta-ai-glasses-2026-08-12/
