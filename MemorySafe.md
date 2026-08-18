@@ -4,6 +4,11 @@
 
 [Rust](Rust)
 
+## Rethinking Database Programming
+
+- https://acadia.engineering/blog/rethinking-database-programming
+- https://news.ycombinator.com/item?id=49342530
+
 ## Preemption is GC for memory reordering (2019)
 
 - https://pvk.ca/Blog/2019/01/09/preemption-is-gc-for-memory-reordering/
