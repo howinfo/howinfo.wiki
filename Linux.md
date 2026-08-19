@@ -6,6 +6,11 @@
 
 [Security](Security)
 
+## Linux 7.3 improves performance when running out of vRAM
+
+- https://pixelcluster.dev/VRAM-Overcommit/
+- https://news.ycombinator.com/item?id=49342719
+
 ## Q4OS
 
 - https://q4os.org
