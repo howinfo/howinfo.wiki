@@ -29,6 +29,7 @@
 
 ## Clamiga: Common Lisp for the Amiga
 
+- https://aminet.net/package/dev/basic/clamiga
 - https://nnamgreb.de/blog/Clamiga+-+Common+Lisp+for+the+Amiga
 - https://news.ycombinator.com/item?id=49281352
 
