@@ -60,6 +60,11 @@ Local Password Manager
 brew install keepassxc
 ```
 
+## Apple announces changes for apps in the European Union
+
+- https://www.apple.com/newsroom/2026/08/apple-announces-changes-for-apps-in-the-european-union/
+- https://news.ycombinator.com/item?id=49348055
+
 ## Show HN: Yap – OSS on-device voice dictation for macOS with no model to download
 
 - https://github.com/FrigadeHQ/yap
