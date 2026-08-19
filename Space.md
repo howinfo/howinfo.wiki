@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Tiny satellite will use the dark side of the Moon as a shield
+
+- https://www.cam.ac.uk/research/news/tiny-satellite-will-use-the-dark-side-of-the-moon-to-eavesdrop-on-whispers-from-the-early-universe
+- https://news.ycombinator.com/item?id=49355232
+
 ## The first self-driving vehicle on Mars has proven to be a smashing success
 
 - https://arstechnica.com/space/2026/08/the-first-self-driving-vehicle-on-mars-has-proven-to-be-a-smashing-success/
