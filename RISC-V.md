@@ -8,6 +8,16 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## RISC-V: They Should Have Known Better
+
+- https://dmitry.gr/?r=06.%20Thoughts&proj=12.%20RV
+- https://news.ycombinator.com/item?id=49298035
+
+## A third world engineer responds to “RISC-V: They should have known better”
+
+- https://rvembedded.com/blog_post/12/
+- https://news.ycombinator.com/item?id=49321717
+
 ## Riscrithm – An intuitive RISC-V assembler and optimizer coded in Go
 
 - https://github.com/ghetea-patrick/riscrithm
