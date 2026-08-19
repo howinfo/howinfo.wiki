@@ -6,6 +6,11 @@
 
 [Phone](Phone)
 
+## We turned off Pub/Sub and nobody noticed
+
+- https://incident.io/blog/we-turned-off-pub-sub-and-nobody-noticed
+- https://news.ycombinator.com/item?id=49285325
+
 ## HTML over WebSockets: real-time SPAs with barely any JavaScript
 
 - https://en.andros.dev/blog/ef4968f5/html-over-websockets-real-time-spas-with-barely-any-javascript/
