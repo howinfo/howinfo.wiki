@@ -8,6 +8,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## Humble Bundle: Embedded Firmware Books on ARM, RTOS, RISC-V and Linux
+
+- https://www.humblebundle.com/books/embedded-firmware-developer-toolkit-packt-books
+- https://news.ycombinator.com/item?id=49357970
+
 ## RISC-V: They Should Have Known Better
 
 - https://dmitry.gr/?r=06.%20Thoughts&proj=12.%20RV
@@ -17,6 +22,23 @@
 
 - https://rvembedded.com/blog_post/12/
 - https://news.ycombinator.com/item?id=49321717
+
+## RISC-V: What Matters
+
+- https://thechipletter.substack.com/p/risc-v-what-really-matters-and-what
+- https://news.ycombinator.com/item?id=49317236
+
+## RISC-V Extension Landscape
+
+- https://rpsene.github.io/riscv-extensions-landscape/
+- https://news.ycombinator.com/item?id=49339890
+
+## Spectre on RISC-V Silicon
+
+- https://lukasgerlach.me/publication/2026-speculative-execution-attacks-on-risc-v-silicon/riscv_spectre_sec26.pdf
+- https://lukasgerlach.me/blog/2026-spectre-on-riscv-silicon-usenix/
+- https://news.ycombinator.com/item?id=49304337
+- https://news.ycombinator.com/item?id=49322096
 
 ## Riscrithm – An intuitive RISC-V assembler and optimizer coded in Go
 
