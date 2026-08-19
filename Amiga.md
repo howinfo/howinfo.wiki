@@ -27,6 +27,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Clamiga: Common Lisp for the Amiga
+
+- https://nnamgreb.de/blog/Clamiga+-+Common+Lisp+for+the+Amiga
+- https://news.ycombinator.com/item?id=49281352
+
 ## COMMODORE & AMIGA: Has Everything Just Changed?
 
 - In a landmark move, Hyperion Entertainment, Commodore International and Amiga Corporation seem to be in sync - Could this be exciting times ahead?

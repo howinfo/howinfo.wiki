@@ -1,5 +1,10 @@
 [Backdoor](Backdoor)
 
+## Flock CEO Admits Flock Is Used to Stalk People
+
+- https://ipvm.com/reports/flock-ceo-stalk
+- https://news.ycombinator.com/item?id=49349868
+
 ## Cops Used Flock to Track a Man Across State Lines for a Pretextual Weed Search
 
 - https://www.404media.co/cops-used-flock-to-track-a-man-across-state-lines-to-create-pretext-to-search-his-car-for-weed/
