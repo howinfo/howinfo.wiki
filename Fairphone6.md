@@ -1,5 +1,10 @@
 [Phone](Phone)
 
+## Fairphone 6 and PostmarketOS working main camera
+
+- https://catcrafts.net/posts/fairphone-6-postmarketos-working-main-camera
+- https://news.ycombinator.com/item?id=49338285
+
 ## 2025-06-25 Fairphone 6 Announced With Same-Day Linux Support Patches
 
 - https://www.phoronix.com/news/Fairphone-6-Linux
