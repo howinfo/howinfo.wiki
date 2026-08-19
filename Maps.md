@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## Show HN: Interactive, animated architecture of any HuggingFace models
+
+- https://modelmap.cc
+- https://news.ycombinator.com/item?id=49354664
+
 ## Shade Map
 
 - https://shademap.app
