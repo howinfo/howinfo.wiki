@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## We've flown a radiation-blocking vest to the Moon and back, and it worked
+
+- https://arstechnica.com/science/2026/08/weve-flown-a-radiation-blocking-vest-to-the-moon-and-back-and-it-worked/
+- https://news.ycombinator.com/item?id=49297150
+
 ## Tiny satellite will use the dark side of the Moon as a shield
 
 - https://www.cam.ac.uk/research/news/tiny-satellite-will-use-the-dark-side-of-the-moon-to-eavesdrop-on-whispers-from-the-early-universe
