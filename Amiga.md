@@ -29,6 +29,7 @@
 
 ## Commodore TAC-2 Joystick is back
 
+- TAC = Totally Accurate Controller
 - https://commodore.net/store/tac-2/
 - https://www.youtube.com/watch?v=fnn4I5AcAqU
 
