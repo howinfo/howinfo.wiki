@@ -16,6 +16,11 @@
 
 [Testing](Testing)
 
+## Claude "warning" users about language and defending business influencers
+
+- https://twitter.com/MatznerJon/status/2090157152690196754
+- https://news.ycombinator.com/item?id=49378204
+
 ## Anthropic's War on open source AI
 
 - https://twitter.com/TheAhmadOsman/status/2065307070044234186
