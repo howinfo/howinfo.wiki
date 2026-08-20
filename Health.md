@@ -2,6 +2,11 @@
 
 [Smell](Smell)
 
+## Moderna reports first positive Phase 3 for mRNA neoantigen therapy in melanoma
+
+- https://twitter.com/NoubarAfeyan/status/2090050162441752787
+- https://news.ycombinator.com/item?id=49361395
+
 ## California bans 'sell by' labels, hoping to cut food waste
 
 - https://www.nytimes.com/2026/07/02/us/california-food-labels-sell-by.html
