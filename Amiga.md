@@ -27,6 +27,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## New 2026 Amiga Logo Revealed - Full Amiga Kickstart Update
+
+- https://www.youtube.com/watch?v=i97KHKkhdpc
+
 ## Amiga Bill: THE FUTURE OF AMIGA: Mike Battilana on Commodore, Hyperion, AmigaOS, Retro Games Ltd & What's NEXT!
 
 - https://www.youtube.com/watch?v=lp-NAajrc5Q
