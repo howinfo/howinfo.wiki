@@ -27,6 +27,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Amiga Bill: THE FUTURE OF AMIGA: Mike Battilana on Commodore, Hyperion, AmigaOS, Retro Games Ltd & What's NEXT!
+
+- https://www.youtube.com/watch?v=lp-NAajrc5Q
+
 ## Clamiga: Common Lisp for the Amiga
 
 - https://aminet.net/package/dev/basic/clamiga
