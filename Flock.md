@@ -1,5 +1,10 @@
 [Backdoor](Backdoor)
 
+## Police officer used Flock cameras to track estranged wife 717 times
+
+- https://www.wsbtv.com/news/trending/affidavit-police-officer-used-flock-cameras-track-estranged-wife-717-times/5DVBYU2XTJEVDJR7LPZCBR7M5M/
+- https://news.ycombinator.com/item?id=49365733
+
 ## Flock CEO Admits Flock Is Used to Stalk People
 
 - https://ipvm.com/reports/flock-ceo-stalk
