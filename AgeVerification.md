@@ -6,6 +6,11 @@
 
 [VPN](VPN)
 
+## ZKP's Aren't Age Verification Silver Bullets
+
+- https://www.eff.org/deeplinks/2026/08/zkps-arent-age-verification-silver-bullets
+- https://news.ycombinator.com/item?id=49363916
+
 ## Show HN: Anonymous age verification with passkey-powered encryption
 
 - https://loginwithone.com

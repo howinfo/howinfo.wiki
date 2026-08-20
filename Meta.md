@@ -4,6 +4,11 @@
 
 [SmartGlasses](SmartGlasses)
 
+## Meta ran ads for an app promising to nudify female politicians
+
+- https://arstechnica.com/ai/2026/08/meta-ran-ads-for-an-app-promising-to-nudify-female-politicians/
+- https://news.ycombinator.com/item?id=49364597
+
 ## Zuckerberg lied about concern for child safety
 
 - https://www.theguardian.com/technology/2026/aug/19/meta-safety-trial-whistleblower-testimony
