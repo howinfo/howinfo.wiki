@@ -1,5 +1,10 @@
 [AgeVerification](AgeVerification)
 
+## Devices with GrapheneOS support should be available in 2027
+
+- https://grapheneos.social/@GrapheneOS/117078064184215730
+- https://news.ycombinator.com/item?id=49360242
+
 ## GrapheneOS recommended for domestic abuse victims
 
 - https://privacypros.com.au/privacy-hub/articles/dv-safe-phone-australia/
