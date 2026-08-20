@@ -6,6 +6,11 @@
 
 [VPN](VPN)
 
+## Show HN: Anonymous age verification with passkey-powered encryption
+
+- https://loginwithone.com
+- https://news.ycombinator.com/item?id=49361478
+
 ## UK internet age checks have boosted rogue adult sites, says Pornhub
 
 - https://www.ft.com/content/295c2eba-da29-434d-84e0-e9de3b0b1cc2
