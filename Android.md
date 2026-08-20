@@ -6,6 +6,11 @@
 
 [WASM](WASM)
 
+## Google has stopped pushing Git tags for some Android source code
+
+- https://grapheneos.social/@GrapheneOS/117057099753905023
+- https://news.ycombinator.com/item?id=49364745
+
 ## Run Android ARM64 VR APKs on Apple Vision Pro
 
 - https://github.com/shinyquagsire23/Klepton
