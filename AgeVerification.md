@@ -6,6 +6,11 @@
 
 [VPN](VPN)
 
+## UK internet age checks have boosted rogue adult sites, says Pornhub
+
+- https://www.ft.com/content/295c2eba-da29-434d-84e0-e9de3b0b1cc2
+- https://news.ycombinator.com/item?id=49374067
+
 ## Illinois just told every operating system to start reporting your kid's age
 
 - https://itsfoss.com/news/illinois-age-verification-bill/
