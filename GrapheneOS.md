@@ -2,6 +2,15 @@
 
 ## Devices with GrapheneOS support should be available in 2027
 
+> The initial devices with GrapheneOS support should be available in 2027.
+> The initial devices will be flagships so they'll be higher end hardware
+> than Pixels at a higher price.
+> Lower end devices will take more time to meet our requirements since
+> the updates and security features aren't as good.
+> It's mostly due to how Qualcomm handles it.
+> The latest Snapdragon flagships have the best security features.
+> We'll also need Motorola to start paying them for longer updates below flagships.
+
 - https://grapheneos.social/@GrapheneOS/117078064184215730
 - https://news.ycombinator.com/item?id=49360242
 
