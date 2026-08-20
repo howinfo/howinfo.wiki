@@ -9,6 +9,9 @@
 
 - https://os8088.com
 - https://news.ycombinator.com/item?id=49226923
+- Os8088.com: IBM XT OS now has a Browser, CP/M 2.2 with Z80 core and MS Word 1.1a
+  - https://os8088.com/spotlight/
+  - https://news.ycombinator.com/item?id=49367256
 
 ## Installing A/UX 1.1 like it's the 90s
 
