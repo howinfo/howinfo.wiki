@@ -20,6 +20,9 @@
 
 ## Rewritten in Rust
 
+- Canonical Backs New Project to Translate Large C Codebases into Safe Rust
+  - https://linuxiac.com/canonical-backs-new-project-to-translate-large-c-codebases-into-safe-rust/
+  - https://news.ycombinator.com/item?id=49374162
 - [Bun](Bun)
 - Ladybird Javascript Engine
 - Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
