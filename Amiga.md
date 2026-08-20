@@ -27,6 +27,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Commodore TAC-2 Joystick is back
+
+- https://commodore.net/store/tac-2/
+- https://www.youtube.com/watch?v=fnn4I5AcAqU
+
 ## New 2026 Amiga Logo Revealed - Full Amiga Kickstart Update
 
 - https://www.youtube.com/watch?v=i97KHKkhdpc
