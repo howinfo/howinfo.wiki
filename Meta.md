@@ -4,6 +4,11 @@
 
 [SmartGlasses](SmartGlasses)
 
+## Zuckerberg lied about concern for child safety
+
+- https://www.theguardian.com/technology/2026/aug/19/meta-safety-trial-whistleblower-testimony
+- https://news.ycombinator.com/item?id=49364063
+
 ## Facebook is paying controversial creators to produce rage-bait content
 
 - https://www.abc.net.au/news/2026-08-06/ragebait-how-facebook-is-paying-controversial-creators/106940696
