@@ -27,6 +27,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Dreamfish / H0ffman - From Amiga Musician to Coder, DJ & Game Developer | Demoscene Interview
+
+- https://www.youtube.com/watch?v=mGasvvAAFTY
+
 ## Commodore TAC-2 Joystick is back
 
 - TAC = Totally Accurate Controller
