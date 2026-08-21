@@ -6,6 +6,11 @@
 
 [Rust](Rust)
 
+## Bun 1.4 Rust rewrite is not looking good?
+
+- https://tipiirai.com/writing/bun-rust-rewrite-worries
+- https://news.ycombinator.com/item?id=49357401
+
 ## Claude Code uses Bun written in Rust now
 
 - https://simonwillison.net/2026/Jul/19/claude-code-in-bun-in-rust/
