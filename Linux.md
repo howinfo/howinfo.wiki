@@ -2,9 +2,13 @@
 
 [AUR](AUR)
 
+[Fedora](Fedora)
+
 [NotPlatforms](NotPlatforms)
 
 [Security](Security)
+
+[T2Linux](T2Linux)
 
 ## Linux 7.3 improves performance when running out of vRAM
 
