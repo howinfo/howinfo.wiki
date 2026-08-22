@@ -67,3 +67,26 @@ New Hostname
 sudo hostnamectl set-hostname NEW-NAME --static
 ```
 
+## VirtualBox
+
+```
+sudo dnf install wget
+
+wget https://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo
+
+sudo mv virtualbox.repo /etc/yum.repos.d/
+
+sudo chown root:root /etc/yum.repos.d/virtualbox.repo
+
+sudo dnf update
+
+sudo dnf install gcc make perl kernel-devel kernel-headers elfutils-libelf-devel VirtualBox-7.2
+
+sudo /sbin/vboxconfig
+
+sudo usermod -aG vboxusers $USER
+```
+Download VirtualBox Guest Extensions from virtualbox.org and install from VirtualBox extensions menu.
+```
+sudo reboot
+```
