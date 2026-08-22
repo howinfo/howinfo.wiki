@@ -56,9 +56,14 @@ Install OpenSnitch Per-App Firewall (similar to macOS Little Snitch)
 sudo dnf install opensnitch opensnitch-ui
 ```
 
+## Hostname
 
-
-
-
-
+Show Hostname
+```
+hostnamectl
+```
+New Hostname
+```
+sudo hostnamectl set-hostname NEW-NAME --static
+```
 
