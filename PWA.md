@@ -2,6 +2,13 @@
 
 - https://ma.ttias.be/pwas-personal-web-apps/
 - https://news.ycombinator.com/item?id=49373664
+- https://ma.ttias.be/remote-coding-environment-vps/
+- https://random.ma.ttias.be/roepie-euro
+- https://random.ma.ttias.be/rufiyaa-euro
+- https://random.ma.ttias.be/photo-video-editor/frame-grabber
+- https://random.ma.ttias.be/photo-video-editor/video-speed
+- https://github.com/mattiasgeniar/pwa-install-prompt
+- https://github.com/mattiasgeniar/offline-first-pwa
 
 ## What PWA Can Do Today
 
