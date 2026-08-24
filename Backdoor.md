@@ -20,6 +20,8 @@
 
 [Sideloading](Sideloading)
 
+[Watermark](Watermark)
+
 # Backdoor wars
 
 ## Hardware backdoors in some x86 CPUs
