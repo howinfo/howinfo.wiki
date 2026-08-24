@@ -6,6 +6,11 @@
 
 [Weather](Weather)
 
+## Oceans hit highest temperature on record
+
+- https://www.bbc.com/news/articles/c62m4gpnp78o
+- https://news.ycombinator.com/item?id=49424606
+
 ## Microsoft latest report shows 25% emissions raised due to AI data centers
 
 - https://www.windowscentral.com/microsoft/dropping-greenwashing-credits-and-expanding-ai-datacenters-caused-microsofts-25-percent-emissions-jump

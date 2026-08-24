@@ -4,6 +4,14 @@
 
 [Space](Space)
 
+## The entire city of San Francisco as a video game
+
+- https://sf.thijs.gg
+- https://twitter.com/cdngdev/status/2091909073038082139
+- https://xcancel.com/cdngdev/status/2091909073038082139
+- https://news.ycombinator.com/item?id=49422784
+  - Related https://cityrider.jpsmaps.com
+
 ## Show HN: Interactive, animated architecture of any HuggingFace models
 
 - https://modelmap.cc
