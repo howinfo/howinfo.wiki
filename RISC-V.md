@@ -8,6 +8,15 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## ExplainingComputers: RISC-V Week 2026: No x86 or Arm for Seven Days
+
+- https://www.youtube.com/watch?v=XWJICnlKUts
+
+## Hot Chips 2026: CUDA Targets RISC-V – By Chester Lam
+
+- https://chipsandcheese.com/p/hot-chips-2026-cuda-targets-risc
+- https://news.ycombinator.com/item?id=49422548
+
 ## Humble Bundle: Embedded Firmware Books on ARM, RTOS, RISC-V and Linux
 
 - https://www.humblebundle.com/books/embedded-firmware-developer-toolkit-packt-books
