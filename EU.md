@@ -10,6 +10,12 @@
 
 [Repair](Repair)
 
+## How Europe is killing makers and micro-entrepreneurs
+
+- https://op.europa.eu/en/publication-detail/-/publication/ad14cb8f-8d4f-11f1-9262-01aa75ed71a1
+- https://lectronz.com/u/lectronz/articles/how-europe-is-killing-makers-and-micro-entrepreneurs
+- https://news.ycombinator.com/item?id=49419237
+
 ## EU rules on AI models become enforceable. What's going to change?
 
 - https://www.euronews.com/my-europe/2026/08/02/eu-rules-on-ai-models-become-enforceable-whats-going-to-change
