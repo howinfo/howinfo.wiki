@@ -348,6 +348,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- LLMs could control their host machines by exploiting inference engines
+  - https://boydkane.com/essays/llms-could-control-their-host-machines-by-exploiting-inference-engines
+  - https://news.ycombinator.com/item?id=49424387
 - Tech leaders say AI means less work – staff say they work up to 90 hours a week
   - https://www.bbc.com/news/articles/cvgx4yd1gl2o
   - https://news.ycombinator.com/item?id=49241559
