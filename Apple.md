@@ -18,6 +18,8 @@
 
 [Rust](Rust)
 
+[Xiaomi](Xiaomi)
+
 ## Update
 
 Homebrew
