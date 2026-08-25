@@ -1,5 +1,10 @@
 [Version](Version)
 
+## Walgit – a Git server that is one binary in front of an object store
+
+- https://github.com/tobi/walgit
+- https://news.ycombinator.com/item?id=49420598
+
 ## Show HN: Git bayesect – Bayesian Git bisection for non-deterministic bugs
 
 - https://github.com/hauntsaninja/git_bayesect
