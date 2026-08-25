@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## Maps and database of 802.11 wireless networks, with statistics
+
+- https://wigle.net
+- https://news.ycombinator.com/item?id=49414106
+
 ## The entire city of San Francisco as a video game
 
 - https://sf.thijs.gg
