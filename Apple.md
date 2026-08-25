@@ -62,6 +62,11 @@ Local Password Manager
 brew install keepassxc
 ```
 
+## iCloud+ Hide My Email addresses will remain on icloud.com
+
+- https://developer.apple.com/news/?id=1ptvdtcm
+- https://news.ycombinator.com/item?id=49426564
+
 ## Apple announces changes for apps in the European Union
 
 - https://www.apple.com/newsroom/2026/08/apple-announces-changes-for-apps-in-the-european-union/
