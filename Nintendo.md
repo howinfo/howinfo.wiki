@@ -1,3 +1,8 @@
+## Nintendo Wipes Out 400 Switch Emulator Repos in Single-Day GitHub Sweep
+
+- https://torrentfreak.com/nintendo-wipes-out-400-switch-emulator-repos-in-single-day-github-sweep/
+- https://news.ycombinator.com/item?id=49420799
+
 ## Nintendo has raised its employees base salary by 10%
 
 - https://mynintendonews.com/2026/06/26/nintendo-has-raised-its-employees-base-salary-by-10/
