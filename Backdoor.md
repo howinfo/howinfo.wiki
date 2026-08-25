@@ -8,6 +8,8 @@
 
 [Burner](Burner)
 
+[Camera](Camera)
+
 [Flock](Flock)
 
 [eIDAS](eIDAS)
