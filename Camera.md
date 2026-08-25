@@ -1,3 +1,8 @@
+## Slovakia finds Russian backdoor in traffic speed cameras
+
+- https://risky.biz/risky-bulletin-slovakia-finds-russian-backdoor-in-traffic-speed-cameras/
+- https://news.ycombinator.com/item?id=49409200
+
 ## TP-Link Kasa cameras leaked home GPS via unauthenticated UDP for 6 years
 
 - https://github.com/BadChemical/IoT-Vulnerability-Research-Public/blob/main/TP-Link_Kasa_EC71/Kasa_EC71.md
