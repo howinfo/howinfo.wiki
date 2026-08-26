@@ -12,6 +12,11 @@
 
 [SelfHosting](SelfHosting)
 
+## AurionMail: E2EE suite (CryptPad/Stalwart) with single-password UX
+
+- https://github.com/AurionMail/docs
+- https://news.ycombinator.com/item?id=49450394
+
 ## An Update on Leaving Gmail for Fastmail
 
 - https://moddedbear.com/an-update-on-leaving-gmail-for-fastmail/
