@@ -1,5 +1,11 @@
 # Asahi Linux
 
+
+# Asahi Linux Progress Report: Linux 7.2
+
+- https://asahilinux.org/2026/08/progress-report-7-2/
+- https://news.ycombinator.com/item?id=49456851
+
 ## Show HN: Kakehashi – Experimental userspace to run macOS binaries on Linux ARM
 
 - https://github.com/wie-project/kakehashi
