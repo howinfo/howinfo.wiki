@@ -27,6 +27,38 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Code for Amiga with C#
+
+Requirements: Windows, Linux or macOS.
+
+Next, you need to install the .NET 10 SDK. After that, CopperSharp
+templates:
+```
+dotnet new install CopperSharp.Templates@0.1.0-preview.1
+```
+Then a new project:
+```
+dotnet new amiga -n HelloAmiga
+```
+(The command creates a sample project HelloAmiga that is ready to be tested.)
+
+Then it can be compiled to 68k code:
+```
+cd HelloAmiga
+
+dotnet publish -c Release -r amiga-m68k
+```
+The result is a 68k native binary that can be transferred to an emulator
+or to a real Amiga.
+
+So regular .NET applications cannot be run as is on the Amiga,
+but they must be compiled to native code. C# itself is quite
+comprehensively supported, for example OO, GC, exceptions and finalizers
+work, but most of the System.* namespace is not supported.
+
+But it produces better code than most Amiga C or C++
+compilers.
+
 ## Dreamfish / H0ffman - From Amiga Musician to Coder, DJ & Game Developer | Demoscene Interview
 
 - https://www.youtube.com/watch?v=mGasvvAAFTY
