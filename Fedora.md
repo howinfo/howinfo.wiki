@@ -4,7 +4,9 @@
 
 [Asahi](Asahi)
 
-## b) Fedora Silverblue amd64 arm64
+## b) Fedora Silverblue amd64 arm64 immutable distro
+
+For using VirtualBox, Fedora Workstation 44 is better than this.
 
 According to this person, you should not recommend Linux Mint to new users anymore, because a lot of software is outdated:
 
