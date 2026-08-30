@@ -1,6 +1,6 @@
 # Fedora Week Forever
 
-## a) Asahi Fedora Remix arm64
+## a) Asahi Fedora Remix Gnome arm64
 
 [Asahi](Asahi)
 
@@ -16,7 +16,7 @@ https://fedoraproject.org/atomic-desktops/silverblue/
 
 I'll try it sometime.
 
-## c) Fedora Workstation 44 amd64 arm64
+## c) Fedora Workstation Gnome 44 amd64 arm64
 
 #### Ethernet Internet sharing to WLAN
 
