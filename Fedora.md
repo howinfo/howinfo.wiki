@@ -6,18 +6,8 @@
 
 ## b) Fedora Workstation 44 amd64
 
-#### WLAN Sharing
+#### Ethernet Internet sharing to WLAN
 
-- Did not work, WEP only
-  - Sharing
-    - Ubuntu 26.04
-      - amd64
-      - Asahi arm64
-  - Connecting
-    - iPad
-    - iPhone
-    - macOS
-    - (only connecting Linux to WEP works)
 - Works
   - Sharing
     - Fedora Gnome Workstation 44 amd64
@@ -28,6 +18,16 @@
     - iPhone
     - macOS
     - Linux, etc
+- Did not work, WEP only
+  - Sharing
+    - Ubuntu 26.04
+      - amd64
+      - Asahi arm64
+  - Connecting
+    - iPad
+    - iPhone
+    - macOS
+    - (only connecting Linux to WEP works)
 
 #### Firewall
 
