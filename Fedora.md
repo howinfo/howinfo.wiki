@@ -4,7 +4,19 @@
 
 [Asahi](Asahi)
 
-## b) Fedora Workstation 44 amd64
+## b) Fedora Silverblue
+
+According to this person, you should not recommend Linux Mint to new users anymore, because a lot of software is outdated:
+
+https://www.youtube.com/watch?v=h_zQP73rFO8
+
+Instead, you should recommend Fedora Silverblue:
+
+https://fedoraproject.org/atomic-desktops/silverblue/
+
+I'll try it sometime.
+
+## c) Fedora Workstation 44 amd64
 
 #### Ethernet Internet sharing to WLAN
 
@@ -95,12 +107,3 @@ Download VirtualBox Guest Extensions from virtualbox.org and install from Virtua
 sudo reboot
 ```
 
-## c) Fedora Silverblue
-
-According to this person, you should not recommend Linux Mint to new users anymore, because a lot of software is outdated:
-
-https://www.youtube.com/watch?v=h_zQP73rFO8
-
-Instead, you should recommend Fedora Silverblue:
-
-https://fedoraproject.org/atomic-desktops/silverblue/
