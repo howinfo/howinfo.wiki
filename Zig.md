@@ -1,3 +1,8 @@
+## Zig: Pointer Stability for ArrayLists
+
+- https://ziglang.org/devlog/2026/#2026-08-27
+- https://news.ycombinator.com/item?id=49499095
+
 ## How Our Rust-to-Zig Rewrite Is Going
 
 - https://rtfeldman.com/rust-to-zig
