@@ -1,8 +1,8 @@
 # Fedora Week Forever
 
-- Fedora Workstation 44 amd64
+## Fedora Workstation 44 amd64
 
-## WLAN Sharing
+#### WLAN Sharing
 
 - Did not work, WEP only
   - Sharing
@@ -25,7 +25,7 @@
     - macOS
     - Linux, etc
 
-## Firewall
+#### Firewall
 
 Enable and Start Firewall
 ```
@@ -56,7 +56,7 @@ Install OpenSnitch Per-App Firewall (similar to macOS Little Snitch)
 sudo dnf install opensnitch opensnitch-ui
 ```
 
-## Hostname
+#### Hostname
 
 Show Hostname
 ```
@@ -67,7 +67,7 @@ New Hostname
 sudo hostnamectl set-hostname NEW-NAME --static
 ```
 
-## VirtualBox
+#### VirtualBox
 
 ```
 sudo dnf install wget
