@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Functional State Machines in Rust: Typestate and Newtype Patterns
+
+- https://dl.acm.org/doi/10.1145/3830438.3830958
+- https://news.ycombinator.com/item?id=49492368
+
 ## Rust SIMD on the GPU
 
 - https://www.vectorware.com/blog/simd-on-gpu/
