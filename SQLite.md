@@ -1,3 +1,8 @@
+## Running SQLite Apps on Docker and Kubernetes with Litestream
+
+- https://openrun.dev/blog/litestream/
+- https://news.ycombinator.com/item?id=49501147
+
 ## Breaking the WAL
 
 - https://antithesis.com/blog/2026/wal-reset-bug/

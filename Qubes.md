@@ -1,3 +1,8 @@
+## Arbitrary code execution in QubesOS via copy-to-VM error reporting backchannel
+
+- https://www.qubes-os.org/news/2026/08/29/qsb-118/
+- https://news.ycombinator.com/item?id=49496918
+
 ## Qubes Certified hardware
 
 - https://www.qubes-os.org/doc/certified-hardware/

@@ -8,6 +8,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## RISC-V is now officially supported by CPython
+
+- https://blog.python.org/2026/08/riscv-now-officially-supported/
+- https://news.ycombinator.com/item?id=49425252
+
 ## ExplainingComputers: RISC-V Week 2026: No x86 or Arm for Seven Days
 
 - https://www.youtube.com/watch?v=XWJICnlKUts

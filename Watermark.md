@@ -15,6 +15,9 @@
 
 ## Claude
 
+- Claude Session URL appended to commit messages and PR descriptions by default
+  - https://github.com/anthropics/claude-code/issues/66504
+  - https://news.ycombinator.com/item?id=49498201
 - How Claude marks AI-generated content
   - https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content
   - https://news.ycombinator.com/item?id=49250109

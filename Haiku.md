@@ -2,6 +2,11 @@
 
 - https://www.haiku-os.org
 
+## Haiku R1/beta6 has been released
+
+- https://www.haiku-os.org/news/2026-08-26_haiku_r1_beta6
+- https://news.ycombinator.com/item?id=49499867
+
 ## Half-Life 2 running natively on HaikuOS
 
 - https://discuss.haiku-os.org/t/haiku-nvidia-porting-nvidia-driver-for-turing-gpus/16520?page=18

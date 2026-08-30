@@ -2,6 +2,11 @@
 
 - [Forever](Forever)
 
+## Dad's Custom Atari Peripherals – By Jim Trageser
+
+- https://www.goto10retro.com/p/dads-custom-atari-peripherals
+- https://news.ycombinator.com/item?id=49468126
+
 ## How did Atari apply side art to Arcade Cabinets?
 
 - https://arcadeblogger.com/2026/06/14/how-did-atari-apply-side-art-to-arcade-cabinets/

@@ -26,6 +26,11 @@
 
 # Backdoor wars
 
+## European Commission Revives Push for Encryption Backdoors in ProtectEU Strategy
+
+- https://reclaimthenet.org/eu-protecteu-strategy-encryption-backdoor-law-enforcement
+- https://news.ycombinator.com/item?id=49499394
+
 ## Hardware backdoors in some x86 CPUs
 
 - https://github.com/xoreaxeaxeax/rosenbridge
