@@ -1,6 +1,10 @@
 # Fedora Week Forever
 
-## Fedora Workstation 44 amd64
+## a) Asahi Fedora Remix arm64
+
+[Asahi](Asahi)
+
+## b) Fedora Workstation 44 amd64
 
 #### WLAN Sharing
 
@@ -91,7 +95,7 @@ Download VirtualBox Guest Extensions from virtualbox.org and install from Virtua
 sudo reboot
 ```
 
-## Fedora Silverblue
+## c) Fedora Silverblue
 
 According to this person, you should not recommend Linux Mint to new users anymore, because a lot of software is outdated:
 
