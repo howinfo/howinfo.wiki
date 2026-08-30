@@ -4,7 +4,7 @@
 
 [Asahi](Asahi)
 
-## b) Fedora Silverblue
+## b) Fedora Silverblue amd64 arm64
 
 According to this person, you should not recommend Linux Mint to new users anymore, because a lot of software is outdated:
 
@@ -16,7 +16,7 @@ https://fedoraproject.org/atomic-desktops/silverblue/
 
 I'll try it sometime.
 
-## c) Fedora Workstation 44 amd64
+## c) Fedora Workstation 44 amd64 arm64
 
 #### Ethernet Internet sharing to WLAN
 
