@@ -1,5 +1,10 @@
 [Backdoor](Backdoor)
 
+## Lawmakers added $1 to car insurance policies. That money paid for Flock cameras
+
+- https://www.texastribune.org/2026/08/28/texas-flock-cameras-auto-insurance-fee-mvcpa-grants/
+- https://news.ycombinator.com/item?id=49494182
+
 ## Police officer used Flock cameras to track estranged wife 717 times
 
 - https://www.wsbtv.com/news/trending/affidavit-police-officer-used-flock-cameras-track-estranged-wife-717-times/5DVBYU2XTJEVDJR7LPZCBR7M5M/
