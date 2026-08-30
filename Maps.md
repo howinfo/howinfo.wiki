@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## Google Maps Now Shows 'Lake America' Instead of Lake Ontario
+
+- https://www.wired.com/story/google-maps-now-shows-lake-america-instead-of-lake-ontario/
+- https://news.ycombinator.com/item?id=49501158
+
 ## Maps and database of 802.11 wireless networks, with statistics
 
 - https://wigle.net
