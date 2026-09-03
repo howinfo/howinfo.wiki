@@ -1,4 +1,11 @@
+[Android](Android)
+
 [AgeVerification](AgeVerification)
+
+## Play Store blocks AuroraStore, hurting GrapheneOS users
+
+- https://gitlab.com/AuroraOSS/AuroraStore/-/work_items/1566
+- https://news.ycombinator.com/item?id=49523754
 
 ## Devices with GrapheneOS support should be available in 2027
 

@@ -6,6 +6,11 @@
 
 [WASM](WASM)
 
+## Play Store blocks AuroraStore, hurting GrapheneOS users 
+
+- https://gitlab.com/AuroraOSS/AuroraStore/-/work_items/1566
+- https://news.ycombinator.com/item?id=49523754
+
 ## Google has stopped pushing Git tags for some Android source code
 
 - https://grapheneos.social/@GrapheneOS/117057099753905023
