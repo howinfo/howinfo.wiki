@@ -4,6 +4,11 @@
 
 [YouTube](YouTube)
 
+## Introducing Ad Blocker for Firefox on iOS
+
+- https://blog.mozilla.org/en/firefox/ad-blocker-on-ios/
+- https://news.ycombinator.com/item?id=49521973
+
 ## Firefox for iOS now has a native adblocker
 
 - https://support.mozilla.org/en-US/kb/block-ads-firefox-ios
