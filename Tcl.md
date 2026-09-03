@@ -1,3 +1,8 @@
+## Develop Cross-Platform CLI and GUI Tools with Tcl/Tk
+
+- https://cgicoffee.com/blog/2026/04/tcl-tk-develop-cross-platform-cli-gui-tools-tutorial-guide
+- https://news.ycombinator.com/item?id=49515662
+
 ## Undroidwish – A single-file, batteries-included Tcl/Tk binary for many platforms
 
 - https://androwish.org/home/wiki?name=undroidwish
