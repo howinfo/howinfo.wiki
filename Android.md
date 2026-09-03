@@ -2,9 +2,16 @@
 
 [EU](EU)
 
+[GrapheneOS](GrapheneOS)
+
 [Linux](Linux)
 
 [WASM](WASM)
+
+## AnkiDroid: Google Play no longer allowing Open Collective donation link 
+
+- https://github.com/ankidroid/Anki-Android/issues/21656
+- https://news.ycombinator.com/item?id=49520022
 
 ## Play Store blocks AuroraStore, hurting GrapheneOS users 
 
