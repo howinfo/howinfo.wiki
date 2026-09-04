@@ -1,3 +1,8 @@
+## Transfer files over an Ethernet patch cable
+
+- https://maurycyz.com/misc/etherfiles/
+- https://news.ycombinator.com/item?id=49505217
+
 ## Castor: CERN Advanced STORage Manager
 
 - https://castor.web.cern.ch/content/home.html
