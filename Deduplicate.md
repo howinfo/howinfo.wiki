@@ -1,5 +1,10 @@
 [Rust](Rust)
 
+## uv: Deduplicate all files in the wheel cache
+
+- https://github.com/astral-sh/uv/pull/21327
+- https://news.ycombinator.com/item?id=49506142
+
 ## Show HN: CLI tool for detecting non-exact code duplication with embedding models
 
 - https://github.com/rafal-qa/slopo

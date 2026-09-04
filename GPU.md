@@ -8,6 +8,11 @@
 
 [Rowhammer](Rowhammer)
 
+## Three-LLM: Three.js-based WebGPU LLM inference engine
+
+- https://three-llm.ben3d.ca
+- https://news.ycombinator.com/item?id=49555712
+
 ## Rust SIMD on the GPU
 
 - https://www.vectorware.com/blog/simd-on-gpu/
