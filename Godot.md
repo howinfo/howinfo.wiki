@@ -1,8 +1,15 @@
 [3D](3D)
 
+[Amiga](Amiga)
+
 [Game](Game)
 
 [Redot](Redot)
+
+## Porting my 1993 Amiga game to Godot, with an LLM reading the 68000 assembly 
+
+- https://babyloniantwins.com/blog/porting-a-1993-amiga-game-to-godot/
+- https://news.ycombinator.com/item?id=49550375
 
 ## Godot will no longer accept AI-authored code contributions
 
