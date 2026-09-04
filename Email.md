@@ -12,6 +12,10 @@
 
 [SelfHosting](SelfHosting)
 
+## Ask HN: What is the ideal email domain setup?
+
+- https://news.ycombinator.com/item?id=49558794
+
 ## AurionMail: E2EE suite (CryptPad/Stalwart) with single-password UX
 
 - https://github.com/AurionMail/docs
