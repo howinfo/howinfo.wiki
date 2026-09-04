@@ -1,5 +1,10 @@
 [Backdoor](Backdoor)
 
+## Flock Taught Cops How to Surveil No Kings Protesters
+
+- https://www.404media.co/flock-taught-cops-how-to-surveil-no-kings-protesters/
+- https://news.ycombinator.com/item?id=49558041
+
 ## Lawmakers added $1 to car insurance policies. That money paid for Flock cameras
 
 - https://www.texastribune.org/2026/08/28/texas-flock-cameras-auto-insurance-fee-mvcpa-grants/
