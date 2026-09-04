@@ -1,3 +1,10 @@
+[Flock](Flock)
+
+## I turned my security cameras into an automatic bird identification system
+
+- https://jasontucker.blog/how-i-turned-my-security-cameras-into-an-automatic-bird-identification-system-with-birdnet-go/
+- https://news.ycombinator.com/item?id=49511856
+
 ## Slovakia finds Russian backdoor in traffic speed cameras
 
 - https://risky.biz/risky-bulletin-slovakia-finds-russian-backdoor-in-traffic-speed-cameras/

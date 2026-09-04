@@ -1,5 +1,11 @@
 [Backdoor](Backdoor)
 
+[Camera](Camera)
+
+[Image](Image)
+
+[Video](Video)
+
 ## Flock Taught Cops How to Surveil No Kings Protesters
 
 - https://www.404media.co/flock-taught-cops-how-to-surveil-no-kings-protesters/
