@@ -7,6 +7,11 @@
 - https://gitlab.com/AuroraOSS/AuroraStore/-/work_items/1566
 - https://news.ycombinator.com/item?id=49523754
 
+## GrapheneOS says Pixel 11 has MTE support after all
+
+- https://grapheneos.social/@GrapheneOS/117194007157499435
+- https://news.ycombinator.com/item?id=49536384
+
 ## Devices with GrapheneOS support should be available in 2027
 
 > The initial devices with GrapheneOS support should be available in 2027.
