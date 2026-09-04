@@ -1,5 +1,7 @@
 [Browser](Browser)
 
+[ESP32](ESP32)
+
 [Frameworks](Frameworks)
 
 ## Phone
@@ -14,6 +16,11 @@
 - [Furilabs Linux Phone](Furilabs-Linux-Phone)
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 - [MAKERphone 2](MAKERphone2)
+
+## RotaryCell: Making an unmodified rotary phone work over LTE with an ESP32-S3
+
+- https://github.com/fregacmols/RotaryCell
+- https://news.ycombinator.com/item?id=49517297
 
 ## My phone detects going on a run as "someone snatching my phone and running off"
 

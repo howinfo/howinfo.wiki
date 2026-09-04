@@ -1,6 +1,13 @@
 [FlipperZero](FlipperZero)
 
+[Phone](Phone)
+
 [Security](Security)
+
+## RotaryCell: Making an unmodified rotary phone work over LTE with an ESP32-S3
+
+- https://github.com/fregacmols/RotaryCell
+- https://news.ycombinator.com/item?id=49517297
 
 ## Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s
 
