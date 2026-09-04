@@ -8,6 +8,12 @@
 
 [WASM](WASM)
 
+## How to debloat your Xiaomi 15 Ultra without root access
+
+- [DebloatXiaomi15Ultra](DebloatXiaomi15Ultra)
+- https://trackerninja.codeberg.page/post/how-to-debloat-your-xiaomi-15-ultra-without-rooting-and-connecting-it-to-the-computer/
+- https://news.ycombinator.com/item?id=49538745
+
 ## 120 days until Google restricts side-loading, declaring war on Android freedom
 
 - https://tuta.com/blog/android-side-load-apps-google
