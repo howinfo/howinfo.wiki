@@ -8,6 +8,11 @@
 
 [WASM](WASM)
 
+## 120 days until Google restricts side-loading, declaring war on Android freedom
+
+- https://tuta.com/blog/android-side-load-apps-google
+- https://news.ycombinator.com/item?id=49554372
+
 ## AnkiDroid: Google Play no longer allowing Open Collective donation link 
 
 - https://github.com/ankidroid/Anki-Android/issues/21656
