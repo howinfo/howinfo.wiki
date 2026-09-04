@@ -6,6 +6,11 @@
 
 [VPN](VPN)
 
+## Hackers Had a Live Feed of Every ID Verification Company Scanned for over a Year
+
+- http://www.techdirt.com/2026/09/03/hackers-had-a-live-feed-of-every-id-this-verification-company-scanned-for-over-a-year/
+- https://news.ycombinator.com/item?id=49561320
+
 ## ZKP's Aren't Age Verification Silver Bullets
 
 - https://www.eff.org/deeplinks/2026/08/zkps-arent-age-verification-silver-bullets

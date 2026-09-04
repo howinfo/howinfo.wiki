@@ -1,3 +1,5 @@
+[AgeVerification](AgeVerification)
+
 [AI](AI)
 
 [AgeVerification](AgeVerification)
@@ -25,6 +27,16 @@
 [Watermark](Watermark)
 
 # Backdoor wars
+
+## European Commission Revives Push for Encryption Backdoors in ProtectEU Strategy
+
+- https://reclaimthenet.org/eu-protecteu-strategy-encryption-backdoor-law-enforcement
+- https://news.ycombinator.com/item?id=49499394
+
+## Hackers Had a Live Feed of Every ID Verification Company Scanned for over a Year
+
+- http://www.techdirt.com/2026/09/03/hackers-had-a-live-feed-of-every-id-this-verification-company-scanned-for-over-a-year/
+- https://news.ycombinator.com/item?id=49561320
 
 ## European Commission Revives Push for Encryption Backdoors in ProtectEU Strategy
 
