@@ -1,3 +1,11 @@
+[GPU](GPU)
+
+[HuggingFace](HuggingFace)
+
+## Tell HN: NVIDIA's Acquisition of HuggingFace was for $HuggingFace
+
+- https://news.ycombinator.com/item?id=49557813
+
 ## Nvidia won, we all lost
 
 - https://blog.sebin-nyshkim.net/posts/nvidia-is-full-of-shit/
