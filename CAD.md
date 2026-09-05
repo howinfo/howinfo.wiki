@@ -1,5 +1,10 @@
 [3D](3D)
 
+## Can AI design circuit boards yet?
+
+- https://eebench.org/blog/can-ai-design-circuit-boards-yet/
+- https://news.ycombinator.com/item?id=49569366
+
 ## LibreCAD in the Browser
 
 - https://magik.net/librecad/
