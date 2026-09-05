@@ -44,6 +44,11 @@
 
 [Water](Water)
 
+## AMD unveils Threadripper Halo Station, an AI workstation packing 96 cores
+
+- https://www.tomshardware.com/pc-components/cpus/amd-unveils-threadripper-halo-station-an-ai-workstation-packing-96-cores-and-dual-liquid-cooled-mi350p-accelerators-the-most-powerful-workstation-in-the-world-can-run-trillion-parameter-models-says-amd
+- https://news.ycombinator.com/item?id=49576187
+
 ## A $500 RL fine-tune of a 9B open model beat frontier models on catalog review
 
 - https://fermisense.com/when-machines-take-the-wheel/
