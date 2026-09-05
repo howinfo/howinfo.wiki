@@ -1,3 +1,8 @@
+## Updates on HEIR, the Homomorphic Encryption Compiler Project
+
+- https://www.jeremykun.com/2026/09/04/updates-on-heir-homomorphic-encryption/
+- https://news.ycombinator.com/item?id=49570328
+
 ## AI Meets Cryptography 1: What AI Found in Cloudflare's Circl
 
 - https://blog.zksecurity.xyz/posts/circl-bugs/
