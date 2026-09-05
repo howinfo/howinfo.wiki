@@ -1,3 +1,8 @@
+## TV Spy companies: Hisense Vizio LG Sony Samsung Roku
+
+- https://www.youtube.com/watch?v=IvFu343KNek
+- https://news.ycombinator.com/item?id=49575176
+
 ## Read this before you buy that TV streaming stick
 
 - https://krebsonsecurity.com/2026/07/read-this-before-you-buy-that-tv-streaming-stick/
