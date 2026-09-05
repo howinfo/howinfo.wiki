@@ -181,6 +181,9 @@
 
 ## Alternatives
 
+- Git hosting that never leaves Europe
+  - https://pushin.eu
+  - https://news.ycombinator.com/item?id=49573680
 - Cursor launches Origin, GitHub alternative, for paying Cursor customers
   - https://cursor.com/changelog/origin-code-hosting
   - https://news.ycombinator.com/item?id=49334209
