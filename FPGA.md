@@ -1,3 +1,8 @@
+## Fomu An FPGA board that fits inside your USB port
+
+- https://www.crowdsupply.com/sutajio-kosagi/fomu
+- https://news.ycombinator.com/item?id=49534025
+
 ## LisaFPGA: The Apple Lisa computer implemented inside an FPGA
 
 - https://github.com/alexthecat123/LisaFPGA

@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Flock used >100 times to track veteran who recorded traffic stop
+
+- https://reason.com/2026/09/02/wisconsin-cops-used-flock-over-100-times-to-track-a-navy-veteran-after-he-lawfully-recorded-a-traffic-stop/
+- https://news.ycombinator.com/item?id=49578310
+
 ## Flock Taught Cops How to Surveil No Kings Protesters
 
 - https://www.404media.co/flock-taught-cops-how-to-surveil-no-kings-protesters/
