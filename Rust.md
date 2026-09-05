@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## The Rust React Compiler is now native in Vite
+
+- https://blog.master.dev/react-now-rusted-all-the-way-out/
+- https://news.ycombinator.com/item?id=49567873
+
 ## Functional State Machines in Rust: Typestate and Newtype Patterns
 
 - https://dl.acm.org/doi/10.1145/3830438.3830958
