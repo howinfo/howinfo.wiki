@@ -1,3 +1,8 @@
+## Restoring 5 GHz Wi-Fi on an LG C5 by changing its webOS region
+
+- https://github.com/hawshemi/lg-c5-webos25-region-change
+- https://news.ycombinator.com/item?id=49563839
+
 ## TV Spy companies: Hisense Vizio LG Sony Samsung Roku
 
 - https://www.youtube.com/watch?v=IvFu343KNek
