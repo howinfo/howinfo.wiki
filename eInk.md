@@ -1,3 +1,8 @@
+## Show HN: Open-Source eInk Bike Computer
+
+- https://opentrailpaper.com
+- https://news.ycombinator.com/item?id=49567437
+
 ## Ask HN: In your experience, what are sound conventions for e-ink UI development?
 
 - https://news.ycombinator.com/item?id=49213660
