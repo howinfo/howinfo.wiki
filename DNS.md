@@ -1,5 +1,10 @@
 [SelfHosting](SelfHosting)
 
+## deSEC – Free Secure DNS
+
+- https://desec.io
+- https://news.ycombinator.com/item?id=49566193
+
 ## Secure Domain Name System (DNS) Deployment 2026 Guide
 
 - https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-81r3.pdf
