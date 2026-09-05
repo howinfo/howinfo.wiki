@@ -1,5 +1,10 @@
 [Calendar](Calendar)
 
+## Rebuilding a 1995 GPS Time Server so I don't get Telstra'd
+
+- https://www.jeffgeerling.com/blog/2026/truetime-xl-gps-time-server-restomod/
+- https://news.ycombinator.com/item?id=49577422
+
 ## Never write your own date parsing library
 
 - https://www.zachleat.com/web/adventures-in-date-parsing/
