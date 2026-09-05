@@ -8,6 +8,10 @@
 
 [ChatControl](ChatControl)
 
+[Price](Price)
+
+[RAM](RAM)
+
 [Repair](Repair)
 
 ## How Europe is killing makers and micro-entrepreneurs
