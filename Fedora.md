@@ -53,6 +53,16 @@ Status of Firewall
 ```
 sudo firewall-cmd --state
 ```
+Open firewall ports for http and https
+```
+sudo firewall-cmd --permanent --add-service=http
+sudo firewall-cmd --permanent --add-service=https
+sudo firewall-cmd --reload
+```
+Show what firewall ports are open
+```
+sudo firewall-cmd --list-services
+```
 Temporary Start Firewall
 ```
 sudo systemctl start firewalld
