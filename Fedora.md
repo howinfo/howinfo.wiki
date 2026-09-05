@@ -1,3 +1,5 @@
+[Asahi](Asahi)
+
 # Fedora Week Forever
 
 ## a) Asahi Fedora Remix Gnome arm64
@@ -119,3 +121,50 @@ Download VirtualBox Guest Extensions from virtualbox.org and install from Virtua
 sudo reboot
 ```
 
+# Why Asahi Fedora or Asahi Ubuntu
+
+Apple Silicon is silent.
+
+Linux filesystem is fast.
+
+Flatpak has sandboxing for VSCodium.
+
+# Why not macOS
+
+macOS asks a lot of permissions.
+
+APFS filesystem previously corrupted my local Thunderbird emails.
+
+APFS filesystem is very slow. 
+
+https://www.youtube.com/watch?v=4wVNFaFDIn8
+
+# Why not Win11
+
+NTFS filesystem is slow.
+
+Installing Meteor is slow.
+
+# Why not Omarchy Mac
+
+Snap does not work well enough. I build WeKan Snap packages.
+
+Snap: snapd is installable from the AUR, but it is not recommended for Arch Linux, especially not on Hyperland (there are AppArmor, cgroups, and boot issues).
+
+https://github.com/omarchy-mac/omarchy-mac
+
+# Why not Claude
+
+Claude:
+- Can fix security issues, but doesn't behave well enough
+- Apologizes too often after making a mistake several times, and often confuses two things
+- Claude macOS asks for extra permissions to access other programs, asks permission repeatedly
+- Claude macOS logged out by itself, and asks to log in again. ChatGPT stays logged in.
+
+ChatGPT:
+- Writes more formally and behaves well
+- Seems to work faster than Claude
+
+For maintaining, I use Claude for OSS, ChatGPT for OSS, etc, listed at WeKan sponsors page:
+
+https://wekan.fi/sponsors/
