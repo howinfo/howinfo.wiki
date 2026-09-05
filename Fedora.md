@@ -155,13 +155,13 @@ https://github.com/omarchy-mac/omarchy-mac
 
 # Why not Claude
 
-Claude:
+[Claude](Claude):
 - Can fix security issues, but doesn't behave well enough
 - Apologizes too often after making a mistake several times, and often confuses two things
 - Claude macOS asks for extra permissions to access other programs, asks permission repeatedly
 - Claude macOS logged out by itself, and asks to log in again. ChatGPT stays logged in.
 
-ChatGPT:
+[OpenAI Codex ChatGPT](Codex):
 - Writes more formally and behaves well
 - Seems to work faster than Claude
 
