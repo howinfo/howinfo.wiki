@@ -2,6 +2,7 @@
 
 - https://www.youtube.com/watch?v=IvFu343KNek
 - https://news.ycombinator.com/item?id=49575176
+- https://www.youtube.com/watch?v=w5KnFmKjFTA
 
 ## Read this before you buy that TV streaming stick
 
