@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## Sky Map 2000 – Star Atlas and Planetarium
+
+- https://skymap2000.com
+- https://news.ycombinator.com/item?id=49548596
+
 ## Movie Scene Map – 13,312 films, series, games, anime and manga
 
 - https://moviescenemap.com
