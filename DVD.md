@@ -1,3 +1,8 @@
+## M-DISC – DVD/Blu-ray compatible discs that may last up to 1000 years
+
+- https://en.wikipedia.org/wiki/M-DISC
+- https://news.ycombinator.com/item?id=49531619
+
 ## CD ripper
 
 ```
