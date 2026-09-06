@@ -1,5 +1,15 @@
 [SelfHosting](SelfHosting)
 
+## An open DNS recursive service for free security and high privacy
+
+- https://quad9.net
+- https://news.ycombinator.com/item?id=49569663
+
+## Shutting down our public encrypted DNS
+
+- https://mullvad.net/en/blog/shutting-down-our-public-encrypted-dns-servers-and-sponsoring-quad9-instead
+- https://news.ycombinator.com/item?id=49568579
+
 ## deSEC – Free Secure DNS
 
 - https://desec.io
