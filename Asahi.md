@@ -1,5 +1,9 @@
 # Asahi Linux
 
+# Asahi Linux on M3 Progress Report
+
+- https://asahilinux.org/2026/09/m2-episode-1/
+- https://news.ycombinator.com/item?id=49586698
 
 # Asahi Linux Progress Report: Linux 7.2
 
