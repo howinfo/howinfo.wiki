@@ -1,3 +1,7 @@
+## 216M Spy TVs
+
+- https://www.youtube.com/watch?v=6IFVTcM28KA
+
 ## TiVo to charge money for skipping commercials in your own recordings
 
 - https://cordcuttersnews.com/tivo-plans-to-end-free-automatic-commercial-skipping-in-november-tests-paid-premium-replacement-service/
