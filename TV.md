@@ -1,3 +1,8 @@
+## TiVo to charge money for skipping commercials in your own recordings
+
+- https://cordcuttersnews.com/tivo-plans-to-end-free-automatic-commercial-skipping-in-november-tests-paid-premium-replacement-service/
+- https://news.ycombinator.com/item?id=49593971
+
 ## LG smart TVs caught logging audio with screen off and snooping on local devices
 
 - https://www.notebookcheck.net/LG-smart-TVs-caught-logging-audio-with-screen-off-and-snooping-on-local-devices.1391214.0.html
