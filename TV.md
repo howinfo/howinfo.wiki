@@ -1,3 +1,8 @@
+## LG smart TVs caught logging audio with screen off and snooping on local devices
+
+- https://www.notebookcheck.net/LG-smart-TVs-caught-logging-audio-with-screen-off-and-snooping-on-local-devices.1391214.0.html
+- https://news.ycombinator.com/item?id=49594878
+
 ## Restoring 5 GHz Wi-Fi on an LG C5 by changing its webOS region
 
 - https://github.com/hawshemi/lg-c5-webos25-region-change
