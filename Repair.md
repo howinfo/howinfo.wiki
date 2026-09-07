@@ -2,6 +2,11 @@
 
 [Robot](Robot)
 
+## Smartphone makers don't bother to comply with EU repairability requirements
+
+- https://www.theregister.com/personal-tech/2026/09/07/smartphone-makers-dont-bother-to-comply-with-eu-repairability-requirements/5294532
+- https://news.ycombinator.com/item?id=49597189
+
 ## John Deere owners will get the right to repair equipment under FTC settlement
 
 - https://apnews.com/article/john-deere-right-to-repair-agriculture-equipment-cb7514ffedb95c130a976af661f2bc02
