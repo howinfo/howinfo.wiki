@@ -181,6 +181,9 @@
 
 ## Alternatives
 
+- Our GitHub Actions bill kept climbing, so we moved CI to one box
+  - https://github.com/senoff/self-hosted-ci-runner
+  - https://news.ycombinator.com/item?id=49612772
 - Git hosting that never leaves Europe
   - https://pushin.eu
   - https://news.ycombinator.com/item?id=49573680
