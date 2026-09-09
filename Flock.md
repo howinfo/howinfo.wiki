@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Flock Wants a Closely Surveilled World with No Exit
+
+- https://www.newyorker.com/culture/infinite-scroll/flock-wants-a-closely-surveilled-world-with-no-exit
+- https://news.ycombinator.com/item?id=49624394
+
 ## Flock used >100 times to track veteran who recorded traffic stop
 
 - https://reason.com/2026/09/02/wisconsin-cops-used-flock-over-100-times-to-track-a-navy-veteran-after-he-lawfully-recorded-a-traffic-stop/
