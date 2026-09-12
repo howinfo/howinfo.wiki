@@ -2,6 +2,11 @@
 
 [AgeVerification](AgeVerification)
 
+## GrapheneOS' rewritten Messages app is released
+
+- https://github.com/GrapheneOS/Messaging/releases/tag/13
+- https://news.ycombinator.com/item?id=49663373
+
 ## GrapheneOS Overhauled Default Apps and Secure Clipboard
 
 - https://grapheneos.social/@GrapheneOS/117225539756835649
