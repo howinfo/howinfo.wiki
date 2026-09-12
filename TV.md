@@ -1,3 +1,8 @@
+## LG Says We're Fake News
+
+- https://www.youtube.com/watch?v=ToP9xfLDSME
+- https://news.ycombinator.com/item?id=49676324
+
 ## LG denies TV spying claims, says tracking and snooping concerns 'not true'
 
 - https://www.tomshardware.com/tech-industry/big-tech/lg-strongly-denies-tv-security-claims-says-tracking-and-snooping-concerns-not-true-online-investigation-claims-216-000-000-spy-tvs-record-audio
