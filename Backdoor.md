@@ -28,6 +28,11 @@
 
 # Backdoor wars
 
+## Linux Zoom client proactively reading everything written to X11 clipboard
+
+- https://hachyderm.io/@simontatham/117201594980991062
+- https://news.ycombinator.com/item?id=49675902
+
 ## European Commission Revives Push for Encryption Backdoors in ProtectEU Strategy
 
 - https://reclaimthenet.org/eu-protecteu-strategy-encryption-backdoor-law-enforcement
