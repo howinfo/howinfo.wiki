@@ -6,6 +6,11 @@
 
 [Rust](Rust)
 
+## I made a build visualizer to understand Bun's compile times
+
+- https://lalitm.com/post/buildprof/
+- https://news.ycombinator.com/item?id=49672842
+
 ## Bun 1.4 Rust rewrite is not looking good?
 
 - https://tipiirai.com/writing/bun-rust-rewrite-worries
