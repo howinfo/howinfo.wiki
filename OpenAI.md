@@ -1,3 +1,8 @@
+## OpenAI agents carried out an undisclosed attack on RubyGems
+
+- https://www.rubyhack.ai
+- https://news.ycombinator.com/item?id=49666735
+
 ## ChatGPT Desktop (Codex Desktop) for Linux
 
 - https://openai.com/codex/
