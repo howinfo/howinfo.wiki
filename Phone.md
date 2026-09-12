@@ -17,6 +17,11 @@
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 - [MAKERphone 2](MAKERphone2)
 
+## Designing for Dual Screen and Foldable Devices with CSS (2023)
+
+- https://blog.stephaniestimac.com/posts/2023/05/design-foldable-devices/
+- https://news.ycombinator.com/item?id=49643011
+
 ## RotaryCell: Making an unmodified rotary phone work over LTE with an ESP32-S3
 
 - https://github.com/fregacmols/RotaryCell
