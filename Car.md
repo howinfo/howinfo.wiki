@@ -1,5 +1,10 @@
 [ChatControl](ChatControl)
 
+## Your car is selling your data
+
+- https://www.theverge.com/column/994172/your-car-is-selling-your-data
+- https://news.ycombinator.com/item?id=49683953
+
 ## All New Cars Sold in the EU Now Require a Camera Aimed at Your Face
 
 - https://allaboutcookies.org/eu-mandatory-distracted-driver-system#google_vignette
