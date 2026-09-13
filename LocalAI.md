@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Getting 50 GB/S Back from the Apple Neural Engine
+
+- https://eiln.github.io/posts/ane-dma.html
+- https://news.ycombinator.com/item?id=49636479
+
 ## Automatic1111 for Apple metal, 40% speed up sd1.5
 
 - https://therad.ninja/from-8-10-seconds-to-3-7-teaching-automatic1111-to-speak-metal-on-an-m3-pro/
