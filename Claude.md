@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Houthis Used Claude Code to Develop Missile Guidance Software: Anthropic
+
+- https://clashreport.com/world/articles/houthis-used-claude-code-to-develop-missile-guidance-software-anthropic-s52mnx4pwpo
+- https://news.ycombinator.com/item?id=49684266
+
 ## Claude "warning" users about language and defending business influencers
 
 - https://twitter.com/MatznerJon/status/2090157152690196754
