@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Flock worker calls police on reporter filming public camera installation
+
+- https://www.investigatetv.com/2026/09/08/flock-worker-calls-police-investigatetv-reporter-filming-public-camera-installation/
+- https://news.ycombinator.com/item?id=49683853
+
 ## Flock Wants a Closely Surveilled World with No Exit
 
 - https://www.newyorker.com/culture/infinite-scroll/flock-wants-a-closely-surveilled-world-with-no-exit
