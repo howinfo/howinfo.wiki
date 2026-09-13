@@ -6,6 +6,10 @@
 
 [Video](Video)
 
+## You Hate Flock? Well There's More...
+
+- https://www.youtube.com/watch?v=UTWg-VALaV0
+
 ## Flock worker calls police on reporter filming public camera installation
 
 - https://www.investigatetv.com/2026/09/08/flock-worker-calls-police-investigatetv-reporter-filming-public-camera-installation/
