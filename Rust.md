@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Stabilizing Rust's Never Type
+
+- https://lwn.net/SubscriberLink/1091015/d9e48318ed242b41/
+- https://news.ycombinator.com/item?id=49625056
+
 ## The Rust React Compiler is now native in Vite
 
 - https://blog.master.dev/react-now-rusted-all-the-way-out/
