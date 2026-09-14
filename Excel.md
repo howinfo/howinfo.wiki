@@ -2,6 +2,11 @@
 
 [Markdown](Markdown)
 
+## Microsoft patches Windows and Excel – breaks audio, remote access, and paste
+
+- https://www.theregister.com/os-platforms/2026/09/14/microsoft-patches-windows-and-excel-breaks-audio-remote-access-and-paste/5296085
+- https://news.ycombinator.com/item?id=49699297
+
 ## XLIDE: VBA without Excel
 
 - https://github.com/WilliamSmithEdward/xlide_vscode
