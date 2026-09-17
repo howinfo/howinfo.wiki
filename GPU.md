@@ -8,6 +8,11 @@
 
 [Rowhammer](Rowhammer)
 
+## Nvidia announces native GPU programming in Rust
+
+- https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/
+- https://news.ycombinator.com/item?id=49724881
+
 ## Three-LLM: Three.js-based WebGPU LLM inference engine
 
 - https://three-llm.ben3d.ca

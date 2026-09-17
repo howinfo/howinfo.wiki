@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Nvidia announces native GPU programming in Rust
+
+- https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/
+- https://news.ycombinator.com/item?id=49724881
+
 ## Stabilizing Rust's Never Type
 
 - https://lwn.net/SubscriberLink/1091015/d9e48318ed242b41/
