@@ -62,6 +62,11 @@ Local Password Manager
 brew install keepassxc
 ```
 
+## Apple releases iPhone Duo simulator and Xcode 27.1 beta
+
+- https://developer.apple.com/documentation/xcode-release-notes/xcode-27_1-release-notes
+- https://news.ycombinator.com/item?id=49758419
+
 ## iCloud+ Hide My Email addresses will remain on icloud.com
 
 - https://developer.apple.com/news/?id=1ptvdtcm
