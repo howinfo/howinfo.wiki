@@ -2,6 +2,11 @@
 
 [AgeVerification](AgeVerification)
 
+## Android 17 is the first since 3.x to add new APIs without releasing to the AOSP 
+
+- https://grapheneos.social/@GrapheneOS/117282080803799576
+- https://news.ycombinator.com/item?id=49758736
+
 ## GrapheneOS' rewritten Messages app is released
 
 - https://github.com/GrapheneOS/Messaging/releases/tag/13

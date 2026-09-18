@@ -8,6 +8,16 @@
 
 [WASM](WASM)
 
+## Android 17 is the first since 3.x to add new APIs without releasing to the AOSP
+
+- https://grapheneos.social/@GrapheneOS/117282080803799576
+- https://news.ycombinator.com/item?id=49758736
+
+## Minimal Phone 2: Android phone with physical keyboard
+
+- https://minimalcompany.com
+- https://news.ycombinator.com/item?id=49749369
+
 ## How to debloat your Xiaomi 15 Ultra without root access
 
 - [DebloatXiaomi15Ultra](DebloatXiaomi15Ultra)
