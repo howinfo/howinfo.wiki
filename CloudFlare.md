@@ -18,6 +18,11 @@
   - How Durable Objects and D1 Work: A Deep Dive with Cloudflare’s Josh Howard
     - https://www.youtube.com/watch?v=C5-741uQPVU
 
+## Cloudflare Quick Tunnels
+
+- https://try.cloudflare.com
+- https://news.ycombinator.com/item?id=49754785
+
 ## Kitesurf: Agent-first browser that runs in V8 isolates
 
 - https://blog.cloudflare.com/kitesurf/
