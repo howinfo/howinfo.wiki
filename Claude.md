@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Anthropic finally adds AGENTS.md support to Claude Code
+
+- https://twitter.com/trq212/status/2101009392611278961
+- https://news.ycombinator.com/item?id=49758250
+
 ## Houthis Used Claude Code to Develop Missile Guidance Software: Anthropic
 
 - https://clashreport.com/world/articles/houthis-used-claude-code-to-develop-missile-guidance-software-anthropic-s52mnx4pwpo
