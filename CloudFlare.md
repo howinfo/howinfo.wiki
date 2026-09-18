@@ -18,6 +18,11 @@
   - How Durable Objects and D1 Work: A Deep Dive with Cloudflare’s Josh Howard
     - https://www.youtube.com/watch?v=C5-741uQPVU
 
+## Saving another 100TB of RAM with math (and Rust)
+
+- https://blog.cloudflare.com/saving-100-tb-of-ram-with-math/
+- https://news.ycombinator.com/item?id=49758580
+
 ## Cloudflare Quick Tunnels
 
 - https://try.cloudflare.com
