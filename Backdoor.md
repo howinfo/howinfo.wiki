@@ -28,6 +28,11 @@
 
 # Backdoor wars
 
+## Inside ZCode: Silently uploading your Git history to the cloud
+
+- https://blog.ferstar.org/en/posts/zcode-silent-workspace-snapshot-upload/
+- https://news.ycombinator.com/item?id=49750694
+
 ## Backflip: Apple now wants to train AI models with user data after all
 
 - https://www.heise.de/en/news/Backflip-Apple-now-wants-to-train-AI-models-with-user-data-after-all-11451252.html
