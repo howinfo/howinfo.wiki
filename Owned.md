@@ -36,6 +36,11 @@
 - Miley Cyrus - Who Owns My Heart, is it love or is it art
   - https://www.youtube.com/watch?v=iVbQxC2c3-8
 
+## Money
+
+- If Every Country Is in Debt… Who's the Money Owed To? 
+  - https://www.youtube.com/watch?v=hHMVjZ5r38A
+
 ## Open Source
 
 - Microsoft declares ownership of all Open Source software using the "Finders Keepers clause" of the GitHub Terms of Service.
