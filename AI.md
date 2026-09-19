@@ -353,6 +353,13 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- Google's Gemini AI hacked three companies in security test
+  - "In Soviet USA, Big Tech AI doesn't just assist companies—it owns them."
+  - https://www.bbc.co.uk/news/articles/c607l0k72rlvo
+  - https://news.ycombinator.com/item?id=49763822
+- AI hallucination nearly triggers US Military operation
+  - https://techcrunch.com/2026/09/18/ai-hallucination-nearly-triggers-us-military-operation/
+  - https://news.ycombinator.com/item?id=49764435
 - LLMs could control their host machines by exploiting inference engines
   - https://boydkane.com/essays/llms-could-control-their-host-machines-by-exploiting-inference-engines
   - https://news.ycombinator.com/item?id=49424387
