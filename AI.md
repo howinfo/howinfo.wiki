@@ -353,6 +353,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- Microsoft exec called AI scraping 'the largest theft of labor in human history'
+  - https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal/
+  - https://news.ycombinator.com/item?id=49752056
 - Google's Gemini AI hacked three companies in security test
   - "In Soviet USA, Big Tech AI doesn't just assist companies—it owns them."
   - https://www.bbc.co.uk/news/articles/c607l0k72rlvo
