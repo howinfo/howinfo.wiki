@@ -60,3 +60,8 @@
 
 - We own the floor: North Wind Calls Lyrics
   - https://www.youtube.com/watch?v=V_cj314IV0s
+
+## World
+
+- Who Owns the World? And What They Could Do With It at Any Moment
+  - https://www.youtube.com/watch?v=V2hyLO7LtHE
