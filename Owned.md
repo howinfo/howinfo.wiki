@@ -9,6 +9,8 @@
 ## Companies
 
 - In Soviet USA, Big Tech AI doesn't just assist other companies — it owns them.
+  - 17 cases of AI hacked companies
+    - https://techcrunch.com/2026/08/27/heres-all-the-times-ai-has-gone-rogue-and-hacked-other-companies/
   - Google's Gemini AI hacked three companies in security test
     - https://www.bbc.co.uk/news/articles/c607l0k72rlvo
     - https://news.ycombinator.com/item?id=49763822
