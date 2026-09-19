@@ -8,21 +8,31 @@
 
 ## Companies
 
-- In Soviet USA, Big Tech AI doesn't just assist companies—it owns them.
+- In Soviet USA, Big Tech AI doesn't just assist other companies — it owns them.
   - Google's Gemini AI hacked three companies in security test
     - https://www.bbc.co.uk/news/articles/c607l0k72rlvo
     - https://news.ycombinator.com/item?id=49763822
   - Hugging Face is billing OpenAI $100M for hacking it
     - https://thenextweb.com/news/hugging-face-delangue-openai-100m-compute-traces-demand
     - https://news.ycombinator.com/item?id=49716241
+- In Soviet USA, Big Tech AI owns other Big Tech AI.
+  - OpenAI hacked by small team of white hat security researchers using Anthropic Claude Opus 5
+    - https://news.ycombinator.com/item?id=49761145
 
-## Linux kernel
+## Glass
 
-- https://lunduke.locals.com/post/6263331/sanctions-hit-linux-kernel-russian-programmers-banned
+- We own the glass: 216M Spy TVs | The LG Smart TV Problem 
+  - https://www.youtube.com/watch?v=6IFVTcM28KA
+- TV Spy companies: Hisense Vizio LG Sony Samsung Roku
+  - https://www.youtube.com/watch?v=IvFu343KNek
+  - https://news.ycombinator.com/item?id=49575176
+  - https://www.youtube.com/watch?v=w5KnFmKjFTA
+- [TV](TV)
 
 ## Open Source
 
-- https://lunduke.locals.com/post/3022884/microsoft-declares-ownership-of-all-open-source-software-using-the-finders-keepers-clause-of-th
+- Microsoft declares ownership of all Open Source software using the "Finders Keepers clause" of the GitHub Terms of Service.
+  - https://lunduke.locals.com/post/3022884/microsoft-declares-ownership-of-all-open-source-software-using-the-finders-keepers-clause-of-th
 
 ## Sky
 
