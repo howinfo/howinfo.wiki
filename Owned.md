@@ -1,5 +1,11 @@
 # Owners
 
+## AI code
+
+- Who owns the code Claude Code wrote?
+  - https://legallayer.substack.com/p/who-owns-the-claude-code-wrote
+  - https://news.ycombinator.com/item?id=47932937
+
 ## Companies
 
 - In Soviet USA, Big Tech AI doesn't just assist companies—it owns them.
@@ -23,6 +29,4 @@
 ## Floor
 
 - North Wind Calls Lyrics
-  - NORTH WIND CALLS ｜ EPIC VIKING SONG ｜ OFFICIAL LYRIC VIDEO ⧸ Draugr balled
   - https://www.youtube.com/watch?v=V_cj314IV0s
-
