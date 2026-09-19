@@ -28,6 +28,11 @@
 
 # Backdoor wars
 
+## Border agents can search cellphones without a warrant or reasonable suspicion
+
+- https://lawandcrime.com/high-profile/the-government-was-entitled-trumps-border-agents-can-now-search-cellphones-without-a-warrant-probable-cause-or-reasonable-suspicion-2nd-circuit-rules/
+- https://news.ycombinator.com/item?id=49758028
+
 ## Inside ZCode: Silently uploading your Git history to the cloud
 
 - https://blog.ferstar.org/en/posts/zcode-silent-workspace-snapshot-upload/
