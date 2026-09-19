@@ -12,6 +12,9 @@
   - Google's Gemini AI hacked three companies in security test
     - https://www.bbc.co.uk/news/articles/c607l0k72rlvo
     - https://news.ycombinator.com/item?id=49763822
+  - Hugging Face is billing OpenAI $100M for hacking it
+    - https://thenextweb.com/news/hugging-face-delangue-openai-100m-compute-traces-demand
+    - https://news.ycombinator.com/item?id=49716241
 
 ## Linux kernel
 
