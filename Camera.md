@@ -1,5 +1,15 @@
 [Flock](Flock)
 
+## ZuckOff Know when a camera is in the room
+
+- https://zuckoff.app
+- https://news.ycombinator.com/item?id=49785429
+
+## ZuckOff Is a Free App That Sees Meta Glasses Before They See You
+
+- https://www.wired.me/story/meta-smart-glasses-detector-app-zuckoff
+- https://news.ycombinator.com/item?id=49785397
+
 ## I turned my security cameras into an automatic bird identification system
 
 - https://jasontucker.blog/how-i-turned-my-security-cameras-into-an-automatic-bird-identification-system-with-birdnet-go/

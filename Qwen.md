@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Kev: Tiny Jev-like family of decision models built on top of Qwen3.5
+
+- https://github.com/jaredpalmer/kev/tree/main
+- https://news.ycombinator.com/item?id=49783999
+
 ## Qwen 3.8-Flash-Next releasing tomorrow (125B a6B)
 
 - https://modelscope.cn/models/Qwen/Qwen3.8-Flash-Next
