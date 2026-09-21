@@ -27,6 +27,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Amiga Unix, Again
+
+- https://amigaux.org
+- https://news.ycombinator.com/item?id=49781436
+
 ## Porting my 1993 Amiga game to Godot, with an LLM reading the 68000 assembly
 
 - https://babyloniantwins.com/blog/porting-a-1993-amiga-game-to-godot/
