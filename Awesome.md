@@ -1,14 +1,11 @@
 [AI](AI)
 
+[Jev](Jev)
+
 ## Awesome Awesomeness
 
 - https://github.com/bayandin/awesome-awesomeness
 - https://news.ycombinator.com/item?id=42057597
-
-## Awesome Jew
-
-- https://github.com/Amal-David/awesome-jev
-- https://news.ycombinator.com/item?id=49802160
 
 ## Awesome Selfhosted
 
