@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Python Workers are now generally available
+
+- https://blog.cloudflare.com/python-workers-ga/
+- https://news.ycombinator.com/item?id=49787142
+
 ## Show HN: Vithos – typesafe full-stack template for Cloudflare Workers
 
 - https://github.com/reybahl/vithos
