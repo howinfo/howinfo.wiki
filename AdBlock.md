@@ -4,6 +4,11 @@
 
 [YouTube](YouTube)
 
+## Apple has added persistent 'ads' to iOS, and it's driving users crazy
+
+- https://www.techradar.com/phones/iphone/i-wish-apple-would-just-stop-that-crap-apple-has-added-persistent-ads-to-ios-and-its-driving-users-crazy
+- https://news.ycombinator.com/item?id=49801939
+
 ## Introducing Ad Blocker for Firefox on iOS
 
 - https://blog.mozilla.org/en/firefox/ad-blocker-on-ios/
