@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Show HN: Vithos – typesafe full-stack template for Cloudflare Workers
+
+- https://github.com/reybahl/vithos
+- https://news.ycombinator.com/item?id=48435180
+
 ## Durable Objects
 
 - Cloudflare Durable Objects, Ported to Rails
