@@ -2,6 +2,10 @@
 
 - First AI model calibrated performance per dollar
 
+## Jev CEO: I made ChatGPT, now I'm building what's next 
+
+- https://www.youtube.com/watch?v=cJ0EOzey--o
+
 ## Latent Space Show: Why We Made Jev — Diogo Almeida, TypeSafe Co-founder & CEO
 
 - https://www.youtube.com/watch?v=cFx9Z3ZXca0
