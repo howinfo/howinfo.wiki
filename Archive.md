@@ -2,6 +2,11 @@
 
 [PlayStation](PlayStation)
 
+## Pirate Face Rescues LLM Models from Deletion
+
+- https://pirateface.co
+- https://news.ycombinator.com/item?id=49776699
+
 ## Gone but Not Forgotten: Recovering the Dead Web
 
 - https://blog.archive.org/2026/04/23/gone-but-not-forgotten-recovering-the-dead-web/
