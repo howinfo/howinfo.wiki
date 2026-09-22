@@ -47,8 +47,16 @@ brew install ghostty
 ```
 HexChat IRC, install with MacPorts, copy ~/.config/hexchat from Linux to macOS and install:
 ```
-yes | sudo port install xorg-server hexchat
-yes | sudo reboot
+yes | sudo port install xorg-server hexchat certsync
+yes | sudo port active openssl
+yes | sudo port load dbus
+launchctl load -w /Library/LaunchAgents/org.freedesktop.dbus-session.plist
+eval $(dbus-launch --sh-syntax)
+yes | sudo port unload xorg-server
+yes | sudo port load xorg-server
+yes | sudo port install certsync
+yes | sudo update-ca-certificates
+sudo reboot
 hexchat
 ```
 Video player
