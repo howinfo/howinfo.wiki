@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Writing Rust code that's fast by asking agents to make the code faster
+
+- https://minimaxir.com/2026/09/agentic-iteration/
+- https://news.ycombinator.com/item?id=49803085
+
 ## Nvidia announces native GPU programming in Rust
 
 - https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/

@@ -4,6 +4,11 @@
 
 [SmartGlasses](SmartGlasses)
 
+## Muse, Meta's extraordinarily privileged AI assistant, has a serious 0-day
+
+- https://arstechnica.com/security/2026/09/muse-metas-extraordinarily-privileged-ai-assistant-has-a-serious-0-day/
+- https://news.ycombinator.com/item?id=49802030
+
 ## I asked Meta’s Muse for its filesystem and it sent me 6.8GB
 
 - https://mouse.dev/blog/muse-runtime-export/
