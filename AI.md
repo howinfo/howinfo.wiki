@@ -8,6 +8,8 @@
 
 [Audio](Audio)
 
+[Awesome](Awesome)
+
 [Claude](Claude) - [Mythos](Mythos)
 
 [Codex](Codex)
