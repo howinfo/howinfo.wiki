@@ -4,6 +4,15 @@
 - USB, Ethernet, WLAN
 - Compatible with all OS, like Amiga Linux Mac Windows etc
 - https://store.brother.fi/devices/laser/dcp/dcpl8410cdw
+- Because all my previous printers did break very soon after buying
+  - Not anymore recommending:
+    - HP Deskjet printer scanner multifunction
+      - Could only print couple of papers, then did break
+      - Wastes a lot of paper when cleaning up print heads
+    - Epson Tank
+      - Did not work for someone else, broke soon after buying
+    - Canon PIXMA
+      - No drivers for some operating systems
 
 ## An open hardware printer you can understand, repair, and upgrade
 
