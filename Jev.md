@@ -2,6 +2,10 @@
 
 - https://www.youtube.com/watch?v=cFx9Z3ZXca0
 
+## Theo: TypeSafe AI Jev is incredible
+
+- https://www.youtube.com/watch?v=F3YXg7AaKWE
+
 ## JevBench, a reproducible benchmark for typed decision models
 
 - https://benchmarkheaven.com/jev-models
