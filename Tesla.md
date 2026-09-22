@@ -1,3 +1,8 @@
+## Grok bot is now in Tesla
+
+- https://twitter.com/elonmusk/status/2102439262507725294
+- https://news.ycombinator.com/item?id=49804539
+
 ## Tesla’s autonomous vehicles are crashing at a rate much higher tha human drivers
 
 - https://electrek.co/2026/01/29/teslas-own-robotaxi-data-confirms-crash-rate-3x-worse-than-humans-even-with-monitor/
