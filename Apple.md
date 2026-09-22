@@ -61,6 +61,15 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## M5 Ultra Mac Studio Review
+
+- https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/
+- https://news.ycombinator.com/item?id=49787313
+
+## macOS 27: Workaround to avoid downloading AI models and save storage
+
+- https://www.reddit.com/r/MacOSBeta/comments/1vlnf13/workaround_to_avoid_downloading_ai_models_and/
+- https://news.ycombinator.com/item?id=49787535
 
 ## Apple releases iPhone Duo simulator and Xcode 27.1 beta
 
