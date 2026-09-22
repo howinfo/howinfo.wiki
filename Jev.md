@@ -1,3 +1,7 @@
+## Jev - Jevons paradox
+
+- First AI model calibrated performance per dollar
+
 ## Latent Space Show: Why We Made Jev — Diogo Almeida, TypeSafe Co-founder & CEO
 
 - https://www.youtube.com/watch?v=cFx9Z3ZXca0
