@@ -1,3 +1,7 @@
+## Latent Space Show: Why We Made Jev — Diogo Almeida, TypeSafe Co-founder & CEO
+
+- https://www.youtube.com/watch?v=cFx9Z3ZXca0
+
 ## JevBench, a reproducible benchmark for typed decision models
 
 - https://benchmarkheaven.com/jev-models
