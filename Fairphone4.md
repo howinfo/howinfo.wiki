@@ -84,6 +84,8 @@ Ubuntu Touch
         - ABC-mobiili: buying gas, carwash, restaurant food, etc
         - Nordea ID
         - Finnair Visa
+  - Chat: https://open-store.io/app/deltatouch.lotharketterer/
+  - Bank: https://open-store.io/app/monflo.monflo/
   - Productivity apps for Android: Wekan, Trello, ClickUp, Miro
   - F-Droid, from there can be added
     - Aurora Store, that helps with updates
