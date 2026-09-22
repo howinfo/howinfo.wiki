@@ -4,6 +4,11 @@
 
 [SmartGlasses](SmartGlasses)
 
+## I asked Meta’s Muse for its filesystem and it sent me 6.8GB
+
+- https://mouse.dev/blog/muse-runtime-export/
+- https://news.ycombinator.com/item?id=49802871
+
 ## Meta ran ads for an app promising to nudify female politicians
 
 - https://arstechnica.com/ai/2026/08/meta-ran-ads-for-an-app-promising-to-nudify-female-politicians/
