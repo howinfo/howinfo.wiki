@@ -8,6 +8,8 @@
 
 [Apple](Apple)
 
+[AdBlock](AdBlock)
+
 [Burner](Burner)
 
 [Camera](Camera)
@@ -29,6 +31,11 @@
 [Watermark](Watermark)
 
 # Backdoor wars
+
+## Apple has added persistent 'ads' to iOS, and it's driving users crazy
+
+- https://www.techradar.com/phones/iphone/i-wish-apple-would-just-stop-that-crap-apple-has-added-persistent-ads-to-ios-and-its-driving-users-crazy
+- https://news.ycombinator.com/item?id=49801939
 
 ## Apple Intelligence and Siri phones home every 15min with personal data and can not be turned off
 
