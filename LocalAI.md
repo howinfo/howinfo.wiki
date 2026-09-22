@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Laya on Mac M4 CoreML Offline
+
+- https://gist.github.com/fordnox/e592d0f68b543fd044be8e6d040863a0
+- https://news.ycombinator.com/item?id=49777106
+
 ## Getting 50 GB/S Back from the Apple Neural Engine
 
 - https://eiln.github.io/posts/ane-dma.html
