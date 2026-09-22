@@ -2,6 +2,11 @@
 
 [Claude](Claude)
 
+## Spymarks, Not Watermarks
+
+- https://brand.io/article/spymarks/
+- https://news.ycombinator.com/item?id=49794615
+
 ## Watermark Anything
 
 - https://github.com/facebookresearch/watermark-anything
