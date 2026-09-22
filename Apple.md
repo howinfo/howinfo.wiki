@@ -1,8 +1,12 @@
 [Android](Android)
 
+[Asahi](Asahi)
+
 [Backdoor](Backdoor)
 
 [Cheap](Cheap)
+
+[Emulator](Emulator)
 
 [iOS](iOS)
 

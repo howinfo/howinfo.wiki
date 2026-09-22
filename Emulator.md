@@ -1,3 +1,12 @@
+[Amiga](Amiga)
+
+[Asahi](Asahi)
+
+## Show HN: Kakehashi – Experimental userspace to run macOS binaries on Linux ARM
+
+- https://github.com/wie-project/kakehashi
+- https://news.ycombinator.com/item?id=49145937
+
 ## Tiny Emulators
 
 - https://floooh.github.io/tiny8bit-preview/

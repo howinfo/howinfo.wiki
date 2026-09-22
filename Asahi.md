@@ -1,65 +1,50 @@
 # Asahi Linux
 
-# Asahi Linux on M3 Progress Report
-
-- https://asahilinux.org/2026/09/m2-episode-1/
-- https://news.ycombinator.com/item?id=49586698
-
-# Asahi Linux Progress Report: Linux 7.2
-
-- https://asahilinux.org/2026/08/progress-report-7-2/
-- https://news.ycombinator.com/item?id=49456851
-
 ## Show HN: Kakehashi – Experimental userspace to run macOS binaries on Linux ARM
 
 - https://github.com/wie-project/kakehashi
 - https://news.ycombinator.com/item?id=49145937
 
-## Asahi Linux 7.1 Progress Report
+## Gravity Linux Alpha Release: Linux on the M4 Mac Mini with GPU and DCP Support
 
-- https://asahilinux.org/2026/06/progress-report-7-1/
+- https://gravitylinux.org/blog/early-alpha-m4-mac-mini/
+- https://news.ycombinator.com/item?id=49791468
+
+## Asahi Linux Progress reports
+
+- Asahi Linux on M3 Progress Report
+  - https://asahilinux.org/2026/09/m2-episode-1/
+  - https://news.ycombinator.com/item?id=49586698
+- Asahi Linux Progress Report: Linux 7.2
+  - https://asahilinux.org/2026/08/progress-report-7-2/
+  - https://news.ycombinator.com/item?id=49456851
+- Asahi Linux 7.1 Progress Report
+  - https://asahilinux.org/2026/06/progress-report-7-1/
   - Includes fix for macOS 27 Beta
-- https://news.ycombinator.com/item?id=48744518
-
-## Fix for this above: macOS 27 Beta Breaks The Ability To Boot Asahi Linux
-
-- https://www.phoronix.com/news/macOS-27-Beta-Breaks-Asahi
-- https://news.ycombinator.com/item?id=48462070
-
-## Upgrade to Fedora Asahi Linux Remix 44
-
-https://fedoramagazine.org/announcing-fedora-linux-44/
-
-GUI upgrade did not work, so using Konsole:
-
+  - https://news.ycombinator.com/item?id=48744518
+- Fix for this above: macOS 27 Beta Breaks The Ability To Boot Asahi Linux
+  - https://www.phoronix.com/news/macOS-27-Beta-Breaks-Asahi
+  - https://news.ycombinator.com/item?id=48462070
+- Upgrade to Fedora Asahi Linux Remix 44
+  - https://fedoramagazine.org/announcing-fedora-linux-44/
+  - GUI upgrade did not work, so using Konsole:
 ```
 # To make upgrade working, I had to remove Gambas
 sudo dnf remove gambas3*
-
 sudo dnf upgrade --refresh
-
 sudo dnf install dnf-plugin-system-upgrade
-
 sudo dnf system-upgrade download --releasever=44 --allowerasing
-
 sudo dnf5 offline reboot
-
 sudo dnf5 offline clean
-
 # Installing Gambas again
 sudo dnf install gambas3*
 ```
-
-https://lunduke.locals.com/post/7890884/asahilinux-fedora-fedora-linux-asahi-remix-44-released-upgrading-in-progress-gui-upgrade
-
-## Progress Report: Linux 7.0
-
-- https://asahilinux.org/2026/04/progress-report-7-0/
-
-## ALS (Ambient Light Sensor) working on M2 MacBook Air
-
-— [Calibration extraction & auto-brightness](https://github.com/AsahiLinux/docs/issues/248)
-- https://news.ycombinator.com/item?id=47302621
+- https://lunduke.locals.com/post/7890884/asahilinux-fedora-fedora-linux-asahi-remix-44-released-upgrading-in-progress-gui-upgrade
+- Progress Report: Linux 7.0
+  - https://asahilinux.org/2026/04/progress-report-7-0/
+- ALS (Ambient Light Sensor) working on M2 MacBook Air
+  — [Calibration extraction & auto-brightness](https://github.com/AsahiLinux/docs/issues/248)
+  - https://news.ycombinator.com/item?id=47302621
 
 ## M1 Air: Options for External Display
 
@@ -72,6 +57,8 @@ b) [DisplayLink EVDI](#displaylink-evdi)
 c) [Chromecast](#chromecast), can be laggy
 
 ## Distros
+
+
 
 #### Apple Silicon
 
@@ -88,6 +75,9 @@ c) [Chromecast](#chromecast), can be laggy
   - Set Mac to boot to macOS, at macOS Settings
   - If you mess up partitions, Mac does not boot, so you need another Mac to restore macOS in DFU mode: https://support.apple.com/en-us/108900
 - Distros:
+  - Gravity Linux Alpha Release: Linux on the M4 Mac Mini with GPU and DCP Support
+    - https://gravitylinux.org/blog/early-alpha-m4-mac-mini/
+    - https://news.ycombinator.com/item?id=49791468
   - Asahi Fedora Remix, official distro: https://asahilinux.org
   - Ubuntu: https://ubuntuasahi.org
   - Debian: https://wiki.debian.org/Teams/Bananas
