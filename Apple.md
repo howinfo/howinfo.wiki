@@ -73,6 +73,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Apple Intelligence and Siri phones home every 15min with personal data and can not be turned off
+
+- https://dbushell.com/2026/09/22/apple-intelligence/
+- https://news.ycombinator.com/item?id=49797982
+
 ## M5 Ultra Mac Studio Review
 
 - https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/

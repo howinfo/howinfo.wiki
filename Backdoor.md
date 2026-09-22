@@ -30,6 +30,11 @@
 
 # Backdoor wars
 
+## Apple Intelligence and Siri phones home every 15min with personal data and can not be turned off
+
+- https://dbushell.com/2026/09/22/apple-intelligence/
+- https://news.ycombinator.com/item?id=49797982
+
 ## Border agents can search cellphones without a warrant or reasonable suspicion
 
 - https://lawandcrime.com/high-profile/the-government-was-entitled-trumps-border-agents-can-now-search-cellphones-without-a-warrant-probable-cause-or-reasonable-suspicion-2nd-circuit-rules/
