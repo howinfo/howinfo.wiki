@@ -181,6 +181,9 @@
 
 ## Alternatives
 
+- AI coding has made CI a bottleneck, so we reworked ours to keep up
+  - https://linear.app/now/ci-bottleneck-reworked
+  - https://news.ycombinator.com/item?id=49792067
 - Our GitHub Actions bill kept climbing, so we moved CI to one box
   - https://github.com/senoff/self-hosted-ci-runner
   - https://news.ycombinator.com/item?id=49612772

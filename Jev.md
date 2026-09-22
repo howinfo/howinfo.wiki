@@ -1,3 +1,8 @@
+## JevBench, a reproducible benchmark for typed decision models
+
+- https://benchmarkheaven.com/jev-models
+- https://news.ycombinator.com/item?id=49800574
+
 ## Awesome Jev
 
 - https://github.com/Amal-David/awesome-jev
