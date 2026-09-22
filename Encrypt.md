@@ -1,3 +1,8 @@
+## OpenAI GPT–6 Astra breaks Enigma message that has resisted solution since 2005
+
+- https://www.cryptocellar.org/bgac/the-mvueh-break.html
+- https://news.ycombinator.com/item?id=49801324
+
 ## Updates on HEIR, the Homomorphic Encryption Compiler Project
 
 - https://www.jeremykun.com/2026/09/04/updates-on-heir-homomorphic-encryption/
