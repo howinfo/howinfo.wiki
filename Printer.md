@@ -1,3 +1,10 @@
+## Best color laser multifunction scanner printer
+
+- Brother DCP-L8410CDW series
+- USB, Ethernet, WLAN
+- Compatible with all OS, like Amiga Linux Mac Windows etc
+- https://store.brother.fi/devices/laser/dcp/dcpl8410cdw
+
 ## An open hardware printer you can understand, repair, and upgrade
 
 - https://www.crowdsupply.com/open-tools/open-printer
