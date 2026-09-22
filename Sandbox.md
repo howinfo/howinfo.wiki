@@ -1,3 +1,8 @@
+## Show HN: Drop – a rootless Linux sandbox with gVisor support
+
+- https://droprun.sh
+- https://news.ycombinator.com/item?id=49801329
+
 ## Scaling to 1M concurrent sandboxes in seconds
 
 - https://modal.com/blog/scaling-to-1-million-concurrent-sandboxes-in-seconds
