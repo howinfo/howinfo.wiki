@@ -4,6 +4,11 @@
 
 [Solar](Solar)
 
+## HERMES radio enables voice and data communication over vast distances
+
+- https://spectrum.ieee.org/hermes-shortwave-radio-digital-data
+- https://news.ycombinator.com/item?id=49789228
+
 ## QuadRF can spot drones and see WiFi through my wall
 
 - https://www.jeffgeerling.com/blog/2026/quadrf-can-spot-drones-and-see-wifi-through-my-wall/
