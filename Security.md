@@ -14,6 +14,11 @@ Hardware: [CPU](CPU) - [GPU](GPU) - [Phone](Phone) - [Laptop](Laptop) - [YubiKey
 
 OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS](DOS) - [Haiku](Haiku) - [Amiga](Amiga) - [Atari](Atari)
 
+## After AI models escaped testing environments,Irregular seeks $1.5B valuation
+
+- https://www.calcalistech.com/ctechnews/article/13p5khsib
+- https://news.ycombinator.com/item?id=49822442
+
 ## OpenAI 'agent' hacked Australia's health service
 
 - https://www.ft.com/content/56133ef4-377b-4e35-a939-f199ceb64507
