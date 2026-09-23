@@ -4,6 +4,11 @@
 
 [SmartGlasses](SmartGlasses)
 
+## Surprise, Meta's latest AI gimmick is just underpaid humans
+
+- https://www.avclub.com/meta-muse-ai-human-labor
+- https://news.ycombinator.com/item?id=49822903
+
 ## Muse, Meta's extraordinarily privileged AI assistant, has a serious 0-day
 
 - https://arstechnica.com/security/2026/09/muse-metas-extraordinarily-privileged-ai-assistant-has-a-serious-0-day/
