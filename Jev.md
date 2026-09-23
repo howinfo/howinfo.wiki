@@ -28,3 +28,8 @@
 
 - https://arcturus-labs.com/blog/2026/09/21/will-openai-eat-jevs-lunch/
 - https://news.ycombinator.com/item?id=49802161
+
+## OpenAI is well positioned to fast-follow Jev
+
+- https://arcturus-labs.com/blog/2026/09/21/will-openai-eat-jevs-lunch/
+- https://news.ycombinator.com/item?id=49802161
