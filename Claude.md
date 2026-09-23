@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Claude Code reads AGENTS.md only when telemetry is on
+
+- https://blog.szypowi.cz/p/claude-code-reads-agents.md-only-when-telemetry-is-on/
+- https://news.ycombinator.com/item?id=49814947
+
 ## Anthropic finally adds AGENTS.md support to Claude Code
 
 - https://twitter.com/trq212/status/2101009392611278961
