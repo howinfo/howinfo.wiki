@@ -1,3 +1,8 @@
+## I built the Jev architecture one year ago and open-sourced it
+
+- https://www.reddit.com/r/LocalLLaMA/comments/1wijo3e/i_literally_built_the_jev_architecture_one_year/
+- https://news.ycombinator.com/item?id=49806864
+
 ## Jev - Jevons paradox
 
 - First AI model calibrated performance per dollar
