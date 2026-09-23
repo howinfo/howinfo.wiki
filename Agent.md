@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Unreal Agent
+
+- https://unreallabs.ai/blog/unreal-agent/
+- https://news.ycombinator.com/item?id=49805748
+
 ## Launch HN: Bullet (YC S26) – A Faster Coding Agent
 
 - https://www.codewithbullet.com
