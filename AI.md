@@ -359,6 +359,8 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- The AI Resistance is Forming 
+  - https://www.youtube.com/watch?v=OYwJz-Pypvo
 - Microsoft exec called AI scraping 'the largest theft of labor in human history'
   - https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal/
   - https://news.ycombinator.com/item?id=49752056
