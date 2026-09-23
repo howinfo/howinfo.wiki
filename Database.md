@@ -6,6 +6,8 @@
 
 [DuckDB](DuckDB)
 
+[FoxPro](FoxPro)
+
 [MCP](MCP)
 
 [ORM](ORM)

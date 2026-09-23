@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Woman Arrested, Dragged Away After Speaking About Flock at City Council Meeting
+
+- https://www.404media.co/woman-arrested-after-city-council-denies-residents-right-to-speak-on-flock-cameras/
+- https://news.ycombinator.com/item?id=49817877
+
 ## You Hate Flock? Well There's More...
 
 - https://www.youtube.com/watch?v=UTWg-VALaV0
