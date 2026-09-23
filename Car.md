@@ -1,5 +1,10 @@
 [ChatControl](ChatControl)
 
+## GPT-6 Astra has gained the ability to drive a car
+
+- https://drivingbench.com
+- https://news.ycombinator.com/item?id=49817404
+
 ## Your car is selling your data
 
 - https://www.theverge.com/column/994172/your-car-is-selling-your-data
