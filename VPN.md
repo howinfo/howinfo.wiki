@@ -1,5 +1,10 @@
 [AgeVerification](AgeVerification)
 
+## Obscura: VPN that can't log your activity
+
+- https://obscura.com/#faq-technical
+- https://news.ycombinator.com/item?id=49807003
+
 ## Win: VPN not blocked
 
 - https://www.youtube.com/watch?v=A8seLprk9K8
