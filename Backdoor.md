@@ -26,6 +26,8 @@
 
 [Sideloading](Sideloading)
 
+[SmartWatch](SmartWatch)
+
 [Snowden](Snowden)
 
 [Watermark](Watermark)
