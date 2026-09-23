@@ -32,6 +32,10 @@
 
 # Backdoor wars
 
+## Apple Watch is always listening
+
+- https://www.youtube.com/watch?v=pOX1l1edBME
+
 ## Apple has added persistent 'ads' to iOS, and it's driving users crazy
 
 - https://www.techradar.com/phones/iphone/i-wish-apple-would-just-stop-that-crap-apple-has-added-persistent-ads-to-ios-and-its-driving-users-crazy
