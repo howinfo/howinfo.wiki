@@ -2,6 +2,8 @@
 
 [Julia](Julia)
 
+[NPU](NPU)
+
 [RAM](RAM)
 
 [Rust](Rust)
