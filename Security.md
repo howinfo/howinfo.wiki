@@ -14,6 +14,11 @@ Hardware: [CPU](CPU) - [GPU](GPU) - [Phone](Phone) - [Laptop](Laptop) - [YubiKey
 
 OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS](DOS) - [Haiku](Haiku) - [Amiga](Amiga) - [Atari](Atari)
 
+## OpenAI 'agent' hacked Australia's health service
+
+- https://www.ft.com/content/56133ef4-377b-4e35-a939-f199ceb64507
+- https://news.ycombinator.com/item?id=49823062
+
 ## Google's Gemini AI hacked three companies in security test
 
 - "In Soviet USA, Big Tech AI doesn't just assist companies—it owns them."
