@@ -1,3 +1,12 @@
+## SomeOrdinaryGamers: The FBI has been hacked
+
+- https://www.youtube.com/watch?v=KN15x2zTh5w
+
+## FBI Hack Exposed FBI's Own Hacking Unit
+
+- https://www.404media.co/fbi-hack-exposed-fbis-own-hacking-unit-remote-operations-shinyhunters/
+- https://news.ycombinator.com/item?id=49823456
+
 ## FBI couldn't get into WaPo reporter's iPhone because Lockdown Mode enabled
 
 - https://www.404media.co/fbi-couldnt-get-into-wapo-reporters-iphone-because-it-had-lockdown-mode-enabled/
