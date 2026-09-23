@@ -1,3 +1,8 @@
+## 'We hacked the FBI:' Hackers say they have data on all FBI employees
+
+- https://www.404media.co/we-hacked-the-fbi-hackers-say-they-have-data-on-all-fbi-employees/
+- https://news.ycombinator.com/item?id=49805278
+
 ## SomeOrdinaryGamers: The FBI has been hacked
 
 - https://www.youtube.com/watch?v=KN15x2zTh5w
