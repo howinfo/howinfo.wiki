@@ -1,3 +1,8 @@
+## Jev in 25 Lines of Python
+
+- https://www.nobodywho.ai/posts/jev-in-25-lines/
+- https://news.ycombinator.com/item?id=49812769
+
 ## I built the Jev architecture one year ago and open-sourced it
 
 - https://www.reddit.com/r/LocalLLaMA/comments/1wijo3e/i_literally_built_the_jev_architecture_one_year/
