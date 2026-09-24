@@ -10,6 +10,11 @@
 
 # Meta
 
+## Meta VR Glasses
+
+- https://www.meta.com/fi/vr-glasses/
+- https://news.ycombinator.com/item?id=49824268
+
 ## Meta Files Patent for Facial Recognition, Automatic Recording of People
 
 - https://www.privacyguides.org/news/2026/08/17/meta-files-patent-for-facial-recognition-automatic-recording-of-people/
