@@ -34,6 +34,11 @@
 
 # Backdoor wars
 
+## Two-Tier Encryption in the UK – Identical Apple Devices, Different Protection
+
+- https://macanorak.com/two-tier-encryption-in-the-uk/
+- https://news.ycombinator.com/item?id=49828731
+
 ## Apple Watch is always listening
 
 - https://www.youtube.com/watch?v=pOX1l1edBME
