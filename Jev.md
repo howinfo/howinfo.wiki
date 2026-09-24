@@ -1,3 +1,8 @@
+## Jev Can't Be Calibrated
+
+- https://www.alexmolas.com/2026/09/23/jev-cant-be-calibrated.html
+- https://news.ycombinator.com/item?id=49816899
+
 ## Jev in 25 Lines of Python
 
 - https://www.nobodywho.ai/posts/jev-in-25-lines/
