@@ -4,6 +4,11 @@
 
 [Security](Security)
 
+## The newest ESP32 can run Linux and it's getting close to a Raspberry Pi
+
+- https://www.xda-developers.com/newest-esp32-run-linux-close-to-raspberry-pi/
+- https://news.ycombinator.com/item?id=49828969
+
 ## RotaryCell: Making an unmodified rotary phone work over LTE with an ESP32-S3
 
 - https://github.com/fregacmols/RotaryCell
