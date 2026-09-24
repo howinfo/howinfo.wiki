@@ -2,6 +2,11 @@
 
 [Smell](Smell)
 
+## Claude discovers a novel enzyme system with CRISPR-like repeats
+
+- https://www.anthropic.com/news/claude-discovers-novel-enzyme-system
+- https://news.ycombinator.com/item?id=49820134
+
 ## Moderna reports first positive Phase 3 for mRNA neoantigen therapy in melanoma
 
 - https://twitter.com/NoubarAfeyan/status/2090050162441752787
