@@ -359,6 +359,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- Tutoring company tells parents to save their money and 'use AI instead'
+  - https://www.afr.com/policy/health-and-education/tutoring-company-tell-parents-to-save-their-money-and-use-ai-instead-20260923-p60z0r
+  - https://news.ycombinator.com/item?id=49831690
 - The AI Resistance is Forming 
   - https://www.youtube.com/watch?v=OYwJz-Pypvo
 - Microsoft exec called AI scraping 'the largest theft of labor in human history'
