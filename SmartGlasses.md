@@ -10,6 +10,11 @@
 
 # Meta
 
+## Meta takes down a critical video about meta AI Glasses after filming at Meta
+
+- https://www.reddit.com/r/facebook/comments/1wotwrk/meta_takes_down_a_critical_video_about_meta_ai/
+- https://news.ycombinator.com/item?id=49827794
+
 ## Meta VR Glasses
 
 - https://www.meta.com/fi/vr-glasses/
