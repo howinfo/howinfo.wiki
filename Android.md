@@ -2,6 +2,8 @@
 
 [EU](EU)
 
+[F-Droid](F-Droid)
+
 [GrapheneOS](GrapheneOS)
 
 [Linux](Linux)
@@ -69,16 +71,6 @@
 - https://imdanielkendall.com/the-great-software-regress-how-move-fast-and-break-things-broke-our-lives/
 - https://news.ycombinator.com/item?id=48941129
 
-## Android Developer Verification: Threat masquerading as protection
-
-- https://f-droid.org/2026/07/01/adv-malware.html
-- https://news.ycombinator.com/item?id=48755965
-
-## Keep Android Open
-
-- https://keepandroidopen.org/en/
-- https://news.ycombinator.com/item?id=47935853
-
 ## Android now stops you sharing your location in photos
 
 - https://shkspr.mobi/blog/2026/04/android-now-stops-you-sharing-your-location-in-photos/
@@ -107,14 +99,6 @@
 
 - https://android-developers.googleblog.com/2026/03/android-developer-verification.html
 - https://news.ycombinator.com/item?id=47442690
-
-## F-Droid: Keep Android Open
-
-- https://f-droid.org/2026/02/20/twif.html
-- https://news.ycombinator.com/item?id=47091419
-- Why Brave is opposing Google's Android developer registry
-  - https://brave.com/blog/keep-android-open/
-  - https://news.ycombinator.com/item?id=47288304
 
 ## Samsung Galaxy update removes Android recovery menu tools, including sideloading
 
@@ -145,15 +129,6 @@
 - https://news.ycombinator.com/item?id=46194315
 - https://archive.is/hrsNV
 
-## What we talk about when we talk about sideloading
-
-- https://f-droid.org/2025/10/28/sideloading.html
-- https://archive.is/U4LvF
-- https://keepandroidopen.org
-- https://archive.is/cBkBK
-- https://news.ycombinator.com/item?id=45736479
-- https://archive.is/ATgV3
-
 ## Hackers can steal 2FA codes and private messages from Android phones
 
 - https://arstechnica.com/security/2025/10/no-fix-yet-for-attack-that-lets-hackers-pluck-2fa-codes-from-android-phones/
@@ -182,10 +157,6 @@
 
 - https://www.androidauthority.com/android-developer-verification-requirements-3590911/
 - https://news.ycombinator.com/item?id=45016036
-
-## F-Droid build servers can't build modern Android apps due to outdated CPUs
-
-- https://news.ycombinator.com/item?id=44884709
 
 ## Following Google's pulling back of the Android source tree, alternative Android operating systems are either changing tact, shutting down, and undergoing a reformation
 
