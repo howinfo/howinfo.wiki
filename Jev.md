@@ -1,3 +1,8 @@
+## Ollaya – Ollama for open-source, Jev-style decision models
+
+- https://ollaya.dev
+- https://news.ycombinator.com/item?id=49848269
+
 ## Jev Can't Be Calibrated
 
 - https://www.alexmolas.com/2026/09/23/jev-cant-be-calibrated.html
