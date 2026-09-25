@@ -27,6 +27,15 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Saku 2026: Mike Battilana from Amiga gives presentation in Finland – Amiga Update
+
+- Video released 15 hours ago at 2026-09-20.
+- https://www.youtube.com/watch?v=8jUCni7hRXY
+
+## Saku 2026: Amiga UNIX – The Other Amiga presentation (and world premiere of 68040/68060 patch)
+
+- https://www.youtube.com/watch?v=7xiYYj9FCes
+
 ## Amiga Unix, Again
 
 - https://amigaux.org
