@@ -1,3 +1,8 @@
+## A single function Jev-like wrapper for LLMs, including vision models
+
+- http://allanrbo.blogspot.com/2026/09/a-jev-like-wrapper-for-llms-including.html
+- https://news.ycombinator.com/item?id=49853175
+
 ## Ollaya – Ollama for open-source, Jev-style decision models
 
 - https://ollaya.dev
