@@ -14,6 +14,11 @@ Hardware: [CPU](CPU) - [GPU](GPU) - [Phone](Phone) - [Laptop](Laptop) - [YubiKey
 
 OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS](DOS) - [Haiku](Haiku) - [Amiga](Amiga) - [Atari](Atari)
 
+## OpenAI’s Systems Went Rogue and Meddled With U.S. Government Websites
+
+- https://www.nytimes.com/2026/09/25/technology/openais-ai-us-government-websites.html
+- https://news.ycombinator.com/item?id=49851355
+
 ## After AI models escaped testing environments,Irregular seeks $1.5B valuation
 
 - https://www.calcalistech.com/ctechnews/article/13p5khsib
