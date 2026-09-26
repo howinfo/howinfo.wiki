@@ -1,3 +1,8 @@
+## Show HN: Jevgpt – reinventing the wheel with another wheel
+
+- https://github.com/giga-james/jevgpt
+- https://news.ycombinator.com/item?id=49823332
+
 ## A single function Jev-like wrapper for LLMs, including vision models
 
 - http://allanrbo.blogspot.com/2026/09/a-jev-like-wrapper-for-llms-including.html
