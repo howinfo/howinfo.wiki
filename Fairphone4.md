@@ -9,6 +9,7 @@
 ## postmarketOS has been renamed to Nura
 
 - https://nura.eco/blog/2026/09/27/nura-rename/
+- https://news.ycombinator.com/item?id=49867553
 
 ## SAMTIME Video Review
 
