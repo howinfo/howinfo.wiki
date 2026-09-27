@@ -4,6 +4,8 @@
 
 - https://github.com/tobi/walgit
 - https://news.ycombinator.com/item?id=49420598
+- https://github.com/rgodha24/walgithub
+- https://news.ycombinator.com/item?id=49852832
 
 ## Show HN: Git bayesect – Bayesian Git bisection for non-deterministic bugs
 
