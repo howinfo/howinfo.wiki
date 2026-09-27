@@ -6,18 +6,22 @@
 - In English: https://en.wikipedia.org/wiki/Fairphone_4
 - Suomeksi: https://fi.wikipedia.org/wiki/Fairphone
 
+## postmarketOS has been renamed to Nura
+
+- https://nura.eco/blog/2026/09/27/nura-rename/
+
 ## SAMTIME Video Review
 
 - Ubuntu Touch https://www.youtube.com/watch?v=CeuvLg6_f-E
-- postmarketOS https://www.youtube.com/watch?v=ZsJqJ7NQSPg
+- Nura https://www.youtube.com/watch?v=ZsJqJ7NQSPg
 
 ## Status
 
-I'm very happy with Fairphone 4, I have 2 of those, each running different OS. Fairphone 4 is available at local computer shop. There are many different operating system alternatives that already exists and works. Ubuntu Touch has working mobile Internet, has Waydroid for LineageOS apps to run at top of Ubuntu Touch, etc. LineageOS with Android 14, postmarketOS with Gnome/KDE/Phosh etc.
+I'm very happy with Fairphone 4, I have 2 of those, each running different OS. Fairphone 4 is available at local computer shop. There are many different operating system alternatives that already exists and works. Ubuntu Touch has working mobile Internet, has Waydroid for LineageOS apps to run at top of Ubuntu Touch, etc. LineageOS with Android 14, Nura with Gnome/KDE/Phosh etc.
 
 https://github.com/howinfo/howinfo/wiki/Fairphone4
 
-Fairphone 5 most likely works well now with Ubuntu Touch and postmarketOS.
+Fairphone 5 most likely works well now with Ubuntu Touch and Nura.
 
 https://github.com/howinfo/howinfo/wiki/Fairphone5
 
@@ -106,16 +110,16 @@ Ubuntu Touch
 - Mobile Internet and Hotspot works at Ubuntu Touch
 - Camera works at Ubuntu Touch
 
-postmarketOS Gnome Edge, KDE, Phosh, Sway
+Nura Gnome Edge, KDE, Phosh, Sway
 
-- Mobile Internet and Hotspot does work newest at postmarketOS
+- Mobile Internet and Hotspot does work newest at Nura
 - Camera does not work with default camera app, but may work with some different camera app
 - Can be installed with Ubuntu Touch installer
 - Fairphone4 USB-C to adapter where USB-A bluetooth keyboard and mouse
 - Fairphone4 display from 200x to 100x zoom to show more
 - Fairphone4 Chromium Cast to ChromeCast, showing fullscreen of smartphone at TV
 
-## Touch now works at Blender 5 at postmarketOS Fairphone 4
+## Touch now works at Blender 5 at Nura Fairphone 4
 
 ```
 sudo su
@@ -127,23 +131,25 @@ apk install blender
 
 I used bluetooth mouse and bluetooth keyboard for setting up resolution and screen direction from Gnome desktop menus and Blender menus, because Blender menus were too small to click with finger touch. After this, menus are big enough at Blender to use finger touch.
 
-<img src="https://howinfo.github.io/Fairphone4/blender.png" width="100%" height="auto" alt="Blender at postmarketOS Gnome" />
+<img src="https://howinfo.github.io/Fairphone4/blender.png" width="100%" height="auto" alt="Blender at Nura Gnome" />
 
-## Install postmarketOS
+## Install Nura
 
-Easiest is to use web installer: https://flash.postmarketos.org
+Easiest is to use web installer: https://flash.nura.eco
 
-I currently prefer postmarketOS KDE version.
+I currently prefer Nura Gnome version.
 
-Dual Boot I did not try yet: https://wiki.postmarketos.org/wiki/Dual_Booting
+Dual Boot I did not try yet:
 
-postmarketOS is full Linux, so it is possible to install LibreOffice, Gimp, Blender etc.
+- https://wiki.nura.eco/wiki/Dual_Booting
+
+Nura is full Linux, so it is possible to install LibreOffice, Gimp, Blender etc.
 But Blender does not yet support touch, using bluetooth mouse and bluetooth keyboard is required.
 
 After install, press power button shortly to turn on display. Swipe from bottom to top.
-postmarketOS has password 147147 .
+Nura has password 147147 .
 
-Updating postmarketOS at Terminal, and installing compiler (alpine-sdk) etc:
+Updating Nura at Terminal, and installing compiler (alpine-sdk) etc:
 
 ´´´
 flatpak upgrade
@@ -159,7 +165,7 @@ apk del blender
 
 Other links:
 
-- https://postmarketos.org/blog/2024/07/21/pmOS-update-2024-07/
+- https://nura.eco/blog/2024/07/21/pmOS-update-2024-07/
 - https://news.ycombinator.com/item?id=41031449
 
 ## Install Ubuntu Touch
@@ -283,7 +289,7 @@ At Gnome Edge:
   - For me, using M1 Air power USB-C to USB-C cable to Fairphone4, with Mac Ubuntu Touch installer, did work
     - You may check what cable works, to flash recovery. Try many different cables, if one does not work.
     - Download adb for Mac https://developer.android.com/tools/releases/platform-tools
-    - Install LineageOS recovery, after that using Ubuntu Touch installer / postmarketOS / Gnome works:
+    - Install LineageOS recovery, after that using Ubuntu Touch installer / Nura / Gnome works:
       - Download LineageOS files https://download.lineageos.org/devices/FP4/builds
       - LineageOS wiki page here: https://wiki.lineageos.org/devices/FP4/
       - Installation guide https://wiki.lineageos.org/devices/FP4/install
@@ -293,7 +299,7 @@ At Gnome Edge:
       - At Mac: `./fastboot flash recovery recovery.img`
     - Note: Installing some OS with Ubuntu Touch sometimes works, sometimes not
     - If install fails, in fastboot mode install LineageOS recovery, then it's possible to try installing again with Ubuntu Touch installer
-    - Use Ubuntu Touch installer / postmarketOS / Gnome
+    - Use Ubuntu Touch installer / Nura / Gnome
       - After that, check with Fairphone4 power button clicking lightly once, to turn on display
       - Login with password: `147147`
       - At terminal, type: `sudo su`
@@ -317,7 +323,7 @@ At Gnome Edge:
     - HexChat
     -  Terminal for compiling my code
   - Ubuntu Touch
-  - postmarketOS
+  - Nura
     - Phosh
     - Gnome
     - KDE Plasma Mobile
@@ -328,7 +334,7 @@ At Gnome Edge:
 - Fairphone OS Android 13
   - https://support.fairphone.com/hc/en-us/articles/9979180437393-Fairphone-OS
 
-## postmarketOS Phosh
+## Nura Phosh
 
 - There could be some 5G support. Trying to test.
 - Password: 147147
