@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Flock Wants the Most Detailed Map of Its Surveillance Cameras Taken Offline
+
+- https://theintercept.com/2026/09/24/how-many-flock-devices-in-united-states-300000/
+- https://news.ycombinator.com/item?id=49884363
+
 ## N.Y.P.D. Officers Used Flock Safety to Track License Plates Without a Contract
 
 - https://www.nytimes.com/2026/09/28/nyregion/nyc-flock-nypd-surveillance-cameras.html
