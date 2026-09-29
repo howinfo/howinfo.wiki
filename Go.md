@@ -6,6 +6,16 @@
 
 [Wasm](Wasm)
 
+## Go Concurrency Distilled
+
+- https://antonz.org/go-concurrency-distilled/
+- https://news.ycombinator.com/item?id=49856988
+
+## Don't couple your Go code to GitHub
+
+- https://iain.rocks/blog/dont-couple-your-go-code-to-github
+- https://news.ycombinator.com/item?id=49868404
+
 ## Go is an ideal language for AI-assisted software engineering
 
 - https://developers.googleblog.com/why-go-is-an-ideal-language-for-ai-assisted-software-engineering/
