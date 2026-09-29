@@ -50,6 +50,11 @@
 
 [Water](Water)
 
+## RRSI: Regularized Recursive Self-Improvement of Agent Harnesses
+
+- https://github.com/google-research/rrsi
+- https://news.ycombinator.com/item?id=49881797
+
 ## AMD unveils Threadripper Halo Station, an AI workstation packing 96 cores
 
 - https://www.tomshardware.com/pc-components/cpus/amd-unveils-threadripper-halo-station-an-ai-workstation-packing-96-cores-and-dual-liquid-cooled-mi350p-accelerators-the-most-powerful-workstation-in-the-world-can-run-trillion-parameter-models-says-amd
