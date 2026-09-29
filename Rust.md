@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## The state of SIMD in Rust in 2026
+
+- https://shnatsel.github.io/state-of-simd-rust-2026/
+- https://news.ycombinator.com/item?id=49844629
+
 ## Writing Rust code that's fast by asking agents to make the code faster
 
 - https://minimaxir.com/2026/09/agentic-iteration/
