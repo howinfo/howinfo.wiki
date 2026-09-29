@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Self-Hosting on the Dark Web
+
+- https://david.alvarezrosa.com/posts/self-hosting-on-the-dark-web/
+- https://news.ycombinator.com/item?id=49870295
+
 ## Self-host your mail server
 
 - https://blog.haschek.at/2026/you-should-selfhost-your-mail.html
