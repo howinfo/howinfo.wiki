@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Cloud Agents Are Inevitable AI Prisons
+
+- https://normanponte.io/19df691f
+- https://news.ycombinator.com/item?id=49820267
+
 ## Drawgent: Coding agent on a live Excalidraw canvas
 
 - https://tangled.org/yanndegat.tngl.sh/drawgent
