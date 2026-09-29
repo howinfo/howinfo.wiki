@@ -2,6 +2,11 @@
 
 [AgeVerification](AgeVerification)
 
+## GrapheneOS – When an app is slow
+
+- https://blog.wirelessmoves.com/2026/09/grapheneos-when-an-app-is-slow.html
+- https://news.ycombinator.com/item?id=49882208
+
 ## Android 17 is the first since 3.x to add new APIs without releasing to the AOSP 
 
 - https://grapheneos.social/@GrapheneOS/117282080803799576
