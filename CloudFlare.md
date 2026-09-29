@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Bringing PostgreSQL Closer to the Edge at Cloudflare
+
+- https://www.infoq.com/articles/cloudflare-distributed-postgres/
+- https://news.ycombinator.com/item?id=49887466
+
 ## Python Workers are now generally available
 
 - https://blog.cloudflare.com/python-workers-ga/
