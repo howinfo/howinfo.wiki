@@ -2,6 +2,11 @@
 
 [Smell](Smell)
 
+## Which Diet Is Best to Lower Liver Fat and Improve Insulin Sensitivity?
+
+- https://nourishedbyscience.com/keto_and_liverfat/
+- https://news.ycombinator.com/item?id=49876861
+
 ## Prenatal exposure to the plasticizer DEHP increases autism and ADHD
 
 - https://linkinghub.elsevier.com/retrieve/pii/S2666634026002941
