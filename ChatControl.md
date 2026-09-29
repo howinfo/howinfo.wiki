@@ -1,5 +1,10 @@
 [Car](Car)
 
+## Chat Control: EU states want to legalize comprehensive mass scans indirectly
+
+- https://www.heise.de/en/news/Chat-control-EU-states-want-to-legalize-comprehensive-mass-scans-indirectly-11468680.html
+- https://news.ycombinator.com/item?id=49889902
+
 ## EU Pushes Mass Chat Scanning Onto Millions Who Don't Approve
 
 - www.youtube.com/watch?v=uy_brLDX6tI
