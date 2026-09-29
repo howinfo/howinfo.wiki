@@ -4,6 +4,11 @@
 
 [Security](Security)
 
+## Guitar amp and effects pedal built on the Waveshare ESP32-S3-Touch-AMOLED-2.06
+
+- https://github.com/dashersw/coyopedal
+- https://news.ycombinator.com/item?id=49852600
+
 ## ESP32S3 cluster running 1.58-bit (BitNet) Language model
 
 - https://github.com/Low-Zi-Hong/ESP32s3-LLM-Cluster
