@@ -2,6 +2,11 @@
 
 [Smell](Smell)
 
+## Prenatal exposure to the plasticizer DEHP increases autism and ADHD
+
+- https://linkinghub.elsevier.com/retrieve/pii/S2666634026002941
+- https://news.ycombinator.com/item?id=49886191
+
 ## Claude discovers a novel enzyme system with CRISPR-like repeats
 
 - https://www.anthropic.com/news/claude-discovers-novel-enzyme-system
