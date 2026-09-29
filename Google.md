@@ -1,5 +1,10 @@
 [Email](Email)
 
+## When did Google get so weird?
+
+- https://sancho.bearblog.dev/google-weird/
+- https://news.ycombinator.com/item?id=49870367
+
 ## Google deleting all recently inactive accounts without phone number
 
 - https://news.ycombinator.com/item?id=48872175

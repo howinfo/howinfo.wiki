@@ -4,6 +4,11 @@
 
 [Solar](Solar)
 
+## Simulating Airband AM Radios
+
+- https://bitbashing.io/am-radio.html
+- https://news.ycombinator.com/item?id=49862602
+
 ## HERMES radio enables voice and data communication over vast distances
 
 - https://spectrum.ieee.org/hermes-shortwave-radio-digital-data
