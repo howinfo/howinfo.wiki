@@ -1,3 +1,8 @@
+## Show HN: Hntui – A TUI for Hacker News
+
+- https://github.com/ahmd-sh/hntui
+- https://news.ycombinator.com/item?id=49876760
+
 ## Analyzing database trends through 1.8M Hacker News headlines
 
 - https://camelai.com/blog/hn-database-hype/
