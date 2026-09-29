@@ -2,6 +2,11 @@
 
 [MemorySafety](MemorySafety)
 
+## C's Flexible Integer Sizes Were Not a Design Mistake
+
+- https://pikuma.com/blog/c-integer-sizes-not-a-mistake
+- https://news.ycombinator.com/item?id=49845114
+
 ## Tail-call optimization in C is relatively recent (2025)
 
 - https://lwn.net/Articles/1034703/
