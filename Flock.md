@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## N.Y.P.D. Officers Used Flock Safety to Track License Plates Without a Contract
+
+- https://www.nytimes.com/2026/09/28/nyregion/nyc-flock-nypd-surveillance-cameras.html
+- https://news.ycombinator.com/item?id=49880811
+
 ## Woman Arrested, Dragged Away After Speaking About Flock at City Council Meeting
 
 - https://www.404media.co/woman-arrested-after-city-council-denies-residents-right-to-speak-on-flock-cameras/
