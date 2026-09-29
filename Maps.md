@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## Show HN: Hacker Atlas - A map of what Hacker News talks about
+
+- https://hackeratlas.com
+- https://news.ycombinator.com/item?id=49844497
+
 ## Sky Map 2000 – Star Atlas and Planetarium
 
 - https://skymap2000.com
