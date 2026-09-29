@@ -1,5 +1,10 @@
 [EU](EU)
 
+## Replacing the old battery on rechargeable bike lights
+
+- https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/
+- https://news.ycombinator.com/item?id=49866515
+
 ## Buy Your Friends Batteries
 
 - Is this ad from some battery company ?
