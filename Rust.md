@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Rust for C# and .NET developers guide by Microsoft
+
+- https://microsoft.github.io/rust-for-dotnet-devs/latest/
+- https://news.ycombinator.com/item?id=49864990
+
 ## The state of SIMD in Rust in 2026
 
 - https://shnatsel.github.io/state-of-simd-rust-2026/
