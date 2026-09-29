@@ -4,6 +4,11 @@
 
 [Security](Security)
 
+## ESP32S3 cluster running 1.58-bit (BitNet) Language model
+
+- https://github.com/Low-Zi-Hong/ESP32s3-LLM-Cluster
+- https://news.ycombinator.com/item?id=49884625
+
 ## The newest ESP32 can run Linux and it's getting close to a Raspberry Pi
 
 - https://www.xda-developers.com/newest-esp32-run-linux-close-to-raspberry-pi/

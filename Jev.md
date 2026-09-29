@@ -1,3 +1,13 @@
+## Jeeves. Reasoning improves Jev-like decision models
+
+- https://github.com/PostHog/jeeves
+- https://news.ycombinator.com/item?id=49891290
+
+## Jeff – Jev-compatible 0.8B decision models, trained at home, ~30 ms
+
+- https://github.com/firelex/jeff
+- https://news.ycombinator.com/item?id=49883844
+
 ## Show HN: Jevgpt – reinventing the wheel with another wheel
 
 - https://github.com/giga-james/jevgpt

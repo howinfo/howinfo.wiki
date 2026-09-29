@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## MicroLLM Lab – Try 7 tiny LLM's in the browser
+
+- https://stateofutopia.com/experiments/microllmlab/
+- https://news.ycombinator.com/item?id=49882781
+
 ## Laya on Mac M4 CoreML Offline
 
 - https://gist.github.com/fordnox/e592d0f68b543fd044be8e6d040863a0

@@ -14,6 +14,11 @@ Hardware: [CPU](CPU) - [GPU](GPU) - [Phone](Phone) - [Laptop](Laptop) - [YubiKey
 
 OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS](DOS) - [Haiku](Haiku) - [Amiga](Amiga) - [Atari](Atari)
 
+## New Cyber-OSINT model released
+
+- https://twitter.com/0x0SojalSec/status/2104736980768866439
+- https://news.ycombinator.com/item?id=49890829
+
 ## OpenAI’s Systems Went Rogue and Meddled With U.S. Government Websites
 
 - https://www.nytimes.com/2026/09/25/technology/openais-ai-us-government-websites.html
