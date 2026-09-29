@@ -14,6 +14,11 @@ Hardware: [CPU](CPU) - [GPU](GPU) - [Phone](Phone) - [Laptop](Laptop) - [YubiKey
 
 OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS](DOS) - [Haiku](Haiku) - [Amiga](Amiga) - [Atari](Atari)
 
+## Uncensored and Offensive Security AI Models Benchmark
+
+- https://github.com/JoasASantos/Offensive-Security-AI-Models
+- https://news.ycombinator.com/item?id=49888937
+
 ## New Cyber-OSINT model released
 
 - https://twitter.com/0x0SojalSec/status/2104736980768866439
