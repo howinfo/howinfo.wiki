@@ -2,6 +2,10 @@
 
 ## Coding Songs: Rhytmic, Peaceful, POP etc
 
+- Kosheen - Catch (2001) - Official Video (HD)
+  - https://www.youtube.com/watch?v=DrbsasZUZf4
+- REARRANGED: We Can Fix Everything (The Ultimate Machine)
+  - https://www.youtube.com/watch?v=cyaCbbdVfZg
 - [Owned](Owned)
 - [T2Linux](T2Linux)
 - [FOSS Songs](FOSS-Songs)
