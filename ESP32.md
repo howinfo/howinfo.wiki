@@ -81,6 +81,11 @@
 - https://www.youtube.com/watch?v=V_mZsiZcy7s
 - https://news.ycombinator.com/item?id=43386206
 
+## Automating Wi-Fi setup testing on the ESP32
+
+- https://groundrun.io/blog/automating-wi-fi-setup-testing-on-the-esp32/
+- https://news.ycombinator.com/item?id=49915119
+
 ## Building an open-source Wi-Fi Mac layer for the ESP32
 
 - https://esp32-open-mac.be
