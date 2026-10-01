@@ -1,5 +1,10 @@
 [EU](EU)
 
+## Vermont replacing power plants with home batteries
+
+- https://www.bbc.com/future/article/20260928-a-virtual-power-plant-hidden-in-vermont-homes-is-keeping-the-lights-on-during-storms
+- https://news.ycombinator.com/item?id=49897993
+
 ## Replacing the old battery on rechargeable bike lights
 
 - https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/
