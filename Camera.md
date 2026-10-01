@@ -1,5 +1,10 @@
 [Flock](Flock)
 
+## Reverse-engineering a $35 backup camera display (AMT630A)
+
+- https://github.com/mogrinz/AMT630A
+- https://news.ycombinator.com/item?id=49884346
+
 ## ZuckOff Know when a camera is in the room
 
 - https://zuckoff.app
