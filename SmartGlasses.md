@@ -8,6 +8,11 @@
 
 [Phone](Phone)
 
+## Amazon's delivery driver smart glasses will take photos 'almost constantly'
+
+- https://www.theverge.com/tech/1002766/amazon-delivery-driver-smart-glasses-privacy
+- https://news.ycombinator.com/item?id=49922075
+
 # Meta
 
 ## Meta takes down a critical video about meta AI Glasses after filming at Meta
