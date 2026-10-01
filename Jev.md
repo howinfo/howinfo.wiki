@@ -1,3 +1,8 @@
+## Jevotron: Multiple Jev integrations from the command line
+
+- https://cmungall.github.io/jevotron/
+- https://news.ycombinator.com/item?id=49916865
+
 ## A single function Jev-like wrapper for LLMs, including vision models
 
 - http://allanrbo.blogspot.com/2026/09/a-jev-like-wrapper-for-llms-including.html

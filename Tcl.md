@@ -1,3 +1,8 @@
+## Tcl/Tk 9.1
+
+- https://www.tcl-lang.org/software/tcltk/9.1.html
+- https://news.ycombinator.com/item?id=49896712
+
 ## Develop Cross-Platform CLI and GUI Tools with Tcl/Tk
 
 - https://cgicoffee.com/blog/2026/04/tcl-tk-develop-cross-platform-cli-gui-tools-tutorial-guide
