@@ -1,3 +1,8 @@
+## Show HN: Using 2D DFT, dithering, etc. to maximize eInk manga image quality
+
+- https://github.com/ciromattia/kcc
+- https://news.ycombinator.com/item?id=49879758
+
 ## Show HN: PaperMono, e-ink fridge magnet shopping list with mobile web page
 
 - https://github.com/seamusc/papermono-shopping-list
