@@ -4,6 +4,11 @@
 
 [Security](Security)
 
+## Various Projects Find Hidden SDR Capabilities in ESP32 Microcontrollers
+
+- www.rtl-sdr.com/various-projects-independently-find-hidden-sdr-capabilities-in-esp32-microcontrollers/
+- https://news.ycombinator.com/item?id=49922674
+
 ## Guitar amp and effects pedal built on the Waveshare ESP32-S3-Touch-AMOLED-2.06
 
 - https://github.com/dashersw/coyopedal
