@@ -2,6 +2,11 @@
 
 [Repair](Repair)
 
+## Show HN: JBR-001 – An open-source 3D printable desktop robot
+
+- https://projecthub.arduino.cc/syntheticaidata/jbr-001-a-desktop-companion-robot-powered-by-arduino-uno-q-b11c96
+- https://news.ycombinator.com/item?id=49890707
+
 ## European scientists developed a tactile sensor capable of 100 μm resolution 
 
 - https://spectrum.ieee.org/robot-finger
