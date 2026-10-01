@@ -35,6 +35,10 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Rpi – a Rust rewrite of the Pi agent, 10× faster startup
+
+- https://news.ycombinator.com/item?id=49920411
+
 ## Scaling Memory Safety: AI-Assisted Rewrites of C/C++ Dependencies to Rust
 
 - https://bughunters.google.com/blog/scaling-memory-safety
