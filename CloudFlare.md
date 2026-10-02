@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Cloudflare K2: serverless event streams
+
+- https://blog.cloudflare.com/cloudflare-k2-streams/
+- https://news.ycombinator.com/item?id=49921923
+
 ## Bringing PostgreSQL Closer to the Edge at Cloudflare
 
 - https://www.infoq.com/articles/cloudflare-distributed-postgres/
