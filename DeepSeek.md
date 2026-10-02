@@ -1,3 +1,8 @@
+## DeepSeek Harness Desktop for macOS and Windows
+
+- https://www.deepseek.com/en/harness/
+- https://news.ycombinator.com/item?id=49929489
+
 ## DeepSeek up to 1000% price hike is live
 
 - https://openrouter.ai/deepseek/deepseek-v4-pro-0813
