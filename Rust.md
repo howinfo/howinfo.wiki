@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## How to speed up the Rust compiler in September 2026
+
+- https://nnethercote.github.io/2026/09/30/how-to-speed-up-the-rust-compiler-in-september-2026.html
+- https://news.ycombinator.com/item?id=49920896
+
 ## Rpi – a Rust rewrite of the Pi agent, 10× faster startup
 
 - https://news.ycombinator.com/item?id=49920411
