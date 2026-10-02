@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Show HN: Janus – Go binary that runs GGUF models via Vulkan on AMD/Intel/Nvidia
+
+- https://github.com/Vibra-Ingenn/Janus
+- https://news.ycombinator.com/item?id=49926773
+
 ## MicroLLM Lab – Try 7 tiny LLM's in the browser
 
 - https://stateofutopia.com/experiments/microllmlab/
