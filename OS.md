@@ -1,5 +1,10 @@
 [Illumos](Illumos)
 
+## Show HN: PhreshOS – OS for Web Apps
+
+- https://github.com/PhreshOS/system
+- https://news.ycombinator.com/item?id=49928011
+
 ## Unearthing my 1996 windowed OS in machine code for Am29000 homebrew computer
 
 - https://nanochess.org/the_am29000_computer.html
