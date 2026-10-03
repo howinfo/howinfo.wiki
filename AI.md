@@ -50,6 +50,11 @@
 
 [Water](Water)
 
+## Show HN: Germany's new sovereign AI model Kolibri
+
+- https://tej.as/blog/aleph-alpha-kolibri
+- https://news.ycombinator.com/item?id=49943034
+
 ## RRSI: Regularized Recursive Self-Improvement of Agent Harnesses
 
 - https://github.com/google-research/rrsi
