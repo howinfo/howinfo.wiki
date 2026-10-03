@@ -1,9 +1,18 @@
+# Gemini Protocol
+
 ## Gemini Protocol Deployment Statistics
 
 - https://www.obsessivefacts.com/gemini-proxy?uri=gemini%3A%2F%2Fgemini.bortzmeyer.org%2Fsoftware%2Flupa%2Fstats.gmi
 - https://archive.is/Lj1Gi
 - https://news.ycombinator.com/item?id=46512707
 - https://archive.is/l4NX3
+
+# Google Gemini AI
+
+## Gemini ending free use of Flash and Pro models
+
+- https://www.reddit.com/r/GeminiAI/comments/1wwalmc/wtf_google_getting_rid_of_free_gemini_flash_and/
+- https://news.ycombinator.com/item?id=49942592
 
 ## New hack uses prompt injection to corrupt Gemini’s long-term memory
 
