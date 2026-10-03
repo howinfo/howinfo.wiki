@@ -28,7 +28,7 @@
 
 Homebrew
 ```
-brew upgrade
+brew upgrade -y
 ```
 MacPorts
 ```
