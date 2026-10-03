@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Cloudflare OHTTP gateway
+
+- https://blog.cloudflare.com/announcing-cloudflare-ohttp-gateway/
+- https://news.ycombinator.com/item?id=49941091
+
 ## Cloudflare K2: serverless event streams
 
 - https://blog.cloudflare.com/cloudflare-k2-streams/
