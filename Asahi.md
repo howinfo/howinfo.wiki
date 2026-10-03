@@ -1,5 +1,10 @@
 # Asahi Linux
 
+## Linux at M4 and M5 progress
+
+- https://yuka.dev/blog-2026-10-02-linux-m4.html
+- https://news.ycombinator.com/item?id=49933869
+
 ## Show HN: Kakehashi – Experimental userspace to run macOS binaries on Linux ARM
 
 - https://github.com/wie-project/kakehashi
