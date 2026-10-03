@@ -1,5 +1,8 @@
 [Codeberg](Codeberg)
 
+- Pop!_OS bans AI-generated code from much of its codebase
+  - https://www.neowin.net/news/system76-bans-ai-generated-code-across-many-of-its-cosmic-codebases/
+  - https://news.ycombinator.com/item?id=49946321
 - OpenJDK
   - Oracle bans AI-generated code from OpenJDK
     - https://app.dealroom.co/news/feed/oracle-bans-ai-generated-code-from-openjdk-despite-ellison-s-claim-oracle-isn-t-writing-its-own-code
