@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Dumb servers, smart clients: Distributing OS images with Quarry
+
+- https://amutable.com/blog/distributing-images-quarry
+- https://news.ycombinator.com/item?id=49907802
+
 ## Self-Hosting on the Dark Web
 
 - https://david.alvarezrosa.com/posts/self-hosting-on-the-dark-web/
