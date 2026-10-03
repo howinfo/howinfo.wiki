@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Cloudflare opens more Enterprise-only features to all customers
+
+- https://blog.cloudflare.com/enterprise-for-all-update/
+- https://news.ycombinator.com/item?id=49940152
+
 ## Cloudflare OHTTP gateway
 
 - https://blog.cloudflare.com/announcing-cloudflare-ohttp-gateway/
