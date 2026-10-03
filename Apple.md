@@ -73,6 +73,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Updates to Full Disk Access in macOS
+
+- https://developer.apple.com/news/?id=p6zjojqw
+- https://news.ycombinator.com/item?id=49937631
+
 ## Apple Intelligence and Siri phones home every 15min with personal data and can not be turned off
 
 - https://dbushell.com/2026/09/22/apple-intelligence/
