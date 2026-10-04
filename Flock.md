@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Federal judge calls Flock 'indiscriminate mass surveillance'
+
+- https://techcrunch.com/2026/10/03/federal-judge-calls-flock-indiscriminate-mass-surveillance/
+- https://news.ycombinator.com/item?id=49948254
+
 ## Flock Wants the Most Detailed Map of Its Surveillance Cameras Taken Offline
 
 - https://theintercept.com/2026/09/24/how-many-flock-devices-in-united-states-300000/
