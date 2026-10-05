@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Show HN: Enki – Write GPU compute kernels in pure stable Rust
+
+- https://github.com/enkiruntime/enki
+- https://news.ycombinator.com/item?id=49937352
+
 ## How to speed up the Rust compiler in September 2026
 
 - https://nnethercote.github.io/2026/09/30/how-to-speed-up-the-rust-compiler-in-september-2026.html
