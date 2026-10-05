@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Launch HN: Magnitude (YC S25) – Self-optimizing inference engine for agents
+
+- https://github.com/magnitudedev/magnitude
+- https://news.ycombinator.com/item?id=49911995
+
 ## Cloud Agents Are Inevitable AI Prisons
 
 - https://normanponte.io/19df691f
