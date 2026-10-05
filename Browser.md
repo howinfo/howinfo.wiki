@@ -20,6 +20,11 @@
 
 [Video](Video)
 
+## Orion browser for Linux and Windows will be Open Source
+
+- https://blog.kagi.com/update-orion-linux-windows
+- https://news.ycombinator.com/item?id=49941447
+
 ## Show HN: Adblock-rust Manager – Firefox extension to enable the Brave ad blocker
 
 - https://github.com/electricant/adblock-rust-manager
