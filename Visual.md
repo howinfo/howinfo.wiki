@@ -1,3 +1,5 @@
+[Basic](Basic)
+
 ## A browser-native classic Visual Basic VB6 IDE
 
 - https://wieslawsoltes.github.io/VB6/

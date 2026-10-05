@@ -1,5 +1,7 @@
 [Excel](Excel)
 
+[Visual](Visual)
+
 ## Awesome Basic
 
 https://github.com/JohnBlood/awesome-basic
