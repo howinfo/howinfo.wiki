@@ -2,6 +2,11 @@
 
 [AgeVerification](AgeVerification)
 
+## GrapheneOS has fixed the Android 17 QPR1 kernel performance regression
+
+- https://discuss.grapheneos.org/d/42511-grapheneos-has-fixed-the-massive-android-17-qpr1-kernel-performance-regression
+- https://news.ycombinator.com/item?id=49937718
+
 ## Pixel 11 doesn't yet meet the GrapheneOS security standards and may be skipped
 
 - https://discuss.grapheneos.org/d/41564-pixel-11-doesnt-yet-meet-the-grapheneos-security-standards-and-may-be-skipped
