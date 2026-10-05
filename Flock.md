@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Cities Are Forced to Funnel License Plate Data to a Federal Surveillance Program
+
+- https://www.404media.co/how-cities-are-forced-to-funnel-license-plate-data-to-a-massive-federal-surveillance-program-hidta/
+- https://news.ycombinator.com/item?id=49916955
+
 ## USPS to Put Cameras in Trucks That Scan Roads for 'Community Safety'
 
 - https://www.404media.co/usps-to-put-cameras-in-trucks-that-scan-roads-for-community-safety/
