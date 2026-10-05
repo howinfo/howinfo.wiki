@@ -2,6 +2,11 @@
 
 [Wasm](Wasm)
 
+## TurboPython – A Python-to-C++ Compiler
+
+- https://tpy-lang.org
+- https://news.ycombinator.com/item?id=49954875
+
 ## Backon – Python retry (zero deps, circuit breaker, async native)
 
 - https://github.com/Llucs/backon
