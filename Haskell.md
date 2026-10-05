@@ -1,5 +1,10 @@
 [Swift](Swift)
 
+## Turbo Haskell
+
+- https://comonad.com/reader/2026/turbo-haskell/
+- https://news.ycombinator.com/item?id=49921798
+
 ## `high level` languages are easier to optimize
 
 - https://jyn.dev/high-level-languages-are-easier-to-optimize/
