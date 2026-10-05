@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Federal Judge Rules a Flock Search Was Unconstitutional
+
+- https://www.404media.co/federal-judge-rules-a-flock-search-was-indiscriminate-mass-surveillance-and-unconstitutional/
+- https://news.ycombinator.com/item?id=49938815
+
 ## Federal judge calls Flock 'indiscriminate mass surveillance'
 
 - https://techcrunch.com/2026/10/03/federal-judge-calls-flock-indiscriminate-mass-surveillance/
