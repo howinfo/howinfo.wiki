@@ -6,6 +6,11 @@
 
 [Wolfestein3D](Wolfestein3D)
 
+## Doom Town: Doom mods playable on Browser
+
+- https://indie.fun/play/doom-town
+- https://news.ycombinator.com/item?id=49951615
+
 ## We ported the original Doom to SQL
 
 - https://cedardb.com/blog/sqldoom/
