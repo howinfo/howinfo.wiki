@@ -6,6 +6,11 @@
 
 [Wasm](Wasm)
 
+## A 40ms Go garbage collector pause caused by swap
+
+- https://frn.sh/go-gc/
+- https://news.ycombinator.com/item?id=49959654
+
 ## Go Concurrency Distilled
 
 - https://antonz.org/go-concurrency-distilled/
