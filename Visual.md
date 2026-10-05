@@ -1,3 +1,8 @@
+## A browser-native classic Visual Basic VB6 IDE
+
+- https://wieslawsoltes.github.io/VB6/
+- https://news.ycombinator.com/item?id=49956681
+
 ## Show HN: I built a biological network visualization tool
 
 - https://nodes.bio
