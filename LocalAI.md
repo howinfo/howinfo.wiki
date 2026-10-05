@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Where We Expect AMD EPYC 9006 CPUs in the Era of Agentic AI – ServeTheHome
+
+- https://www.servethehome.com/where-we-expect-amd-epyc-9006-cpus-in-the-era-of-agentic-ai/
+- https://news.ycombinator.com/item?id=49924837
+
 ## LLaMA Now Goes Faster on CPUs
 
 - http://justine.lol/matmul/
