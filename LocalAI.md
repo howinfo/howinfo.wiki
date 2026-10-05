@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## I made my iPhone a second GPU for my MacBook-Qwen 3.8 27B prefills 29–44% faster
+
+- https://reddit.com/comments/1wvz1ex/
+- https://news.ycombinator.com/item?id=49942429
+
 ## Show HN: Janus – Go binary that runs GGUF models via Vulkan on AMD/Intel/Nvidia
 
 - https://github.com/Vibra-Ingenn/Janus
