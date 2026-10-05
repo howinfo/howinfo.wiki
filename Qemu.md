@@ -1,5 +1,10 @@
 [VirtualBox](VirtualBox)
 
+## Running Windows 11 and Server 2025 with macOS Virtualization.framework
+
+- https://mustafaakin.dev/blog/windows-on-tart/
+- https://news.ycombinator.com/item?id=49920173
+
 ## Triton: DirectX 11 Driver for QEMU
 
 - https://blog.getutm.app/2026/introducing-triton-directx-11-driver-for-qemu/
