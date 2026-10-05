@@ -1,3 +1,8 @@
+## Debian 13 as a dual WAN router
+
+- https://www.tqdev.com/2026-dual-wan-router-debian-13/
+- https://news.ycombinator.com/item?id=49935769
+
 ## Cheap Desktop 400GbE Switch MikroTik CRS804-4DDQ-HRM Review
 
 - https://www.servethehome.com/mikrotik-crs804-4ddq-hrm-review-marvell-annapurna-labs-400gbe/
