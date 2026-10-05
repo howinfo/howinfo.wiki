@@ -40,6 +40,11 @@
 - https://github.com/enkiruntime/enki
 - https://news.ycombinator.com/item?id=49937352
 
+## Painting a fractal with a pool of WebAssembly threads (Rust, in the browser)
+
+- https://fusor.build/docs/showcase/fractal
+- https://news.ycombinator.com/item?id=49910668
+
 ## How to speed up the Rust compiler in September 2026
 
 - https://nnethercote.github.io/2026/09/30/how-to-speed-up-the-rust-compiler-in-september-2026.html
