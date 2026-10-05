@@ -24,6 +24,11 @@ OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS
 - https://twitter.com/0x0SojalSec/status/2104736980768866439
 - https://news.ycombinator.com/item?id=49890829
 
+## OpenAI hacks 2nd Australian Government Department
+
+- https://www.abc.net.au/news/2026-10-02/rogue-open-ai-agent-breach-nsw-government-website/107223108
+- https://news.ycombinator.com/item?id=49931667
+
 ## OpenAI’s Systems Went Rogue and Meddled With U.S. Government Websites
 
 - https://www.nytimes.com/2026/09/25/technology/openais-ai-us-government-websites.html
