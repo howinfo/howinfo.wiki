@@ -2,6 +2,11 @@
 
 [Repair](Repair)
 
+## Robot Hands for Modern AI and Real Work
+
+- https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/
+- https://news.ycombinator.com/item?id=49933288
+
 ## Europe's new robotics unicorn: Germany's RobCo hits $1B valuation
 
 - https://techfundingnews.com/europes-new-robotics-unicorn-germanys-robco-hits-1b-valuation/
