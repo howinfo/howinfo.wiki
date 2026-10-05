@@ -4,6 +4,11 @@
 
 [Rust](Rust)
 
+## Memory-Safe WebP Decoding
+
+- https://halide.cx/blog/wpd/
+- https://news.ycombinator.com/item?id=49941641
+
 ## Rethinking Database Programming
 
 - https://acadia.engineering/blog/rethinking-database-programming
