@@ -2,6 +2,11 @@
 
 [Wasm](Wasm)
 
+## Show HN: Pyxel – A Python retro game engine with built-in art and sound editors
+
+- https://github.com/kitao/pyxel
+- https://news.ycombinator.com/item?id=49928215
+
 ## TurboPython – A Python-to-C++ Compiler
 
 - https://tpy-lang.org
