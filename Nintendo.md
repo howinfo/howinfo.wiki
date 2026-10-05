@@ -1,3 +1,8 @@
+## The Nintendo 64 Partner-N64 Development Kit
+
+- https://www.behindthecode.ca/partner-n64pc-dev-kit/
+- https://news.ycombinator.com/item?id=49937146
+
 ## Nintendo Wipes Out 400 Switch Emulator Repos in Single-Day GitHub Sweep
 
 - https://torrentfreak.com/nintendo-wipes-out-400-switch-emulator-repos-in-single-day-github-sweep/
