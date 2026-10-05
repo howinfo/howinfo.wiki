@@ -88,6 +88,11 @@ brew install keepassxc
 - https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/
 - https://news.ycombinator.com/item?id=49787313
 
+## Turn off Apple Intelligence on macOS 27 and get its disk space back
+
+- https://github.com/omlahore/RemoveMacAI
+- https://news.ycombinator.com/item?id=49957116
+
 ## macOS 27: Workaround to avoid downloading AI models and save storage
 
 - https://www.reddit.com/r/MacOSBeta/comments/1vlnf13/workaround_to_avoid_downloading_ai_models_and/

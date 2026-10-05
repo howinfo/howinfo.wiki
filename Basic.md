@@ -9,6 +9,11 @@ https://github.com/JohnBlood/awesome-basic
 - https://github.com/MarceloDelgadoDev/asp-classic-emulator
 - https://news.ycombinator.com/item?id=48163898
 
+## Show HN: Thoreau BASIC – What if BASIC hadn't gone out of fashion?
+
+- https://thoreaubasic.com
+- https://news.ycombinator.com/item?id=49942103
+
 ## MoonBASIC: A modern BASIC for building 2D and 3D games
 
 - https://github.com/CharmingBlaze/moonbasic
