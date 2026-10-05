@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Texas agencies betting that Abbott will restore funding keep Flock cameras on
+
+- https://www.texastribune.org/2026/10/02/texas-flock-camera-reinstatement-state-funding/
+- https://news.ycombinator.com/item?id=49935300
+
 ## Federal Judge Rules a Flock Search Was Unconstitutional
 
 - https://www.404media.co/federal-judge-rules-a-flock-search-was-indiscriminate-mass-surveillance-and-unconstitutional/
