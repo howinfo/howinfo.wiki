@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## USPS to Put Cameras in Trucks That Scan Roads for 'Community Safety'
+
+- https://www.404media.co/usps-to-put-cameras-in-trucks-that-scan-roads-for-community-safety/
+- https://news.ycombinator.com/item?id=49914290
+
 ## Texas agencies betting that Abbott will restore funding keep Flock cameras on
 
 - https://www.texastribune.org/2026/10/02/texas-flock-camera-reinstatement-state-funding/
