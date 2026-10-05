@@ -2,6 +2,11 @@
 
 [MemorySafety](MemorySafety)
 
+## Type Safe Generic Data Structures in C
+
+- https://danielchasehooper.com/posts/typechecked-generic-c-data-structures/
+- https://news.ycombinator.com/item?id=49943479
+
 ## C's Flexible Integer Sizes Were Not a Design Mistake
 
 - https://pikuma.com/blog/c-integer-sizes-not-a-mistake

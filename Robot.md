@@ -2,6 +2,11 @@
 
 [Repair](Repair)
 
+## Europe's new robotics unicorn: Germany's RobCo hits $1B valuation
+
+- https://techfundingnews.com/europes-new-robotics-unicorn-germanys-robco-hits-1b-valuation/
+- https://news.ycombinator.com/item?id=49963366
+
 ## Show HN: JBR-001 – An open-source 3D printable desktop robot
 
 - https://projecthub.arduino.cc/syntheticaidata/jbr-001-a-desktop-companion-robot-powered-by-arduino-uno-q-b11c96

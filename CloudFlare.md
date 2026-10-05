@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Web Search API
+
+- https://developers.cloudflare.com/changelog/post/2026-10-02-introducing-web-search-api/
+- https://news.ycombinator.com/item?id=49963171
+
 ## Cloudflare opens more Enterprise-only features to all customers
 
 - https://blog.cloudflare.com/enterprise-for-all-update/

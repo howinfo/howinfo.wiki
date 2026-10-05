@@ -2,6 +2,11 @@
 
 [AgeVerification](AgeVerification)
 
+## Pixel 11 doesn't yet meet the GrapheneOS security standards and may be skipped
+
+- https://discuss.grapheneos.org/d/41564-pixel-11-doesnt-yet-meet-the-grapheneos-security-standards-and-may-be-skipped
+- https://news.ycombinator.com/item?id=49964303
+
 ## GrapheneOS – When an app is slow
 
 - https://blog.wirelessmoves.com/2026/09/grapheneos-when-an-app-is-slow.html

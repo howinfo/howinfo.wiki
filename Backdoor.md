@@ -34,6 +34,11 @@
 
 # Backdoor wars
 
+## Denmark Data Breach Exposes 8.8M People's Personal Data
+
+- https://www.cpr.dk/cpr-nyt/nyhedsarkiv/2026/okt/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger
+- https://news.ycombinator.com/item?id=49962012
+
 ## Two-Tier Encryption in the UK – Identical Apple Devices, Different Protection
 
 - https://macanorak.com/two-tier-encryption-in-the-uk/
