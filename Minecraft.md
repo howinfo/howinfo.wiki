@@ -1,3 +1,8 @@
+## Mike Tomlin spent 12 years building a Minecraft city
+
+- https://www.nytimes.com/athletic/7648198/2026/10/01/mike-tomlin-minecraft-nfl-coach/
+- https://news.ycombinator.com/item?id=49925184
+
 ## ESA declares private Minecraft servers 'illegal' in StopKillingGames hearing
 
 - https://www.pcgamer.com/gaming-industry/esa-bafflingly-declares-private-minecraft-servers-illegal-in-stop-killing-games-hearing-we-consider-it-piracy-we-have-lawsuits/
