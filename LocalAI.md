@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## LLaMA Now Goes Faster on CPUs
+
+- http://justine.lol/matmul/
+- https://news.ycombinator.com/item?id=49938916
+
 ## I made my iPhone a second GPU for my MacBook-Qwen 3.8 27B prefills 29–44% faster
 
 - https://reddit.com/comments/1wvz1ex/
