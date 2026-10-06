@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Texas city demands $2M for public records on Flock usage
+
+- https://arstechnica.com/tech-policy/2026/10/texas-city-demands-2m-for-public-records-on-flock-usage/
+- https://news.ycombinator.com/item?id=49971523
+
 ## Cities Are Forced to Funnel License Plate Data to a Federal Surveillance Program
 
 - https://www.404media.co/how-cities-are-forced-to-funnel-license-plate-data-to-a-massive-federal-surveillance-program-hidta/
