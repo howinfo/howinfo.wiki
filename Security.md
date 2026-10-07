@@ -24,6 +24,11 @@ OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS
 - https://twitter.com/0x0SojalSec/status/2104736980768866439
 - https://news.ycombinator.com/item?id=49890829
 
+## South Korea says AI agents appear to have been used to hack the country's banks
+
+- https://www.reuters.com/world/south-koreas-lee-says-ai-appears-have-been-used-bank-hacks-2026-10-06/
+- https://news.ycombinator.com/item?id=49985861
+
 ## OpenAI "rogue" agent activities found on Wikimedia projects
 
 - https://diff.wikimedia.org/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects/
