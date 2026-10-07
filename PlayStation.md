@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## PS5 Jailbreaks Are Escalating at an Unprecedented Pace
+
+- https://www.pushsquare.com/news/2026/10/ps5-jailbreaks-are-escalating-at-an-unprecedented-pace-and-sony-must-be-sweating
+- https://news.ycombinator.com/item?id=49990763
+
 ## Sony deletes more movies from the accounts of people who ‘bought’ them
 
 - https://www.techdirt.com/2026/07/15/sony-deletes-a-bunch-more-movies-from-the-accounts-of-people-who-bought-them/
