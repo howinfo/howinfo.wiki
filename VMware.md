@@ -1,3 +1,8 @@
+## Terraform Meets Proxmox: Lessons from a VMware Migration
+
+- https://www.goncharov.xyz/it/tf4proxmox-en.html
+- https://news.ycombinator.com/item?id=49983262
+
 ## Tesco moving 40k server workloads off VMware amid Broadcom's abusive conduct
 
 - https://arstechnica.com/information-technology/2026/06/tesco-moving-40000-server-workloads-off-vmware-amid-broadcoms-abusive-conduct/
