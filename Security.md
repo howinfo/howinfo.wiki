@@ -24,6 +24,11 @@ OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS
 - https://twitter.com/0x0SojalSec/status/2104736980768866439
 - https://news.ycombinator.com/item?id=49890829
 
+## OpenAI "rogue" agent activities found on Wikimedia projects
+
+- https://diff.wikimedia.org/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects/
+- https://news.ycombinator.com/item?id=49968105
+
 ## OpenAI hacks 2nd Australian Government Department
 
 - https://www.abc.net.au/news/2026-10-02/rogue-open-ai-agent-breach-nsw-government-website/107223108

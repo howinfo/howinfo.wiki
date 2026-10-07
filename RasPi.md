@@ -2,6 +2,12 @@
 
 [OpenClaw](OpenClaw)
 
+## Raspberry Pi Desktop Now Available for PC and Mac
+
+- https://www.raspberrypi.com/news/raspberry-pi-desktop-now-available-for-pc-and-mac/
+- https://news.ycombinator.com/item?id=49989912
+- https://lunduke.locals.com/post/8246849/rasbpberrypios-raspberry-pi-desktop-now-available-for-pc-and-mac-https-www-raspberrypi-c
+
 ## Sonic Pi v5
 
 - https://www.patreon.com/samaaron/posts/sonic-pi-v5-166001392
