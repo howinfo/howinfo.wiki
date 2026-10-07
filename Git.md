@@ -1,5 +1,10 @@
 [Version](Version)
 
+## Show HN: Git extension for controlling Git worktree mess
+
+- https://getzit.org
+- https://news.ycombinator.com/item?id=49988001
+
 ## Walgit – a Git server that is one binary in front of an object store
 
 - https://github.com/tobi/walgit
