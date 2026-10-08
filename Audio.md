@@ -6,6 +6,11 @@
 
 [Tracker](Tracker)
 
+## Open source 160 sound visualization experiments
+
+- https://www.kagan.in/iwrzwr/visual-archive/
+- https://news.ycombinator.com/item?id=49994481
+
 ## I built a browser-native SysEx librarian for 80s/90s synthesizers
 
 - https://bipluk.com
