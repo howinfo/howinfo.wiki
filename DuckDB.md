@@ -1,3 +1,8 @@
+## DuckDB Ducklake
+
+- https://github.com/duckdb/ducklake
+- https://news.ycombinator.com/item?id=49996149
+
 ## DuckPGQ – A DuckDB community extension for graph workloads
 
 - https://duckpgq.org
