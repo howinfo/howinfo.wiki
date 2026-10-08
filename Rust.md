@@ -345,6 +345,11 @@ backdoored Rust everywhere so they can hack everyone.
 - https://github.com/Tortured-Metaphor/LightCycle
 - https://news.ycombinator.com/item?id=45110748
 
+## Rust's derive often implies inline
+
+- https://yossarian.net/til/post/rust-s-derive-often-implies-inline/
+- https://news.ycombinator.com/item?id=49949680
+
 ## Advanced Rust macros with derive-deftly
 
 - https://diziet.pages.torproject.net/rust-derive-deftly/latest/guide/
