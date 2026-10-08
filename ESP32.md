@@ -4,6 +4,11 @@
 
 [Security](Security)
 
+## ESP32-C3 Adblock
+
+- https://github.com/M-Abozaid/esp32-c3-adblock
+- https://news.ycombinator.com/item?id=49986862
+
 ## Various Projects Find Hidden SDR Capabilities in ESP32 Microcontrollers
 
 - www.rtl-sdr.com/various-projects-independently-find-hidden-sdr-capabilities-in-esp32-microcontrollers/
