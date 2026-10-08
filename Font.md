@@ -15,11 +15,6 @@
 - https://unsung.aresluna.org/a-few-interesting-modern-pixel-fonts/
 - https://news.ycombinator.com/item?id=48271448
 
-## The C64 Dead Test Font
-
-- https://www.masswerk.at/nowgobang/2026/c64-dead-test-font
-- https://news.ycombinator.com/item?id=48254236
-
 ## Noroboto: Lying Fonts and Mitigation in Rust
 
 - https://tritium.legal/blog/noroboto
