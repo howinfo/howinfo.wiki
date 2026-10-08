@@ -1,4 +1,11 @@
+[Swift](Swift)
+
 [VirtualBox](VirtualBox)
+
+## A minimal kernel in Swift, running in QEMU
+
+- https://carette.xyz/posts/minimal_swift_kernel_on_qemu/
+- https://news.ycombinator.com/item?id=49977351
 
 ## Running Windows 11 and Server 2025 with macOS Virtualization.framework
 

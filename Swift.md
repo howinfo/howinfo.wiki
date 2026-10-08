@@ -8,6 +8,13 @@
 
 [Haskell](Haskell)
 
+[Qemu](Qemu)
+
+## A minimal kernel in Swift, running in QEMU
+
+- https://carette.xyz/posts/minimal_swift_kernel_on_qemu/
+- https://news.ycombinator.com/item?id=49977351
+
 ## SwiftUI After 7 Years: A Story of Mediocrity
 
 - https://ykvm.com/2026/07/swiftui-a-story-of-mediocrity/
