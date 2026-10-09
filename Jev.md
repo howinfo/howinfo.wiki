@@ -1,3 +1,8 @@
+## Show HN: Jevman – AI decision models play Pac-Man
+
+- https://opper.ai/jevman-benchmark/
+- https://news.ycombinator.com/item?id=50007993
+
 ## Jevotron: Multiple Jev integrations from the command line
 
 - https://cmungall.github.io/jevotron/
