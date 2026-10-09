@@ -1,3 +1,8 @@
+## Show HN: K10s – A Clickable Kubernetes TUI (Go, Bubble Tea)
+
+- https://github.com/p10node/k10s
+- https://news.ycombinator.com/item?id=50009904
+
 ## I ported Kubernetes to the browser
 
 - https://ngrok.com/blog/i-ported-kubernetes-to-the-browser
