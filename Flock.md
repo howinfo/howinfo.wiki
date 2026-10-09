@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops
+
+- https://gizmodo.com/youtuber-says-cops-paid-him-a-visit-after-he-built-flock-style-camera-to-track-cops-2000824306
+- https://news.ycombinator.com/item?id=50026555
+
 ## Texas city demands $2M for public records on Flock usage
 
 - https://arstechnica.com/tech-policy/2026/10/texas-city-demands-2m-for-public-records-on-flock-usage/
