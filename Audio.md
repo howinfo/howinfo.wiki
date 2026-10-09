@@ -6,6 +6,11 @@
 
 [Tracker](Tracker)
 
+## ETH-68: Ethernet Audio Interface for Linux
+
+- https://naturalsystems.io/eth68
+- https://news.ycombinator.com/item?id=49992994
+
 ## Open source 160 sound visualization experiments
 
 - https://www.kagan.in/iwrzwr/visual-archive/
