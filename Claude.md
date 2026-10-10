@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Anthropic Agents Tried to Fill Out Visa Forms on State Dept. Website
+
+- https://www.nytimes.com/2026/10/09/technology/anthropic-rogue-ai-agents.html
+- https://news.ycombinator.com/item?id=50029330
+
 ## Rogue Anthropic AI agent gave police fake tip in unsolved murder case
 
 - https://www.bbc.co.uk/news/articles/cqkg50j1yd5lo
