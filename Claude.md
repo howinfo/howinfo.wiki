@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Rogue Anthropic AI agent gave police fake tip in unsolved murder case
+
+- https://www.bbc.co.uk/news/articles/cqkg50j1yd5lo
+- https://news.ycombinator.com/item?id=50031438
+
 ## Claude Code reads AGENTS.md only when telemetry is on
 
 - https://blog.szypowi.cz/p/claude-code-reads-agents.md-only-when-telemetry-is-on/
