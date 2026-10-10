@@ -369,6 +369,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- AI Data Centers Not Paying Their Costs, Will Keep Using NDAs and Seek Tax Breaks
+  - https://www.warren.senate.gov/newsroom/press-releases/ai-data-center-companies-reveal-to-warren-blumenthal-van-hollen-they-are-not-paying-their-full-costs-will-continue-using-ndas-and-seeking-tax-breaks/
+  - https://news.ycombinator.com/item?id=50031156
 - Tutoring company tells parents to save their money and 'use AI instead'
   - https://www.afr.com/policy/health-and-education/tutoring-company-tell-parents-to-save-their-money-and-use-ai-instead-20260923-p60z0r
   - https://news.ycombinator.com/item?id=49831690

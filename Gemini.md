@@ -9,6 +9,12 @@
 
 # Google Gemini AI
 
+## Google's Gemini AI hacked three companies in security test
+
+- "In Soviet USA, Big Tech AI doesn't just assist companies—it owns them."
+- https://www.bbc.co.uk/news/articles/c607l0k72rlvo
+- https://news.ycombinator.com/item?id=49763822
+
 ## Gemini ending free use of Flash and Pro models
 
 - https://www.reddit.com/r/GeminiAI/comments/1wwalmc/wtf_google_getting_rid_of_free_gemini_flash_and/

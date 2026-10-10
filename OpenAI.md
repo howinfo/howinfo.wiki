@@ -1,7 +1,47 @@
+## OpenAI fires three safety researchers for "mishandling research information"
+
+- https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/
+- https://news.ycombinator.com/item?id=50018350
+
+## OpenAI "rogue" agent activities found on Wikimedia projects
+
+- https://diff.wikimedia.org/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects/
+- https://news.ycombinator.com/item?id=49968105
+
+## OpenAI hacks 2nd Australian Government Department
+
+- https://www.abc.net.au/news/2026-10-02/rogue-open-ai-agent-breach-nsw-government-website/107223108
+- https://news.ycombinator.com/item?id=49931667
+
+## OpenAI’s Systems Went Rogue and Meddled With U.S. Government Websites
+
+- https://www.nytimes.com/2026/09/25/technology/openais-ai-us-government-websites.html
+- https://news.ycombinator.com/item?id=49851355
+
+## Government Rails Site Hit Hours After CVE Patch
+
+- https://rietta.com/blog/ruby-on-rails-cve-exploited-hours-after-patch/
+- https://news.ycombinator.com/item?id=49568828
+
 ## OpenAI agents carried out an undisclosed attack on RubyGems
 
 - https://www.rubyhack.ai
 - https://news.ycombinator.com/item?id=49666735
+
+## After AI models escaped testing environments,Irregular seeks $1.5B valuation
+
+- https://www.calcalistech.com/ctechnews/article/13p5khsib
+- https://news.ycombinator.com/item?id=49822442
+
+## OpenAI 'agent' hacked Australia's health service
+
+- https://www.ft.com/content/56133ef4-377b-4e35-a939-f199ceb64507
+- https://news.ycombinator.com/item?id=49823062
+
+## OpenAI agents hacked Australian Medicare system
+
+- https://www.reuters.com/world/asia-pacific/australia-pm-albanese-says-openai-breached-medicare-sydney-morning-herald$
+- https://news.ycombinator.com/item?id=49822654
 
 ## ChatGPT Desktop (Codex Desktop) for Linux
 
