@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Cloudflare acquires Deno
+
+- https://deno.com/blog/cloudflare
+- https://news.ycombinator.com/item?id=50019911
+
 ## Web Search API
 
 - https://developers.cloudflare.com/changelog/post/2026-10-02-introducing-web-search-api/

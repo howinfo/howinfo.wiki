@@ -2,6 +2,11 @@
 
 [SelfHosting](SelfHosting)
 
+## Show HN: Proton Drive for Linux
+
+- https://oss.lsantos.dev/proton-drive-linux-fs/
+- https://news.ycombinator.com/item?id=50003545
+
 ## Proton Meet
 
 - https://proton.me/business/blog/introducing-proton-meet

@@ -1,5 +1,10 @@
 [Flock](Flock)
 
+## Eye of Sauron: Long-Range Hidden Spy Camera Detection (2024)
+
+- https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-qibo
+- https://news.ycombinator.com/item?id=49997481
+
 ## Reverse-engineering a $35 backup camera display (AMT630A)
 
 - https://github.com/mogrinz/AMT630A

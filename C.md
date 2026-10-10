@@ -2,6 +2,16 @@
 
 [MemorySafety](MemorySafety)
 
+## C for Rust Programmers
+
+- https://bd103.dev/blog/2026-10-07-c-for-rust-programmers/
+- https://news.ycombinator.com/item?id=50005743
+
+## Compiling Rust to readable C with Eurydice
+
+- https://lwn.net/Articles/1055211/
+- https://news.ycombinator.com/item?id=50027853
+
 ## Type Safe Generic Data Structures in C
 
 - https://danielchasehooper.com/posts/typechecked-generic-c-data-structures/

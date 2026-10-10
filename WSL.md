@@ -1,3 +1,8 @@
+## WSL3 Performance is about 5-60% faster than WSL2 depending on the workload
+
+- https://tonym.us/wsl2-vs-wsl3-benchmarks.html
+- https://news.ycombinator.com/item?id=49998801
+
 ## WSL Keeps Getting Better
 
 - https://www.xda-developers.com/wsl-keeps-getting-better-and-its-because-microsoft-is-finally-admitting-where-developers-want-to-be/
