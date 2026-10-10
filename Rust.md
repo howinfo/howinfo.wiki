@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Rewriting Prime Agent in Rust
+
+- https://www.primeintellect.ai/blog/prime-agent-rust
+- https://news.ycombinator.com/item?id=50027694
+
 ## Show HN: Enki – Write GPU compute kernels in pure stable Rust
 
 - https://github.com/enkiruntime/enki

@@ -2,6 +2,11 @@
 
 - [Forever](Forever)
 
+## Atari Falcon
+
+- https://atarimuseum.nl/atari-falcon/
+- https://news.ycombinator.com/item?id=50027590
+
 ## Dad's Custom Atari Peripherals – By Jim Trageser
 
 - https://www.goto10retro.com/p/dads-custom-atari-peripherals

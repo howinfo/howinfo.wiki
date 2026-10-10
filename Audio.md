@@ -4,6 +4,8 @@
 
 [Health](Health)
 
+[Speech](Speech)
+
 [Tracker](Tracker)
 
 ## ETH-68: Ethernet Audio Interface for Linux
@@ -110,11 +112,6 @@
 - https://news.ycombinator.com/item?id=46541892
 - https://archive.is/W6kkl
 
-## IMS Toucan – Text-to-Speech for over 7000 Languages
-
-- https://github.com/DigitalPhonetics/IMS-Toucan
-- https://news.ycombinator.com/item?id=46471284
-
 ## Show HN: I used AI to recreate a $4000 piece of audio hardware as a plugin
 
 - https://news.ycombinator.com/item?id=46471648
@@ -162,11 +159,6 @@
 - https://www.washingtonpost.com/national-security/2025/07/08/marco-rubio-ai-imposter-signal/
 - https://news.ycombinator.com/item?id=44499108
 
-## A proof-of-concept neural brain implant providing speech
-
-- https://arstechnica.com/science/2025/06/a-neural-brain-implant-provides-near-instantaneous-speech/
-- https://news.ycombinator.com/item?id=44412488
-
 ## Serenading Cells with Audible Sound Alters Gene Activity
 
 - https://www.scientificamerican.com/article/cells-can-hear-sounds-and-respond-genetically/
@@ -187,11 +179,6 @@
 - https://github.com/Pankajtanwarbanna/scream-to-unlock
 - https://chromewebstore.google.com/detail/scream-to-unlock-yell-to/pmmikajpbkehhpomkmelipgiafampkah?authuser=0&hl=en
 - https://news.ycombinator.com/item?id=44375761
-
-## DeepSpeech Is Discontinued (2020)
-
-- https://github.com/mozilla/DeepSpeech
-- https://news.ycombinator.com/item?id=44379688
 
 ## They Can Steal Your Passwords Just From Fan Noise
 
@@ -231,11 +218,6 @@
 
 - https://github.com/solst-ice/chirp
 - https://news.ycombinator.com/item?id=43245463
-
-## Kokoro WebGPU: Real-time text-to-speech 100% locally in the browser
-
-- https://huggingface.co/spaces/webml-community/kokoro-webgpu
-- https://news.ycombinator.com/item?id=42973769
 
 ## Reviving a Dead Audio Format: The Return of ZZM
 
