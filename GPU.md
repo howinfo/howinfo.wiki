@@ -12,6 +12,11 @@
 
 [Vulkan](Vulkan)
 
+## Show HN: Rgpu – a PyTorch device whose tensors live on a remote GPU
+
+- https://github.com/ymcrcat/rgpu
+- https://news.ycombinator.com/item?id=49988516
+
 ## Nvidia announces native GPU programming in Rust
 
 - https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/
