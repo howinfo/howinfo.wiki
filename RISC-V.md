@@ -8,6 +8,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## Ubuntu now has official desktop images for RISC-V
+
+- https://www.omgubuntu.co.uk/2026/10/ubuntu-desktop-riscv-iso
+- https://news.ycombinator.com/item?id=50029951
+
 ## RISC-V is now officially supported by CPython
 
 - https://blog.python.org/2026/08/riscv-now-officially-supported/
