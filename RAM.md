@@ -1,5 +1,10 @@
 [GPU](GPU)
 
+## New CRAM method offers giant boost to compressed memory reads
+
+- https://www.tomshardware.com/software/linux/new-linux-tech-compresses-memory-in-ram-as-ram-for-452x-speedup-new-cram-method-offers-giant-boost-to-compressed-memory-reads
+- https://news.ycombinator.com/item?id=50005424
+
 ## Memory prices climb 500% in 12 months, up to 10x the lowest ever tracked prices
 
 - https://www.tomshardware.com/pc-components/ram/memory-prices-climb-500-percent-in-12-months-up-to-10x-the-lowest-ever-tracked-prices-128gb-of-ddr5-now-usd3-399
