@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Talorys – A self-hosted personal AI agent on Cloudflare's free tier
+
+- https://github.com/rociiu/talorys
+- https://news.ycombinator.com/item?id=50031614
+
 ## Cloudflare acquires Deno
 
 - https://deno.com/blog/cloudflare
