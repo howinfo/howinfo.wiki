@@ -6,6 +6,12 @@
 
 [Video](Video)
 
+## Low-tech Offline First
+
+- Living off-grid: Hundred Rabbits
+- https://100r.ca/site/home.html
+- https://news.ycombinator.com/item?id=49970767
+
 ## Dumb servers, smart clients: Distributing OS images with Quarry
 
 - https://amutable.com/blog/distributing-images-quarry
