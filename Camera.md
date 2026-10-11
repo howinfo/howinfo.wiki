@@ -1,5 +1,10 @@
 [Flock](Flock)
 
+## A Remote Employee Refused 160 Webcam Photos a Day. Her Employer Fired Her
+
+- https://www.inc.com/chloe-rosenberg/a-remote-employee-refused-160-webcam-photos-a-day-her-employer-fired-her/91415963
+- https://news.ycombinator.com/item?id=50047825
+
 ## Eye of Sauron: Long-Range Hidden Spy Camera Detection (2024)
 
 - https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-qibo
