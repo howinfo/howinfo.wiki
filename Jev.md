@@ -1,3 +1,8 @@
+## Build your own decision model
+
+- https://nishtahir.com/build-your-own-decision-model/
+- https://news.ycombinator.com/item?id=50037949
+
 ## Show HN: Jevman – AI decision models play Pac-Man
 
 - https://opper.ai/jevman-benchmark/
