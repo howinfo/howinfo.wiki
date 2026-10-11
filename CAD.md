@@ -1,5 +1,10 @@
 [3D](3D)
 
+## OpenSCAD the Programmers Solid 3D CAD Modeller
+
+- https://openscad.org
+- https://news.ycombinator.com/item?id=49984349
+
 ## Can AI design circuit boards yet?
 
 - https://eebench.org/blog/can-ai-design-circuit-boards-yet/
