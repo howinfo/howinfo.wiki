@@ -6,6 +6,8 @@
 
 [GrapheneOS](GrapheneOS)
 
+[LineageOS](LineageOS)
+
 [Linux](Linux)
 
 [WASM](WASM)
