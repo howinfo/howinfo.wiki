@@ -15,6 +15,11 @@
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
 - https://www.youtube.com/watch?v=1VSAvEpTj2U
 
+## Total Annihilation, rebuilt for modern computers
+
+- https://nanolathe.gg
+- https://news.ycombinator.com/item?id=50045984
+
 ## Worms game 30 years: Expansion pack, Album etc
 
 - https://worm.net

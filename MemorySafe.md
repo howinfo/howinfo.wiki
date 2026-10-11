@@ -4,6 +4,11 @@
 
 [Rust](Rust)
 
+## Valen's Memory Safety: A New Kind of Borrow Checking
+
+- https://verdagon.dev/blog/valen-group-borrowing
+- https://news.ycombinator.com/item?id=50042362
+
 ## Memory-Safe WebP Decoding
 
 - https://halide.cx/blog/wpd/
