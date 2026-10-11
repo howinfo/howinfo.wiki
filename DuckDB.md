@@ -1,3 +1,8 @@
+## Why DuckDB 2.0 is faster
+
+- https://motherduck.com/blog/why-duckdb-20-is-faster/
+- https://news.ycombinator.com/item?id=50035530
+
 ## DuckDB Ducklake
 
 - https://github.com/duckdb/ducklake
