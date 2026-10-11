@@ -1,5 +1,10 @@
 [GPU](GPU)
 
+## The RAM shortage is bringing back DDR4
+
+- https://www.theverge.com/games/1009140/ram-shortage-intel-amd-ddr4-comeback
+- https://news.ycombinator.com/item?id=50028647
+
 ## New CRAM method offers giant boost to compressed memory reads
 
 - https://www.tomshardware.com/software/linux/new-linux-tech-compresses-memory-in-ram-as-ram-for-452x-speedup-new-cram-method-offers-giant-boost-to-compressed-memory-reads
