@@ -77,6 +77,9 @@
 
 ## GitHub Actions
 
+- Show HN: Preloop – GitHub Actions locally in microvms and SSH/pause failures 
+  - https://github.com/preloopdev/preloop
+  - https://news.ycombinator.com/item?id=50049531
 - Run your GitHub Actions locally
   - https://github.com/nektos/act
   - https://news.ycombinator.com/item?id=44003184
