@@ -15,3 +15,6 @@
     - https://www.youtube.com/watch?v=h3DlwC1nex0
   - SourceHut
     - https://sourcehut.org/blog/2026-08-27-tos-changes-and-llms/
+- QGIS: No AI contributions permitted
+  - https://github.com/qgis/QGIS-Enhancement-Proposals/pull/387
+  - https://news.ycombinator.com/item?id=50054751
