@@ -214,6 +214,9 @@
 
 ## JSON
 
+- Parsing JSON at gigabytes per second in Python
+  - https://lemire.me/blog/2026/10/12/parsing-json-at-tens-of-gigabytes-per-second-in-python/
+  - https://news.ycombinator.com/item?id=50055912
 - Show HN: CEL by Example
   - https://celbyexample.com
   - https://news.ycombinator.com/item?id=47061029
