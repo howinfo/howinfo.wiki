@@ -214,6 +214,9 @@
 
 ## JSON
 
+- Shredding JSON columns gave Logfire up to 1000x faster queries
+  - https://pydantic.dev/articles/dynamic-shredding-2026-01-26
+  - https://news.ycombinator.com/item?id=50048490
 - Parsing JSON at gigabytes per second in Python
   - https://lemire.me/blog/2026/10/12/parsing-json-at-tens-of-gigabytes-per-second-in-python/
   - https://news.ycombinator.com/item?id=50055912
