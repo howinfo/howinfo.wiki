@@ -35,6 +35,11 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 
+## Safe SIMD in Rust, even on the inside
+
+- https://shnatsel.github.io/safe-simd-in-rust-even-on-the-inside/
+- https://news.ycombinator.com/item?id=50033601
+
 ## Rewriting Prime Agent in Rust
 
 - https://www.primeintellect.ai/blog/prime-agent-rust
