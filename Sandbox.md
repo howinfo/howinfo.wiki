@@ -1,3 +1,8 @@
+## MXC - a sandboxed code execution system
+
+- https://github.com/microsoft/mxc
+- https://news.ycombinator.com/item?id=50016489
+
 ## Mxc: Microsoft Execution Containers version 1.0.0
 
 - https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/
