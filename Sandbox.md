@@ -1,3 +1,8 @@
+## Mxc: Microsoft Execution Containers version 1.0.0
+
+- https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/
+- https://news.ycombinator.com/item?id=50016956
+
 ## Show HN: Drop – a rootless Linux sandbox with gVisor support
 
 - https://droprun.sh
