@@ -1,5 +1,10 @@
 [GPU](GPU)
 
+## Calculus with Julia
+
+- https://jverzani.github.io/CalculusWithJuliaNotes.jl/
+- https://news.ycombinator.com/item?id=50034206
+
 ## Show HN: A physically-based GPU ray tracer written in Julia
 
 - https://makie.org/website/blogposts/raytracing/
