@@ -10,7 +10,15 @@
 
 [iOS](iOS)
 
+[iPad](iPad)
+
+[iPhone](iPhone)
+
+[iPod](iPod)
+
 [MacOS9](MacOS9)
+
+[Qemu](Qemu)
 
 [Sideloading](Sideloading)
 
@@ -98,11 +106,6 @@ brew install keepassxc
 - https://www.reddit.com/r/MacOSBeta/comments/1vlnf13/workaround_to_avoid_downloading_ai_models_and/
 - https://news.ycombinator.com/item?id=49787535
 
-## Apple releases iPhone Duo simulator and Xcode 27.1 beta
-
-- https://developer.apple.com/documentation/xcode-release-notes/xcode-27_1-release-notes
-- https://news.ycombinator.com/item?id=49758419
-
 ## iCloud+ Hide My Email addresses will remain on icloud.com
 
 - https://developer.apple.com/news/?id=1ptvdtcm
@@ -160,21 +163,11 @@ brew install keepassxc
 - https://github.com/shivampkumar/trellis-mac
 - https://news.ycombinator.com/item?id=47828896
 
-## Apple fixes bug that cops used to extract deleted chat messages from iPhones
-
-- https://techcrunch.com/2026/04/22/apple-fixes-bug-that-cops-used-to-extract-deleted-chat-messages-from-iphones/
-- https://news.ycombinator.com/item?id=47868867
-
 ## Running YOLO26 Natively on Apple Silicon with MLX
 
 - https://www.webai.com/blog/running-yolo26-natively-on-apple-silicon-with-mlx
 - https://blog.roboflow.com/yolo26/
 - https://news.ycombinator.com/item?id=45670744
-
-## Gemma 4 on iPhone
-
-- https://apps.apple.com/nl/app/google-ai-edge-gallery/id6749645337
-- https://news.ycombinator.com/item?id=47652561
 
 ## Ruckus: Racket for iOS
 
@@ -230,11 +223,6 @@ brew install keepassxc
 
 - https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/
 - https://news.ycombinator.com/item?id=47504112
-
-## Hundreds of Millions of iPhones Can Be Hacked With a New Tool Found in the Wild
-
-- https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-- https://news.ycombinator.com/item?id=47426246
 
 ## macOS 26 breaks custom DNS settings including .internal
 
@@ -310,11 +298,6 @@ brew install keepassxc
 
 - https://www.apple.com/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability/
 - https://news.ycombinator.com/item?id=46765819
-
-## iPhone 5s Gets New Software Update 13 Years After Launch
-
-- https://www.macrumors.com/2026/01/26/iphone-5s-software-update/
-- https://news.ycombinator.com/item?id=46774108
 
 ## Can you slim macOS down?
 
@@ -406,13 +389,6 @@ brew install keepassxc
 - https://news.ycombinator.com/item?id=45437172
 - https://archive.is/ceO4q
 
-## iFixit iPhone Air teardown
-
-- https://www.ifixit.com/News/113171/iphone-air-teardown
-- https://archive.is/qeFZL
-- https://news.ycombinator.com/item?id=45319690
-- https://archive.is/tmE1Q
-
 ## Disk Utility still can't check and repair APFS volumes and containers
 
 - https://eclecticlight.co/2021/11/19/disk-utility-still-cant-check-and-repair-apfs-volumes-and-containers/
@@ -437,13 +413,6 @@ brew install keepassxc
 - https://news.ycombinator.com/item?id=45269827
 - https://archive.is/rP7DT
 
-## Apple Explains Why Mac Users in the EU Can't Use iPhone Mirroring
-
-- https://www.thurrott.com/apple/322065/apple-explains-why-mac-users-in-the-eu-cant-use-iphone-mirroring
-- https://archive.is/wip/aehSl
-- https://news.ycombinator.com/item?id=45274984
-- https://archive.is/wip/Pvxr6
-
 ## Plugin System at Iina media player
 
 - https://iina.io/plugins/
@@ -456,13 +425,6 @@ brew install keepassxc
 - https://news.ycombinator.com/item?id=45274277
 - https://archive.is/urzES
 - [Archive](Archive)
-
-## iPhone Air
-
-- https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/
-- https://archive.is/1MQJf
-- https://news.ycombinator.com/item?id=45186015
-- https://archive.is/yS3ub
 
 ## Memory Integrity Enforcement
 
@@ -562,11 +524,6 @@ brew install keepassxc
 - https://lemire.me/blog/2025/07/09/memory-level-parallelism-apple-m2-vs-apple-m4/
 - https://news.ycombinator.com/item?id=44514877
 
-## iPod Linux (2017)
-
-- http://www.ipodlinux.org
-- https://news.ycombinator.com/item?id=44505816
-
 ## Show HN: Petrichor – a free, open-source, offline music player for macOS
 
 - https://github.com/kushalpandya/Petrichor
@@ -624,11 +581,6 @@ brew install keepassxc
 - https://lunduke.locals.com/post/7020784/im-just-gonna-leave-this-here-https-github-com-all2coolnick-pico-mac-nano
 - PicoMacNano looks like Mactini https://www.youtube.com/watch?v=BGGOn-H7s3Q
 
-## iPhone 11 emulation done in QEMU
-
-- https://github.com/ChefKissInc/QEMUAppleSilicon
-- https://news.ycombinator.com/item?id=44258670
-
 ## macOS Tahoe brings a new disk image format
 
 - https://eclecticlight.co/2025/06/12/macos-tahoe-brings-a-new-disk-image-format/
@@ -663,16 +615,6 @@ brew install keepassxc
 - Containerization is a Swift package for running Linux containers on macOS
   - https://github.com/apple/containerization
   - https://news.ycombinator.com/item?id=44229348
-
-## Show HN: Smart Silence – Remind your iPhone to stay quiet in quiet places
-
-- https://testflight.apple.com/join/47CJ31VK
-- https://news.ycombinator.com/item?id=44116044
-
-## Show HN: I built an AI Agent that uses the iPhone
-
-- https://github.com/rounak/PhoneAgent
-- https://news.ycombinator.com/item?id=44155426
 
 ## Kelp – simple replacement for homebrew on macOS
 
@@ -753,11 +695,6 @@ https://news.ycombinator.com/item?id=43856489
 
 - https://news.ycombinator.com/item?id=43983907
 
-## Emulating an iPhone in QEMU
-
-- https://eshard.com/posts/emulating-ios-14-with-qemu
-- https://news.ycombinator.com/item?id=43592409
-
 ## Technical Analysis – Improper Use of Private iOS APIs in Vietnamese Banking Apps
 
 - https://blog.verichains.io/p/technical-analysis-improper-use-of
@@ -772,11 +709,6 @@ https://news.ycombinator.com/item?id=43856489
 
 - https://forum.lunduke.com/t/marchintosh-2025-thread/1022
 - [Forever](Forever)
-
-## Apple Patches Older iPhones Against 'Sophisticated' Hacker Attacks
-
-- https://www.bitdefender.com/en-us/blog/hotforsecurity/apple-older-iphones-sophisticated-hacker-attacks-ios-18-4
-- https://news.ycombinator.com/item?id=43549690
 
 ## FSKit: Implement a file system that runs in user space
 
@@ -949,11 +881,6 @@ Working on a big one for tonight.
 - https://www.phoronix.com/review/apple-m4-intel-amd-linux
 - https://news.ycombinator.com/item?id=42128662
 
-## iPod fans evade Apple's DRM to preserve 54 lost clickwheel-era games
-
-- https://arstechnica.com/gaming/2024/11/ipod-fans-evade-apples-drm-to-preserve-54-lost-clickwheel-era-games/
-- https://news.ycombinator.com/item?id=42043309
-
 ## SmartWatch
 
 - Apple wins $250 US jury verdict in patent case over Masimo smartwatches
@@ -992,26 +919,10 @@ Working on a big one for tonight.
   - https://www.theverge.com/24275178/apple-airpods-pro-hearing-aid-test-protection-preview
   - https://news.ycombinator.com/item?id=41909967
 
-## Seeing
-
-- The iPhone feature that lets blind people see with their fingers (2017)
-  - https://finance.yahoo.com/news/david-pogue-on-iphone-voiceover-163733668.html
-  - https://news.ycombinator.com/item?id=43486436
-
-## JPEG XL in iPhone 16 Pro Yields Incredible Results
-
-- https://fstoppers.com/landscapes/apples-secret-upgrade-iphone-16-pro-yields-incredible-results-682936
-- https://news.ycombinator.com/item?id=41902350
-
 ## Trump claims Tim Cook called him about EU fining Apple $17B
 
 - https://9to5mac.com/2024/10/17/trump-claims-tim-cook-called-him-about-eu-fining-apple-17-billion/
 - https://news.ycombinator.com/item?id=41871153
-
-## Apple lets brands put their stamp on emails and calls to your iPhone
-
-- https://www.theverge.com/2024/10/16/24272053/apple-brands-stamp-emails-calls-iphone
-- https://news.ycombinator.com/item?id=41865501
 
 ## Apple Intelligence
 
@@ -1039,9 +950,6 @@ Working on a big one for tonight.
 - macOS sometimes leaks traffic after system updates
   - https://mullvad.net/en/blog/macos-sometimes-leaks-traffic-after-system-updates
   - https://news.ycombinator.com/item?id=41856883
-- iPhone Mirroring at work may expose employees’ personal information
-  - https://www.sevcosecurity.com/iphone-mirroring-expose-employee-personal-information/
-  - https://news.ycombinator.com/item?id=41776988
 
 ## DeskPad – A virtual monitor for screen sharing
 
@@ -1052,11 +960,6 @@ Working on a big one for tonight.
 
 - https://arstechnica.com/gadgets/2024/10/report-first-wave-of-m4-macs-including-smaller-mac-mini-coming-november-1/
 - https://news.ycombinator.com/item?id=41774617
-
-## About Stolen Device Protection for iPhone
-
-- https://support.apple.com/en-us/HT212510
-- https://news.ycombinator.com/item?id=39093978
 
 ## macOS Sonoma forced installs
 

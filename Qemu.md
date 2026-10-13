@@ -1,6 +1,18 @@
+[iPhone](iPhone)
+
 [Swift](Swift)
 
 [VirtualBox](VirtualBox)
+
+## Emulating an iPhone in QEMU
+
+- https://eshard.com/posts/emulating-ios-14-with-qemu
+- https://news.ycombinator.com/item?id=43592409
+
+## iPhone 11 emulation done in QEMU
+
+- https://github.com/ChefKissInc/QEMUAppleSilicon
+- https://news.ycombinator.com/item?id=44258670
 
 ## A minimal kernel in Swift, running in QEMU
 
