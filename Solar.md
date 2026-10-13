@@ -1,3 +1,8 @@
+## Solar panels that plug into your wall
+
+- https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy
+- https://news.ycombinator.com/item?id=50056822
+
 ## Switzerland turned its train tracks into solar power plants
 
 - https://www.goodgoodgood.co/articles/switzerland-train-tracks-solar-panels
