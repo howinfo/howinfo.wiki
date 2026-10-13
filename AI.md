@@ -20,6 +20,8 @@
 
 [DeepSeek](DeepSeek)
 
+[Dishwasher](Dishwasher)
+
 [GPU](GPU)
 
 [Grok](Grok)
