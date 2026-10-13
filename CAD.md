@@ -1,5 +1,10 @@
 [3D](3D)
 
+## Show HN: SolidCraft – Open-Source Parametric CAD in Rust (With MCP Support)
+
+- https://github.com/bherbruck/solidcraft
+- https://news.ycombinator.com/item?id=50064840
+
 ## OpenSCAD the Programmers Solid 3D CAD Modeller
 
 - https://openscad.org
