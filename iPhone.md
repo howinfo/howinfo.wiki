@@ -6,6 +6,11 @@
 
 [Qemu](Qemu)
 
+## Linux on iPhone 11
+
+- https://www.patreon.com/partshacker/posts/linux-boots-on-172091834
+- https://news.ycombinator.com/item?id=50048536
+
 ## About Stolen Device Protection for iPhone
 
 - https://support.apple.com/en-us/HT212510
