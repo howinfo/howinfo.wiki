@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Local Indexing to reduce tool calling and token usage
+
+- https://tedhaley.ca/pensieve/
+- https://news.ycombinator.com/item?id=50049508
+
 ## Janas: Run LLMs larger than RAM by streaming experts from SSD
 
 - https://github.com/prabanta-dev/janas
