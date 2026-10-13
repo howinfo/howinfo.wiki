@@ -369,6 +369,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- AI models can provably hide arbitrary capabilities
+  - https://arxiv.org/abs/2610.13928
+  - https://news.ycombinator.com/item?id=50069333
 - AI Data Centers Not Paying Their Costs, Will Keep Using NDAs and Seek Tax Breaks
   - https://www.warren.senate.gov/newsroom/press-releases/ai-data-center-companies-reveal-to-warren-blumenthal-van-hollen-they-are-not-paying-their-full-costs-will-continue-using-ndas-and-seeking-tax-breaks/
   - https://news.ycombinator.com/item?id=50031156
