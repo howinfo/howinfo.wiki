@@ -8,6 +8,11 @@
 
 [Tracker](Tracker)
 
+## Show HN: An experimental pattern-first DAW that supports MCP
+
+- https://github.com/andrewfader/blokkily
+- https://news.ycombinator.com/item?id=50064438
+
 ## ETH-68: Ethernet Audio Interface for Linux
 
 - https://naturalsystems.io/eth68
