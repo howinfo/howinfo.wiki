@@ -2,6 +2,11 @@
 
 [Smell](Smell)
 
+## A New Anti-Aging Drug Looks to Turn Back the Clock on Skin Age
+
+- https://www.wired.com/story/new-anti-aging-drug-trial-for-skin/
+- https://news.ycombinator.com/item?id=50068403
+
 ## Blood cells from 80-year-old donor become stem cells with molecular age under 20
 
 - https://doi.org/10.1111/acel.70751

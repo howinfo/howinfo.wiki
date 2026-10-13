@@ -1,3 +1,8 @@
+## Type-safe HTML templating in Zig
+
+- https://lalinsky.com/2026/10/11/type-safe-html-templating-in-zig.html
+- https://news.ycombinator.com/item?id=50051573
+
 ## Zig: Pointer Stability for ArrayLists
 
 - https://ziglang.org/devlog/2026/#2026-08-27
