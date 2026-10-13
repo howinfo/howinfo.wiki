@@ -36,6 +36,12 @@
 
 # Backdoor wars
 
+## Crypto thieves sell hardware wallets with secret eSIM
+
+- https://grandideastudio.com/portfolio/security/ledger-hardware-implant/
+- https://www.heise.de/en/news/Crypto-thieves-sell-hardware-wallets-with-secret-eSIM-11485188.html
+- https://news.ycombinator.com/item?id=50068508
+
 ## Denmark Data Breach Exposes 8.8M People's Personal Data
 
 - https://www.cpr.dk/cpr-nyt/nyhedsarkiv/2026/okt/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger
