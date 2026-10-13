@@ -2,6 +2,11 @@
 
 [Smell](Smell)
 
+## Blood cells from 80-year-old donor become stem cells with molecular age under 20
+
+- https://doi.org/10.1111/acel.70751
+- https://news.ycombinator.com/item?id=50064536
+
 ## Which Diet Is Best to Lower Liver Fat and Improve Insulin Sensitivity?
 
 - https://nourishedbyscience.com/keto_and_liverfat/
