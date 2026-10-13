@@ -1,3 +1,10 @@
+[Radio](Radio)
+
+## Turn a WiFi 7 Router into a 320Msps Software Defined Radio Receiver
+
+- https://github.com/h0m3us3r/w1700k-sdr
+- https://news.ycombinator.com/item?id=50055593
+
 ## Debian 13 as a dual WAN router
 
 - https://www.tqdev.com/2026-dual-wan-router-debian-13/

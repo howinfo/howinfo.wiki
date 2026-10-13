@@ -2,7 +2,14 @@
 
 [Robot](Robot)
 
+[Router](Router)
+
 [Solar](Solar)
+
+## Turn a WiFi 7 Router into a 320Msps Software Defined Radio Receiver
+
+- https://github.com/h0m3us3r/w1700k-sdr
+- https://news.ycombinator.com/item?id=50055593
 
 ## Simulating Airband AM Radios
 
