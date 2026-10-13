@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Docker Agent
+
+- https://github.com/docker/docker-agent
+- https://news.ycombinator.com/item?id=49996259
+
 ## Launch HN: Magnitude (YC S25) – Self-optimizing inference engine for agents
 
 - https://github.com/magnitudedev/magnitude
