@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Janas: Run LLMs larger than RAM by streaming experts from SSD
+
+- https://github.com/prabanta-dev/janas
+- https://news.ycombinator.com/item?id=50063717
+
 ## Show HN: TerrainSR – fast, realistic heightmap upscaling model
 
 - https://huggingface.co/joe-gibbs/terrainsr
