@@ -2,6 +2,11 @@
 
 [MemorySafety](MemorySafety)
 
+## No portable way to detect string-to-float conversion errors in standard C
+
+- https://sebsite.pw/w/20261009-strtod.html
+- https://news.ycombinator.com/item?id=50034001
+
 ## C for Rust Programmers
 
 - https://bd103.dev/blog/2026-10-07-c-for-rust-programmers/
