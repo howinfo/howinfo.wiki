@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## Google Data Centers around the world
+
+- https://datacenters.google/locations/
+- https://news.ycombinator.com/item?id=50048768
+
 ## Show HN: Hacker Atlas - A map of what Hacker News talks about
 
 - https://hackeratlas.com
