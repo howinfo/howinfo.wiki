@@ -1,5 +1,10 @@
 [Flock](Flock)
 
+## Picothermal – WebUSB Thermal Camera Using RP2040 and Flir Lepton
+
+- https://www.cezarchirila.com/blog/2026/10/picothermal/
+- https://news.ycombinator.com/item?id=50063029
+
 ## A Remote Employee Refused 160 Webcam Photos a Day. Her Employer Fired Her
 
 - https://www.inc.com/chloe-rosenberg/a-remote-employee-refused-160-webcam-photos-a-day-her-employer-fired-her/91415963
