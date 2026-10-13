@@ -1,3 +1,8 @@
+## AWS Lambda Web Functions
+
+- https://aws.amazon.com/blogs/aws/announcing-aws-lambda-web-functions-for-fast-consistent-web-app-performance-anywhere/
+- https://news.ycombinator.com/item?id=50069318
+
 ## Airbus Takes Flight from AWS
 
 - https://www.theregister.com/columnists/2026/07/20/airbus-takes-flight-from-aws-what-happens-next-is-critical/5274109
