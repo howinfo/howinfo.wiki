@@ -1,3 +1,8 @@
+## Patching Zig's Std
+
+- https://marler8997.github.io/blog/zig-patch/
+- https://news.ycombinator.com/item?id=50063756
+
 ## Type-safe HTML templating in Zig
 
 - https://lalinsky.com/2026/10/11/type-safe-html-templating-in-zig.html

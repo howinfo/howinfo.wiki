@@ -15,6 +15,11 @@
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
 - https://www.youtube.com/watch?v=1VSAvEpTj2U
 
+## Show HN: Brickbrag – A multiplayer brick-building world in the browser
+
+- https://brickbrag.com
+- https://news.ycombinator.com/item?id=50063042
+
 ## Total Annihilation, rebuilt for modern computers
 
 - https://nanolathe.gg
