@@ -1,3 +1,8 @@
+## Codex CLI installs a persistent, self-updating background daemon by default
+
+- https://github.com/openai/codex/issues/48195
+- https://news.ycombinator.com/item?id=50060694
+
 ## OpenAI fires three safety researchers for "mishandling research information"
 
 - https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/
