@@ -2,6 +2,8 @@
 
 [Backdoor](Backdoor) - [Right to Compute](RightToCompute) - [Right to Repair](Repair)
 
+[Camera](Camera) - [Flock](Flock) - [Fridge](Fridge)
+
 [Complexity](Complexity)
 
 Security: [ConfidentialComputing](ConfidentialComputing) - [SystemManagementMode](SystemManagementMode) - [Rowhammer](Rowhammer) - [Encrypt](Encrypt) - [Obfuscate](Obfuscate) - [ZeroTrust](ZeroTrust)

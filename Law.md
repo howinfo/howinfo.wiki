@@ -1,5 +1,8 @@
 ## Law
 
+- GLM-Legal
+  - https://z.ai/blog/glm-legal
+  - https://news.ycombinator.com/item?id=50058507
 - India's top court angry after junior judge cites fake AI-generated orders
   - https://www.bbc.com/news/articles/c178zzw780xo
   - https://news.ycombinator.com/item?id=47231261

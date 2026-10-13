@@ -18,6 +18,8 @@
 
 [Flock](Flock)
 
+[Fridge](Fridge)
+
 [eIDAS](eIDAS)
 
 [Privacy](Privacy)
