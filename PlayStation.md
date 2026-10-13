@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## Show HN: PS2 games statically recompiled to WebAssembly
+
+- https://github.com/snuri00/ps2-web-recomp
+- https://news.ycombinator.com/item?id=50052251
+
 ## AnyPS5: Port PS5 binaries to PC without emulation (87% system libraries mapped)
 
 - https://github.com/boykopovar/AnyPS5
