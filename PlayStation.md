@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## AnyPS5: Port PS5 binaries to PC without emulation (87% system libraries mapped)
+
+- https://github.com/boykopovar/AnyPS5
+- https://news.ycombinator.com/item?id=49985664
+
 ## PS5 Jailbreaks Are Escalating at an Unprecedented Pace
 
 - https://www.pushsquare.com/news/2026/10/ps5-jailbreaks-are-escalating-at-an-unprecedented-pace-and-sony-must-be-sweating
