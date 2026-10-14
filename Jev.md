@@ -1,3 +1,8 @@
+## Document Review with Unsiloed and TypeSafe Jev
+
+- https://www.unsiloed.ai/blog/document-review-unsiloed-typesafe-jev
+- https://news.ycombinator.com/item?id=50068443
+
 ## Build your own decision model
 
 - https://nishtahir.com/build-your-own-decision-model/
