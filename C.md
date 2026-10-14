@@ -2,6 +2,11 @@
 
 [MemorySafety](MemorySafety)
 
+## A Modern Web App in C
+
+- https://prophitt.me/writing/a-modern-web-app-in-c
+- https://news.ycombinator.com/item?id=50058528
+
 ## Arena Allocators in C
 
 - https://eliasebner.com/blog/guides/arena-allocators-in-c/
