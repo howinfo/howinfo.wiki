@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Intel D270 GPU AI Accelerator–Up to 480 GB LPDDR5X
+
+- https://www.intel.com/content/www/us/en/products/details/discrete-gpus/data-center-gpu/d-series.html
+- https://news.ycombinator.com/item?id=50063365
+
 ## Local Indexing to reduce tool calling and token usage
 
 - https://tedhaley.ca/pensieve/
