@@ -47,6 +47,9 @@
 - Ledger confirms spy chip implant behind wallet crypto thefts
   - https://www.bleepingcomputer.com/news/security/ledger-confirms-hardware-wallet-spy-implant-behind-crypto-thefts/
   - https://news.ycombinator.com/item?id=50054092
+- Who Is Planting Backdoors in Ledger Crypto Wallets?
+  - https://www.zetter-zeroday.com/who-is-planting-backdoors-in-ledger-crypto-wallets/
+  - https://news.ycombinator.com/item?id=50084838
 
 ## Denmark Data Breach Exposes 8.8M People's Personal Data
 
