@@ -21,6 +21,13 @@
 - AI: Claude, Cursor, GPT 5.3 Codex, Google Antigravity
 - Media: Twitch limiting uploads to 100 hours, deleting the rest starting April 19th
 - Forum: Forum with 2.6M posts being deleted due to UK Online Safety Act
+- 
+
+## Agent erased full season of "The Challenge Swe": "Hundreds of days of work gone"
+
+- https://www.aftonbladet.se/nojesbladet/a/31oE8A/the-challenge-sverige-raderad-av-ai-bara-veckor-innan-premiaren
+- https://www.aviaduct.com/?l=og+en&u=https%3A%2F%2Fwww.aftonbladet.se%2Fnojesbladet%2Fa%2F31oE8A%2Fthe-challenge-sverige-raderad-av-ai-bara-veckor-innan-premiaren
+- https://news.ycombinator.com/item?id=50085259
 
 ## Google deleting all recently inactive accounts without phone number
 
