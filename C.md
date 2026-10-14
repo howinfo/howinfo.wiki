@@ -2,6 +2,11 @@
 
 [MemorySafety](MemorySafety)
 
+## Arena Allocators in C
+
+- https://eliasebner.com/blog/guides/arena-allocators-in-c/
+- https://news.ycombinator.com/item?id=50046022
+
 ## No portable way to detect string-to-float conversion errors in standard C
 
 - https://sebsite.pw/w/20261009-strtod.html

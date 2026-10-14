@@ -1,5 +1,10 @@
 [C64](C64)
 
+## Iosevka is an open-source, sans-serif and slab-serif, monospace font
+
+- https://typeof.net/Iosevka/
+- https://news.ycombinator.com/item?id=50084240
+
 ## Notes from Building Tinkerfont
 
 - https://mighil.com/notes-from-building-tinkerfont

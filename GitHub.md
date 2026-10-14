@@ -184,6 +184,12 @@
 
 ## Alternatives
 
+- Maybe a better way to track the release history of a Git repo
+  - https://blog.plover.com/prog/git/history-proposal.html
+  - https://news.ycombinator.com/item?id=50057119
+- Redesigning source control at Anthropic
+  - https://www.anthropic.com/engineering/redesigning-source-control
+  - https://news.ycombinator.com/item?id=50073633
 - AI coding has made CI a bottleneck, so we reworked ours to keep up
   - https://linear.app/now/ci-bottleneck-reworked
   - https://news.ycombinator.com/item?id=49792067
