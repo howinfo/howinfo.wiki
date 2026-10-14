@@ -1,3 +1,8 @@
+## AI Laser Locking for Quantum Computers: How QuEra Automates It
+
+- https://www.quera.com/blog-posts/holding-the-light-teaching-an-ai-to-lock-and-tune-our-quantum-computers-lasers
+- https://news.ycombinator.com/item?id=50085302
+
 ## Graduate Student Proves a Quantum Uncertainty Principle for Fractals
 
 - https://www.quantamagazine.org/graduate-student-proves-the-fractal-uncertainty-principle-20260812/
