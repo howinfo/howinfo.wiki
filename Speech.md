@@ -1,5 +1,10 @@
 [Audio](Audio)
 
+## We turned EmbeddingGemma 2 into a speech-to-text model
+
+- https://eg2.haku.sh
+- https://news.ycombinator.com/item?id=50069971
+
 ## Whistle: Speech to Text in 16.9 MB
 
 - https://cactuscompute.com/blog/whistle
