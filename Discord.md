@@ -1,3 +1,8 @@
+## Strafe: A new open-source, E2E Encrypted, and federated alternative to Discord
+
+- https://strafe.chat
+- https://news.ycombinator.com/item?id=50082021
+
 ## Discord Is Threatening to Shutdown BotGhost
 
 - https://update.botghost.com
