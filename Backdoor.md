@@ -38,11 +38,15 @@
 
 # Backdoor wars
 
-## Crypto thieves sell hardware wallets with secret eSIM
+## Crypto Wallet backdoor
 
-- https://grandideastudio.com/portfolio/security/ledger-hardware-implant/
-- https://www.heise.de/en/news/Crypto-thieves-sell-hardware-wallets-with-secret-eSIM-11485188.html
-- https://news.ycombinator.com/item?id=50068508
+- Crypto thieves sell hardware wallets with secret eSIM
+  - https://grandideastudio.com/portfolio/security/ledger-hardware-implant/
+  - https://www.heise.de/en/news/Crypto-thieves-sell-hardware-wallets-with-secret-eSIM-11485188.html
+  - https://news.ycombinator.com/item?id=50068508
+- Ledger confirms spy chip implant behind wallet crypto thefts
+  - https://www.bleepingcomputer.com/news/security/ledger-confirms-hardware-wallet-spy-implant-behind-crypto-thefts/
+  - https://news.ycombinator.com/item?id=50054092
 
 ## Denmark Data Breach Exposes 8.8M People's Personal Data
 
