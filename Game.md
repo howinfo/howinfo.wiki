@@ -15,6 +15,11 @@
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
 - https://www.youtube.com/watch?v=1VSAvEpTj2U
 
+## The new (and vibe coded) Epic Games Launcher
+
+- https://store.epicgames.com/news/epic-games-launcher-preview
+- https://news.ycombinator.com/item?id=50088511
+
 ## AI is mass decompiling games. That's both awesome and scary
 
 - https://popcar.bearblog.dev/ai-is-mass-decompiling-games-thats-both-awesome-and-scary/
