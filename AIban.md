@@ -1,5 +1,9 @@
 [Codeberg](Codeberg)
 
+- NetBSD may have found a new role: The AI-free FOSS OS
+  - https://www.theregister.com/os-platforms/2026/10/13/netbsd-may-have-found-a-new-role-the-ai-free-foss-os/5302818
+  - https://news.ycombinator.com/item?id=50083046
+- Haiku OS
 - Pop!_OS bans AI-generated code from much of its codebase
   - https://www.neowin.net/news/system76-bans-ai-generated-code-across-many-of-its-cosmic-codebases/
   - https://news.ycombinator.com/item?id=49946321
