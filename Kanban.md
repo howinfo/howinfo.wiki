@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## Show HN: Pullboard – a work queue for agents, built to run a quant desk
+
+- https://github.com/pullboard-dev/pullboard
+- https://news.ycombinator.com/item?id=48927546
+
 ## AI-Generated GitHub Copilot “Autofix” Allowed Compromise of Snowflake's Jira
 
 - https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug
