@@ -1,3 +1,9 @@
+## TinyLittleOffice
+
+- https://tinylittleoffice.com
+- https://github.com/aboard-io/tinylittleoffice
+- https://news.ycombinator.com/item?id=50096142
+
 ## Make LibreOffice drawing tools buttons visible
 
 Install remaining theme icons:
