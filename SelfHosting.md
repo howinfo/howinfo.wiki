@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## What I Self-Host
+
+- https://viceconsole.fyi/blog/2026/10/10/what-i-self-host/
+- https://news.ycombinator.com/item?id=50109715
+
 ## Low-tech Offline First
 
 - Living off-grid: Hundred Rabbits
