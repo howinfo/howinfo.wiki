@@ -1,3 +1,5 @@
+[BIOS](BIOS)
+
 ## Libreboot 26.10 "Ominous Olive" released with UEFI, Chromebook support
 
 - https://libreboot.org/news/libreboot2610.html

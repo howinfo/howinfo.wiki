@@ -1,3 +1,5 @@
+[UEFI](UEFI)
+
 ## Lenovo acquires Phoenix Technologies' BIOS business
 
 - https://videocardz.com/newz/lenovo-acquires-phoenix-technologies-bios-business
