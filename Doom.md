@@ -6,6 +6,11 @@
 
 [Wolfestein3D](Wolfestein3D)
 
+## Freedoom on AWS Lambda Web Functions
+
+- https://www.wooditwork.com/freedoom-on-lambda-web-functions/
+- https://news.ycombinator.com/item?id=50118911
+
 ## Doom Town: Doom mods playable on Browser
 
 - https://indie.fun/play/doom-town
