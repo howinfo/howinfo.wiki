@@ -1,5 +1,17 @@
 [3D](3D)
 
+## KiCad
+
+- AI-assisted PCB design for KiCad 10
+  - https://github.com/mixelpixx/Konnect
+  - https://news.ycombinator.com/item?id=50085553
+- Show HN: KiCad in the Browser
+  - https://demo.pcbjam.com
+  - https://news.ycombinator.com/item?id=48793542
+- Easyduino: Open Source PCB Devboards for KiCad
+  - https://github.com/Hanqaqa/Easyduino
+  - https://news.ycombinator.com/item?id=47924813
+
 ## Show HN: SolidCraft – Open-Source Parametric CAD in Rust (With MCP Support)
 
 - https://github.com/bherbruck/solidcraft
@@ -20,11 +32,6 @@
 - https://magik.net/librecad/
 - https://news.ycombinator.com/item?id=48755075
 
-## Show HN: KiCad in the Browser
-
-- https://demo.pcbjam.com
-- https://news.ycombinator.com/item?id=48793542
-
 ## Step.parts, 12,000 open source CAD parts
 
 - https://www.step.parts
@@ -39,11 +46,6 @@
 
 - https://fusion.adam.new/install
 - https://news.ycombinator.com/item?id=47977694
-
-## Easyduino: Open Source PCB Devboards for KiCad
-
-- https://github.com/Hanqaqa/Easyduino
-- https://news.ycombinator.com/item?id=47924813
 
 ## FreeCAD
 
