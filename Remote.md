@@ -9,6 +9,9 @@
   - https://github.com/Devolutions/IronRDP
   - https://news.ycombinator.com/item?id=43436894
 - [Rust](Rust)
+- Any window from your Mac, on your iPhone and iPad
+  - https://github.com/Saffsanity/sill
+  - https://news.ycombinator.com/item?id=50112739
 
 ## Honeybee: Calling via XMPP
 
