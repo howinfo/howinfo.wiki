@@ -6,6 +6,11 @@
 
 [Wolfestein3D](Wolfestein3D)
 
+## Espresso Machine Can Run Doom
+
+- https://www.gamespot.com/articles/this-espresso-machine-can-run-doom/
+- https://news.ycombinator.com/item?id=50122682
+
 ## Freedoom on AWS Lambda Web Functions
 
 - https://www.wooditwork.com/freedoom-on-lambda-web-functions/
