@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Self-Evolving Agent Harness
+
+- https://arxiv.org/abs/2610.18813
+- https://news.ycombinator.com/item?id=50114256
+
 ## Docker Agent
 
 - https://github.com/docker/docker-agent
