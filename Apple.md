@@ -81,6 +81,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Show HN: Pulse Local, a Mac budgeting app whose AI models run on your machine
+
+- https://pulseos.finance
+- https://news.ycombinator.com/item?id=50080275
+
 ## 68k Macintosh Ports: Classic Macintosh software, rebuilt for modern macOS
 
 - https://roytinker.com/68k-ports/
