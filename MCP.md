@@ -8,6 +8,11 @@
 
 [MPC](MPC)
 
+## Creating a Garmin "MCP"
+
+- https://jackantico.io/garmin-mcp
+- https://news.ycombinator.com/item?id=50081045
+
 ## Show HN: Mcptoon – Token-efficient MCP CLI client
 
 - https://github.com/activeing123/mcptoon
