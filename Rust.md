@@ -35,6 +35,8 @@
   - https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html
   - https://news.ycombinator.com/item?id=41994189
 - $24,000 AI experiment ports TypeScript compiler to Rust
+  - https://github.com/pingdotgg/ts-rust
+  - https://news.ycombinator.com/item?id=50000676
   - https://www.theregister.com/devops/2026/10/15/24000-ai-experiment-ports-typescript-compiler-to-rust/5303409
   - https://news.ycombinator.com/item?id=50113643
 
