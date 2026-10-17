@@ -1,5 +1,10 @@
 [Phone](Phone)
 
+## Brax Wink. The most private mobile phone. Modular. Open source
+
+- https://braxtech.net/products/wink
+- https://news.ycombinator.com/item?id=50125976
+
 ## Source
 
 This page specs are from this video, where Rob Braxman tells about Brax 3 Phone:
