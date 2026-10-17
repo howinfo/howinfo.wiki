@@ -4,6 +4,11 @@
 
 [Space](Space)
 
+## MapQuest will now show you where Flock cameras are in your neighborhood
+
+- https://www.engadget.com/2288729/mapquest-will-now-show-you-where-flock-cameras-are-in-your-neighborhood/
+- https://news.ycombinator.com/item?id=50129947
+
 ## Google Data Centers around the world
 
 - https://datacenters.google/locations/
