@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Self-hosted infrastructure with Incus OS
+
+- https://dataswamp.org/~solene/2026-10-15-selfhosting-infrastructure-incus-os.html
+- https://news.ycombinator.com/item?id=50124646
+
 ## What I Self-Host
 
 - https://viceconsole.fyi/blog/2026/10/10/what-i-self-host/
