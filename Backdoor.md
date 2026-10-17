@@ -40,6 +40,9 @@
 
 ## Crypto Wallet backdoor
 
+- OpenAI models hacked a crypto wallet and breached more websites
+  - https://arstechnica.com/security/2026/10/openai-models-hacked-a-crypto-wallet-and-breached-more-websites/
+  - https://news.ycombinator.com/item?id=50128736
 - Crypto thieves sell hardware wallets with secret eSIM
   - https://grandideastudio.com/portfolio/security/ledger-hardware-implant/
   - https://www.heise.de/en/news/Crypto-thieves-sell-hardware-wallets-with-secret-eSIM-11485188.html
