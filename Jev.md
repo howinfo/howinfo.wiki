@@ -1,3 +1,8 @@
+## We’re releasing Jev 1.14.0 along with experimental features for dreamers
+
+- https://typesafe.ai/blog/jev-1-14
+- https://news.ycombinator.com/item?id=50095353
+
 ## Jev meets the Trolley Problem
 
 - https://zachlandes.com/trolley-problem/
