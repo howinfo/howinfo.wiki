@@ -7,6 +7,9 @@
 # Summary: Delete Club
 
 - Apple:
+  - Books: Apple, Please Stop Deleting My Books
+    - https://yakirhavin.com/blog/apple-please-stop-deleting-my-books/
+    - https://news.ycombinator.com/item?id=50127553
   - Photos: Apple Photos App Corrupts Images
   - Happened to me:
     - Email: macOS corrupted my Betterbird emails
