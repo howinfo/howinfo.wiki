@@ -81,6 +81,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## 68k Macintosh Ports: Classic Macintosh software, rebuilt for modern macOS
+
+- https://roytinker.com/68k-ports/
+- https://news.ycombinator.com/item?id=50111406
+
 ## Updates to Full Disk Access in macOS
 
 - https://developer.apple.com/news/?id=p6zjojqw
