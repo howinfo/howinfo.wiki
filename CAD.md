@@ -1,4 +1,8 @@
-[3D](3D)
+W[3D](3D)
+
+## Ask HN: CAD for wood working with LLM support?
+
+- https://news.ycombinator.com/item?id=50067325
 
 ## KiCad
 
