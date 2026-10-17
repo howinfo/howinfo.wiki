@@ -4,6 +4,11 @@
 
 [SmartGlasses](SmartGlasses)
 
+## Muse Spark Open
+
+- https://research.meta.ai/blog/muse-spark-open
+- https://news.ycombinator.com/item?id=50107379
+
 ## Surprise, Meta's latest AI gimmick is just underpaid humans
 
 - https://www.avclub.com/meta-muse-ai-human-labor
