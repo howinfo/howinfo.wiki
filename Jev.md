@@ -1,3 +1,8 @@
+## What I Use Jev For
+
+- https://james-carr.org/posts/2026-10-13-what-i-actually-use-jev-for/
+- https://news.ycombinator.com/item?id=50088315
+
 ## We’re releasing Jev 1.14.0 along with experimental features for dreamers
 
 - https://typesafe.ai/blog/jev-1-14
