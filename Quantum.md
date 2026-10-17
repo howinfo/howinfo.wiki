@@ -1,3 +1,8 @@
+## Bringing the magic: Google breaks open a bottleneck in quantum computing
+
+- https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/
+- https://news.ycombinator.com/item?id=50108036
+
 ## AI Laser Locking for Quantum Computers: How QuEra Automates It
 
 - https://www.quera.com/blog-posts/holding-the-light-teaching-an-ai-to-lock-and-tune-our-quantum-computers-lasers
