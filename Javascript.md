@@ -1,3 +1,8 @@
+## Show HN: Knitting – A shared-memory concurrency runtime for Node.js,Bun,and Deno
+
+- https://js.knitting.run
+- https://news.ycombinator.com/item?id=50073112
+
 ## Show HN: Crust – A CLI framework for TypeScript and Bun
 
 - https://github.com/chenxin-yan/crust
