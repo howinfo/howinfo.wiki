@@ -12,6 +12,11 @@
 
 [WASM](WASM)
 
+## Android gets AI defenses against messaging scams, fake calls
+
+- https://www.bleepingcomputer.com/news/security/android-gets-ai-defenses-against-messaging-scams-fake-calls/
+- https://news.ycombinator.com/item?id=50126802
+
 ## Android 17 is the first since 3.x to add new APIs without releasing to the AOSP
 
 - https://grapheneos.social/@GrapheneOS/117282080803799576
