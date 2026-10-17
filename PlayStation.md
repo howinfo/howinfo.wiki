@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## Using a PS3 Navigation Controller on Arch Linux
+
+- https://sava.rocks/tutorials/how-to-use-a-ps3-navigation-controller-with-arch-linux/
+- https://news.ycombinator.com/item?id=50116393
+
 ## Show HN: PS2 games statically recompiled to WebAssembly
 
 - https://github.com/snuri00/ps2-web-recomp
