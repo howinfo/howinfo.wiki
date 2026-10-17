@@ -1,5 +1,10 @@
 [Radio](Radio)
 
+## Wanted to download an ISO, ended up writing a kernel exploit
+
+- https://blog.dfb.sh/blog/eap770-root-for-two-zeros/
+- https://news.ycombinator.com/item?id=50070625
+
 ## Turn a WiFi 7 Router into a 320Msps Software Defined Radio Receiver
 
 - https://github.com/h0m3us3r/w1700k-sdr
