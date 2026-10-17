@@ -4,6 +4,11 @@
 
 [Security](Security)
 
+## Show HN: Esp32sim – Run ESP32 firmware in the browser
+
+- https://github.com/mikroverk/esp32sim
+- https://news.ycombinator.com/item?id=50131189
+
 ## ESP32-C3 Adblock
 
 - https://github.com/M-Abozaid/esp32-c3-adblock
