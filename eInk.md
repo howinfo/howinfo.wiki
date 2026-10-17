@@ -1,3 +1,8 @@
+## E Ink Kaleido 4
+
+- https://www.eink.com/news/detail/EInk-Launches-Latest-Version-of-Color-ePaper-Platform-E-Ink-Kaleido-4
+- https://news.ycombinator.com/item?id=50108229
+
 ## Show HN: Using 2D DFT, dithering, etc. to maximize eInk manga image quality
 
 - https://github.com/ciromattia/kcc
