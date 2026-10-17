@@ -1,5 +1,10 @@
 [Audio](Audio)
 
+## Show HN: Sayso, free open source dictation for Mac, Windows, and Linux
+
+- https://github.com/watzon/sayso
+- https://news.ycombinator.com/item?id=50073755
+
 ## We turned EmbeddingGemma 2 into a speech-to-text model
 
 - https://eg2.haku.sh
