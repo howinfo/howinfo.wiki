@@ -6,6 +6,16 @@
 
 [Qemu](Qemu)
 
+## Emulating an iPhone in QEMU
+
+- https://eshard.com/posts/emulating-ios-14-with-qemu
+- https://news.ycombinator.com/item?id=43592409
+
+## iPhone 11 emulation done in QEMU
+
+- https://github.com/ChefKissInc/QEMUAppleSilicon
+- https://news.ycombinator.com/item?id=44258670
+
 ## Linux on iPhone 11
 
 - https://www.patreon.com/partshacker/posts/linux-boots-on-172091834
@@ -30,16 +40,6 @@
 
 - https://github.com/rounak/PhoneAgent
 - https://news.ycombinator.com/item?id=44155426
-
-## Emulating an iPhone in QEMU
-
-- https://eshard.com/posts/emulating-ios-14-with-qemu
-- https://news.ycombinator.com/item?id=43592409
-
-## iPhone 11 emulation done in QEMU
-
-- https://github.com/ChefKissInc/QEMUAppleSilicon
-- https://news.ycombinator.com/item?id=44258670
 
 ## Show HN: I built an AI Agent that uses the iPhone
 
