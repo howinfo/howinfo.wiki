@@ -1,3 +1,8 @@
+## Jev meets the Trolley Problem
+
+- https://zachlandes.com/trolley-problem/
+- https://news.ycombinator.com/item?id=50106023
+
 ## Document Review with Unsiloed and TypeSafe Jev
 
 - https://www.unsiloed.ai/blog/document-review-unsiloed-typesafe-jev
