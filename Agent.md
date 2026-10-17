@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Unified Harness Protocol
+
+- https://unifiedharnessprotocol.org
+- https://news.ycombinator.com/item?id=50116090
+
 ## Self-Evolving Agent Harness
 
 - https://arxiv.org/abs/2610.18813
