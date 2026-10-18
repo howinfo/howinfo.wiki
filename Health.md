@@ -2,15 +2,49 @@
 
 [Smell](Smell)
 
-## A New Anti-Aging Drug Looks to Turn Back the Clock on Skin Age
+## Age
 
-- https://www.wired.com/story/new-anti-aging-drug-trial-for-skin/
-- https://news.ycombinator.com/item?id=50068403
+- A New Anti-Aging Drug Looks to Turn Back the Clock on Skin Age
+  - https://www.wired.com/story/new-anti-aging-drug-trial-for-skin/
+  - https://news.ycombinator.com/item?id=50068403
+- Ageing accelerates around age 50 ― some organs faster than others
+  - https://www.nature.com/articles/d41586-025-02333-z
+  - https://news.ycombinator.com/item?id=44695190
+- Blood cells from 80-year-old donor become stem cells with molecular age under 20
+  - https://doi.org/10.1111/acel.70751
+  - https://news.ycombinator.com/item?id=50064536
+- Anti-aging injection regrows knee cartilage and prevents arthritis
+  - https://scitechdaily.com/anti-aging-injection-regrows-knee-cartilage-and-prevents-arthritis/
+  - https://archive.is/Ehaua
+  - https://news.ycombinator.com/item?id=46488711
+  - https://archive.is/P9PUT
+  - https://www.science.org/doi/10.1126/science.adx6649
+  - https://archive.is/iy931
+  - https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.adx6649&file=science.adx6649_sm.pdf
+  - https://archive.is/py34w
+- Nightmares Linked to Faster Ageing and Premature Mortality
+  - https://www.emjreviews.com/neurology/news/ean-2025-nightmares-linked-to-faster-ageing-and-premature-mortality/
+  - https://news.ycombinator.com/item?id=44449958
+- Anti-ageing 'supermodel granny' drug extends life in mice by 25%
+  - https://www.bbc.com/news/articles/cv2gr3x3xkno
+  - https://news.ycombinator.com/item?id=40995141
+- Implausibility of radical life extension in humans in the twenty-first century
+  - https://www.nature.com/articles/s43587-024-00702-3
+  - https://news.ycombinator.com/item?id=41768448
+- No limit to maximal lifespan in humans: how to beat a 122-year-old record
+  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636159/
+- Life expectancy rise in rich countries slows down: took 30 years to prove
+  - https://www.nature.com/articles/d41586-024-03244-1
+  - https://news.ycombinator.com/item?id=41848482
 
-## Blood cells from 80-year-old donor become stem cells with molecular age under 20
+## Heal
 
-- https://doi.org/10.1111/acel.70751
-- https://news.ycombinator.com/item?id=50064536
+- Mitochondria infusions to heal damaged organs
+  - https://knowablemagazine.org/content/article/technology/2025/mitochondrial-therapy-to-treat-damaged-organs
+  - https://news.ycombinator.com/item?id=44706628
+- Stem cell therapy trial reverses "irreversible" damage to cornea
+  - https://newatlas.com/biology/stem-cell-therapy-reverses-irreversible-damage-cornea/
+  - https://news.ycombinator.com/item?id=43306734
 
 ## Which Diet Is Best to Lower Liver Fat and Improve Insulin Sensitivity?
 
@@ -67,17 +101,6 @@
 - https://www.jamesdysonaward.org/en-US/2019/project/self-sanitizing-door-handle/
 - https://news.ycombinator.com/item?id=46633025
 
-## Anti-aging injection regrows knee cartilage and prevents arthritis
-
-- https://scitechdaily.com/anti-aging-injection-regrows-knee-cartilage-and-prevents-arthritis/
-- https://archive.is/Ehaua
-- https://news.ycombinator.com/item?id=46488711
-- https://archive.is/P9PUT
-- https://www.science.org/doi/10.1126/science.adx6649
-- https://archive.is/iy931
-- https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.adx6649&file=science.adx6649_sm.pdf
-- https://archive.is/py34w
-
 ## Swiss smart socks help diabetics feel their feet again
 
 - https://newatlas.com/diabetes/smart-socks-diabetics-feel-feet/
@@ -94,20 +117,10 @@
 - https://news.ycombinator.com/item?id=45454460
 - https://archive.is/HS8En
 
-## Ageing accelerates around age 50 ― some organs faster than others
-
-- https://www.nature.com/articles/d41586-025-02333-z
-- https://news.ycombinator.com/item?id=44695190
-
 ## Beetroot juice lowers blood pressure by changing oral microbiome: study
 
 - https://news.exeter.ac.uk/faculty-of-health-and-life-sciences/beetroot-juice-lowers-blood-pressure-in-older-people-by-changing-oral-microbiome/
 - https://news.ycombinator.com/item?id=44700923
-
-## Mitochondria infusions to heal damaged organs
-
-- https://knowablemagazine.org/content/article/technology/2025/mitochondrial-therapy-to-treat-damaged-organs
-- https://news.ycombinator.com/item?id=44706628
 
 ## Scientists may have found a way to eliminate chromosome linked to Down syndrome
 
@@ -183,11 +196,6 @@
 
 - https://www.theguardian.com/science/2025/jul/05/lab-grown-sperm-and-eggs-scientists-reproduction
 - https://news.ycombinator.com/item?id=44524117
-
-## Nightmares Linked to Faster Ageing and Premature Mortality
-
-- https://www.emjreviews.com/neurology/news/ean-2025-nightmares-linked-to-faster-ageing-and-premature-mortality/
-- https://news.ycombinator.com/item?id=44449958
 
 ## Vitamin C Boosts Epidermal Growth via DNA Demethylation
 
@@ -291,11 +299,6 @@
   - https://old.reddit.com/r/CureAphantasia/comments/vrih14/how_i_cured_my_aphantasia_a_detailed_documentation/
   - https://news.ycombinator.com/item?id=43421706
 
-## Stem cell therapy trial reverses "irreversible" damage to cornea
-
-- https://newatlas.com/biology/stem-cell-therapy-reverses-irreversible-damage-cornea/
-- https://news.ycombinator.com/item?id=43306734
-
 ## Brain
 
 - Directly converting skin cells to brain cells yields 1k% success
@@ -346,20 +349,6 @@
 - World-first therapy using donor cells sends autoimmune diseases into remission
   - https://www.nature.com/articles/d41586-024-03209-4I
   - https://news.ycombinator.com/item?id=41910309
-
-## Aging
-
-- Anti-ageing 'supermodel granny' drug extends life in mice by 25%
-  - https://www.bbc.com/news/articles/cv2gr3x3xkno
-  - https://news.ycombinator.com/item?id=40995141
-- Implausibility of radical life extension in humans in the twenty-first century
-  - https://www.nature.com/articles/s43587-024-00702-3
-  - https://news.ycombinator.com/item?id=41768448
-- No limit to maximal lifespan in humans: how to beat a 122-year-old record
-  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636159/
-- Life expectancy rise in rich countries slows down: took 30 years to prove
-  - https://www.nature.com/articles/d41586-024-03244-1
-  - https://news.ycombinator.com/item?id=41848482
 
 ## Breach
 
