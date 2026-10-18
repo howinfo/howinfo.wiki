@@ -15,6 +15,11 @@
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
 - https://www.youtube.com/watch?v=1VSAvEpTj2U
 
+## Show HN: Parin – A 2D game engine between raylib and Godot, written in Dlang
+
+- https://github.com/Kapendev/parin
+- https://news.ycombinator.com/item?id=50118098
+
 ## The new (and vibe coded) Epic Games Launcher
 
 - https://store.epicgames.com/news/epic-games-launcher-preview
