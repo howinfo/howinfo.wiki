@@ -4,6 +4,9 @@
 
 ## Age
 
+- GLP-1 may slow biological aging
+  - https://www.universityofcalifornia.edu/news/new-study-shows-popular-glp-1-weight-loss-drug-may-slow-biological-aging
+  - https://news.ycombinator.com/item?id=50132328
 - A New Anti-Aging Drug Looks to Turn Back the Clock on Skin Age
   - https://www.wired.com/story/new-anti-aging-drug-trial-for-skin/
   - https://news.ycombinator.com/item?id=50068403
