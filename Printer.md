@@ -17,6 +17,7 @@
 ## An open hardware printer you can understand, repair, and upgrade
 
 - https://www.crowdsupply.com/open-tools/open-printer
+- https://news.ycombinator.com/item?id=50137784
 - https://archive.is/Tr2zA
 - https://news.ycombinator.com/item?id=45419333
 - https://archive.is/KoKVj
