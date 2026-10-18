@@ -28,6 +28,11 @@
 - https://texposit.com
 - https://news.ycombinator.com/item?id=48788723
 
+## Pele – Mermaid diagrams as themeable SVG
+
+- https://pele.run
+- https://news.ycombinator.com/item?id=50132193
+
 ## Markdy: Like Mermaid Diagrams, but for Motion
 
 - https://markdy.com
