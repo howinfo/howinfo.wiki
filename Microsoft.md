@@ -6,6 +6,8 @@
 
 [FoxPro](FoxPro)
 
+[MicrosoftTeams](MicrosoftTeams)
+
 [Watermark](Watermark)
 
 ## Microsoft Open Source
