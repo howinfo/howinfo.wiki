@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware
+
+- https://llmspeed.dev
+- https://news.ycombinator.com/item?id=50127979
+
 ## Apple ML Research: Muse Spark Open with MLX on Mac Studio
 
 - https://machinelearning.apple.com/research/mlx-distributed-inference
