@@ -1,5 +1,10 @@
 [Radio](Radio)
 
+## One parser, two bugs, many routers: Exploiting Broadcom WiFi across eCos, Linux
+
+- https://quentinkaiser.be/security/2026/10/16/one-parser-two-bugs/
+- https://news.ycombinator.com/item?id=50122058
+
 ## Wanted to download an ISO, ended up writing a kernel exploit
 
 - https://blog.dfb.sh/blog/eap770-root-for-two-zeros/
