@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Footage of the Flock search that a judge ruled was uncosntitutional
+
+- https://www.404media.co/watch-footage-of-the-flock-search-a-judge-ruled-unconstitutional/
+- https://news.ycombinator.com/item?id=50147455
+
 ## YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops
 
 - https://gizmodo.com/youtuber-says-cops-paid-him-a-visit-after-he-built-flock-style-camera-to-track-cops-2000824306
