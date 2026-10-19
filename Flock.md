@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Federal judge rules Flock violated the fourth amendment
+
+- https://twitter.com/scotus_wire/status/2106487374624514071
+- https://news.ycombinator.com/item?id=50152041
+
 ## Footage of the Flock search that a judge ruled was uncosntitutional
 
 - https://www.404media.co/watch-footage-of-the-flock-search-a-judge-ruled-unconstitutional/
