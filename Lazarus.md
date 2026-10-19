@@ -1,3 +1,8 @@
+## Free Pascal compiler now supports dynamic packages
+
+- https://www.getlazarus.org/dynamic/
+- https://news.ycombinator.com/item?id=50144066
+
 ## Lazarus MDI
 
 - Package/Install: dockedformeditor, AnchorDocking, AnchorDockingDsgn

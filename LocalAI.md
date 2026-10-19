@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## If you don't run your own LLM proxy, how do you know whats going on?
+
+- https://jrdsgl.com/if-you-dont-run-your-own-llm-proxy-how-the-fuck-do-you-even-know-whats-going-on/
+- https://news.ycombinator.com/item?id=50145507
+
 ## Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware
 
 - https://llmspeed.dev
