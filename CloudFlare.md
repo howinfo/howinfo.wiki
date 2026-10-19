@@ -6,6 +6,11 @@
 
 [Sandbox](Sandbox)
 
+## Show HN: WhatsApp MCP running free on Cloudflare
+
+- https://github.com/finereli/whatsapp-mcp
+- https://news.ycombinator.com/item?id=50145715
+
 ## Talorys – A self-hosted personal AI agent on Cloudflare's free tier
 
 - https://github.com/rociiu/talorys
