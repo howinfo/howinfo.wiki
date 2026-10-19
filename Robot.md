@@ -4,6 +4,11 @@
 
 [Repair](Repair)
 
+## How to Train Your Robot
+
+- https://www.construction-physics.com/p/how-to-train-your-robot
+- https://news.ycombinator.com/item?id=50104874
+
 ## Robot Hands for Modern AI and Real Work
 
 - https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/
