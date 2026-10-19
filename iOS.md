@@ -2,6 +2,11 @@
 
 [Browser](Browser)
 
+## Reynard: A real Firefox web browser for iOS 13 or later
+
+- https://github.com/minh-ton/reynard-browser
+- https://news.ycombinator.com/item?id=48930397
+
 ## Thunderbird for iOS
 
 - https://blog.thunderbird.net/2026/10/thunderbird-for-ios-a-first-look-at-the-native-iphone-email-app-in-development/

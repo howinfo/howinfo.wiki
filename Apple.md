@@ -16,6 +16,8 @@
 
 [iPod](iPod)
 
+[macOS](macOS)
+
 [MacOS9](MacOS9)
 
 [Qemu](Qemu)
@@ -32,70 +34,6 @@
 
 [Xiaomi](Xiaomi)
 
-## Update
-
-Homebrew
-```
-brew upgrade -y
-```
-MacPorts
-```
-yes | sudo port selfupdate
-yes | sudo port upgrade outdated
-```
-
-## macOS Software
-
-Homebrew GUI
-
-```
-brew install applite
-```
-Terminal, where split window to many terminals, like Linux Terminator or Konsole.
-
-But ghostty uses a lot of battery, because it's rendering with GPU, it's better to use original macOS Terminal.
-```
-brew install ghostty
-```
-HexChat IRC, install with MacPorts, copy ~/.config/hexchat from Linux to macOS and install:
-```
-yes | sudo port install xorg-server hexchat certsync
-yes | sudo port active openssl
-yes | sudo port load dbus
-launchctl load -w /Library/LaunchAgents/org.freedesktop.dbus-session.plist
-eval $(dbus-launch --sh-syntax)
-yes | sudo port unload xorg-server
-yes | sudo port load xorg-server
-yes | sudo port install certsync
-yes | sudo update-ca-certificates
-sudo reboot
-hexchat
-```
-Video player
-```
-brew install iina
-
-brew install vlc
-```
-Local Password Manager
-```
-brew install keepassxc
-```
-## Show HN: Pulse Local, a Mac budgeting app whose AI models run on your machine
-
-- https://pulseos.finance
-- https://news.ycombinator.com/item?id=50080275
-
-## 68k Macintosh Ports: Classic Macintosh software, rebuilt for modern macOS
-
-- https://roytinker.com/68k-ports/
-- https://news.ycombinator.com/item?id=50111406
-
-## Updates to Full Disk Access in macOS
-
-- https://developer.apple.com/news/?id=p6zjojqw
-- https://news.ycombinator.com/item?id=49937631
-
 ## Apple Intelligence and Siri phones home every 15min with personal data and can not be turned off
 
 - https://dbushell.com/2026/09/22/apple-intelligence/
@@ -106,36 +44,6 @@ brew install keepassxc
 - https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/
 - https://news.ycombinator.com/item?id=49787313
 
-## Turn off Apple Intelligence on macOS 27 and get its disk space back
-
-- https://github.com/omlahore/RemoveMacAI
-- https://news.ycombinator.com/item?id=49957116
-
-## macOS 27: Workaround to avoid downloading AI models and save storage
-
-- https://www.reddit.com/r/MacOSBeta/comments/1vlnf13/workaround_to_avoid_downloading_ai_models_and/
-- https://news.ycombinator.com/item?id=49787535
-
-## iCloud+ Hide My Email addresses will remain on icloud.com
-
-- https://developer.apple.com/news/?id=1ptvdtcm
-- https://news.ycombinator.com/item?id=49426564
-
-## Apple announces changes for apps in the European Union
-
-- https://www.apple.com/newsroom/2026/08/apple-announces-changes-for-apps-in-the-european-union/
-- https://news.ycombinator.com/item?id=49348055
-
-## Show HN: Yap – OSS on-device voice dictation for macOS with no model to download
-
-- https://github.com/FrigadeHQ/yap
-- https://news.ycombinator.com/item?id=49073834
-
-## Reynard: A real Firefox web browser for iOS 13 or later
-
-- https://github.com/minh-ton/reynard-browser
-- https://news.ycombinator.com/item?id=48930397
-
 ## Apple Silicon Exec Explains Mac Mini AI Demand and On-Device Future
 
 - https://www.macrumors.com/2026/07/06/apple-silicon-exec-explains-mac-mini-ai-demand/
@@ -145,11 +53,6 @@ brew install keepassxc
 
 - https://www.reuters.com/business/apple-failed-make-its-ai-tool-comply-eu-regulations-eu-commission-says-2026-06-09/
 - https://news.ycombinator.com/item?id=48463024
-
-## CVE-2026-28952: Apple macOS 26.5 Kernel Vuln found by Claude
-
-- https://support.apple.com/en-us/127115
-- https://news.ycombinator.com/item?id=48273169
 
 ## Advanced Mac Substitute
 
