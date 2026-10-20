@@ -1,5 +1,10 @@
 [C64](C64)
 
+## Nordwand Mono – A monospace font for coders and adventurers
+
+- https://github.com/tywr/Nordwand-Mono
+- https://news.ycombinator.com/item?id=50141581
+
 ## Iosevka is an open-source, sans-serif and slab-serif, monospace font
 
 - https://typeof.net/Iosevka/
