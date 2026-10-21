@@ -12,6 +12,11 @@
 
 [WASM](WASM)
 
+## Android apps running native on macOS
+
+- https://github.com/kksimp/Mac.apk
+- https://news.ycombinator.com/item?id=50154624
+
 ## Android gets AI defenses against messaging scams, fake calls
 
 - https://www.bleepingcomputer.com/news/security/android-gets-ai-defenses-against-messaging-scams-fake-calls/
