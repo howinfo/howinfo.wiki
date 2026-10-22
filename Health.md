@@ -4,6 +4,9 @@
 
 ## Age
 
+- GLP-1 drugs fail to help some people lose weight – scientists look for answers
+  - https://www.nature.com/articles/d41586-026-03020-3
+  - https://news.ycombinator.com/item?id=50196667
 - GLP-1 may slow biological aging
   - https://www.universityofcalifornia.edu/news/new-study-shows-popular-glp-1-weight-loss-drug-may-slow-biological-aging
   - https://news.ycombinator.com/item?id=50132328
