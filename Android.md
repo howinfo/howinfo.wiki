@@ -12,6 +12,11 @@
 
 [WASM](WASM)
 
+## An ad-free Android TV
+
+- https://cretezy.com/2026/ad-free-android-tv
+- https://news.ycombinator.com/item?id=50158942
+
 ## Show HN: Run full iOS 16.5 firmware on Android Devices
 
 - https://github.com/oosexgang/hackios-xnu-kernel
