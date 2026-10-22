@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Kapitsa: New Apple Silicon Optimized Engine Runs Qwen 35B on 160 Tok/S on M4 Pro
+
+- https://www.reddit.com/r/LocalLLaMA/comments/1xbdxg3/kflash_benchmarks_of_newly_released_versions_of/
+- https://news.ycombinator.com/item?id=50176293
+
 ## If you don't run your own LLM proxy, how do you know whats going on?
 
 - https://jrdsgl.com/if-you-dont-run-your-own-llm-proxy-how-the-fuck-do-you-even-know-whats-going-on/
