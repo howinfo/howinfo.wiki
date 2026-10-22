@@ -4,6 +4,11 @@
 
 [SmartGlasses](SmartGlasses)
 
+## Meta's new terms say if its AI makes a mistake, it will be the customer's fault
+
+- https://www.cio.com/article/4237395/metas-new-enterprise-contract-says-if-its-ai-makes-a-mistake-it-will-legally-be-the-customers-fault.html
+- https://news.ycombinator.com/item?id=50188774
+
 ## Muse Spark Open
 
 - https://research.meta.ai/blog/muse-spark-open
