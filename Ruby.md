@@ -1,5 +1,10 @@
 [Erlang](Erlang)
 
+## I no longer care to work on any Ruby gems so I've archived all my repositories
+
+- https://po-ru.com/2026/10/18/why-im-no-longer-updating-this-repository
+- https://news.ycombinator.com/item?id=50154518
+
 ## Ruby for Good
 
 - https://ti.to/codeforgood/rubyforgood
