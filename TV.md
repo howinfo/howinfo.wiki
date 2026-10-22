@@ -1,3 +1,8 @@
+## People sick of being spied on by their smart TV
+
+- https://www.theguardian.com/tv-and-radio/2026/oct/20/smart-tv-television-dumb-wifi-techies-privacy
+- https://news.ycombinator.com/item?id=50174799
+
 ## LG Says We're Fake News
 
 - https://www.youtube.com/watch?v=ToP9xfLDSME
