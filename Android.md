@@ -12,6 +12,11 @@
 
 [WASM](WASM)
 
+## Show HN: Run full iOS 16.5 firmware on Android Devices
+
+- https://github.com/oosexgang/hackios-xnu-kernel
+- https://news.ycombinator.com/item?id=50196718
+
 ## Android apps running native on macOS
 
 - https://github.com/kksimp/Mac.apk
