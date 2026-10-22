@@ -2,6 +2,11 @@
 
 [AgeVerification](AgeVerification)
 
+## DHS Claimed It Searched GrapheneOS Phone Wiper for Child Abuse Material. It Lied
+
+- https://www.404media.co/dhs-said-they-searched-man-who-wiped-grapheneos-phone-for-child-abuse-material-they-lied/
+- https://news.ycombinator.com/item?id=50168600
+
 ## GrapheneOS has fixed the Android 17 QPR1 kernel performance regression
 
 - https://discuss.grapheneos.org/d/42511-grapheneos-has-fixed-the-massive-android-17-qpr1-kernel-performance-regression
