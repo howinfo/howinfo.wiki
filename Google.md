@@ -1,5 +1,10 @@
 [Email](Email)
 
+## Google's Gemini AI hacked three companies in security test
+
+- https://www.bbc.co.uk/news/articles/c607l0k72rlvo
+- https://news.ycombinator.com/item?id=49763822
+
 ## Google is silently linking your phone number across all signed-in accounts
 
 - https://www.androidauthority.com/google-auto-phone-number-verification-android-3723117/
