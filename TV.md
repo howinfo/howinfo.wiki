@@ -1,3 +1,8 @@
+## Show HN: Making a smart TV dumb and then smart
+
+- https://github.com/anubhavmalhotra/r2d2-tv
+- https://news.ycombinator.com/item?id=50202865
+
 ## People sick of being spied on by their smart TV
 
 - https://www.theguardian.com/tv-and-radio/2026/oct/20/smart-tv-television-dumb-wifi-techies-privacy
