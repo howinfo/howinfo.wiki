@@ -6,6 +6,11 @@
 
 [Qemu](Qemu)
 
+## Today, we hacked what we'd set out to hack: the iPhone
+
+- https://blog.calif.io/p/iphone
+- https://news.ycombinator.com/item?id=50211474
+
 ## Emulating an iPhone in QEMU
 
 - https://eshard.com/posts/emulating-ios-14-with-qemu

@@ -1,3 +1,10 @@
+## TV cleanup
+
+- https://www.youtube.com/watch?v=U1TuSXYkGMY
+- https://github.com/Gathin23/cleanyourtv
+- https://github.com/humblemuzzu/dumbtv
+- https://x.com/log4j/status/2113014142600953868
+
 ## Show HN: Making a smart TV dumb and then smart
 
 - https://github.com/anubhavmalhotra/r2d2-tv
