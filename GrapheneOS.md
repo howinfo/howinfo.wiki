@@ -4,6 +4,7 @@
 
 ## Around a dozen banking apps began specifically permitting GrapheneOS
 
+- https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/
 - https://grapheneos.social/@GrapheneOS/117492375462459244
 - https://news.ycombinator.com/item?id=50217495
 
