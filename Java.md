@@ -1,3 +1,8 @@
+## TornadoVM 7 Enables GPU-Native Workloads from Java Applications
+
+- https://www.infoq.com/news/2026/10/tornadovm-7-gpu/
+- https://news.ycombinator.com/item?id=50192975
+
 ## Java 26 is here, and with it a solid foundation for the future
 
 - https://hanno.codes/2026/03/17/java-26-is-here/

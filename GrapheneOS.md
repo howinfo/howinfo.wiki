@@ -2,6 +2,11 @@
 
 [AgeVerification](AgeVerification)
 
+## Around a dozen banking apps began specifically permitting GrapheneOS
+
+- https://grapheneos.social/@GrapheneOS/117492375462459244
+- https://news.ycombinator.com/item?id=50217495
+
 ## DHS Claimed It Searched GrapheneOS Phone Wiper for Child Abuse Material. It Lied
 
 - https://www.404media.co/dhs-said-they-searched-man-who-wiped-grapheneos-phone-for-child-abuse-material-they-lied/
