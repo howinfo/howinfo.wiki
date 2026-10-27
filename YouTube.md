@@ -331,3 +331,35 @@ read -p "Search For: " searchphrase
 
 yd --ytdl-pref="[height <=? 480]" --sort-by="upload_date" "${searchphrase}"
 ```
+
+## Media Downloader
+
+- https://github.com/mhogomchungu/media-downloader
+
+2026-10-27 From someone:
+
+I use a fancy front end for yt-dlp called the super-obscure Media Downloader. Works 99.9% of the time.
+Occasionally you need to close the associated YT tab first, or YT will whine about too many connections.
+
+And I’ve encountered that fake buffering problem, and had deduced it was serving invisible ads.
+(Right now it happens on Brave, but not on Chrome or Supermium. Same account.)
+
+I’ve also discovered a workaround:
+
+If you just let them sit there fake-buffering https://iter.ca/post/yt-adblock/  .
+They can take as long as 10-15 minutes to arrive at the video.
+But if you open another video and start that running, it won’t do the fake buffering thing, it’ll just play normally.
+And within a few seconds the first video will also start playing.
+Then you can pause one or the other and have your merry way with the first.
+
+Occurs to me this is likely a variant of the same nonsense:
+
+For a while if you left a tab open after a video finishes, after an hour or so it would start playing ads continuously,
+all by itself. That went away, but then if you forgot to close a livestream’s tab, after a few hours it may start
+replaying the stream at random, with the sound cranked way up. Then that went away and the fake buffering started.
+
+Other oddnesses: adblocking YT (UBlock) in Supermium works on the XP64 box, but not in Supermium on the Win11 box.
+Same account, same browser and blocker version.
+
+I started blocking ads there when I got served a 30-minute unskippable scammercial before I could watch five minutes of fluff.
+

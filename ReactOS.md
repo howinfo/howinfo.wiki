@@ -15,6 +15,11 @@
   - [ ] Lazarus
   - [ ] Gambas Basic
 
+## LiberNT: ReactOS fork targeting Win11 compatibility
+
+- https://libernt.com
+- https://news.ycombinator.com/item?id=50243914
+
 ## ReactOS (FOSS "Windows") achieves 3D-accelerated Half-Life on real hardware
 
 - https://www.phoronix.com/news/ReactOS-Running-Half-Life
