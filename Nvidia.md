@@ -2,6 +2,11 @@
 
 [HuggingFace](HuggingFace)
 
+## GPU-unlock: FP/BF16 instruction issue rate on Nvidia 3000's cards
+
+- https://github.com/Zagitta/gpu-unlock
+- https://news.ycombinator.com/item?id=50219700
+
 ## Tell HN: NVIDIA's Acquisition of HuggingFace was for $HuggingFace
 
 - https://news.ycombinator.com/item?id=49557813
