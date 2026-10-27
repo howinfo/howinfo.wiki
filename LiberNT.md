@@ -35,7 +35,7 @@ qemu-system-x86_64 -m 3G -drive if=ide,index=0,media=disk,file=LiberNT.qcow2 \
 
 3. Shutdown LiberNT and Qemu. Resize disk:
 ```
-qemu-img resize LiberNT.qcow2 +20G
+qemu-img resize LiberNT.qcow2 +30G
 ```
 4. Start LiberNT and open Disk Management:
 
