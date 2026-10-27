@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Concerning behavior from a popular open-weight AI model
+
+- https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model
+- https://news.ycombinator.com/item?id=50246658
+
 ## Show HN: Hob - Open-source, on device alternative to Claude Cowork and ChatGPT
 
 - https://github.com/FrigadeHQ/hob
