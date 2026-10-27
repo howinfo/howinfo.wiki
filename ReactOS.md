@@ -17,6 +17,8 @@
 
 ## LiberNT: ReactOS fork targeting Win11 compatibility
 
+<img src="https://howinfo.github.io/LiberNT/LiberNT.png" width="100%" height="auto" alt="Screenshot of LiberNT" />
+
 - https://libernt.com
 - https://news.ycombinator.com/item?id=50243914
 
