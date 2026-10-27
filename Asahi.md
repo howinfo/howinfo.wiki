@@ -1,4 +1,9 @@
-# Asahi Linux
+ Asahi Linux
+
+## Initial Support for the Apple M4 and Apple A18 Pro Make It into Linux 7.4
+
+- https://www.phoronix.com/news/Linux-7.4-SoCs
+- https://news.ycombinator.com/item?id=50253512
 
 ## Linux at M4 and M5 progress
 
