@@ -52,3 +52,23 @@ qemu-img resize LiberNT.qcow2 +20G
 7. After dragging to right, click resize:
 
 <img src="https://howinfo.github.io/LiberNT/07_Resize.png" width="100%" height="auto" alt="Screenshot of resize disk with drag" />
+
+https://libernt.com/quickstart/ shows that other way to resize is with command:
+```
+lntexpandstorage /r
+```
+## Installing more software
+
+8. If you try to click "Install LiberNT", wizard shows this where it's not possible to do anything:
+
+<img src="https://howinfo.github.io/LiberNT/08_Install_LiberNT_Empty.png" width="100%" height="auto" alt="Screenshot of install wizard" />
+
+9. Open Command Prompt:
+
+<img src="https://howinfo.github.io/LiberNT/09_Command_Prompt.png" width="100%" height="auto" alt="Screenshot of opening Command Prompt" />
+
+10. According to error message at above step 2, after resize this command needs to be run:
+```
+%SystemRoot%\system32\oobe\oobe.exe /components
+```
+<img src="https://howinfo.github.io/LiberNT/10_Install.png" width="100%" height="auto" alt="Screenshot of Installing" />
