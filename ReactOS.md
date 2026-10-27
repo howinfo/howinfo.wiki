@@ -20,6 +20,18 @@
 - https://libernt.com
 - https://news.ycombinator.com/item?id=50243914
 
+1. Convert .vhd to .qcow2:
+```
+qemu-img convert -f vpc -O qcow2 LiberNT.vhd LiberNT.qcow2
+```
+2. Create start.sh to start like ReactOS 64bit:
+```
+qemu-system-x86_64 -m 3G -drive if=ide,index=0,media=disk,file=LiberNT.qcow2 \
+-boot order=c \
+-serial stdio -netdev user,id=n0 -device rtl8139,netdev=n0
+```
+[Qemu ReactOS 64bit](Qemu#reactos-64bit-with-networking)
+
 ## ReactOS (FOSS "Windows") achieves 3D-accelerated Half-Life on real hardware
 
 - https://www.phoronix.com/news/ReactOS-Running-Half-Life
