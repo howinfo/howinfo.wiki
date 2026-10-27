@@ -1,5 +1,10 @@
 - Related: [YouTube](YouTube)
 
+## Christmas Songs 2026
+
+- English: Swing Christmas https://nginx.leebasehome.com/music/albums/swing-christmas-ii/
+- Finnish: Keinuva Joulu https://keinuvajoulu.github.io
+
 ## Coding Songs: Rhytmic, Peaceful, POP etc
 
 - Kosheen - Catch (2001) - Official Video (HD)
