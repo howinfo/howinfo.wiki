@@ -33,7 +33,7 @@ qemu-system-x86_64 -m 3G -drive if=ide,index=0,media=disk,file=LiberNT.qcow2 \
 ```
 qemu-img resize LiberNT.qcow2 +20G
 ```
-3. Start LiberNT and open Disk management:
+3. Start LiberNT and open Disk Management:
 
 <img src="https://howinfo.github.io/LiberNT/04_Disk_management.png" width="100%" height="auto" alt="Screenshot of LiberNT disk management" />
 
@@ -41,6 +41,10 @@ qemu-img resize LiberNT.qcow2 +20G
 
 <img src="https://howinfo.github.io/LiberNT/05_C_resize.png" width="100%" height="auto" alt="Screenshot of C resize" />
 
-5. Drag size handle from left to right edge biggest size and click Resize:
+5. Drag size handle from left to right edge biggest size:
 
 <img src="https://howinfo.github.io/LiberNT/06_Drag_size.png" width="100%" height="auto" alt="Screenshot of resize disk with drag" />
+
+6. After dragging to right, click resize:
+
+<img src="https://howinfo.github.io/LiberNT/07_Resize.png" width="100%" height="auto" alt="Screenshot of resize disk with drag" />
