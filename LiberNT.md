@@ -41,6 +41,6 @@ qemu-img resize LiberNT.qcow2 +20G
 
 <img src="https://howinfo.github.io/LiberNT/05_C_resize.png" width="100%" height="auto" alt="Screenshot of C resize" />
 
-5. Drag to biggest size and click Resize:
+5. Drag size handle from left to right edge biggest size and click Resize:
 
 <img src="https://howinfo.github.io/LiberNT/06_Drag_size.png" width="100%" height="auto" alt="Screenshot of resize disk with drag" />
