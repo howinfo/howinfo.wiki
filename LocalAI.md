@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Show HN: Hob - Open-source, on device alternative to Claude Cowork and ChatGPT
+
+- https://github.com/FrigadeHQ/hob
+- https://news.ycombinator.com/item?id=50246238
+
 ## Kapitsa: New Apple Silicon Optimized Engine Runs Qwen 35B on 160 Tok/S on M4 Pro
 
 - https://www.reddit.com/r/LocalLLaMA/comments/1xbdxg3/kflash_benchmarks_of_newly_released_versions_of/
