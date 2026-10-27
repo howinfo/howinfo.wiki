@@ -37,6 +37,12 @@ qemu-system-x86_64 -m 3G -drive if=ide,index=0,media=disk,file=LiberNT.qcow2 \
 ```
 qemu-img resize LiberNT.qcow2 +30G
 ```
+LiberNT Quickstart https://libernt.com/quickstart/ shows that alternative way to resize at LiberNT Command Prompt with command:
+```
+lntexpandstorage /r
+```
+Instead, here we resize with GUI.
+
 4. Start LiberNT and open Disk Management:
 
 <img src="https://howinfo.github.io/LiberNT/04_Disk_management.png" width="100%" height="auto" alt="Screenshot of LiberNT disk management" />
