@@ -4,6 +4,8 @@
 
 ## LiberNT: ReactOS fork targeting Win11 compatibility
 
+Important to read quickstart: https://libernt.com/quickstart/
+
 <img src="https://howinfo.github.io/LiberNT/LiberNT.png" width="100%" height="auto" alt="Screenshot of LiberNT" />
 
 - https://libernt.com
