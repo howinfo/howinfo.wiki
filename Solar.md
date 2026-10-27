@@ -1,3 +1,8 @@
+## Solar power is becoming bigger than nuclear
+
+- https://www.bbc.com/future/article/20261023-how-solar-became-bigger-than-nuclear
+- https://news.ycombinator.com/item?id=50245385
+
 ## Solar panels that plug into your wall
 
 - https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy
