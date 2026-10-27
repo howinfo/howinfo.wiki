@@ -1,5 +1,10 @@
 [Illumos](Illumos)
 
+## LimonOS Custom x86-64 Kernel
+
+- https://github.com/AnonimusShamshiAlex/LimonOS
+- https://news.ycombinator.com/item?id=50220798
+
 ## Show HN: PhreshOS – OS for Web Apps
 
 - https://github.com/PhreshOS/system
