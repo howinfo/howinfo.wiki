@@ -1,0 +1,46 @@
+[ReactOS](ReactOS)
+
+[Qemu ReactOS 64bit with networking](Qemu#reactos-64bit-with-networking)
+
+## LiberNT: ReactOS fork targeting Win11 compatibility
+
+<img src="https://howinfo.github.io/LiberNT/LiberNT.png" width="100%" height="auto" alt="Screenshot of LiberNT" />
+
+- https://libernt.com
+- https://news.ycombinator.com/item?id=50243914
+
+1. Convert .vhd to .qcow2:
+```
+qemu-img convert -f vpc -O qcow2 LiberNT.vhd LiberNT.qcow2
+```
+2. Create start.sh to start like ReactOS 64bit:
+```
+qemu-system-x86_64 -m 3G -drive if=ide,index=0,media=disk,file=LiberNT.qcow2 \
+-boot order=c \
+-serial stdio -netdev user,id=n0 -device rtl8139,netdev=n0
+```
+## Resize disk
+
+1. When installing LiberNT components, there is not enough disk space:
+
+<img src="https://howinfo.github.io/LiberNT/01_Components.png" width="100%" height="auto" alt="Screenshot of LiberNT Components to install" />
+
+<img src="https://howinfo.github.io/LiberNT/02_No_space.png" width="100%" height="auto" alt="Screenshot of LiberNT no disk space" />
+
+<img src="https://howinfo.github.io/LiberNT/03_Current_space.png" width="100%" height="auto" alt="Screenshot of LiberNT current disk space" />
+
+2. Shutdown LiberNT and Qemu. Resize disk:
+```
+qemu-img resize LiberNT.qcow2 +20G
+```
+3. Start LiberNT and open Disk management:
+
+<img src="https://howinfo.github.io/LiberNT/04_Disk_management.png" width="100%" height="auto" alt="Screenshot of LiberNT disk management" />
+
+4. Select C: to resize:
+
+<img src="https://howinfo.github.io/LiberNT/05_C_resize.png" width="100%" height="auto" alt="Screenshot of C resize" />
+
+5. Drag to biggest size and click Resize:
+
+<img src="https://howinfo.github.io/LiberNT/06_Drag_size.png" width="100%" height="auto" alt="Screenshot of resize disk with drag" />
