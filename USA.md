@@ -1,3 +1,8 @@
+## DOJ says presidents should be able to sell secrets on eBay
+
+- https://freedom.press/the-classifieds/doj-says-presidents-should-be-able-to-sell-secrets-on-ebay/
+- https://news.ycombinator.com/item?id=50243762
+
 ## CBP Directive 3340-049B: Border Search of Electronic Devices
 
 - https://www.cbp.gov/document/directives/cbp-directive-no-3340-049b-border-search-electronic-devices
