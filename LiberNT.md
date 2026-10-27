@@ -21,30 +21,32 @@ qemu-system-x86_64 -m 3G -drive if=ide,index=0,media=disk,file=LiberNT.qcow2 \
 ```
 ## Resize disk
 
-1. When installing LiberNT components, there is not enough disk space:
+1. When installing LiberNT components:
 
 <img src="https://howinfo.github.io/LiberNT/01_Components.png" width="100%" height="auto" alt="Screenshot of LiberNT Components to install" />
+
+2. Error message that  there is not enough disk space:
 
 <img src="https://howinfo.github.io/LiberNT/02_No_space.png" width="100%" height="auto" alt="Screenshot of LiberNT no disk space" />
 
 <img src="https://howinfo.github.io/LiberNT/03_Current_space.png" width="100%" height="auto" alt="Screenshot of LiberNT current disk space" />
 
-2. Shutdown LiberNT and Qemu. Resize disk:
+3. Shutdown LiberNT and Qemu. Resize disk:
 ```
 qemu-img resize LiberNT.qcow2 +20G
 ```
-3. Start LiberNT and open Disk Management:
+4. Start LiberNT and open Disk Management:
 
 <img src="https://howinfo.github.io/LiberNT/04_Disk_management.png" width="100%" height="auto" alt="Screenshot of LiberNT disk management" />
 
-4. Select C: to resize:
+5. Select C: to resize:
 
 <img src="https://howinfo.github.io/LiberNT/05_C_resize.png" width="100%" height="auto" alt="Screenshot of C resize" />
 
-5. Drag size handle from left to right edge biggest size:
+6. Drag size handle from left to right edge biggest size:
 
 <img src="https://howinfo.github.io/LiberNT/06_Drag_size.png" width="100%" height="auto" alt="Screenshot of resize disk with drag" />
 
-6. After dragging to right, click resize:
+7. After dragging to right, click resize:
 
 <img src="https://howinfo.github.io/LiberNT/07_Resize.png" width="100%" height="auto" alt="Screenshot of resize disk with drag" />
