@@ -1,3 +1,8 @@
+## Denmark's bid to ditch Office for open-source collapses in under six months
+
+- https://www.tomshardware.com/software/microsoft-office/denmarks-bid-to-ditch-microsoft-office-for-open-source-alternative-collabora-collapses-in-under-six-months-employees-cite-issues-with-style-formatting-and-tracking-changes
+- https://news.ycombinator.com/item?id=50258429
+
 ## Microsoft Office 2021 Perpetual License Disabled After Software Update
 
 - https://learn.microsoft.com/en-us/answers/questions/6048787/microsoft-office-2021-perpetual-license-disabled-a
