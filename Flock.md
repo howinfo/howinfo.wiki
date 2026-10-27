@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## Police Are Using AI to Pull over Drivers for 'Suspicious' Behavior
+
+- https://gizmodo.com/police-are-using-ai-to-pull-over-drivers-for-suspicious-behavior-2000831220
+- https://news.ycombinator.com/item?id=50261819
+
 ## Federal judge rules Flock violated the fourth amendment
 
 - https://twitter.com/scotus_wire/status/2106487374624514071
