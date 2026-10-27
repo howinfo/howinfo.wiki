@@ -8,6 +8,8 @@
 
 [MicrosoftTeams](MicrosoftTeams)
 
+[Office](Office)
+
 [Watermark](Watermark)
 
 ## Microsoft Open Source
@@ -73,15 +75,6 @@
 - GW-Basic
   -  https://github.com/microsoft/GW-BASIC
 
-## Microsoft Office 2019 and 2021 for Mac view-only conversion
-
-- https://support.microsoft.com/en-us/office/update-microsoft-365-or-office-on-your-macos-or-ios-device-f418ae5d-bb5f-4078-b3d9-9340f5dd084e
-- https://consumerrights.wiki/w/Microsoft_Office_2019_and_2021_for_Mac_view-only_conversion_(2026)
-- https://news.ycombinator.com/item?id=48341578
-- Lunduke: Microsoft to Brick Office 2019 for Mac
-  - https://www.youtube.com/watch?v=rDihYI2wxtM
-  - https://lunduke.locals.com/post/7978026/microsoft-to-brick-office-2019-for-mac
-
 ## Dear Microsoft
 
 Please add this option to the beginning of your Win11 iso images for amd64 and arm64:
@@ -127,11 +120,6 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 - https://www.windowscentral.com/microsoft/windows-11/people-inside-microsoft-are-fighting-to-drop-windows-11s-mandatory-microsoft-account-requirements-during-setup
 - https://news.ycombinator.com/item?id=47542695
 
-## Microsoft Publisher will no longer be supported after October 2026
-
-- https://support.microsoft.com/en-us/office/microsoft-publisher-will-no-longer-be-supported-after-october-2026-ee6302a2-4bc7-4841-babf-8e9be3acbfd7
-- https://news.ycombinator.com/item?id=47653990
-
 ## Copilot
 
 - Microsoft isn't removing Copilot from Windows 11, it's just renaming it
@@ -146,13 +134,6 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 - Microsoft says bug causes Copilot to summarize confidential emails
   - https://www.bleepingcomputer.com/news/microsoft/microsoft-says-bug-causes-copilot-to-summarize-confidential-emails/
   - https://news.ycombinator.com/item?id=47060202
-- Microsoft Office renamed to "Microsoft 365 Copilot app"
-  - https://www.office.com
-  - https://archive.is/UUurj
-  - https://news.ycombinator.com/item?id=46496465
-  - https://archive.is/F7Czh
-  - https://news.ycombinator.com/item?id=46514648
-  - https://archive.is/CTaQ4
 - Microsoft Scales Back AI Goals Because Almost Nobody Is Using Copilot
   - https://www.extremetech.com/computing/microsoft-scales-back-ai-goals-because-almost-nobody-is-using-copilot
   - https://archive.is/HIjg9
@@ -209,13 +190,6 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 - https://news.ycombinator.com/item?id=46194615
 - https://archive.is/RQyxz
 
-## Microsoft increases Office 365 and Microsoft 365 license prices
-
-- https://office365itpros.com/2025/12/08/microsoft-365-pricing-increase/
-- https://archive.is/a8RJ1
-- https://news.ycombinator.com/item?id=46192186
-- https://archive.is/8PgAL
-
 ## Microsoft can't guarantee data sovereignty – OVHcloud says 'We told you so'
 
 - https://www.theregister.com/2025/08/27/ovhcloud_interview/
@@ -252,11 +226,6 @@ Please add this option to the beginning of your Win11 iso images for amd64 and a
 
 - https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-will-soon-block-screen-capture-during-meetings/
 - https://news.ycombinator.com/item?id=43948291
-
-## Ad-supported "Free" Office for Windows is being trialed
-
-- https://office-watch.com/2025/free-office-for-windows-is-being-trialed/
-- https://news.ycombinator.com/item?id=43200313
 
 ## Microsoft built a PC that can't run local apps
 
