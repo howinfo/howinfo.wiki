@@ -1,3 +1,8 @@
+## Roku developer repositories moved from GitHub to GitLab
+
+- https://blog.roku.com/developer/gitlab-move
+- https://news.ycombinator.com/item?id=50222622
+
 ## TV cleanup
 
 - https://www.youtube.com/watch?v=U1TuSXYkGMY
