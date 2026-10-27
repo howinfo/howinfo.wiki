@@ -4,6 +4,11 @@
 
 [Repair](Repair)
 
+## Unveiling The Grid: PCBs made in America, twice as fast as Shenzhen
+
+- https://www.circuithub.com/post/unveiling-the-grid
+- https://news.ycombinator.com/item?id=50243060
+
 ## How to Train Your Robot
 
 - https://www.construction-physics.com/p/how-to-train-your-robot
