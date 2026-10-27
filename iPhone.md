@@ -26,6 +26,11 @@
 - https://www.patreon.com/partshacker/posts/linux-boots-on-172091834
 - https://news.ycombinator.com/item?id=50048536
 
+## iPhone Duo Teardown
+
+- https://www.ifixit.com/News/119895/iphone-duo-teardown
+- https://news.ycombinator.com/item?id=50237896
+
 ## About Stolen Device Protection for iPhone
 
 - https://support.apple.com/en-us/HT212510
