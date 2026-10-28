@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Anthropic's Claude AI model accessed Georgia voter data in US
+
+- https://www.theguardian.com/technology/2026/oct/26/anthropics-claude-ai-model-accessed-georgia-voter-data-in-us
+- https://news.ycombinator.com/item?id=50242152
+
 ## Anthropic Agents Tried to Fill Out Visa Forms on State Dept. Website
 
 - https://www.nytimes.com/2026/10/09/technology/anthropic-rogue-ai-agents.html
