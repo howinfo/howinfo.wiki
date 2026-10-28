@@ -18,6 +18,11 @@ Hardware: [CPU](CPU) - [GPU](GPU) - [Phone](Phone) - [Laptop](Laptop) - [YubiKey
 
 OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS](DOS) - [Haiku](Haiku) - [Amiga](Amiga) - [Atari](Atari)
 
+## WolfSentry: WolfSSL's Embedded Intrusion Detection and Prevention System (IDPS)
+
+- https://github.com/wolfSSL/wolfsentry
+- https://news.ycombinator.com/item?id=50202592
+
 ## Uncensored and Offensive Security AI Models Benchmark
 
 - https://github.com/JoasASantos/Offensive-Security-AI-Models
