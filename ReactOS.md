@@ -1,5 +1,7 @@
 [LiberNT](LiberNT) - ReactOS fork targeting Win11 compatibility
 
+[Moxnox](Moxnox) - NT-Like, POSIX-Compatible OS
+
 ## ReactOS Week Forever
 
 - https://forum.lunduke.com/t/react-os-does-it-make-sense/1033/14

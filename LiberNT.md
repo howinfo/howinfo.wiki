@@ -2,6 +2,8 @@
 
 [Qemu ReactOS 64bit with networking](Qemu#reactos-64bit-with-networking)
 
+[Moxnox](Moxnox) - NT-Like, POSIX-Compatible OS
+
 ## LiberNT: ReactOS fork targeting Win11 compatibility
 
 Important to read quickstart: https://libernt.com/quickstart/
