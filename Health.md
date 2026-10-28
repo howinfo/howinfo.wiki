@@ -4,6 +4,9 @@
 
 ## Age
 
+- Weight-loss drug reduces sleep apnea in two late-stage trials
+  - https://medicalxpress.com/news/2026-10-triple-action-weekly-weight-loss.html
+  - https://news.ycombinator.com/item?id=50228311
 - GLP-1 drugs fail to help some people lose weight – scientists look for answers
   - https://www.nature.com/articles/d41586-026-03020-3
   - https://news.ycombinator.com/item?id=50196667
