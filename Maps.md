@@ -7,6 +7,7 @@
 ## Flock camera map
 
 - https://proton.me/flock-camera-map
+- https://news.ycombinator.com/item?id=50222574
 
 ## MapQuest will now show you where Flock cameras are in your neighborhood
 

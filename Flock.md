@@ -9,6 +9,7 @@
 ## Flock camera map
 
 - https://proton.me/flock-camera-map
+- https://news.ycombinator.com/item?id=50222574
 
 ## Police Are Using AI to Pull over Drivers for 'Suspicious' Behavior
 
