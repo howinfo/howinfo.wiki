@@ -1,3 +1,8 @@
+## The rise and fall of Jev hype
+
+- https://blog.alexewerlof.com/p/rise-and-fall-of-jev-eval-hype-vs-llm
+- https://news.ycombinator.com/item?id=50206361
+
 ## What I Use Jev For
 
 - https://james-carr.org/posts/2026-10-13-what-i-actually-use-jev-for/
