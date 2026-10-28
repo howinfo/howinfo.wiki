@@ -4,6 +4,9 @@
 
 ## Age
 
+- Forget the plague, this is the disease that will kill us all
+  - https://mapwriting.substack.com/p/forget-the-plague-this-is-the-disease
+  - https://news.ycombinator.com/item?id=50236729
 - Weight-loss drug reduces sleep apnea in two late-stage trials
   - https://medicalxpress.com/news/2026-10-triple-action-weekly-weight-loss.html
   - https://news.ycombinator.com/item?id=50228311
