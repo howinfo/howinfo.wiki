@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Anthropic trained Claude on illegally obtained Stanford professors' books
+
+- https://stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude/
+- https://news.ycombinator.com/item?id=50260814
+
 ## Anthropic's Claude AI model accessed Georgia voter data in US
 
 - https://www.theguardian.com/technology/2026/oct/26/anthropics-claude-ai-model-accessed-georgia-voter-data-in-us
