@@ -17,6 +17,11 @@
   - [ ] Lazarus
   - [ ] Gambas Basic
 
+## ReactOS reaches major milestone with NTFS install support
+
+- https://arstechnica.com/information-technology/2026/10/reactos-reaches-major-milestone-with-ntfs-install-support/
+- https://news.ycombinator.com/item?id=50205531
+
 ## ReactOS (FOSS "Windows") achieves 3D-accelerated Half-Life on real hardware
 
 - https://www.phoronix.com/news/ReactOS-Running-Half-Life
