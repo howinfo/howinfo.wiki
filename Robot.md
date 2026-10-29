@@ -4,10 +4,14 @@
 
 [Repair](Repair)
 
-## Unveiling The Grid: PCBs made in America, twice as fast as Shenzhen
+## Grid: robot that makes PCBs
 
-- https://www.circuithub.com/post/unveiling-the-grid
-- https://news.ycombinator.com/item?id=50243060
+- The Grid, a factory-scale robot in Massachusetts that builds PCBs on demand
+  - https://www.circuithub.com/post/unveiling-the-grid
+  - https://news.ycombinator.com/item?id=50243060
+- Unveiling The Grid: PCBs made in America, twice as fast as Shenzhen
+  - https://www.circuithub.com/post/unveiling-the-grid
+  - https://news.ycombinator.com/item?id=50243060
 
 ## How to Train Your Robot
 
