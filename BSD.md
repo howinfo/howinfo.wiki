@@ -11,6 +11,11 @@
 - [Pacman](#Pacman)
 - [Haiku](#Haiku)
 
+## AlpineBSD
+
+- https://wiki.alpinebsd.org
+- https://news.ycombinator.com/item?id=50274251
+
 ## BSD Week 18-26 of April 2027
 
 https://forum.lunduke.com/t/bsd-week-begins/4118
