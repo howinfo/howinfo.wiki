@@ -16,6 +16,8 @@
 
 [iPod](iPod)
 
+[MacBook](MacBook)
+
 [macOS](macOS)
 
 [MacOS9](MacOS9)
@@ -127,11 +129,6 @@
 - https://github.com/electrikmilk/cherri
 - https://news.ycombinator.com/item?id=47549824
 
-## My MacBook keyboard is broken and it's insanely expensive to fix
-
-- https://tobiasberg.net/posts/my-macbook-keyboard-is-broken-and-its-insanely-expensive-to-fix/
-- https://news.ycombinator.com/item?id=47566143
-
 ## Apple Business
 
 - https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/
@@ -156,11 +153,6 @@
 
 - https://old.reddit.com/r/MacOS/comments/1r8900z/macos_which_officially_supports_27_year_old/
 - https://news.ycombinator.com/item?id=47066241
-
-## Reading the undocumented MEMS accelerometer on Apple Silicon MacBooks via iokit
-
-- https://github.com/olvvier/apple-silicon-accelerometer
-- https://news.ycombinator.com/item?id=47084000
 
 ## A deep dive into Apple's .car file format
 
@@ -201,11 +193,6 @@
 
 - https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf
 - https://news.ycombinator.com/item?id=46837814
-
-## Apple's MacBook Pro DFU port documentation is wrong
-
-- https://lapcatsoftware.com/articles/2026/2/1.html
-- https://news.ycombinator.com/item?id=46852096
 
 ## Apple introduces new AirTag with longer range and improved findability
 
@@ -367,11 +354,6 @@
 - https://www.youtube.com/watch?v=XJ0wVByXFGQ
 - [Archive](Archive)
 
-## Fixing too much battery usage of MacBook Pro M1 Max
-
-- https://manuel.bernhardt.io/posts/2025-07-24-macbook-pro-insomnia
-- https://news.ycombinator.com/item?id=44745897
-
 ## Memory Efficiency in iOS: Reducing footprint and beyond
 
 - https://antongubarenko.substack.com/p/memory-efficiency-in-ios-reducing
@@ -427,11 +409,6 @@
 - https://www.jeffgeerling.com/blog/2025/upgrading-m4-pro-mac-minis-storage-half-price
 - https://news.ycombinator.com/item?id=44532306
 
-## Repaste Your MacBook
-
-- https://christianselig.com/2025/07/repaste-macbook/
-- https://news.ycombinator.com/item?id=44531569
-
 ## Memory-Level Parallelism: Apple M2 vs. Apple M4
 
 - https://lemire.me/blog/2025/07/09/memory-level-parallelism-apple-m2-vs-apple-m4/
@@ -466,11 +443,6 @@
 
 - https://snowemu.com
 - https://news.ycombinator.com/item?id=44385562
-
-## Fix "pulsing" sensation when charging MacBook
-
-- https://old.reddit.com/r/apple/comments/1lgaw7m/psa_if_when_charging_your_macbook_you_get_a/
-- https://news.ycombinator.com/item?id=44333085
 
 ## Infinite Mac can now emulate early Mac OS X in the browser
 
