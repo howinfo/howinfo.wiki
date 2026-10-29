@@ -1,3 +1,8 @@
+## Chained PHP2Shell exploit roots 25 servers, including US Government servers
+
+- https://dreamgroup.com/blog/chained-php2shell-exploit-roots-25-servers
+- https://news.ycombinator.com/item?id=50286987
+
 ## PHP Core Security Audit Results
 
 - https://thephp.foundation/blog/2025/04/10/php-core-security-audit-results/
