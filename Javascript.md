@@ -1,3 +1,8 @@
+## Show HN: Yavashark: I've Built a JavaScript Engine Every Day for 950 Days
+
+- https://yavashark.dev/blog/announcing-yavashark/
+- https://news.ycombinator.com/item?id=50274300
+
 ## Show HN: Knitting – A shared-memory concurrency runtime for Node.js,Bun,and Deno
 
 - https://js.knitting.run
