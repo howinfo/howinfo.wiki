@@ -27,6 +27,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Alien 3 Is Getting a Second Chance on the Amiga CD32, More Than 30 Years Later
+
+- https://handheldhideout.neocities.org/articles/alien-3-cd32-second-chance-amiga
+- https://news.ycombinator.com/item?id=50281015
+
 ## Saku 2026: Mike Battilana from Amiga gives presentation in Finland – Amiga Update
 
 - Video released 15 hours ago at 2026-09-20.
