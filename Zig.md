@@ -1,3 +1,8 @@
+## Four Months of Zig
+
+- https://gracefulliberty.com/articles/four-months-of-zig/
+- https://news.ycombinator.com/item?id=50265128
+
 ## Patching Zig's Std
 
 - https://marler8997.github.io/blog/zig-patch/
