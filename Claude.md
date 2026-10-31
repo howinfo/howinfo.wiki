@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Backdoor in Claude Code for VS Code extension on the Cursor Marketplace
+
+- https://phorion.io/blog/offical-claude-code-vsx-compromise/
+- https://news.ycombinator.com/item?id=50300683
+
 ## Anthropic trained Claude on illegally obtained Stanford professors' books
 
 - https://stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude/
