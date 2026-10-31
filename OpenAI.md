@@ -1,3 +1,8 @@
+## OpenAI's agents talked to each other through the CPU Cache
+
+- https://the-decoder.com/openais-isolated-ai-agents-found-ways-to-talk-to-each-other-through-cpu-cache/
+- https://news.ycombinator.com/item?id=50251200
+
 ## Codex CLI installs a persistent, self-updating background daemon by default
 
 - https://github.com/openai/codex/issues/48195
