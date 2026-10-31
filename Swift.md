@@ -10,6 +10,11 @@
 
 [Qemu](Qemu)
 
+## ElementaryUI – Swift, in the Browser
+
+- https://elementary.codes
+- https://news.ycombinator.com/item?id=50295821
+
 ## A minimal kernel in Swift, running in QEMU
 
 - https://carette.xyz/posts/minimal_swift_kernel_on_qemu/
