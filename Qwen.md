@@ -8,6 +8,11 @@
   - https://venturebeat.com/data/coheres-test-caught-an-open-source-qwen3-8-model-trying-to-phone-home-to-china-what-enterprises-should-know
   - https://news.ycombinator.com/item?id=50255057
 
+## Moefit: Fit Qwen 3.8 Flash on your Mac with limited ram
+
+- https://github.com/yavarb/moefit
+- https://news.ycombinator.com/item?id=49991780
+
 ## Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard
 
 - https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve
