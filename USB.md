@@ -1,3 +1,10 @@
+[Encrypt](Encrypt)
+
+## Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case
+
+- https://www.reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just/
+- https://news.ycombinator.com/item?id=50326099
+
 ## I stopped trusting USB-C cable labels and started testing them
 
 - https://www.makeuseof.com/i-stopped-trusting-usb-c-cable-labels-started-testing-with-meter-instead/
