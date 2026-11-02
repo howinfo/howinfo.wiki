@@ -11,6 +11,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Police chief unplugs cameras after Flock ignores contract cancellation
+
+- https://www.thedrive.com/news/my-city-canceled-flocks-contract-flock-ignored-it-so-the-police-chief-unplugged-the-cameras
+- https://news.ycombinator.com/item?id=50326118
+
 ## Police Are Using AI to Pull over Drivers for 'Suspicious' Behavior
 
 - https://gizmodo.com/police-are-using-ai-to-pull-over-drivers-for-suspicious-behavior-2000831220
