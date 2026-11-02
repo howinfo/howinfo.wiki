@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Anthropic blocks users for anything touching training larger models
+
+- https://twitter.com/jiahaoshao1/status/2116475922190922088
+- https://news.ycombinator.com/item?id=50319358
+
 ## Anthropic takes steps to block Claude from reverse-engineering video games
 
 - https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering
