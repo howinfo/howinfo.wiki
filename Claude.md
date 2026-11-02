@@ -21,7 +21,10 @@
 ## Backdoor in Claude Code for VS Code extension on the Cursor Marketplace
 
 - https://phorion.io/blog/offical-claude-code-vsx-compromise/
-- https://news.ycombinator.com/item?id=50300683
+  - https://news.ycombinator.com/item?id=50300683
+- Postmortem on Claude Code Cursor extension hack
+  - https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/
+  - https://news.ycombinator.com/item?id=50332497
 
 ## Anthropic trained Claude on illegally obtained Stanford professors' books
 
