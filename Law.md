@@ -1,5 +1,8 @@
 ## Law
 
+- Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing
+  - https://jetstream.security/insights/brazilian-court-sanctions-prompt-injection-filing/
+  - https://news.ycombinator.com/item?id=50322173
 - GLM-Legal
   - https://z.ai/blog/glm-legal
   - https://news.ycombinator.com/item?id=50058507
