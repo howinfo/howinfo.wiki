@@ -6,6 +6,11 @@
 
 [Solar](Solar)
 
+## Leaking Secrets from Air-Gap Computers by Spelling Radio Signals from RAM (2024)
+
+- https://arxiv.org/abs/2409.02292
+- https://news.ycombinator.com/item?id=50322022
+
 ## Turn a WiFi 7 Router into a 320Msps Software Defined Radio Receiver
 
 - https://github.com/h0m3us3r/w1700k-sdr
