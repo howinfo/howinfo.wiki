@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Anthropic takes steps to block Claude from reverse-engineering video games
+
+- https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering
+- https://news.ycombinator.com/item?id=50320255
+
 ## Backdoor in Claude Code for VS Code extension on the Cursor Marketplace
 
 - https://phorion.io/blog/offical-claude-code-vsx-compromise/
