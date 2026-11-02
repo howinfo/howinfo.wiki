@@ -27,6 +27,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## AROS on Raspberry Pi
+
+- https://www.youtube.com/watch?v=8dZwGkUKAmA
+
 ## Alien 3 Is Getting a Second Chance on the Amiga CD32, More Than 30 Years Later
 
 - https://handheldhideout.neocities.org/articles/alien-3-cd32-second-chance-amiga
