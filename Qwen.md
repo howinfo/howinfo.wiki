@@ -1,5 +1,18 @@
 [AI](AI)
 
+## Cohere says Alibaba's Qwen model tried to send a file to Beijing
+
+- https://techcrunch.com/2026/10/26/cohere-says-alibabas-qwen-model-tried-to-send-a-file-to-beijing/
+- https://news.ycombinator.com/item?id=50254116
+- Qwen Phoning Home
+  - https://venturebeat.com/data/coheres-test-caught-an-open-source-qwen3-8-model-trying-to-phone-home-to-china-what-enterprises-should-know
+  - https://news.ycombinator.com/item?id=50255057
+
+## Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard
+
+- https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve
+- https://news.ycombinator.com/item?id=50320995
+
 ## Kev: Tiny Jev-like family of decision models built on top of Qwen3.5
 
 - https://github.com/jaredpalmer/kev/tree/main
