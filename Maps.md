@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## A 1580 Map Shows Why Data Visualization Is Never Neutral
+
+- https://thereader.mitpress.mit.edu/a-1580-map-shows-why-data-visualization-is-never-neutral/
+- https://news.ycombinator.com/item?id=50304718
+
 ## MapQuest will now show you where Flock cameras are in your neighborhood
 
 - https://www.engadget.com/2288729/mapquest-will-now-show-you-where-flock-cameras-are-in-your-neighborhood/
