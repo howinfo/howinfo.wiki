@@ -14,6 +14,8 @@
 
 [Camera](Camera)
 
+[Claude](Claude)
+
 [Coffee](Coffee)
 
 [Flock](Flock)
@@ -26,6 +28,8 @@
 
 [LinkedIn](LinkedIn)
 
+[Postman](Postman)
+
 [Security](Security)
 
 [Sideloading](Sideloading)
@@ -37,6 +41,19 @@
 [Watermark](Watermark)
 
 # Backdoor wars
+
+## Postman silently auto-installs AI plugins and attempts to share all API data
+
+- https://github.com/postmanlabs/postman-app-support/issues/14370
+- https://news.ycombinator.com/item?id=50354960
+
+## Backdoor in Claude Code for VS Code extension on the Cursor Marketplace
+
+- https://phorion.io/blog/offical-claude-code-vsx-compromise/
+  - https://news.ycombinator.com/item?id=50300683
+- Postmortem on Claude Code Cursor extension hack
+  - https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/
+  - https://news.ycombinator.com/item?id=50332497
 
 ## Crypto Wallet backdoor
 
