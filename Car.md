@@ -1,5 +1,10 @@
 [ChatControl](ChatControl)
 
+## The Ford Privacy Promise: You're in Control of Your Data
+
+- https://www.fromtheroad.ford.com/us/en/articles/2026/introducing-the-ford-privacy-promise
+- https://news.ycombinator.com/item?id=50344158
+
 ## GPT-6 Astra has gained the ability to drive a car
 
 - https://drivingbench.com
