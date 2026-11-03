@@ -1,3 +1,21 @@
+## Ask HN: Which TV do you recommend for privacy?
+
+- https://news.ycombinator.com/item?id=50328896
+- Buy an LG OLED TV. They're as gorgeous as they are notorious. I just got a 77" LG C6 and it is crazy good.
+- Root it [0].
+- Install Glasshouse [1] and disable all telemetry. YOU now own the glass. Now you can chromecast to the TV, use Adfree YouTube, access IP TV, etc etc etc. No point crippling your TV by pulling the wireless module and voiding your warranty.
+- Install a bunch of cool apps to your TV [2] (there are many more out there besides those listed here)
+- Restore to Factory Defaults if you ever want / need to unroot and get back to stock e.g. a warranty claim
+
+The only issue is that LG recently closed the vulnerability that made rooting possible so you don't want any firmware released after 2026-10-10 like 43.21.84. Hopefully a new exploit is found that makes rooting possible once again.
+BTW, you might have heard of Dev Mode on these TVs but they don't allow anywhere near the functionality that rooting provides.
+
+[0] https://tv.slada.sk/guides/rooting-guide
+
+[1] https://github.com/rorygallagher2024/glasshouse
+
+[2] https://www.webosbrew.org
+
 ## Roku developer repositories moved from GitHub to GitLab
 
 - https://blog.roku.com/developer/gitlab-move
