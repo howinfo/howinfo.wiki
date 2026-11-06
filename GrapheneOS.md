@@ -2,6 +2,11 @@
 
 [AgeVerification](AgeVerification)
 
+## Motorola Signature 27 with GrapheneOS support
+
+- https://motorolanews.com/motorola-signature-27-2/
+- https://news.ycombinator.com/item?id=50380810
+
 ## Around a dozen banking apps began specifically permitting GrapheneOS
 
 - https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/

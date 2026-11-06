@@ -22,6 +22,8 @@
 
 [MacOS9](MacOS9)
 
+[Mac68k](Mac68k)
+
 [Qemu](Qemu)
 
 [Sideloading](Sideloading)
