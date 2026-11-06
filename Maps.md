@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Multiplayer tanks that demolish real buildings from OpenStreetMap
+
+- https://worldstrike.fun
+- https://news.ycombinator.com/item?id=50389420
+
 ## Show HN: Codemap – one-page interactive map of any Go repository
 
 - https://github.com/peterretief/codemap
