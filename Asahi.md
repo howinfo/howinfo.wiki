@@ -1,4 +1,9 @@
- Asahi Linux
+# Asahi Linux
+
+## Asahi Linux Progress Linux 7.3
+
+- https://asahilinux.org/2026/11/progress-report-7-3/
+- https://news.ycombinator.com/item?id=50401867
 
 ## Initial Support for the Apple M4 and Apple A18 Pro Make It into Linux 7.4
 
