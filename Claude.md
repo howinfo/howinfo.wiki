@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Goodbye Claude, Hello Pi
+
+- https://caleb.software/posts/claude-to-pi.html
+- https://news.ycombinator.com/item?id=50410107
+
 ## Anthropic blocks users for anything touching training larger models
 
 - https://twitter.com/jiahaoshao1/status/2116475922190922088
