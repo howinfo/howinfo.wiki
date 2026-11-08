@@ -6,6 +6,12 @@
 
 [Phone](Phone)
 
+## OCaml
+
+- Show HN: Spindle – a full-featured, type-safe web framework for OCaml 5
+  - https://github.com/hyphatech/spindle
+  - https://news.ycombinator.com/item?id=50377613
+
 ## We turned off Pub/Sub and nobody noticed
 
 - https://incident.io/blog/we-turned-off-pub-sub-and-nobody-noticed
