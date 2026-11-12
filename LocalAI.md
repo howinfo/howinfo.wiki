@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Apple has new Mac app coming to make running local AI models easy
+
+- https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/
+- https://news.ycombinator.com/item?id=50446520
+
 ## Concerning behavior from a popular open-weight AI model
 
 - https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model
