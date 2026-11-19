@@ -4,6 +4,11 @@
 
 [VirtualBox](VirtualBox)
 
+## Cuttlefish on Mac: Android's Virtual Device Framework on Apple Silicon
+
+- https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/
+- https://news.ycombinator.com/item?id=50510385
+
 ## Emulating an iPhone in QEMU
 
 - https://eshard.com/posts/emulating-ios-14-with-qemu
