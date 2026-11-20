@@ -1,5 +1,10 @@
 [Encrypt](Encrypt)
 
+## µ-Wire – USB on an ATtiny 10
+
+- https://cpldcpu.com/2014/03/19/%c2%b5-wire-usb-on-an-attiny-10/
+- https://news.ycombinator.com/item?id=50545818
+
 ## Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case
 
 - https://www.reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just/
