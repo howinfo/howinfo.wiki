@@ -27,7 +27,14 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
-## iBrowse 3.1 + AmiSSL 6.1 released 2026-11-14
+## From 8-bit Amiga to Synthwave: Original tracks composed on an Amiga in the 90s
+
+- https://vosmeer.com
+- https://news.ycombinator.com/item?id=50567385
+
+## IBrowse 3.1 + AmiSSL 6.1 released 2026-11-14
+
+From IBrowse mailing list:
 
 Oliver Roberts / @Futaura / www.futaura.co.uk
 
