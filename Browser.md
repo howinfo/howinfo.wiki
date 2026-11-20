@@ -40,16 +40,6 @@
 - https://brave.com/blog/containers/
 - https://news.ycombinator.com/item?id=48763595
 
-## The <usermedia> HTML element
-
-- https://developer.chrome.com/blog/usermedia-html-element
-- https://news.ycombinator.com/item?id=48754700
-
-## The Prompt API
-
-- https://developer.chrome.com/docs/ai/prompt-api
-- https://news.ycombinator.com/item?id=47917026
-
 ## Lessons from building multiplayer browsers
 
 - https://www.alejandro.pe/writing/sail-muddy-lessons
@@ -354,6 +344,15 @@
     - https://www.neowin.net/news/microsoft-begins-turning-off-ublock-origin-and-other-extensions-in-edge/
     - https://news.ycombinator.com/item?id=43201974
 - Chrome
+  - Chrome AI features wasting much bandwidth
+    - https://perishablepress.com/chrome-ai-wasting-much-bandwidth/
+    - https://news.ycombinator.com/item?id=50562636
+  - The <usermedia> HTML element
+    - https://developer.chrome.com/blog/usermedia-html-element
+    - https://news.ycombinator.com/item?id=48754700
+  - The Prompt API
+    - https://developer.chrome.com/docs/ai/prompt-api
+    - https://news.ycombinator.com/item?id=47917026
   - Google fixed more Chrome bugs in June than over the past two years, thanks to AI
     - https://blog.google/security/chrome-stronger-with-every-update/
     - https://news.ycombinator.com/item?id=49120097
