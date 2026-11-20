@@ -12,6 +12,30 @@
 
 [Watermark](Watermark)
 
+## How to migrate from Microsoft To Do to Microsoft Planner
+
+"But the lack of migration from To Do to Planner is very frustratingly Microsoft"
+
+That was a comment at Hacker News.
+
+No problem. 
+
+You can import Microsoft To Do to WeKan FLOSS kanban, and export to Microsoft Planner, for free online:
+
+https://boards.wekan.team
+
+https://wekan.fi/app/
+
+Or install WeKan to your laptop:
+
+- AppImage at https://github.com/wekan/wekan/releases
+
+- More install options at https://wekan.fi/install/
+
+https://www.windowslatest.com/2026/11/19/microsoft-is-killing-to-do-and-telling-you-to-choose-another-app-after-it-reportedly-paid-up-to-200-million-for-wunderlist-and-killed-it-for-to-do/
+
+https://news.ycombinator.com/item?id=50562704
+
 ## Microsoft Open Source
 
 - Microsoft Comic Chat is now open source
