@@ -1,5 +1,10 @@
 [Archive](Arhive)
 
+## Running two PSP emulators on one Switch 2 and sharing one via GameShare
+
+- https://github.com/XITRIX/ppsspp-nx2/blob/master/SWITCH2-GAMESHARE.md
+- https://news.ycombinator.com/item?id=50578233
+
 ## Using a PS3 Navigation Controller on Arch Linux
 
 - https://sava.rocks/tutorials/how-to-use-a-ps3-navigation-controller-with-arch-linux/
