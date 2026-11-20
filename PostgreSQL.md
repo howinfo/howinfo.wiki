@@ -4,6 +4,11 @@
 - https://github.com/malisper/pgrust
 - https://news.ycombinator.com/item?id=48841676
 
+## Postgres 19 Repack: Faster, Built-In Table Bloat Cleanup
+
+- https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/
+- https://news.ycombinator.com/item?id=50569516
+
 ## Postgres LISTEN/NOTIFY
 
 - Actually scales
