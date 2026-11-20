@@ -12,6 +12,11 @@
 
 [WASM](WASM)
 
+## Winedroid – run Android apps without Android (WASM demo)
+
+- https://winedroid.soham.sh/demo/
+- https://news.ycombinator.com/item?id=50580536
+
 ## An ad-free Android TV
 
 - https://cretezy.com/2026/ad-free-android-tv
