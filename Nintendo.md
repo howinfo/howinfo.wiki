@@ -1,3 +1,8 @@
+## Nintendo takes Picofly firmware down from GitHub
+
+- https://www.youtube.com/watch?v=-TLCGUpoD6c
+- https://news.ycombinator.com/item?id=50547048
+
 ## The Nintendo 64 Partner-N64 Development Kit
 
 - https://www.behindthecode.ca/partner-n64pc-dev-kit/
