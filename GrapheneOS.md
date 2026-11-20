@@ -2,6 +2,11 @@
 
 [AgeVerification](AgeVerification)
 
+## Google is pushing OEMs against GrapheneOS and bootloader unlocking
+
+- https://grapheneos.social/@GrapheneOS/117645038299496084
+- https://news.ycombinator.com/item?id=50570479
+
 ## Motorola Signature 27 with GrapheneOS support
 
 - https://motorolanews.com/motorola-signature-27-2/
