@@ -103,11 +103,6 @@
 - https://news.stanford.edu/stories/2026/03/immune-response-inside-cells-inflammation-research
 - https://news.ycombinator.com/item?id=47641464
 
-## AI Cuts MRI Scan Time from 23 to 9 Minutes at Amsterdam Cancer Center
-
-- https://nltimes.nl/2026/04/05/ai-cuts-mri-scan-time-23-9-minutes-amsterdam-cancer-center
-- https://news.ycombinator.com/item?id=47652887
-
 ## Self Sanitizing Door Handle
 
 - https://www.jamesdysonaward.org/en-US/2019/project/self-sanitizing-door-handle/
@@ -391,6 +386,12 @@
 
 ## Cancer
 
+- Pancreatic cancer halted by virus injection in three patients
+  - https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/
+  - https://news.ycombinator.com/item?id=50563066
+- AI Cuts MRI Scan Time from 23 to 9 Minutes at Amsterdam Cancer Center
+  - https://nltimes.nl/2026/04/05/ai-cuts-mri-scan-time-23-9-minutes-amsterdam-cancer-center
+  - https://news.ycombinator.com/item?id=47652887
 - Bioengineered chewing gum may offer a way to fight microbes linked to cancers
   - https://www.sciencedaily.com/releases/2026/08/260803080917.htm
   - https://news.ycombinator.com/item?id=49202716
