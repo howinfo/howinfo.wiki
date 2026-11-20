@@ -42,6 +42,11 @@
 
 # Backdoor wars
 
+## UK government forced to admit it issued Apple a secret encryption order
+
+- https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/
+- https://news.ycombinator.com/item?id=50562113
+
 ## Postman silently auto-installs AI plugins and attempts to share all API data
 
 - https://github.com/postmanlabs/postman-app-support/issues/14370
