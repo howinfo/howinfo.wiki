@@ -12,6 +12,11 @@
 
 [Vulkan](Vulkan)
 
+## Show HN: Watch weight-space programming in action with WebGPU
+
+- https://tabbyml.github.io/weight-space-playground/
+- https://news.ycombinator.com/item?id=50561436
+
 ## Show HN: Rgpu – a PyTorch device whose tensors live on a remote GPU
 
 - https://github.com/ymcrcat/rgpu
