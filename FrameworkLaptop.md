@@ -1,5 +1,10 @@
 https://frame.work
 
+## I'll never buy Framework hardware again
+
+- https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/
+- https://news.ycombinator.com/item?id=50576855
+
 ## Podcast
 
 - 2025-03-24 Framework's Matt Hartley
