@@ -52,6 +52,11 @@
 
 [Water](Water)
 
+## Language Models Can Rewrite Their Own Weights
+
+- https://arxiv.org/abs/2611.21885
+- https://news.ycombinator.com/item?id=50577265
+
 ## Show HN: Germany's new sovereign AI model Kolibri
 
 - https://tej.as/blog/aleph-alpha-kolibri
