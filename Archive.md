@@ -2,6 +2,11 @@
 
 [PlayStation](PlayStation)
 
+## Everything you need to survive and rebuild society
+
+- https://lastbook.org
+- https://news.ycombinator.com/item?id=50560822
+
 ## ArchiveBox v0.9 released with new native apps and 50 new plugins
 
 - https://docs.sweeting.me/s/archivebox-v0.9-announcement
