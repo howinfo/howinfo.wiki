@@ -2,6 +2,11 @@
 
 [Browser](Browser)
 
+## Why there are still no non-WebKit browsers on iOS
+
+- https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/
+- https://news.ycombinator.com/item?id=50575644
+
 ## Reynard: A real Firefox web browser for iOS 13 or later
 
 - https://github.com/minh-ton/reynard-browser
