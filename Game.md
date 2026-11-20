@@ -20,6 +20,11 @@
 - https://github.com/Kapendev/parin
 - https://news.ycombinator.com/item?id=50118098
 
+## Unreal Tournament 2004 in the Browser
+
+- https://ut2004.dev
+- https://news.ycombinator.com/item?id=50554935
+
 ## The new (and vibe coded) Epic Games Launcher
 
 - https://store.epicgames.com/news/epic-games-launcher-preview
