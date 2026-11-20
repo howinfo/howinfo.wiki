@@ -2,6 +2,11 @@
 
 [AgeVerification](AgeVerification)
 
+## GrapheneOS claims Google is now waging war against it, could lock Pixel bootload
+
+- https://www.androidauthority.com/grapheneos-team-google-pressure-3737525/
+- https://news.ycombinator.com/item?id=50580385
+
 ## Google is pushing OEMs against GrapheneOS and bootloader unlocking
 
 - https://grapheneos.social/@GrapheneOS/117645038299496084
