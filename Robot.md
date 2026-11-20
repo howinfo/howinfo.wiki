@@ -4,6 +4,11 @@
 
 [Repair](Repair)
 
+## Teaching robots to carve marble sculptures
+
+- https://eleanorwiesler.com/blog/robotic-stone-carving/
+- https://news.ycombinator.com/item?id=50548808
+
 ## Grid: robot that makes PCBs
 
 - The Grid, a factory-scale robot in Massachusetts that builds PCBs on demand
