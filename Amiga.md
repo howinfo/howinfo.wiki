@@ -27,6 +27,37 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## iBrowse 3.1 + AmiSSL 6.1 released 2026-11-14
+
+Oliver Roberts / @Futaura / www.futaura.co.uk
+
+We are pleased to announce the immediate availability of IBrowse 3.1.
+For less complications, we strongly advise downloading and installing
+AmiSSL 6.1 before attempting to install IBrowse 3.1, because secure
+connections will not function in IBrowse 3.1 with previous versions of AmiSSL.
+
+See http://www.ibrowse-dev.net/whatsnew/ for more details on the following
+changes, and http://www.ibrowse-dev.net/historylog/ for all the changes:
+
+- Built-in WebP Image Decoder added
+- OpenSSL 4.x / AmiSSL v6 support
+- Decompression and Image Decoding libraries upgraded
+- Speed enhancements
+- Numerous stability improvements and bug fixes
+
+Both are available to download via http://www.ibrowse-dev.net/download.php
+and the installers will take care of everything without losing your settings.
+
+We hope you enjoy the long overdue update, and as always, keep an eye out
+for AmiSSL updates to keep your system secure and up to date - these will
+always be available from our download page, Aminet or AmiUpdate.
+
+IBrowse 3.1 is a free upgrade for all registered IBrowse 3.0 users, and those
+who registered IBrowse 2.5 at the full 68K/PPC rate, both new users and upgrades
+(your existing key file can be used with IBrowse 3.1). Users of the 68K only
+version of IBrowse 2.5 and older IBrowse versions will need to upgrade
+to unlock full functionality.
+
 ## AROS on Raspberry Pi
 
 - https://www.youtube.com/watch?v=8dZwGkUKAmA
