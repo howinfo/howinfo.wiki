@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Show HN: Fast deterministic natural language search for OpenStreetMap data
+
+- https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich#map=15.02/47.36708/8.54935
+- https://news.ycombinator.com/item?id=50561199
+
 ## Multiplayer tanks that demolish real buildings from OpenStreetMap
 
 - https://worldstrike.fun
