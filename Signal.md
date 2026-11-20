@@ -1,3 +1,8 @@
+## Signal Is Serious About Protecting Your Privacy
+
+- https://signal.org/blog/protecting-your-privacy/
+- https://news.ycombinator.com/item?id=50572348
+
 ## Signal Problems
 
 - https://theanarchistlibrary.org/library/anonymous-signal-problems?v=1783347766
