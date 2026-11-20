@@ -14,6 +14,11 @@
 
 [Repair](Repair)
 
+## How the European Commission rolled out Matrix to more than 40k staff
+
+- https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/
+- https://news.ycombinator.com/item?id=50558533
+
 ## How Europe is killing makers and micro-entrepreneurs
 
 - https://op.europa.eu/en/publication-detail/-/publication/ad14cb8f-8d4f-11f1-9262-01aa75ed71a1
