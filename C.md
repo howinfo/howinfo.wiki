@@ -2,6 +2,11 @@
 
 [MemorySafety](MemorySafety)
 
+## C's designated initializers give us named arguments
+
+- https://quuxplusone.github.io/blog/2026/11/16/named-arguments-in-c/
+- https://news.ycombinator.com/item?id=50544168
+
 ## A Modern Web App in C
 
 - https://prophitt.me/writing/a-modern-web-app-in-c
