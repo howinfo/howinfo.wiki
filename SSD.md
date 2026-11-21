@@ -1,3 +1,7 @@
+## Oversupply is already here
+
+- https://www.youtube.com/shorts/1Ep-PEK2N_g
+
 ## Samsung 870 QVO 4TB SATA SSD-s: how are they doing after 4 years of use?
 
 - https://ounapuu.ee/posts/2025/09/15/samsung-870-qvo/
