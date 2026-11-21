@@ -45,6 +45,11 @@
 - Web search with retro browsers
   - http://frogfind.com
 
+## ClawDOS – An AI coding agent for DOS
+
+- http://ricapar.net/ClawDOS/
+- https://news.ycombinator.com/item?id=50586292
+
 ## SDL Now Supports DOS
 
 - https://github.com/libsdl-org/SDL/pull/15377
