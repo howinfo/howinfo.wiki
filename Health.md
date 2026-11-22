@@ -386,6 +386,9 @@
 
 ## Cancer
 
+- Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades' 
+  - https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib
+  - https://news.ycombinator.com/item?id=50582069
 - Pancreatic cancer halted by virus injection in three patients
   - https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/
   - https://news.ycombinator.com/item?id=50563066
