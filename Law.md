@@ -1,5 +1,8 @@
-## Law
+# Law
 
+- Pandex – Official European Law for AI Agents, over MCP
+  - https://www.pandex.io
+  - https://news.ycombinator.com/item?id=50593481
 - Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing
   - https://jetstream.security/insights/brazilian-court-sanctions-prompt-injection-filing/
   - https://news.ycombinator.com/item?id=50322173
