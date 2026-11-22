@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Toyota, Nissan, and Honda to standardize parts to lower costs
+
+- https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/
+- https://news.ycombinator.com/item?id=50596133
+
 ## Europe EV Sales BEVs Jump 50% & Reach 26% Market Share
 
 - https://cleantechnica.com/2026/08/02/europe-ev-sales-report-bevs-jump-50-reach-26-market-share/
