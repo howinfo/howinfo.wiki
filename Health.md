@@ -4,6 +4,9 @@
 
 ## Age
 
+- Heart attack and stroke risk detectable decades in advance
+  - https://www.ed.ac.uk/news/heart-attack-and-stroke-risk-detectable-decades-in-advance
+  - https://news.ycombinator.com/item?id=50635271
 - Forget the plague, this is the disease that will kill us all
   - https://mapwriting.substack.com/p/forget-the-plague-this-is-the-disease
   - https://news.ycombinator.com/item?id=50236729
