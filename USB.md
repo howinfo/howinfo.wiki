@@ -1,5 +1,10 @@
 [Encrypt](Encrypt)
 
+## Splitting USB-C: USB 3 and USB 2 on one port
+
+- https://www.frankchiarulli.com/blog/splitting-usb-c/
+- https://news.ycombinator.com/item?id=50629106
+
 ## µ-Wire – USB on an ATtiny 10
 
 - https://cpldcpu.com/2014/03/19/%c2%b5-wire-usb-on-an-attiny-10/
