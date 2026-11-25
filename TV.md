@@ -1,3 +1,8 @@
+## Making a dumb TV just smart enough
+
+- https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/
+- https://news.ycombinator.com/item?id=50622934
+
 ## Free alternative TV network built from the Internet Archive's forgotten videos
 
 - https://spelunkr.tv
