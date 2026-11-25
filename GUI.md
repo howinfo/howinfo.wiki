@@ -1,3 +1,8 @@
+## Declare is a UI language for you and your AI
+
+- https://davidtemkin.github.io/declarelang/
+- https://news.ycombinator.com/item?id=50622854
+
 ## OpenUI: Open Standard for Generative UI
 
 - https://www.openui.com
