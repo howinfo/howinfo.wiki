@@ -8,6 +8,11 @@
 
 [Tracker](Tracker)
 
+## Button Sounds – collection of professionally-recorded button clicks and presses
+
+- https://buttons.joshwcomeau.com
+- https://news.ycombinator.com/item?id=50638032
+
 ## Show HN: An experimental pattern-first DAW that supports MCP
 
 - https://github.com/andrewfader/blokkily
