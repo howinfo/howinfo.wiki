@@ -17,6 +17,11 @@
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 - [MAKERphone 2](MAKERphone2)
 
+## Getting old Java phones online again
+
+- https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html
+- https://news.ycombinator.com/item?id=50627726
+
 ## Will Linux phones become a viable alternative to the Android/iOS duopoly?
 
 - https://amosbbatto.wordpress.com/2026/10/05/linux-phones-alternative/
