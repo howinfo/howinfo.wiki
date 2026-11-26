@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Bare Metal Qwen
+
+- https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os
+- https://news.ycombinator.com/item?id=50648365
+
 ## Cohere says Alibaba's Qwen model tried to send a file to Beijing
 
 - https://techcrunch.com/2026/10/26/cohere-says-alibabas-qwen-model-tried-to-send-a-file-to-beijing/
