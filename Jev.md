@@ -1,3 +1,8 @@
+## Jev is probably Qwen3.5-35B-A3B
+
+- https://modaic.dev/blog/latency-doesnt-lie
+- https://news.ycombinator.com/item?id=50648823
+
 ## The rise and fall of Jev hype
 
 - https://blog.alexewerlof.com/p/rise-and-fall-of-jev-eval-hype-vs-llm
