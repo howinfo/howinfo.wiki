@@ -4,6 +4,11 @@
 - https://github.com/malisper/pgrust
 - https://news.ycombinator.com/item?id=48841676
 
+## Minipg: PostgreSQL as a Single Executable
+
+- https://progrium.github.io/minipg/
+- https://news.ycombinator.com/item?id=50650892
+
 ## Postgres 19 Repack: Faster, Built-In Table Bloat Cleanup
 
 - https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/
