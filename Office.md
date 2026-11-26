@@ -1,3 +1,8 @@
+## Nextcloud Office Desktop app
+
+- https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/
+- https://news.ycombinator.com/item?id=50654289
+
 ## Denmark's bid to ditch Office for open-source collapses in under six months
 
 - https://www.tomshardware.com/software/microsoft-office/denmarks-bid-to-ditch-microsoft-office-for-open-source-alternative-collabora-collapses-in-under-six-months-employees-cite-issues-with-style-formatting-and-tracking-changes
