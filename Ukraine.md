@@ -1,3 +1,8 @@
+## Ukraine says it has intercepted a Russian jet-powered drone with a laser
+
+- https://www.cbsnews.com/news/russia-ukraine-war-laser-interception-russian-jet-powered-geran-drone/
+- https://news.ycombinator.com/item?id=50657111
+
 ## Ukrainian launch test military-purpose communications satellite into orbit
 
 - https://www.pravda.com.ua/eng/news/2026/10/27/8059951/
