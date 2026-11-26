@@ -8,6 +8,11 @@
 
 [Tracker](Tracker)
 
+## Windows Loudness Equalization, reverse-engineered and ported to PipeWire
+
+- https://github.com/xoxorwr/pw-loudness-eq
+- https://news.ycombinator.com/item?id=50641171
+
 ## Button Sounds – collection of professionally-recorded button clicks and presses
 
 - https://buttons.joshwcomeau.com
