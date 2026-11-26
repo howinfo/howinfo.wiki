@@ -1,5 +1,10 @@
 [Flock](Flock)
 
+## The Engineering of Smartphone Cameras
+
+- https://www.pencilofrays.com/smartphone-lens/
+- https://news.ycombinator.com/item?id=50644839
+
 ## Picothermal – WebUSB Thermal Camera Using RP2040 and Flir Lepton
 
 - https://www.cezarchirila.com/blog/2026/10/picothermal/
