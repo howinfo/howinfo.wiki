@@ -2,6 +2,11 @@
 
 [Browser](Browser)
 
+## Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar
+
+- https://github.com/rxliuli/sim-drop
+- https://news.ycombinator.com/item?id=50657070
+
 ## Why there are still no non-WebKit browsers on iOS
 
 - https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/
