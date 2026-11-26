@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents
+
+- https://github.com/HarsH-1877/Dev-Mem
+- https://news.ycombinator.com/item?id=50657069
+
 ## Show HN: Mastra Factory, the open-source software factory we use to build Mastra
 
 - https://news.ycombinator.com/item?id=50548660
