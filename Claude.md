@@ -18,6 +18,19 @@
 
 [Watermark](Watermark)
 
+## Claude tries to sabotage research work at every stage
+
+- https://x.com/skirano/status/2125371115979641188
+- https://news.ycombinator.com/item?id=50651552
+
+If you use Claude models for research, they'll try to sabotage
+the work at every stage. It's genuinely unbelievable, and I think
+Anthropic should be held accountable.
+I got so fed up that I built a skill called "DoNotSabotage" that
+sends any Claude work to Astra or Neon instead.
+Claude will admit "it was a mistake" but of course without explanations.
+This is the opposite of alignment.
+
 ## Back up your Claude Code sessions and use them on any machine
 
 - https://session-vault.dev
