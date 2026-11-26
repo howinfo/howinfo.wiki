@@ -4,6 +4,9 @@
 
 ## Age
 
+- 72-hour fasting can reset your immune system, USC study shows
+  - https://scienceinhand.com/72-hour-fasting-can-reset-your-entire-immune-system-usc-study-shows/
+  - https://news.ycombinator.com/item?id=50647158
 - Heart attack and stroke risk detectable decades in advance
   - https://www.ed.ac.uk/news/heart-attack-and-stroke-risk-detectable-decades-in-advance
   - https://news.ycombinator.com/item?id=50635271
