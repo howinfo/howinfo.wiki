@@ -20,7 +20,7 @@
 
 ## Back up your Claude Code sessions and use them on any machine
 
-- https://session-vault.dev/
+- https://session-vault.dev
 - https://news.ycombinator.com/item?id=50655243
 
 ## Goodbye Claude, Hello Pi
