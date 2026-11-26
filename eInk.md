@@ -1,3 +1,8 @@
+## New rewritable antimony selenide display shows an image for months without power
+
+- https://tmos.org.au/news/new-rewritable-displays-can-show-an-image-for-months-without-power/
+- https://news.ycombinator.com/item?id=50626430
+
 ## E Ink Kaleido 4
 
 - https://www.eink.com/news/detail/EInk-Launches-Latest-Version-of-Color-ePaper-Platform-E-Ink-Kaleido-4
