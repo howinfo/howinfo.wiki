@@ -1,3 +1,8 @@
+## Don't keep your SSH keys on disk
+
+- https://jola.dev/posts/you-cant-afford-ssh-keys-disk
+- https://news.ycombinator.com/item?id=50609579
+
 ## SSH is a GUI framework
 
 - https://zydra.sh/articles/ssh-is-a-gui-framework/
