@@ -71,6 +71,11 @@
 - https://www.youtube.com/watch?v=CD2-NGtshrY
 - https://news.ycombinator.com/item?id=47902406
 
+## Notion's official MCP inject hidden upsell instructions into agent context
+
+- https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/
+- https://news.ycombinator.com/item?id=50658093
+
 ## Notion leaks email addresses of all editors of any public page
 
 - https://twitter.com/weezerOSINT/status/2045849358462222720
