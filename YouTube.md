@@ -1,5 +1,10 @@
 [AdBlock](AdBlock)
 
+## YouTube Ad Punisher – Bypass anti-adblock
+
+- https://github.com/antonpictures/youtube-punisher
+- https://news.ycombinator.com/item?id=50657530
+
 ## YouTube's new anti-adblock measures
 
 - https://iter.ca/post/yt-adblock/
