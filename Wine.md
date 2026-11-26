@@ -1,5 +1,10 @@
 [Mono](Mono)
 
+## Win4wine – Run Windows Shell as the Linux Desktop on Wine
+
+- https://github.com/mikuta0407/win4wine
+- https://news.ycombinator.com/item?id=50610743
+
 ## Wine 11 rewrites how Linux runs Windows games at kernel with massive speed gains
 
 - https://www.xda-developers.com/wine-11-rewrites-linux-runs-windows-games-speed-gains/
