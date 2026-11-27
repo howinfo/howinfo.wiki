@@ -12,6 +12,11 @@
 
 [WASM](WASM)
 
+## Google will show solo Android developers' phone numbers and addresses
+
+- https://support.google.com/googleplay/android-developer/answer/17594752?hl=en
+- https://news.ycombinator.com/item?id=50662322
+
 ## Winedroid – run Android apps without Android (WASM demo)
 
 - https://winedroid.soham.sh/demo/
