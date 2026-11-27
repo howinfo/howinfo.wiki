@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## AMD-specific fork of llama.cpp
+
+- https://devnull.land/amd-specific-llama-cpp
+- https://news.ycombinator.com/item?id=50657265
+
 ## Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents
 
 - https://github.com/HarsH-1877/Dev-Mem
