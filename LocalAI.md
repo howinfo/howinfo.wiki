@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Skip cloud GPUs: batch ML locally on Mac GPU and Neural Engine (up to 11x MLX)
+
+- https://github.com/mikewolfd/fast-silicon
+- https://news.ycombinator.com/item?id=50637917
+
 ## AMD-specific fork of llama.cpp
 
 - https://devnull.land/amd-specific-llama-cpp
