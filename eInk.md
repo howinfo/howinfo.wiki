@@ -1,3 +1,8 @@
+## Building Our E-Ink Family Calendar
+
+- https://acelpb.com/posts/2026-11-02-Four-years-in-the-basement/
+- https://news.ycombinator.com/item?id=50625837
+
 ## New rewritable antimony selenide display shows an image for months without power
 
 - https://tmos.org.au/news/new-rewritable-displays-can-show-an-image-for-months-without-power/
