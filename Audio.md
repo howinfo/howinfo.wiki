@@ -8,6 +8,11 @@
 
 [Tracker](Tracker)
 
+## Show HN: FireVoice, free open-source voice studio on your own GPU
+
+- https://firevoice.fabwaseem.com
+- https://news.ycombinator.com/item?id=50623038
+
 ## Windows Loudness Equalization, reverse-engineered and ported to PipeWire
 
 - https://github.com/xoxorwr/pw-loudness-eq
