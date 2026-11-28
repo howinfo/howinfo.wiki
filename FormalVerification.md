@@ -1,3 +1,8 @@
+## The need for a formally verifiable mainstream programming language
+
+- https://blainehansen.me/post/mainstream-verifiable-language/
+- https://news.ycombinator.com/item?id=50663089
+
 ## Show HN: zkGolf – Competitive optimization of formally verified circuits
 
 - https://zk.golf

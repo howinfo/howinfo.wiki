@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Open Historical Map
+
+- https://www.openhistoricalmap.org
+- https://news.ycombinator.com/item?id=50669385
+
 ## Ukrainian student invents autopilot system for UAV that works without GPS
 
 - https://www.techradar.com/pro/no-starlink-no-problem-part-deux-ukrainian-student-invents-autopilot-system-for-uav-that-works-without-gps-receives-the-future-of-ukraine-presidential-award

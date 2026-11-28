@@ -6,6 +6,11 @@
 
 [Video](Video)
 
+## AI made self-hosting fun again
+
+- https://janlukas.blog/posts/ai-self-hosting
+- https://news.ycombinator.com/item?id=50660180
+
 ## Self-hosted infrastructure with Incus OS
 
 - https://dataswamp.org/~solene/2026-10-15-selfhosting-infrastructure-incus-os.html
