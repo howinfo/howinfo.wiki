@@ -1,5 +1,10 @@
 [Calendar](Calendar)
 
+## Show HN: We replaced our time tracking SaaS with a Git repository
+
+- https://github.com/clockoli/clockoli
+- https://news.ycombinator.com/item?id=50627008
+
 ## Rebuilding a 1995 GPS Time Server so I don't get Telstra'd
 
 - https://www.jeffgeerling.com/blog/2026/truetime-xl-gps-time-server-restomod/
