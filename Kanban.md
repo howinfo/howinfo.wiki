@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## From Jira to OpenProject: A major milestone for digital sovereignty in Germany
+
+- https://www.openproject.org/blog/itzbund-jira-alternative-openproject/
+- https://news.ycombinator.com/item?id=50665708
+
 ## Show HN: Pullboard – a work queue for agents, built to run a quant desk
 
 - https://github.com/pullboard-dev/pullboard
