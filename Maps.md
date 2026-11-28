@@ -9,6 +9,16 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Ukrainian student invents autopilot system for UAV that works without GPS
+
+- https://www.techradar.com/pro/no-starlink-no-problem-part-deux-ukrainian-student-invents-autopilot-system-for-uav-that-works-without-gps-receives-the-future-of-ukraine-presidential-award
+- https://news.ycombinator.com/item?id=50656650
+
+## Show HN: Genesis Map – Visualize your agent's changes. See where they can break
+
+- https://github.com/GenesisAgentInfra/genesis
+- https://news.ycombinator.com/item?id=50623965
+
 ## Show HN: Fast deterministic natural language search for OpenStreetMap data
 
 - https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich#map=15.02/47.36708/8.54935
