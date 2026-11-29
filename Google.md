@@ -1,5 +1,10 @@
 [Email](Email)
 
+## Google account banned due to Gemini usage
+
+- https://twitter.com/complex_maths/status/2126864616538165581
+- https://news.ycombinator.com/item?id=50687973
+
 ## Google's Gemini AI hacked three companies in security test
 
 - https://www.bbc.co.uk/news/articles/c607l0k72rlvo
