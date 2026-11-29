@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims
+
+- https://malspark.com/blog/malicious-gguf-models-hugging-face/
+- https://news.ycombinator.com/item?id=50676752
+
 ## Skip cloud GPUs: batch ML locally on Mac GPU and Neural Engine (up to 11x MLX)
 
 - https://github.com/mikewolfd/fast-silicon
