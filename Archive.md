@@ -2,6 +2,11 @@
 
 [PlayStation](PlayStation)
 
+## Show HN: Archive95, an independent archive of the early web
+
+- https://archive95.net
+- https://news.ycombinator.com/item?id=50682132
+
 ## Everything you need to survive and rebuild society
 
 - https://lastbook.org
