@@ -4,6 +4,11 @@
 
 [VirtualBox](VirtualBox)
 
+## Show HN: RK3588 QEMU emulator running unmodified Armbian images
+
+- https://github.com/petabyt/clanker-rkqemu
+- https://news.ycombinator.com/item?id=50685105
+
 ## Cuttlefish on Mac: Android's Virtual Device Framework on Apple Silicon
 
 - https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/
