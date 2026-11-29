@@ -18,6 +18,16 @@
 
 [Watermark](Watermark)
 
+## Evidence Claude silently degrades output, instructed to hide it from the user
+
+- https://twitter.com/nixonist/status/2126542374914650114
+- https://news.ycombinator.com/item?id=50685907
+
+## Silently degrading the model's capabilities is sabotage
+
+- https://twitter.com/TimSweeneyEpic/status/2126682647862862063
+- https://news.ycombinator.com/item?id=50678901
+
 ## Claude tries to sabotage research work at every stage
 
 - https://x.com/skirano/status/2125371115979641188
