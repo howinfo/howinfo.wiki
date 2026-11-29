@@ -12,6 +12,11 @@
 
 [WASM](WASM)
 
+## Google will soon share Android developers' addresses publiclyGoogle will soon share Android developers' addresses publicly
+
+- https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/
+- https://news.ycombinator.com/item?id=50678026
+
 ## Google will show solo Android developers' phone numbers and addresses
 
 - https://support.google.com/googleplay/android-developer/answer/17594752?hl=en
