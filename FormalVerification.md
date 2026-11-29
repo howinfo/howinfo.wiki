@@ -1,3 +1,8 @@
+## So You Want to Build a Mainstream Formally Verifiable Language
+
+- https://danilafe.com/blog/verifiable_language/
+- https://news.ycombinator.com/item?id=50687017
+
 ## The need for a formally verifiable mainstream programming language
 
 - https://blainehansen.me/post/mainstream-verifiable-language/
