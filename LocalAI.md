@@ -6,6 +6,14 @@
 
 [MCP](MCP)
 
+## AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms
+
+- Bare metal Qwen3 setup is 28,000 times smaller than standard model
+- runs up to 54% faster than llama.cpp
+- https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os
+- https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster
+- https://news.ycombinator.com/item?id=50684534
+
 ## GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims
 
 - https://malspark.com/blog/malicious-gguf-models-hugging-face/

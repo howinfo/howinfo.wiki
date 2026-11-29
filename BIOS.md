@@ -1,5 +1,10 @@
 [UEFI](UEFI)
 
+## AI enthusiast mods BIOS with Claude Code, defeats RSA-2048 signature checks
+
+- https://www.tomshardware.com/laptops/ai-enthusiast-mods-bios-with-claude-code-ai-defeats-rsa-2048-signature-checks-and-unlocks-55-hidden-settings
+- https://news.ycombinator.com/item?id=49156779
+
 ## Lenovo acquires Phoenix Technologies' BIOS business
 
 - https://videocardz.com/newz/lenovo-acquires-phoenix-technologies-bios-business
