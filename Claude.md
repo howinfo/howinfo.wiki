@@ -28,6 +28,11 @@
 - https://twitter.com/TimSweeneyEpic/status/2126682647862862063
 - https://news.ycombinator.com/item?id=50678901
 
+## Claude sabotaging ML research tasks?
+
+- https://twitter.com/RealAstropulse/status/2126119408997466389
+- https://news.ycombinator.com/item?id=50664325
+
 ## Claude tries to sabotage research work at every stage
 
 - https://x.com/skirano/status/2125371115979641188
