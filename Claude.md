@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Does Task Framing Change How Claude Code Works? A Preliminary Study
+
+- https://xinyadu.github.io/blog/claude-code-sabotage.html
+- https://news.ycombinator.com/item?id=50676390
+
 ## Evidence Claude silently degrades output, instructed to hide it from the user
 
 - https://twitter.com/nixonist/status/2126542374914650114
