@@ -1,4 +1,4 @@
-W[3D](3D)
+[3D](3D)
 
 ## Ask HN: CAD for wood working with LLM support?
 

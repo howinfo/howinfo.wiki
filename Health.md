@@ -2,6 +2,30 @@
 
 [Smell](Smell)
 
+## Ozempic
+
+- Ozempic indirectly boosts fertility, causing surprise pregnancies
+  - https://health.clevelandclinic.org/ozempic-babies
+  - https://news.ycombinator.com/item?id=50693701
+
+## GLP-1 Weight Loss
+
+- GLP-1 patients who lost eyesight say weight loss was not worth the price
+  - https://www.nbcnews.com/health/health-news/fda-glp-1-warning-patients-lost-eyesight-say-weight-loss-was-not-price-rcna608555
+  - https://news.ycombinator.com/item?id=50717097
+- Health Canada issues warning on rare risk of vision loss with GLP-1 drugs
+  - https://www.cbc.ca/lite/story/9.7435990
+  - https://news.ycombinator.com/item?id=50647421
+- GLP-1 use risk bone fractures and muscle loss in older users
+  - https://www.abc.net.au/news/2026-11-25/glp1-weight-loss-muscle-loss-bone-fractures/107419818
+  - https://news.ycombinator.com/item?id=50636641
+- GLP-1 drugs fail to help some people lose weight – scientists look for answers
+  - https://www.nature.com/articles/d41586-026-03020-3
+  - https://news.ycombinator.com/item?id=50196667
+- GLP-1 may slow biological aging
+  - https://www.universityofcalifornia.edu/news/new-study-shows-popular-glp-1-weight-loss-drug-may-slow-biological-aging
+  - https://news.ycombinator.com/item?id=50132328
+
 ## Age
 
 - 72-hour fasting can reset your immune system, USC study shows
@@ -16,12 +40,6 @@
 - Weight-loss drug reduces sleep apnea in two late-stage trials
   - https://medicalxpress.com/news/2026-10-triple-action-weekly-weight-loss.html
   - https://news.ycombinator.com/item?id=50228311
-- GLP-1 drugs fail to help some people lose weight – scientists look for answers
-  - https://www.nature.com/articles/d41586-026-03020-3
-  - https://news.ycombinator.com/item?id=50196667
-- GLP-1 may slow biological aging
-  - https://www.universityofcalifornia.edu/news/new-study-shows-popular-glp-1-weight-loss-drug-may-slow-biological-aging
-  - https://news.ycombinator.com/item?id=50132328
 - A New Anti-Aging Drug Looks to Turn Back the Clock on Skin Age
   - https://www.wired.com/story/new-anti-aging-drug-trial-for-skin/
   - https://news.ycombinator.com/item?id=50068403
