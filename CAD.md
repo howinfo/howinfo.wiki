@@ -6,6 +6,9 @@ W[3D](3D)
 
 ## KiCad
 
+- Open-source, GPU-first EM simulation and automated meshing for KiCad
+  - https://github.com/0xSufi/fieldforge
+  - https://news.ycombinator.com/item?id=50698780
 - AI-assisted PCB design for KiCad 10
   - https://github.com/mixelpixx/Konnect
   - https://news.ycombinator.com/item?id=50085553
