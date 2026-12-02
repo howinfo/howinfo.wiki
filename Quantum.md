@@ -1,7 +1,14 @@
+[FormalVerification](FormalVerification)
+
 ## NSA advises immediate transition to post-quantum cryptography
 
 - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
 - https://news.ycombinator.com/item?id=50730738
+
+## Finding faster quantum algorithms with agents and formal verification
+
+- https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+- https://news.ycombinator.com/item?id=50731215
 
 ## Bringing the magic: Google breaks open a bottleneck in quantum computing
 

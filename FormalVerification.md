@@ -1,3 +1,5 @@
+[Quantum](Quantum)
+
 ## So You Want to Build a Mainstream Formally Verifiable Language
 
 - https://danilafe.com/blog/verifiable_language/
