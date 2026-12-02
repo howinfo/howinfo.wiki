@@ -1,3 +1,8 @@
+## NSA advises immediate transition to post-quantum cryptography
+
+- https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+- https://news.ycombinator.com/item?id=50730738
+
 ## Bringing the magic: Google breaks open a bottleneck in quantum computing
 
 - https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/
