@@ -1,5 +1,10 @@
 [Quantum](Quantum)
 
+## Finding faster quantum algorithms with agents and formal verification
+
+- https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+- https://news.ycombinator.com/item?id=50731215
+
 ## So You Want to Build a Mainstream Formally Verifiable Language
 
 - https://danilafe.com/blog/verifiable_language/
