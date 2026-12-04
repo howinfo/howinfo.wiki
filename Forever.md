@@ -6,6 +6,8 @@
   - [Amiga](Amiga)
 - Atari Week Forever
   - [Atari](Atari)
+- C64 Week Forever
+  - [C64](C64)
 - Fossil Week Forever
   - https://forum.lunduke.com/t/fossil-as-version-control/1029/7
   - [Fossil](Fossil)
