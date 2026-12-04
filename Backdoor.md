@@ -10,6 +10,8 @@
 
 [AdBlock](AdBlock)
 
+[Bank](Bank)
+
 [Burner](Burner)
 
 [Camera](Camera)
@@ -41,6 +43,11 @@
 [Watermark](Watermark)
 
 # Backdoor wars
+
+## US banks are sharing Social Security numbers with advertising giants Reddit, X 
+
+- https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/
+- https://news.ycombinator.com/item?id=50759957
 
 ## UK government forced to admit it issued Apple a secret encryption order
 
