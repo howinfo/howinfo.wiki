@@ -1,3 +1,8 @@
+## CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
+
+- https://cleanyour.tv
+- https://news.ycombinator.com/item?id=50762368
+
 ## Making a dumb TV just smart enough
 
 - https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/
