@@ -6,7 +6,14 @@
 
 [Quake](Quake)
 
+[Quantum](Quantum)
+
 [Wolfestein3D](Wolfestein3D)
+
+## Quandoom: A port of DOOM for a quantum computer
+
+- https://github.com/Lumorti/Quandoom
+- https://news.ycombinator.com/item?id=41687874
 
 ## Espresso Machine Can Run Doom
 

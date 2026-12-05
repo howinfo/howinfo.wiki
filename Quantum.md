@@ -1,4 +1,11 @@
+[Doom](Doom)
+
 [FormalVerification](FormalVerification)
+
+## Quandoom: A port of DOOM for a quantum computer 
+
+- https://github.com/Lumorti/Quandoom
+- https://news.ycombinator.com/item?id=41687874
 
 ## NSA advises immediate transition to post-quantum cryptography
 
