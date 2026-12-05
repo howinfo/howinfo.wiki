@@ -2,6 +2,17 @@
 
 [FormalVerification](FormalVerification)
 
+## ECDSA P-256
+
+- https://blog.google/security/keeping-https-connections-safe-in-chrome/
+- https://news.ycombinator.com/item?id=50756729
+- https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
+- https://news.ycombinator.com/item?id=50767100
+- https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707
+- https://news.ycombinator.com/item?id=50764421
+- https://bauer.codes/post/2026/12/post-quantum-github-ssh/
+- https://news.ycombinator.com/item?id=50767154
+
 ## Quandoom: A port of DOOM for a quantum computer 
 
 - https://github.com/Lumorti/Quandoom
