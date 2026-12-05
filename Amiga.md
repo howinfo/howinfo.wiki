@@ -27,6 +27,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## LLM on an Amiga 1200
+
+- https://blog.alb42.de/2026/12/03/llm-on-an-amiga-1200/
+- https://news.ycombinator.com/item?id=50765842
+
 ## From 8-bit Amiga to Synthwave: Original tracks composed on an Amiga in the 90s
 
 - https://vosmeer.com
