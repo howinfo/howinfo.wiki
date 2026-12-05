@@ -7,6 +7,11 @@
 - https://github.com/Lumorti/Quandoom
 - https://news.ycombinator.com/item?id=41687874
 
+## How to hard-fork to save most funds in a quantum emergency (2024)
+
+- https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901
+- https://news.ycombinator.com/item?id=50751763
+
 ## NSA advises immediate transition to post-quantum cryptography
 
 - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
