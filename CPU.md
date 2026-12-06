@@ -6,6 +6,12 @@
 
 [NPU](NPU)
 
+## Intel confirms Hyper-Threading flaw affecting multiple generations of Core processors
+
+- including Alder Lake, Raptor Lake, and Meteor Lake
+- https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m
+- https://news.ycombinator.com/item?id=50781892
+
 ## Sandia National Labs SA3000 8085 CPU
 
 - https://www.cpushack.com/2026/06/03/sandia-national-labs-sa3000-8085-cpu/
