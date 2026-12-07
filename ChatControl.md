@@ -1,5 +1,10 @@
 [Car](Car)
 
+## Over 600 scientists warn against EU Chat Control
+
+- https://en.odfoundation.eu/a/729402,over-600-scientists-warn-against-eu-chat-control/
+- https://news.ycombinator.com/item?id=50727885
+
 ## Leaked: The secret Chat Control 2.0 mandate EU govts are pushing
 
 - https://howinfo.github.io/chatcontrol/wk16388.en26.pdf
