@@ -18,6 +18,10 @@
 
 [Watermark](Watermark)
 
+## I gave Claude a $100 drone and some instructions
+
+- https://oleksgorpynich.com/blog/claude-drone
+- https://news.ycombinator.com/item?id=50778976
 
 ## Claude Coke: Would Al agents buy cocaine from the dark web?
 
