@@ -12,6 +12,11 @@
 
 [WASM](WASM)
 
+## Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)
+
+- https://wasmdroid.dev
+- https://news.ycombinator.com/item?id=50792971
+
 ## Google Play Integrity locks out alternative operating systems
 
 - https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
