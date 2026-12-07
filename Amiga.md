@@ -27,6 +27,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## EmuStudio 0.50 – write and debug code on vintage computers
+
+- https://www.emustudio.net
+- https://news.ycombinator.com/item?id=50773113
+
 ## LLM on an Amiga 1200
 
 - https://blog.alb42.de/2026/12/03/llm-on-an-amiga-1200/
