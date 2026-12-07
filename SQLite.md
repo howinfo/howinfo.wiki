@@ -1,3 +1,8 @@
+## Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative
+
+- https://github.com/samyfodil/musql
+- https://news.ycombinator.com/item?id=50791136
+
 ## Running SQLite Apps on Docker and Kubernetes with Litestream
 
 - https://openrun.dev/blog/litestream/
