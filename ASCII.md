@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## ASCII Validation from 2.5 to 114 GB/s with SIMD
+
+- https://modulovalue.com/blog/vectorizing-ascii-decoding/
+- https://news.ycombinator.com/item?id=50769528
+
 ## Plain Text Accounting
 
 - https://plaintextaccounting.org
