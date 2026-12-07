@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Show HN: A GUI for polishing the text your coding agent writes
+
+- https://draftmux.raine.dev
+- https://news.ycombinator.com/item?id=50713581
+
 ## Truss: A programming language optimized for agent-written software
 
 - https://github.com/finiteloop/truss
