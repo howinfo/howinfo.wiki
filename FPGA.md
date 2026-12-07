@@ -1,3 +1,8 @@
+## Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA
+
+- https://nand2mario.github.io/posts/2026/z86/
+- https://news.ycombinator.com/item?id=50729878
+
 ## Fomu An FPGA board that fits inside your USB port
 
 - https://www.crowdsupply.com/sutajio-kosagi/fomu
