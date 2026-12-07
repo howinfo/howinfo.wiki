@@ -2,6 +2,11 @@
 
 [Wolfram](Wolfram)
 
+## DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers
+
+- https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/
+- https://news.ycombinator.com/item?id=50778579
+
 ## Tim Gowers: What sort of maths are LLMs good at?
 
 - https://gowers.wordpress.com/2026/08/12/what-sort-of-maths-are-llms-good-at/
