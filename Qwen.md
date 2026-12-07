@@ -1,5 +1,10 @@
 [AI](AI)
 
+## BasinKV for Qwen-4, 256k context on a single 24gb GPU
+
+- https://zellige.ai/research/basinkv-qwen4
+- https://news.ycombinator.com/item?id=50776096
+
 ## Qwen4-35B-a3B first useful local model on my RTX3060 12 GB VRAM
 
 - https://jeena.net/qwen4-35b-a3b
