@@ -8,6 +8,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## How I Made a RISC-V CPU in Minecraft
+
+- https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/
+- https://news.ycombinator.com/item?id=50732698
+
 ## Ubuntu now has official desktop images for RISC-V
 
 - https://www.omgubuntu.co.uk/2026/10/ubuntu-desktop-riscv-iso
