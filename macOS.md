@@ -47,6 +47,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project
+
+- https://rootbar.app
+- https://news.ycombinator.com/item?id=50784033
+
 ## 68k Macintosh Ports: Classic Macintosh software, rebuilt for modern macOS
 
 - https://roytinker.com/68k-ports/
