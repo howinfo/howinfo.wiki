@@ -2,6 +2,11 @@
 
 [Doom](Doom)
 
+## Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything
+
+- https://github.com/baidu/Unlimited-SVG/
+- https://news.ycombinator.com/item?id=50717499
+
 ## The woes of sanitizing SVGs
 
 - https://muffin.ink/blog/scratch-svg-sanitization/
