@@ -410,6 +410,9 @@
 
 ## Cancer
 
+- Deep learning for kidney cancer screening using non-contrast computed tomography
+  - https://www.nature.com/articles/s44360-026-00223-w
+  - https://news.ycombinator.com/item?id=50779900
 - Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades' 
   - https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib
   - https://news.ycombinator.com/item?id=50582069
