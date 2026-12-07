@@ -2,6 +2,11 @@
 
 [Wasm](Wasm)
 
+## Wireshark 5.0 connects packets to the processes behind them
+
+- https://www.networkworld.com/article/4256973/wireshark-5-0-connects-packets-to-the-processes-behind-them.html
+- https://news.ycombinator.com/item?id=50790670
+
 ## Simulating TCP loss and congestion in browser using Go/WASM
 
 - https://ccsim.fly.dev
