@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp
+
+- https://github.com/haschka/qe
+- https://news.ycombinator.com/item?id=50774037
+
 ## Bare Metal Qwen
 
 - https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os

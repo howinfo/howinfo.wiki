@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp 
+
+- https://github.com/haschka/qe
+- https://news.ycombinator.com/item?id=50774037
+
 ## Local models are good enough now
 
 - https://www.potluria.com/blog/local-models-are-good-enough-now
