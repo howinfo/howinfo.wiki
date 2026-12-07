@@ -1,3 +1,8 @@
+## Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features
+
+- https://github.com/boutell/tinydvd
+- https://news.ycombinator.com/item?id=50783719
+
 ## M-DISC – DVD/Blu-ray compatible discs that may last up to 1000 years
 
 - https://en.wikipedia.org/wiki/M-DISC
