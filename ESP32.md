@@ -6,6 +6,11 @@
 
 [Security](Security)
 
+## ESP32-CAM object detection without training a model
+
+- https://blog.camly.ai/en/api-arduino-esp32-cam/
+- https://news.ycombinator.com/item?id=50748098
+
 ## Show HN: Post-quantum secure boot for the ESP32 and Pico 2
 
 - https://github.com/microtun/microtun-boot
