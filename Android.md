@@ -12,7 +12,12 @@
 
 [WASM](WASM)
 
-## Google will soon share Android developers' addresses publiclyGoogle will soon share Android developers' addresses publicly
+## Google Play Integrity locks out alternative operating systems
+
+- https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
+- https://news.ycombinator.com/item?id=50770970
+
+## Google will soon share Android developers' addresses publicly
 
 - https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/
 - https://news.ycombinator.com/item?id=50678026
