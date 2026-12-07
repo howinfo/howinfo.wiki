@@ -6,6 +6,13 @@
 
 [MCP](MCP)
 
+[Qwen](Qwen)
+
+## Up to 211% faster matrix multiplication on modern Apple Silicon
+
+- https://github.com/davedx/mlx-tachyon
+- https://news.ycombinator.com/item?id=50742456
+
 ## Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp 
 
 - https://github.com/haschka/qe
