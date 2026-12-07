@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## The Complete Map of the Economic System
+
+- https://economy.fogpier.com/map
+- https://news.ycombinator.com/item?id=50728826
+
 ## A Mac screensaver showing all 34,408 objects in Earth orbit
 
 - https://github.com/matthewworner/Orbitor
