@@ -1,6 +1,13 @@
 [Doom](Doom)
 
+[ESP32](ESP32)
+
 [FormalVerification](FormalVerification)
+
+## Show HN: Post-quantum secure boot for the ESP32 and Pico 2
+
+- https://github.com/microtun/microtun-boot
+- https://news.ycombinator.com/item?id=50772972
 
 ## ECDSA P-256
 

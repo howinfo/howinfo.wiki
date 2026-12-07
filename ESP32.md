@@ -2,7 +2,14 @@
 
 [Phone](Phone)
 
+[Quantum](Quantum)
+
 [Security](Security)
+
+## Show HN: Post-quantum secure boot for the ESP32 and Pico 2
+
+- https://github.com/microtun/microtun-boot
+- https://news.ycombinator.com/item?id=50772972
 
 ## Show HN: Esp32sim – Run ESP32 firmware in the browser
 
