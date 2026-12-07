@@ -44,6 +44,11 @@
 
 # Backdoor wars
 
+## ICE's plan to monitor 'all social media activities'
+
+- https://www.csmonitor.com/USA/Justice/2026/1201/ice-social-media-monitoring-immigration
+- https://news.ycombinator.com/item?id=50792413
+
 ## US banks are sharing Social Security numbers with advertising giants Reddit, X 
 
 - https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/
