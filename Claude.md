@@ -18,6 +18,12 @@
 
 [Watermark](Watermark)
 
+
+## Claude Coke: Would Al agents buy cocaine from the dark web?
+
+- https://ghollbeck.github.io/claude-coke-blog/
+- https://news.ycombinator.com/item?id=50779417
+
 ## Claude now burns your own tokens preparing bug reports for Anthropic
 
 - https://twitter.com/game00dev/status/2129709935953076495
