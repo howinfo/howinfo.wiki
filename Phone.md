@@ -17,6 +17,11 @@
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 - [MAKERphone 2](MAKERphone2)
 
+## The need for at least a third mobile OS option
+
+- https://blog.ovalerio.net/archives/3359
+- https://news.ycombinator.com/item?id=50776982
+
 ## Getting old Java phones online again
 
 - https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html
