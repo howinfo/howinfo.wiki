@@ -40,6 +40,11 @@
   - https://www.theregister.com/devops/2026/10/15/24000-ai-experiment-ports-typescript-compiler-to-rust/5303409
   - https://news.ycombinator.com/item?id=50113643
 
+## Flint: Faster Rust Builds than cargo with LLVM free back end
+
+- https://github.com/Ataraxy-Labs/flint
+- https://news.ycombinator.com/item?id=50776569
+
 ## Safe SIMD in Rust, even on the inside
 
 - https://shnatsel.github.io/safe-simd-in-rust-even-on-the-inside/
