@@ -8,6 +8,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## Purism to Bring RISC-V K3 to the Librem 5 v2 at no Additional Cost
+
+- https://puri.sm/posts/purism-to-bring-risc-v-k3-to-the-librem-5-v2-at-no-additional-cost/
+- https://news.ycombinator.com/item?id=50753634
+
 ## How I Made a RISC-V CPU in Minecraft
 
 - https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/
