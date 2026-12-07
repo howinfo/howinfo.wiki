@@ -1,5 +1,10 @@
 [Car](Car)
 
+## Leaked: The secret Chat Control 2.0 mandate EU govts are pushing
+
+- https://howinfo.github.io/chatcontrol/wk16388.en26.pdf
+- https://news.ycombinator.com/item?id=50743558
+
 ## Chat Control: EU states want to legalize comprehensive mass scans indirectly
 
 - https://www.heise.de/en/news/Chat-control-EU-states-want-to-legalize-comprehensive-mass-scans-indirectly-11468680.html
