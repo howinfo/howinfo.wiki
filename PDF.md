@@ -8,6 +8,11 @@
 
 [Quake](Quake)
 
+## Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU
+
+- https://pryzmera.com
+- https://news.ycombinator.com/item?id=50730306
+
 ## Show HN: Mdpdf a 2k line C CLI to convert Markdown to tiny PDFs
 
 - https://github.com/schicho/mdpdf
