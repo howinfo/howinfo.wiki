@@ -1,3 +1,8 @@
+## Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust
+
+- https://github.com/hyscaler/HyScribe
+- https://news.ycombinator.com/item?id=50744619
+
 ## Exploit brokers pay $500k for WordPress RCEs. I found one with GPT5.6 and $25
 
 - https://slcyber.io/research-center/exploit-brokers-pay-500000-for-a-wordpress-rce-i-found-one-with-gpt5-6/
