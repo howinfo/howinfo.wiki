@@ -6,6 +6,11 @@
 
 [Testing](Testing)
 
+## Truss: A programming language optimized for agent-written software
+
+- https://github.com/finiteloop/truss
+- https://news.ycombinator.com/item?id=50733838
+
 ## Unified Harness Protocol
 
 - https://unifiedharnessprotocol.org
