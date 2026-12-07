@@ -1,5 +1,10 @@
 [GPU](GPU)
 
+## Z2RAM Claims SRAM Memory Speeds at Much Greater Density
+
+- https://spectrum.ieee.org/sram-memory-z2ram
+- https://news.ycombinator.com/item?id=50720630
+
 ## The RAM shortage is bringing back DDR4
 
 - https://www.theverge.com/games/1009140/ram-shortage-intel-amd-ddr4-comeback
