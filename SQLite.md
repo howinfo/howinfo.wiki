@@ -1,3 +1,8 @@
+## The Last Human Release of SQLite
+
+- https://hackernoon.com/the-last-human-release-of-sqlite
+- https://news.ycombinator.com/item?id=50787024
+
 ## Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative
 
 - https://github.com/samyfodil/musql
