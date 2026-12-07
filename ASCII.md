@@ -1,5 +1,10 @@
 [SVG](SVG)
 
+## Plain Text Accounting
+
+- https://plaintextaccounting.org
+- https://news.ycombinator.com/item?id=50756452
+
 ## Termdom: Build terminal apps with HTML, CSS and the DOM
 
 - https://github.com/bikeshaving/termdom
