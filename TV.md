@@ -1,3 +1,8 @@
+## Hisense smart TVs fingerprint what you watch every 2.7 seconds
+
+- https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen
+- https://news.ycombinator.com/item?id=50791344
+
 ## CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
 
 - https://cleanyour.tv
