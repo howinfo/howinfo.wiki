@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Claude now burns your own tokens preparing bug reports for Anthropic
+
+- https://twitter.com/game00dev/status/2129709935953076495
+- https://news.ycombinator.com/item?id=50788769
+
 ## Does Task Framing Change How Claude Code Works? A Preliminary Study
 
 - https://xinyadu.github.io/blog/claude-code-sabotage.html
