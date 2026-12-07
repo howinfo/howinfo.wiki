@@ -1,5 +1,10 @@
 [Audio](Audio)
 
+## 4.5M-Parameter English TTS Model Hits #1 on Hugging Face
+
+- https://huggingface.co/spaces/hf-audio/open_tts_leaderboard
+- https://news.ycombinator.com/item?id=50786345
+
 ## Show HN: Sayso, free open source dictation for Mac, Windows, and Linux
 
 - https://github.com/watzon/sayso
