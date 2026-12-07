@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Personal Finance in Claude
+
+- https://claude.com/resources/articles/introducing-personal-finance-in-claude
+- https://news.ycombinator.com/item?id=50754549
+
 ## Anthropic is not living up to its ideals
 
 - https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals
