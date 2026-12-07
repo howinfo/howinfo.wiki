@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Qwen4-35B-a3B first useful local model on my RTX3060 12 GB VRAM
+
+- https://jeena.net/qwen4-35b-a3b
+- https://news.ycombinator.com/item?id=50771219
+
 ## Qw4 – CPU inference engine for Qwen4-35B-A3B in C11 and hand-written assembly
 
 - https://github.com/Eric-Lautanen/qw4
