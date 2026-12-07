@@ -2,6 +2,11 @@
 
 [PlayStation](PlayStation)
 
+## Show HN: My little VHS digitization project that turned into a family archive
+
+- https://tapesplit.org
+- https://news.ycombinator.com/item?id=50763534
+
 ## Show HN: Archive95, an independent archive of the early web
 
 - https://archive95.net
