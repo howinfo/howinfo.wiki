@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Gaia unveils two-billion-star map of our galaxy and beyond
+
+- https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+- https://news.ycombinator.com/item?id=50780204
+
 ## Open Historical Map
 
 - https://www.openhistoricalmap.org
