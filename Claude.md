@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Anthropic is not living up to its ideals
+
+- https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals
+- https://news.ycombinator.com/item?id=50777628
+
 ## I gave Claude a $100 drone and some instructions
 
 - https://oleksgorpynich.com/blog/claude-drone
