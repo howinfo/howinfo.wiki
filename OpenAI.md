@@ -1,3 +1,8 @@
+## OpenAI mcpfs: MCP Filesystem Tools
+
+- https://github.com/openai/mcpfs
+- https://news.ycombinator.com/item?id=50773105
+
 ## OpenAI's agents talked to each other through the CPU Cache
 
 - https://the-decoder.com/openais-isolated-ai-agents-found-ways-to-talk-to-each-other-through-cpu-cache/
