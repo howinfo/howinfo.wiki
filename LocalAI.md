@@ -6,6 +6,11 @@
 
 [MCP](MCP)
 
+## Local models are good enough now
+
+- https://www.potluria.com/blog/local-models-are-good-enough-now
+- https://news.ycombinator.com/item?id=50783316
+
 ## AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms
 
 - Bare metal Qwen3 setup is 28,000 times smaller than standard model
