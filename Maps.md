@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## A Mac screensaver showing all 34,408 objects in Earth orbit
+
+- https://github.com/matthewworner/Orbitor
+- https://news.ycombinator.com/item?id=50779385
+
 ## Gaia unveils two-billion-star map of our galaxy and beyond
 
 - https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
