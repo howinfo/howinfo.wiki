@@ -1,3 +1,10 @@
+[JWT](JWT)
+
+## SSH has moved to post-quantum cryptography. JWT mostly has not
+
+- https://opencbom.com/writing/ssh-jwt-post-quantum/
+- https://news.ycombinator.com/item?id=50787213
+
 ## OpenSSH: switch default key type generated to ECDSA NISTP384
 
 - https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
