@@ -27,6 +27,11 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## Hafenbaron – an economic simulation in the style of 'Ports of Call'
+
+- https://amiga-news.de/en/news/AN-2026-12-00023-EN.html
+- https://news.ycombinator.com/item?id=50765576
+
 ## EmuStudio 0.50 – write and debug code on vintage computers
 
 - https://www.emustudio.net
