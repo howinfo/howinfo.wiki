@@ -52,6 +52,11 @@
 
 [Water](Water)
 
+## Show HN: 3–5x faster inference for computer vision models, fastforks
+
+- https://github.com/kleinicke/fastforks
+- https://news.ycombinator.com/item?id=50748159
+
 ## Language Models Can Rewrite Their Own Weights
 
 - https://arxiv.org/abs/2611.21885
