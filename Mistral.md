@@ -1,3 +1,8 @@
+## Mistral Vibe: The coding agent for chonky codebases
+
+- https://mistral.ai/products/vibe/
+- https://news.ycombinator.com/item?id=50774578
+
 ## We're releasing the weights of Mistral Large 4
 
 - https://mistral.ai/news/mistral-large-4-oss/
