@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses
+
+- https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+- https://news.ycombinator.com/item?id=50717029
+
 ## Personal Finance in Claude
 
 - https://claude.com/resources/articles/introducing-personal-finance-in-claude
