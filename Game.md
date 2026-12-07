@@ -15,6 +15,11 @@
 - https://lunduke.locals.com/post/8031719/sony-playstation-deleting-purchased-movies
 - https://www.youtube.com/watch?v=1VSAvEpTj2U
 
+## Show HN: A simple arcade front-end for MAME with an MCP server
+
+- https://github.com/jystervinou/insert-pizza
+- https://news.ycombinator.com/item?id=50773904
+
 ## Show HN: Parin – A 2D game engine between raylib and Godot, written in Dlang
 
 - https://github.com/Kapendev/parin
