@@ -1,3 +1,8 @@
+## Xbox CLI
+
+- https://github.com/xbox/cli/blob/main/docs/README.md
+- https://news.ycombinator.com/item?id=50744488
+
 ## Xbox goes down. You can't play games you own on disc
 
 - https://birchtree.me/blog/xbox-goes-down-you-cant-play-games-you-own-on-disc/

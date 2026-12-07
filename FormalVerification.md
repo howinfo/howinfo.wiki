@@ -1,5 +1,10 @@
 [Quantum](Quantum)
 
+## Formally verifying Erlang/Elixir programs with embedded Lean proofs
+
+- https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean
+- https://news.ycombinator.com/item?id=50776027
+
 ## Finding faster quantum algorithms with agents and formal verification
 
 - https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
