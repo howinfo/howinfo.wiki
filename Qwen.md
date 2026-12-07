@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Qw4 – CPU inference engine for Qwen4-35B-A3B in C11 and hand-written assembly
+
+- https://github.com/Eric-Lautanen/qw4
+- https://news.ycombinator.com/item?id=50784890
+
 ## Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp
 
 - https://github.com/haschka/qe
