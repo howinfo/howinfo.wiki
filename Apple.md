@@ -18,6 +18,8 @@
 
 [MacBook](MacBook)
 
+[MacPlus](MacPlus)
+
 [macOS](macOS)
 
 [MacOS9](MacOS9)
