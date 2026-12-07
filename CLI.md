@@ -6,6 +6,11 @@
 
 [Claude](Claude)
 
+## HCLI: Exposing and Consuming REST APIs as CLI
+
+- https://hcli.io
+- https://news.ycombinator.com/item?id=50788103
+
 ## Are you team MCP or team CLI?
 
 - https://news.ycombinator.com/item?id=47578918
