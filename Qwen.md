@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Qwen 4 Is Looped?
+
+- https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/
+- https://news.ycombinator.com/item?id=50770858
+
 ## Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions
 
 - https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/
