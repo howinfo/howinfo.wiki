@@ -1,5 +1,10 @@
 [USB](USB)
 
+## Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256
+
+- https://twitter.com/paulmillr/status/2129049156719427881
+- https://news.ycombinator.com/item?id=50771154
+
 ## Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case
 
 - https://www.reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just/
