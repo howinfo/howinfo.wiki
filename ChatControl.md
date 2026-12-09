@@ -1,5 +1,10 @@
 [Car](Car)
 
+## The EU is sneaking Chat Control through the backdoor
+
+- https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance
+- https://news.ycombinator.com/item?id=50810882
+
 ## Over 600 scientists warn against EU Chat Control
 
 - https://en.odfoundation.eu/a/729402,over-600-scientists-warn-against-eu-chat-control/
