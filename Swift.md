@@ -10,6 +10,12 @@
 
 [Qemu](Qemu)
 
+## SwiftCrossUI
+
+- https://swiftcrossui.dev
+- https://github.com/moreSwift/swift-cross-ui
+- https://news.ycombinator.com/item?id=50822639
+
 ## ElementaryUI – Swift, in the Browser
 
 - https://elementary.codes
