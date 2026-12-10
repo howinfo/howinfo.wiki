@@ -1,5 +1,7 @@
 [Doom](Doom)
 
+[Encrypt](Encrypt)
+
 [ESP32](ESP32)
 
 [FormalVerification](FormalVerification)
