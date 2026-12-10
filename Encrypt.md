@@ -1,5 +1,10 @@
 [USB](USB)
 
+## The internet needs new locks. Don't let NSA pick them
+
+- https://soghoian.net/blog/internet-needs-new-locks/
+- https://news.ycombinator.com/item?id=50826306
+
 ## Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256
 
 - https://twitter.com/paulmillr/status/2129049156719427881
