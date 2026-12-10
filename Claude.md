@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Anthropic announces Explore, a Claude artifacts app store
+
+- https://claude.com/resources/articles/explore-artifacts
+- https://news.ycombinator.com/item?id=50829443
+
 ## Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses
 
 - https://www.requesty.ai/blog/claude-5-minute-prompt-cache
