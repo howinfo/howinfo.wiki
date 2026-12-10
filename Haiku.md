@@ -2,6 +2,7 @@
 
 - https://www.haiku-os.org
 - [RenkuOS](RenkuOS) is fork of Haiku OS
+- [Olo](Olo) – A whole desktop for Linux, in the spirit of BeOS 
 
 ## Haiku R1/beta6 has been released
 
