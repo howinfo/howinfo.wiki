@@ -1,3 +1,8 @@
+## Solitaire shows ads on Windows 11, charges $19.99 a year to remove them
+
+- https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/
+- https://news.ycombinator.com/item?id=50825765
+
 ## Windows 11 New Media Player Uses 3.5x More RAM, Charges for Popular Video Codecs
 
 - https://www.extremetech.com/computing/windows-11s-new-media-player-uses-35x-more-ram-charges-for-popular-video
