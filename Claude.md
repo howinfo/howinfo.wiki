@@ -22,6 +22,8 @@
 
 - https://claude.com/resources/articles/explore-artifacts
 - https://news.ycombinator.com/item?id=50829443
+- https://claude.ai/explore
+- https://news.ycombinator.com/item?id=50826993
 
 ## Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses
 
