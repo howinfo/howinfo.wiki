@@ -18,6 +18,12 @@ Hardware: [CPU](CPU) - [GPU](GPU) - [Phone](Phone) - [Laptop](Laptop) - [YubiKey
 
 OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS](DOS) - [Haiku](Haiku) - [Amiga](Amiga) - [Atari](Atari)
 
+
+## Unprivileged users can hijack TCP ports on Linux kernels since 4.11
+
+- https://www.openwall.com/lists/oss-security/2026/12/07/3
+- https://news.ycombinator.com/item?id=50800677
+
 ## WolfSentry: WolfSSL's Embedded Intrusion Detection and Prevention System (IDPS)
 
 - https://github.com/wolfSSL/wolfsentry
