@@ -47,6 +47,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Windows Subsystem for macOS
+
+- https://github.com/mxhm11cr/WSM
+- https://news.ycombinator.com/item?id=50778583
+
 ## Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project
 
 - https://rootbar.app
