@@ -1,3 +1,8 @@
+## Intel confirms hyper-threading flaw across multiple CPU generations
+
+- https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned
+- https://news.ycombinator.com/item?id=50781892
+
 ## Intel Device Modeling Language for virtual platforms
 
 - https://github.com/intel/device-modeling-language
