@@ -4,6 +4,11 @@
 
 [FormalVerification](FormalVerification)
 
+## Quantum attacks on ECC within the block times of most cryptocurrencies
+
+- https://arxiv.org/abs/2612.13694
+- https://news.ycombinator.com/item?id=50821821
+
 ## Show HN: Post-quantum secure boot for the ESP32 and Pico 2
 
 - https://github.com/microtun/microtun-boot
