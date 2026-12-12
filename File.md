@@ -1,3 +1,8 @@
+## A brief story about file formats and shipping containers
+
+- https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers
+- https://news.ycombinator.com/item?id=50811287
+
 ## Transfer files over an Ethernet patch cable
 
 - https://maurycyz.com/misc/etherfiles/
