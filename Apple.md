@@ -40,6 +40,11 @@
 
 [Xiaomi](Xiaomi)
 
+## Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent
+
+- https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
+- https://news.ycombinator.com/item?id=50864336
+
 ## Apple Intelligence and Siri phones home every 15min with personal data and can not be turned off
 
 - https://dbushell.com/2026/09/22/apple-intelligence/
