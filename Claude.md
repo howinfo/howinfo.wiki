@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Claude suspected I was removing DRM from Kindle books I own and shut itself down
+
+- https://twitter.com/jcenters/status/2131159012800626885
+- https://news.ycombinator.com/item?id=50855390
+
 ## Anthropic announces Explore, a Claude artifacts app store
 
 - https://claude.com/resources/articles/explore-artifacts

@@ -8,6 +8,11 @@
 
 [LicheeConsole4A](LicheeConsole4A)
 
+## RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards
+
+- https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/
+- https://news.ycombinator.com/item?id=50856949
+
 ## Purism to Bring RISC-V K3 to the Librem 5 v2 at no Additional Cost
 
 - https://puri.sm/posts/purism-to-bring-risc-v-k3-to-the-librem-5-v2-at-no-additional-cost/

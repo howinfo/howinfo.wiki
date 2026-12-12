@@ -8,6 +8,11 @@
 
 [Qwen](Qwen)
 
+## OpenFace – A permanent archive for open-source AI models
+
+- https://openface.co
+- https://news.ycombinator.com/item?id=50850418
+
 ## Up to 211% faster matrix multiplication on modern Apple Silicon
 
 - https://github.com/davedx/mlx-tachyon

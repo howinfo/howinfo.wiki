@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Show HN: AI Era: an open timeline of artificial intelligence since 1700
+
+- https://eraofai.org
+- https://news.ycombinator.com/item?id=50861666
+
 ## The Complete Map of the Economic System
 
 - https://economy.fogpier.com/map
