@@ -6,7 +6,16 @@
 
 [Pandoc](Pandoc)
 
+[PDF](PDF)
+
 [Rust](Rust)
+
+[SVG](SVG)
+
+## Portable Markdown – A PDF Alternative
+
+- https://portablemarkdown.com
+- https://news.ycombinator.com/item?id=50859578
 
 ## Show HN: Write.md, a free, open-source, themeable Markdown editor for macOS
 
