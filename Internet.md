@@ -1,3 +1,8 @@
+## I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet
+
+- https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
+- https://news.ycombinator.com/item?id=50825488
+
 ## The Free Market Lie: Why Switzerland Has 25 Gbit Internet and America Doesn't
 
 - https://sschueller.github.io/posts/the-free-market-lie/
