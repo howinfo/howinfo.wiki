@@ -1,3 +1,8 @@
+## Cosmopolitan v5.0
+
+- https://github.com/jart/cosmopolitan/releases/tag/5.0.0
+- https://news.ycombinator.com/item?id=50860580
+
 ## Wiki
 
 - https://deepwiki.com/jart/cosmopolitan/1-overview

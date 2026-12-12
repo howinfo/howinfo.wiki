@@ -47,6 +47,11 @@ Local Password Manager
 ```
 brew install keepassxc
 ```
+## Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch
+
+- https://github.com/Azzurriii/egron
+- https://news.ycombinator.com/item?id=50865651
+
 ## Windows Subsystem for macOS
 
 - https://github.com/mxhm11cr/WSM
