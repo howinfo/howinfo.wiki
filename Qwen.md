@@ -1,5 +1,10 @@
 [AI](AI)
 
+## Running Qwen 3.5 4B locally with Ollama and OpenCode
+
+- https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html
+- https://news.ycombinator.com/item?id=50876647
+
 ## Qwen 4 Is Looped?
 
 - https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/
