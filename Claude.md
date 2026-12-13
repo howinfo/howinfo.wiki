@@ -18,6 +18,10 @@
 
 [Watermark](Watermark)
 
+## Has anyone written a complex software system with Claude?
+
+- https://news.ycombinator.com/item?id=50876719
+
 ## Claude suspected I was removing DRM from Kindle books I own and shut itself down
 
 - https://twitter.com/jcenters/status/2131159012800626885
