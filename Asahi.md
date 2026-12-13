@@ -1,5 +1,10 @@
 # Asahi Linux
 
+## Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
+
+- https://gravitylinux.org/blog/m4-release/
+- https://news.ycombinator.com/item?id=50880229
+
 ## Asahi Linux Progress Linux 7.3
 
 - https://asahilinux.org/2026/11/progress-report-7-3/
