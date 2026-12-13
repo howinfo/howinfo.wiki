@@ -1,5 +1,10 @@
 [Archive](Archive)
 
+## EU organizations join forces to advance a resilient open-source alternative
+
+- https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative
+- https://news.ycombinator.com/item?id=50874317
+
 ## From Jira to OpenProject: A major milestone for digital sovereignty in Germany
 
 - https://www.openproject.org/blog/itzbund-jira-alternative-openproject/
