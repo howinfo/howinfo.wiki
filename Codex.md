@@ -4,6 +4,11 @@
 
 [FOSS-Funding](FOSS-Funding)
 
+## Show HN: No Slop UI
+
+- https://no-slop-ui.dev 
+- https://news.ycombinator.com/item?id=50865101
+
 ## OpenAI reduces Codex Model Context Size from 372k to 272k
 
 - https://github.com/openai/codex/pull/33972/files

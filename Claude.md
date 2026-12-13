@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Show HN: No Slop UI
+
+- https://no-slop-ui.dev
+- https://news.ycombinator.com/item?id=50865101
+
 ## Has anyone written a complex software system with Claude?
 
 - https://news.ycombinator.com/item?id=50876719
