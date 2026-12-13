@@ -8,6 +8,11 @@
 
 [Tracker](Tracker)
 
+## Inside Nokia's 60 KB General MIDI Soundbank
+
+- https://www.mattmontag.com/music/nokia-chippy-soundbank
+- https://news.ycombinator.com/item?id=50872944
+
 ## Show HN: FireVoice, free open-source voice studio on your own GPU
 
 - https://firevoice.fabwaseem.com
