@@ -1,5 +1,7 @@
 [AI](AI)
 
+[LocalAI](LocalAI)
+
 ## Running Qwen 3.5 4B locally with Ollama and OpenCode
 
 - https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html
