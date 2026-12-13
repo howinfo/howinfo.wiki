@@ -18,6 +18,10 @@ Hardware: [CPU](CPU) - [GPU](GPU) - [Phone](Phone) - [Laptop](Laptop) - [YubiKey
 
 OS: [Linux](Linux) - [BSD](BSD) - [Apple](Apple) - [Microsoft](Microsoft) - [DOS](DOS) - [Haiku](Haiku) - [Amiga](Amiga) - [Atari](Atari)
 
+## MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more
+
+- https://www.openwall.com/lists/oss-security/2026/12/12/5
+- https://news.ycombinator.com/item?id=50867581
 
 ## Unprivileged users can hijack TCP ports on Linux kernels since 4.11
 
