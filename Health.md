@@ -356,6 +356,9 @@
 
 ## Alzheimers
 
+- I found re-used images in Alzheimer's papers
+  - https://science.caseyhandmer.com/alzheimers/
+  - https://news.ycombinator.com/item?id=50870018
 - Alzheimers and mice
   - https://newsroom.ucla.edu/releases/molecule-restores-cognition-memory-in-alzheimers-disease-model-mice
   - https://news.ycombinator.com/item?id=41332682
