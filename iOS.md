@@ -1,6 +1,13 @@
 [Apple](Apple)
 
+[Android](Android)
+
 [Browser](Browser)
+
+## A list of 300+ Android phones running iOS 16.7 to iOS 27 
+
+- https://hackios.appaiproxy.com 
+- https://news.ycombinator.com/item?id=50876712
 
 ## Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar
 

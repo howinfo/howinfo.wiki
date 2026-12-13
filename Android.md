@@ -6,11 +6,18 @@
 
 [GrapheneOS](GrapheneOS)
 
+[iOS](iOS)
+
 [LineageOS](LineageOS)
 
 [Linux](Linux)
 
 [WASM](WASM)
+
+## A list of 300+ Android phones running iOS 16.7 to iOS 27
+
+- https://hackios.appaiproxy.com
+- https://news.ycombinator.com/item?id=50876712
 
 ## Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)
 
