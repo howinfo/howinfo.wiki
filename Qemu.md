@@ -4,6 +4,11 @@
 
 [VirtualBox](VirtualBox)
 
+## QEMU is wasting your time
+
+- https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time
+- https://news.ycombinator.com/item?id=50867684
+
 ## Show HN: RK3588 QEMU emulator running unmodified Armbian images
 
 - https://github.com/petabyt/clanker-rkqemu
