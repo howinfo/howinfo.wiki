@@ -1,5 +1,10 @@
 Note: These links about Azure are from news about opinions of someone else. These are not opinions of maintainer of this news wiki.
 
+## Global Azure Outage
+
+- https://azure.status.microsoft/en-us/status
+- https://news.ycombinator.com/item?id=50880412
+
 ## Chasing a SharedKey signature mismatch: fix azurerm_storage_table_entity
 
 - https://topaz.thecloudtheory.com/blog/debugging-table-entity-auth/
