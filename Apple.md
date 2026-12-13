@@ -40,6 +40,11 @@
 
 [Xiaomi](Xiaomi)
 
+## Apple's password reset is offline with error 503
+
+- https://iforgot.apple.com
+- https://news.ycombinator.com/item?id=50875702
+
 ## Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent
 
 - https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
