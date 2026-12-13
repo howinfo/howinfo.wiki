@@ -1,3 +1,8 @@
+## Installing PWA just became way easier
+
+- https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
+- https://news.ycombinator.com/item?id=50871407
+
 ## PWAs: Personal Web Apps
 
 - https://ma.ttias.be/pwas-personal-web-apps/
