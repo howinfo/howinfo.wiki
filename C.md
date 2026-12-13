@@ -2,6 +2,11 @@
 
 [MemorySafety](MemorySafety)
 
+## Memory safe C and C++, checked at compile time
+
+- https://safe-c-project.github.io
+- https://news.ycombinator.com/item?id=50873078
+
 ## C's designated initializers give us named arguments
 
 - https://quuxplusone.github.io/blog/2026/11/16/named-arguments-in-c/

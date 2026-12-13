@@ -4,6 +4,11 @@
 
 [Rust](Rust)
 
+## Memory safe C and C++, checked at compile time
+
+- https://safe-c-project.github.io 
+- https://news.ycombinator.com/item?id=50873078
+
 ## Valen's Memory Safety: A New Kind of Borrow Checking
 
 - https://verdagon.dev/blog/valen-group-borrowing
