@@ -2,6 +2,11 @@
 
 [Version](Version)
 
+## GitHub Sponsors is still not paying thousands of dollars to open source devs
+
+- https://tadhglewis.dev/github-sponsors-not-paid/
+- https://news.ycombinator.com/item?id=50888574
+
 ## Stacked PRs are now live on GitHub
 
 - https://github.blog/changelog/2026-07-30-stacked-pull-requests-are-now-in-public-preview/

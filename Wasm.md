@@ -14,6 +14,11 @@
 
 [Python](Python)
 
+## Recalculating How We Use WebAssembly
+
+- https://sarah.dev/blog/recalculating-how-we-use-webassembly/
+- https://news.ycombinator.com/item?id=50891531
+
 ## Pyodide 314.0: Python packages can now publish WebAssembly wheels to PyPI 
 
 - https://blog.pyodide.org/posts/314-release/
