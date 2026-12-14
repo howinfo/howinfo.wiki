@@ -27,6 +27,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## The A1200 Is Finally Here… Was It Worth the Wait?
+
+- https://www.youtube.com/watch?v=pAAitZWtN_c
+
 ## Hafenbaron – an economic simulation in the style of 'Ports of Call'
 
 - https://amiga-news.de/en/news/AN-2026-12-00023-EN.html
