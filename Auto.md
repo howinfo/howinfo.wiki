@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## Fiat EV for €9990
+
+- https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore
+- https://news.ycombinator.com/item?id=50917218
+
 ## Toyota, Nissan, and Honda to standardize parts to lower costs
 
 - https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/
