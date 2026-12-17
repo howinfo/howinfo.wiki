@@ -8,6 +8,11 @@
 
 [Qwen](Qwen)
 
+## Show HN: Arden, open-source, local-first personal agent for Mac
+
+- https://github.com/arden-hq/arden
+- https://news.ycombinator.com/item?id=50927116
+
 ## Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server
 
 - https://github.com/yazinsai/localgpt
