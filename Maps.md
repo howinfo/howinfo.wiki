@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Mapping my living room with a toy drone
+
+- https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html
+- https://news.ycombinator.com/item?id=50874877
+
 ## Show HN: A relief map you can pour water on
 
 - https://tactile.earth/cloudburst/
