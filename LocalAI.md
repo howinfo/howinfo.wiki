@@ -8,6 +8,11 @@
 
 [Qwen](Qwen)
 
+## NostrFace – Uncensorable open-weight AI models and datasets on Nostr
+
+- https://nostrface.co
+- https://news.ycombinator.com/item?id=50927051
+
 ## Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)
 
 - https://github.com/cleett/amda
