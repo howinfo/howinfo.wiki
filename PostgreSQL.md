@@ -1,3 +1,8 @@
+## Kyber – An OSS in-database reactivity engine for live queries in Postgres
+
+- https://kybersql.com/whitepaper
+- https://news.ycombinator.com/item?id=50907117
+
 ## Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
 
 - https://www.youtube.com/watch?v=7L_nG3EBjck
