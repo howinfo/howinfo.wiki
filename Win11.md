@@ -1,3 +1,8 @@
+## Microsoft: Users may need to reinstall Windows to fix update failures
+
+- https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/
+- https://news.ycombinator.com/item?id=50935280
+
 ## Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses
 
 - https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases
