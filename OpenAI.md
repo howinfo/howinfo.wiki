@@ -1,3 +1,8 @@
+## GPT-6.3 Astra is a beast at video creation and 3D modeling
+
+- https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+- https://news.ycombinator.com/item?id=50899404
+
 ## OpenAI mcpfs: MCP Filesystem Tools
 
 - https://github.com/openai/mcpfs
