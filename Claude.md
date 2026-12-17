@@ -18,6 +18,11 @@
 
 [Watermark](Watermark)
 
+## Claude started blocking family history DNA research
+
+- https://www.reddit.com/r/claude/s/7DUn5Mtcie
+- https://news.ycombinator.com/item?id=50935789
+
 ## Show HN: No Slop UI
 
 - https://no-slop-ui.dev
