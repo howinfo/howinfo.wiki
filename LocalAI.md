@@ -8,6 +8,11 @@
 
 [Qwen](Qwen)
 
+## LLM Memory Calculator
+
+- https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/
+- https://news.ycombinator.com/item?id=50891904
+
 ## NostrFace – Uncensorable open-weight AI models and datasets on Nostr
 
 - https://nostrface.co
