@@ -1,5 +1,10 @@
 [X11](X11)
 
+## macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps
+
+- https://www.recall.ai/blog/ax-app-access
+- https://news.ycombinator.com/item?id=50899045
+
 ## A11yJSON: A standard to describe the accessibility of the physical world
 
 - https://sozialhelden.github.io/a11yjson/
