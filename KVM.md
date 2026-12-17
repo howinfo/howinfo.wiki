@@ -1,3 +1,8 @@
+## Ubiquiti Introduces UniFi Remote and Hardware KVM
+
+- https://blog.ui.com/article/introducing-unifi-remote
+- https://news.ycombinator.com/item?id=50918356
+
 ## Software KVM to share mouse and keyboard
 
 - https://github.com/debauchee/barrier
