@@ -1,5 +1,10 @@
 [Car](Car)
 
+## EU 'Chat Control' Talks Collapse over End-to-End Encryption
+
+- https://www.bankinfosecurity.com/eu-chat-control-talks-collapse-over-end-to-end-encryption-a-33659
+- https://news.ycombinator.com/item?id=50939475
+
 ## The EU is sneaking Chat Control through the backdoor
 
 - https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance

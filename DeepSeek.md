@@ -1,3 +1,8 @@
+## New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index
+
+- https://twitter.com/ArtificialAnlys/status/2133008110524805444
+- https://news.ycombinator.com/item?id=50916885
+
 ## New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark
 
 - https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark
