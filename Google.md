@@ -1,5 +1,10 @@
 [Email](Email)
 
+## Google is now limiting Search results for users who aren't signed in
+
+- https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in
+- https://news.ycombinator.com/item?id=50935628
+
 ## Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)
 
 - https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/
