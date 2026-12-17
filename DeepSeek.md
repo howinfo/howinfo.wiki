@@ -1,3 +1,8 @@
+## New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark
+
+- https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark
+- https://news.ycombinator.com/item?id=50922254
+
 ## DeepSeek Harness Desktop for macOS and Windows
 
 - https://www.deepseek.com/en/harness/
