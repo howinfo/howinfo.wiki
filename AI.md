@@ -381,6 +381,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- AI was cheap until we couldn't work without it
+  - https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/
+  - https://news.ycombinator.com/item?id=50911359
 - Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws
   - https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34
   - https://news.ycombinator.com/item?id=50934735
