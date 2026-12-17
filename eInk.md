@@ -1,3 +1,8 @@
+## reMarkable: Important information about a security incident
+
+- https://support.remarkable.com/s/article/Security-incident-at-Yotpo-what-you-need-to-know
+- https://news.ycombinator.com/item?id=50939053
+
 ## Building Our E-Ink Family Calendar
 
 - https://acelpb.com/posts/2026-11-02-Four-years-in-the-basement/
