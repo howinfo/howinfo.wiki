@@ -1,5 +1,10 @@
 # Asahi Linux
 
+## macOS 27 vs. Linux Performance with the Apple M4 on Gravity Linux
+
+- https://www.phoronix.com/review/macos-gravity-linux-m4
+- https://news.ycombinator.com/item?id=50939252
+
 ## Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
 
 - https://gravitylinux.org/blog/m4-release/
