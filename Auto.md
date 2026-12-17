@@ -1,5 +1,10 @@
 [Maps](Maps)
 
+## openpilot 1.0 (comma.ai)
+
+- https://blog.comma.ai/openpilot1.0/
+- https://news.ycombinator.com/item?id=50909348
+
 ## Fiat EV for €9990
 
 - https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore
