@@ -381,6 +381,9 @@ donut: Anti-detect web browser
 
 ## Cons
 
+- Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws
+  - https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34
+  - https://news.ycombinator.com/item?id=50934735
 - AI models can provably hide arbitrary capabilities
   - https://arxiv.org/abs/2610.13928
   - https://news.ycombinator.com/item?id=50069333
