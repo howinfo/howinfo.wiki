@@ -6,6 +6,11 @@
 
 [Wasm](Wasm)
 
+## The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
+
+- https://jo3-l.dev/posts/chonky-sdk/
+- https://news.ycombinator.com/item?id=50906767
+
 ## A 40ms Go garbage collector pause caused by swap
 
 - https://frn.sh/go-gc/
