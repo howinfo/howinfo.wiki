@@ -1,3 +1,8 @@
+## GPUI Kit 1.0
+
+- https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0
+- https://news.ycombinator.com/item?id=50890140
+
 ## GPUI Has Its Own Repository
 
 - https://zed.dev/blog/gpui-own-repository
