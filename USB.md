@@ -1,5 +1,10 @@
 [Encrypt](Encrypt)
 
+## USB Lidar
+
+- https://github.com/RemiFM/USB-LiDAR-VL53L9
+- https://news.ycombinator.com/item?id=50937027
+
 ## Splitting USB-C: USB 3 and USB 2 on one port
 
 - https://www.frankchiarulli.com/blog/splitting-usb-c/
