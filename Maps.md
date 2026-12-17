@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Show HN: A relief map you can pour water on
+
+- https://tactile.earth/cloudburst/
+- https://news.ycombinator.com/item?id=50924255
+
 ## Map a drifting tape tempo onto the REAPER grid
 
 - https://frogwizard.bearblog.dev/reaper-tape-tempo-map/
