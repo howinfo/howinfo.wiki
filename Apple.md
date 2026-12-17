@@ -40,6 +40,14 @@
 
 [Xiaomi](Xiaomi)
 
+## Apple limits Siri usage for non iCloud+ users.
+
+AI prices are only going to continue to rise even as
+Apple takes away more things and then charges for them.
+
+- https://appleinsider.com/articles/26/12/01/siri-ai-limits-are-severely-cut-for-iphone-users-without-icloud
+- https://lunduke.locals.com/post/8385556/the-other-shoe-is-dropping-as-apple-limits-siri-usage-for-non-icloud-users-ai-prices-are-only-goi
+
 ## Apple's password reset is offline with error 503
 
 - https://iforgot.apple.com
