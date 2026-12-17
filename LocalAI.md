@@ -8,6 +8,11 @@
 
 [Qwen](Qwen)
 
+## Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)
+
+- https://github.com/cleett/amda
+- https://news.ycombinator.com/item?id=50906026
+
 ## OpenFace – A permanent archive for open-source AI models
 
 - https://openface.co
