@@ -2,6 +2,11 @@
 
 [Smell](Smell)
 
+## New California law bans 4 ingredients used in common candies
+
+- https://apnews.com/article/california-food-ingredients-ban-cafb5184884da8e667e5a40309d2b36e
+- https://news.ycombinator.com/item?id=50937026
+
 ## Ozempic
 
 - Ozempic indirectly boosts fertility, causing surprise pregnancies
