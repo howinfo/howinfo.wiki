@@ -6,6 +6,11 @@
 
 [Solar](Solar)
 
+## SDR32 – A Modern RTL-SDR Alternative
+
+- https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative
+- https://news.ycombinator.com/item?id=50923155
+
 ## Leaking Secrets from Air-Gap Computers by Spelling Radio Signals from RAM (2024)
 
 - https://arxiv.org/abs/2409.02292
