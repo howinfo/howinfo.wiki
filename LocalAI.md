@@ -8,6 +8,11 @@
 
 [Qwen](Qwen)
 
+## Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server
+
+- https://github.com/yazinsai/localgpt
+- https://news.ycombinator.com/item?id=50914919
+
 ## LLM Memory Calculator
 
 - https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/
