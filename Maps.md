@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Map a drifting tape tempo onto the REAPER grid
+
+- https://frogwizard.bearblog.dev/reaper-tape-tempo-map/
+- https://news.ycombinator.com/item?id=50902412
+
 ## Show HN: AI Era: an open timeline of artificial intelligence since 1700
 
 - https://eraofai.org
