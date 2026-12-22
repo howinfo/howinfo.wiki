@@ -1,5 +1,18 @@
 # Asahi Linux
 
+## Aurora Silicon: Linux and Windows on M1-M6
+
+- Many Linux distros: Omarchy, Fedora, Ubuntu, Debian
+- Upcoming: Windows arm64
+- https://aurorasilicon.org
+- https://news.ycombinator.com/item?id=51006486
+- I tested Ubuntu on M1 Air:
+  - External display works with my USB-C Hama adapter
+  - Installer GUI resizes disk, and can setup full disk encrypted Ubuntu with password
+  - After macOS shutdown, hold power, select Linux, select next etc, after reboot boots to Linux
+  - Ubuntu 26.04 can be upgraded to 26.10 with do-release-upgrade the normal way
+  - WLAN settings are automatically copied from macOS Ubuntu, so Internet works immediately
+
 ## macOS 27 vs. Linux Performance with the Apple M4 on Gravity Linux
 
 - https://www.phoronix.com/review/macos-gravity-linux-m4
