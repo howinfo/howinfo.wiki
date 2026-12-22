@@ -12,6 +12,7 @@
   - After macOS shutdown, hold power, select Linux, select next etc, after reboot boots to Linux
   - Ubuntu 26.04 can be upgraded to 26.10 with do-release-upgrade the normal way
   - WLAN settings are automatically copied from macOS Ubuntu, so Internet works immediately
+  - Font rendering and Firefox YouTube video playback is high quality
 
 ## macOS 27 vs. Linux Performance with the Apple M4 on Gravity Linux
 
