@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## A woman who mapped the moon
+
+- https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/
+- https://news.ycombinator.com/item?id=51016173
+
 ## Microsoft's 1.4B Buildings
 
 - https://tech.marksblogg.com/ms-buildings-2026-11.html
