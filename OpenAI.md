@@ -1,3 +1,7 @@
+## Tell HN: OpenAI is nerfing their models too, even with Daybreak
+
+- https://news.ycombinator.com/item?id=51027707
+
 ## GPT-6.3 Astra is a beast at video creation and 3D modeling
 
 - https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
