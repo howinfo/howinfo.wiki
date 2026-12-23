@@ -210,6 +210,9 @@
 
 ## Hearing
 
+- Companies Race to Make Their Cochlear Implants Invisible
+  - https://spectrum.ieee.org/fully-implantable-cochlear-implant-device
+  - https://news.ycombinator.com/item?id=51022222
 - Gene therapy restored hearing in deaf patients
   - https://news.ki.se/gene-therapy-restored-hearing-in-deaf-patients
   - https://news.ycombinator.com/item?id=44444626
