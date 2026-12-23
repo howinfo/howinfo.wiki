@@ -1,3 +1,8 @@
+## UTM 5 brings snapshots and disposable VMs to Apple Virtualization
+
+- https://github.com/utmapp/UTM/releases/tag/v5.0.8
+- https://news.ycombinator.com/item?id=51018472
+
 ## Description
 
 With UTM, it is possible to run Win11 arm64, Linux etc at macOS.
