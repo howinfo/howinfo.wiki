@@ -8,6 +8,11 @@
 
 [Qwen](Qwen)
 
+## Show HN: Dardo, a super fast open source Rust reimplementation of Skydive
+
+- https://github.com/manurueda/dardo
+- https://news.ycombinator.com/item?id=51011192
+
 ## Show HN: Arden, open-source, local-first personal agent for Mac
 
 - https://github.com/arden-hq/arden
