@@ -18,6 +18,16 @@
 
 [Watermark](Watermark)
 
+## OSS Scanner: Early results and updates
+
+- https://www.anthropic.com/research/oss-scanner-dec-2026
+- https://news.ycombinator.com/item?id=51025439
+
+## Claude 5.6 kills guaranteed JSON outputs and bills you when it fails
+
+- https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+- https://news.ycombinator.com/item?id=51022703
+
 ## Claude started blocking family history DNA research
 
 - https://www.reddit.com/r/claude/s/7DUn5Mtcie
