@@ -6,6 +6,10 @@
 
 [Sandbox](Sandbox)
 
+## Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
+
+- https://news.ycombinator.com/item?id=51016411
+
 ## Show HN: WhatsApp MCP running free on Cloudflare
 
 - https://github.com/finereli/whatsapp-mcp
