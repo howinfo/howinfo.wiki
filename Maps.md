@@ -9,6 +9,16 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Microsoft's 1.4B Buildings
+
+- https://tech.marksblogg.com/ms-buildings-2026-11.html
+- https://news.ycombinator.com/item?id=51019777
+
+## Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js
+
+- https://sunfield.dev/alexandria
+- https://news.ycombinator.com/item?id=51022771
+
 ## Mapping my living room with a toy drone
 
 - https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html
