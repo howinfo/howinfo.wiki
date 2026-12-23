@@ -1,3 +1,8 @@
+## Mistral Discovery: Frontier AI in the hands of scientists
+
+- https://mistral.ai/news/mistral-discovery/
+- https://news.ycombinator.com/item?id=51008586
+
 ## Mistral Vibe: The coding agent for chonky codebases
 
 - https://mistral.ai/products/vibe/
