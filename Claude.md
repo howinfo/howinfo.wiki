@@ -23,6 +23,11 @@
 - https://www.anthropic.com/research/oss-scanner-dec-2026
 - https://news.ycombinator.com/item?id=51025439
 
+## What Claude 3D Builds produces
+
+- https://compilecad.com/claude-3d-builds
+- https://news.ycombinator.com/item?id=51023248
+
 ## Anthropic removed criticism of the company from Claude's pretraining data
 
 - https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149
