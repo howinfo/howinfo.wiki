@@ -1,3 +1,7 @@
+## Ask HN: What is your experience with DeepSeek harness?
+
+- https://news.ycombinator.com/item?id=51021542
+
 ## New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index
 
 - https://twitter.com/ArtificialAnlys/status/2133008110524805444
