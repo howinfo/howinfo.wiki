@@ -27,6 +27,10 @@
 - Create script, that downloads all development software
 - Going towards [Future](Future)
 
+## PaulaNET: Amiga Wifi Internet Access via the Floppy Drive Port
+
+- https://github.com/RobSmithDev/PaulaNET
+
 ## The A1200 Is Finally Here… Was It Worth the Wait?
 
 - https://www.youtube.com/watch?v=pAAitZWtN_c
