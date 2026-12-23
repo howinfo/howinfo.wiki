@@ -28,6 +28,10 @@
 - https://compilecad.com/claude-3d-builds
 - https://news.ycombinator.com/item?id=51023248
 
+## Tell HN: Claude is stopping my everything
+
+- https://news.ycombinator.com/item?id=51019938
+
 ## Anthropic removed criticism of the company from Claude's pretraining data
 
 - https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149
