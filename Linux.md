@@ -10,6 +10,11 @@
 
 [T2Linux](T2Linux)
 
+## Tiny Hat Linux – the new distro for old computers
+
+- https://github.com/xyproto/tinyhat
+- https://news.ycombinator.com/item?id=51016887
+
 ## Linux 7.3 improves performance when running out of vRAM
 
 - https://pixelcluster.dev/VRAM-Overcommit/
