@@ -1,3 +1,8 @@
+## BOOX Picco
+
+- https://shop.boox.com/products/picco
+- https://news.ycombinator.com/item?id=51014069
+
 ## reMarkable: Important information about a security incident
 
 - https://support.remarkable.com/s/article/Security-incident-at-Yotpo-what-you-need-to-know
