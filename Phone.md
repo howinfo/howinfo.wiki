@@ -17,6 +17,11 @@
 - [LiberuxNexx](LiberuxNexx) up to 32 GB RAM/512 GB/5G for 1300 euro during the [crowd-funder at Indiegogo](https://www.indiegogo.com/projects/liberux-nexx--3/pies)
 - [MAKERphone 2](MAKERphone2)
 
+## VioletOS: Smartphone operating system built on the seL4 microkernel
+
+- https://tellviolet.com
+- https://news.ycombinator.com/item?id=51015197
+
 ## Own Your Phone
 
 - https://www.ownyourphone.org
