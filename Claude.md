@@ -33,6 +33,11 @@
 - https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149
 - https://news.ycombinator.com/item?id=51023360
 
+## Claude won't finish an XSS audit on my own website without “Defense Access”
+
+- https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
+- https://news.ycombinator.com/item?id=51002442
+
 ## Making sense of Anthropic's crypto dump
 
 - https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/
