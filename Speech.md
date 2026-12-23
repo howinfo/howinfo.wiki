@@ -1,5 +1,10 @@
 [Audio](Audio)
 
+## Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS
+
+- https://mesmer.tools/free-tools/tts-generator
+- https://news.ycombinator.com/item?id=51000025
+
 ## 4.5M-Parameter English TTS Model Hits #1 on Hugging Face
 
 - https://huggingface.co/spaces/hf-audio/open_tts_leaderboard
