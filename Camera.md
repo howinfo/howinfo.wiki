@@ -1,5 +1,10 @@
 [Flock](Flock)
 
+## London's facial recognition cameras blur the lines between security and privacy
+
+- https://edition.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr
+- https://news.ycombinator.com/item?id=51059804
+
 ## The Engineering of Smartphone Cameras
 
 - https://www.pencilofrays.com/smartphone-lens/
