@@ -9,6 +9,11 @@
 - https://proton.me/flock-camera-map
 - https://news.ycombinator.com/item?id=50222574
 
+## Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti
+
+- https://mackgrenfell.com/berlin-wall
+- https://news.ycombinator.com/item?id=51035998
+
 ## A woman who mapped the moon
 
 - https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/
