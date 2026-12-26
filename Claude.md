@@ -28,6 +28,16 @@
 - https://compilecad.com/claude-3d-builds
 - https://news.ycombinator.com/item?id=51023248
 
+## Opus disagreed with my decisions changed my project and lied about it
+
+- https://twitter.com/ky__zo/status/2136193907243286847
+- https://news.ycombinator.com/item?id=51048937
+
+## Opus had silently removed full protein sequences from our mutation SFT data
+
+- https://twitter.com/wufang40615703/status/2136311263143874671
+- https://news.ycombinator.com/item?id=51046440
+
 ## Tell HN: Claude is stopping my everything
 
 - https://news.ycombinator.com/item?id=51019938
