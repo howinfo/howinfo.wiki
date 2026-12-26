@@ -28,6 +28,19 @@
 - https://compilecad.com/claude-3d-builds
 - https://news.ycombinator.com/item?id=51023248
 
+## Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails
+
+- https://twitter.com/_sholtodouglas/status/2136543791209455758
+- https://news.ycombinator.com/item?id=51053188
+
+From Anthrompic employee Sholto Douglas _sholtodouglas at Twitter:
+
+"It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)
+
+What you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.
+
+5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing."
+
 ## Opus disagreed with my decisions changed my project and lied about it
 
 - https://twitter.com/ky__zo/status/2136193907243286847
